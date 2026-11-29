@@ -1,5 +1,5 @@
 // 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 구버전 캐시 자동 정리
-const SHELL = 'lb-shell-v3';
+const SHELL = 'lb-shell-v4';
 const FILES = [
   './',
   'index.html',
@@ -7,7 +7,11 @@ const FILES = [
   'manifest.json',
   'icon.svg',
   'data/lessons.json',
-  'data/intern_01.json'
+  'data/intern_01.json',
+  'data/intern_02.json',
+  'data/intern_03.json',
+  'data/intern_04.json',
+  'data/intern_05.json'
 ];
 
 self.addEventListener('install', e => {

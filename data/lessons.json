@@ -1,20 +1,52 @@
 {
   "groups": [
     {
-      "id": "intern_100ls",
-      "icon": "映",
-      "name": "인턴 (The Intern) 100LS",
-      "desc": "영화 처음부터 끝까지 · 한 장면씩 리스닝 블록 훈련"
+      "id": "part1",
+      "icon": "01",
+      "name": "Part 1 · 오프닝과 시니어 인턴 지원",
+      "desc": "#001~#100 · 벤의 은퇴 생활, 전단지 발견, 영상 자소서와 면접"
     }
   ],
   "lessons": [
     {
       "id": "intern_01",
-      "group": "intern_100ls",
+      "group": "part1",
       "movie": "인턴 (The Intern)",
-      "title": "Scene 1 · 오프닝: 프로이트와 은퇴 생활 (#01~#10)",
-      "desc": "벤의 오프닝 독백 — 사랑과 일, 아내를 떠난 뒤의 은퇴, 계속 움직이는 법",
+      "title": "Scene 1 · 오프닝: 프로이트와 은퇴 생활",
+      "desc": "사랑과 일, 아내를 떠난 뒤의 은퇴, 계속 움직이는 법",
       "durationText": "10문장 · #01~#10"
+    },
+    {
+      "id": "intern_02",
+      "group": "part1",
+      "movie": "인턴 (The Intern)",
+      "title": "Scene 2 · 은퇴 후 하루 일과",
+      "desc": "매일 7시 15분 스타벅스, 요가·요리·중국어, 샌디에이고 아들 가족",
+      "durationText": "10문장 · #11~#20"
+    },
+    {
+      "id": "intern_03",
+      "group": "part1",
+      "movie": "인턴 (The Intern)",
+      "title": "Scene 3 · 시니어 인턴 전단지 발견",
+      "desc": "삶의 빈 구멍, 마트 앞 전단지, 패티와의 우연한 만남",
+      "durationText": "10문장 · #21~#30"
+    },
+    {
+      "id": "intern_04",
+      "group": "part1",
+      "movie": "인턴 (The Intern)",
+      "title": "Scene 4 · 패티와 전단지 읽기",
+      "desc": "만 65세 이상 지원 자격, 인터넷 의류 회사, 영상 자기소개서 안내",
+      "durationText": "10문장 · #31~#41"
+    },
+    {
+      "id": "intern_05",
+      "group": "part1",
+      "movie": "인턴 (The Intern)",
+      "title": "Scene 5 · 저녁 약속 거절 & 영상 지원 시작",
+      "desc": "패티의 저녁 제안에 정중한 거절(rain check), 집에서 영상 자소서 촬영",
+      "durationText": "10문장 · #42~#52"
     }
   ]
 }
