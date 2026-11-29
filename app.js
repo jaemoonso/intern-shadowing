@@ -53,12 +53,50 @@
   let singleBlockTarget = null;
   let activeStepEnd = 0;
 
-  // Optional lazy YouTube original clip drawer (only loaded on demand -> 0 ads!)
-  let yt = null;
-  let ytReady = false;
-  let ytApiLoading = false;
-  let ytPollId = null;
-  let ytClipEnd = 0;
+  // Optional on-demand YouTube original clip drawer (fresh iframe per click -> always exact video & timestamp!)
+  const wordCount = s => (s || '').trim().split(/\s+/).filter(Boolean).length;
+
+  function buildDrillGroups(blks) {
+    const groups = blks.map((b, bi) => ({
+      indices: [bi],
+      as: b.as,
+      ae: b.ae,
+      en: b.en,
+      ko: b.ko || ''
+    }));
+
+    let changed = true;
+    while (changed && groups.length > 1) {
+      changed = false;
+      for (let i = 0; i < groups.length; i++) {
+        if (wordCount(groups[i].en) <= 2) {
+          const isLast = i === groups.length - 1;
+          const prevOpen = i > 0 && !/[.!?]["']?$/.test(groups[i - 1].en.trim());
+          const endsSentence = /[.!?]["']?$/.test(groups[i].en.trim());
+          const mergeWithPrev = isLast || (i > 0 && prevOpen && endsSentence);
+
+          if (mergeWithPrev) {
+            const prev = groups[i - 1];
+            prev.indices = prev.indices.concat(groups[i].indices);
+            prev.ae = groups[i].ae;
+            prev.en = prev.en + ' ' + groups[i].en;
+            if (groups[i].ko) prev.ko = prev.ko ? (prev.ko + ' ' + groups[i].ko) : groups[i].ko;
+            groups.splice(i, 1);
+          } else {
+            const next = groups[i + 1];
+            groups[i].indices = groups[i].indices.concat(next.indices);
+            groups[i].ae = next.ae;
+            groups[i].en = groups[i].en + ' ' + next.en;
+            if (next.ko) groups[i].ko = groups[i].ko ? (groups[i].ko + ' ' + next.ko) : next.ko;
+            groups.splice(i + 1, 1);
+          }
+          changed = true;
+          break;
+        }
+      }
+    }
+    return groups;
+  }
 
   const isDone = id => get(`lb_done_${id}`, '0') === '1';
   const setDone = (id, v) => put(`lb_done_${id}`, v ? '1' : '0');
@@ -152,17 +190,19 @@
     if (singleBlockTarget) {
       const { lineIdx, blockIdx } = singleBlockTarget;
       const ln = lines[lineIdx];
-      const b = ln && ln.blocks && ln.blocks[blockIdx];
-      if (b) {
+      const blks = (ln && Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [];
+      const groups = buildDrillGroups(blks);
+      const grp = groups.find(g => g.indices.includes(blockIdx)) || groups[0];
+      if (grp) {
         for (let r = 1; r <= 4; r++) {
           const isSlow = slowConfirm && r <= 2;
           const spd = isSlow ? slowSpd : baseRate;
           steps.push({
-            lineIdx, blockIdx,
-            phase: `${ln.ep || ''} · 단일 소리블록 집중`,
+            lineIdx, blockIndices: grp.indices,
+            phase: `${ln.ep || ''} · 소리블록 집중`,
             label: `${r}/4 · ${isSlow ? spd + '× 확인' : spd + '× 원속도'}`,
-            s: b.as, e: b.ae, rate: spd,
-            en: b.en, ipa: b.ipa || '', pr: b.pr || '', ko: b.ko || ln.ko || ''
+            s: grp.as, e: grp.ae, rate: spd,
+            en: grp.en, ipa: '', pr: '', ko: grp.ko || ln.ko || ''
           });
         }
       }
@@ -174,17 +214,18 @@
       for (let i = from; i <= rEnd; i++) {
         const ln = lines[i];
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
-        const blks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: ln.en }];
+        const rawBlks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: ln.en }];
+        const groups = buildDrillGroups(rawBlks);
 
-        if (blks.length === 1) {
-          // 아주 짧은 1블록 문장: 원속도 → 저속 확인 → 원속도 체화
+        if (groups.length === 1) {
+          // 아주 짧은 1그룹 문장: 원속도 → 저속 확인 → 원속도 체화
           const seq = preset === 'fast'
             ? (slowConfirm ? [baseRate, slowSpd, baseRate] : [baseRate, baseRate])
             : (slowConfirm ? [baseRate, baseRate, slowSpd, slowSpd, baseRate, baseRate] : [baseRate, baseRate, baseRate]);
           seq.forEach((spd, idx) => {
             const isSlow = spd < baseRate - 0.01;
             steps.push({
-              lineIdx: i, blockIdx: 0,
+              lineIdx: i, blockIndices: groups[0].indices,
               phase: `${tag} · 짧은 통문장 (${isSlow ? '저속 확인' : '원속도'})`,
               label: `${idx + 1}/${seq.length} · ${spd}×`,
               s: ln.as, e: ln.ae, rate: spd,
@@ -197,7 +238,7 @@
         // 1단계: 문장 전체 듣기 (3회 / 1회 / 0회)
         for (let r = 1; r <= cfg.full1; r++) {
           steps.push({
-            lineIdx: i, blockIdx: -1,
+            lineIdx: i, blockIndices: [],
             phase: `${tag} · 1단계 문장 전체`,
             label: `${r}/${cfg.full1} · ${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
@@ -205,18 +246,18 @@
           });
         }
 
-        // 2단계: 소리블록별 쪼개기 (0.75× 확인 2회 → 1.0× 원속도 2회)
-        blks.forEach((b, bi) => {
+        // 2단계: 소리블록별 쪼개기 (2단어 이하 짧은 블록은 앞/뒤와 합쳐 자연스럽게 재생)
+        groups.forEach((g, gi) => {
           const half = Math.ceil(cfg.block / 2);
           for (let r = 1; r <= cfg.block; r++) {
             const isSlow = slowConfirm && cfg.block >= 2 && r <= half;
             const spd = isSlow ? slowSpd : baseRate;
             steps.push({
-              lineIdx: i, blockIdx: bi,
-              phase: `${tag} · 2단계 소리블록 ${bi + 1}/${blks.length}`,
+              lineIdx: i, blockIndices: g.indices,
+              phase: `${tag} · 2단계 소리블록 ${gi + 1}/${groups.length}`,
               label: `${r}/${cfg.block} · ${isSlow ? spd + '× 확인' : spd + '× 원속도'}`,
-              s: b.as, e: b.ae, rate: spd,
-              en: b.en, ipa: b.ipa || ln.ipa || '', pr: b.pr || '', ko: b.ko || ln.ko || ''
+              s: g.as, e: g.ae, rate: spd,
+              en: g.en, ipa: '', pr: '', ko: g.ko || ln.ko || ''
             });
           }
         });
@@ -224,7 +265,7 @@
         // 3단계: 문장 전체 재조립 마무리 (1회)
         for (let r = 1; r <= cfg.full2; r++) {
           steps.push({
-            lineIdx: i, blockIdx: -1,
+            lineIdx: i, blockIndices: [],
             phase: `${tag} · 3단계 문장 조립`,
             label: `마무리 · ${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
@@ -241,7 +282,7 @@
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
         for (let r = 1; r <= shadowReps; r++) {
           steps.push({
-            lineIdx: i, blockIdx: -1,
+            lineIdx: i, blockIndices: [],
             phase: `쉐도잉 · ${tag}`,
             label: shadowReps > 1 ? `${r}/${shadowReps} · ${baseRate}×` : `${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
@@ -275,12 +316,13 @@
     $('dbPhase').textContent = statusText || st.phase;
     $('dbStep').textContent = st.label;
     $('dbEn').textContent = view === 'ko' ? st.ko : (view === 'hide' ? '••• (듣고 따라 말해 보세요)' : st.en);
-    $('dbIpa').textContent = (showIpa && view !== 'ko' && view !== 'hide' && st.ipa && st.blockIdx < 0) ? st.ipa : '';
+    $('dbIpa').textContent = (showIpa && view !== 'ko' && view !== 'hide' && st.ipa) ? st.ipa : '';
     $('dbSub').textContent = (showPr && view !== 'ko' && view !== 'hide' && st.pr) ? st.pr : '';
     $('dbKo').textContent = (view === 'both' && st.ko) ? st.ko : '';
   }
 
-  function highlightActive(lineIdx, blockIdx, scroll) {
+  function highlightActive(lineIdx, activeIndices, scroll) {
+    const activeSet = new Set(Array.isArray(activeIndices) ? activeIndices : (activeIndices >= 0 ? [activeIndices] : []));
     const cards = [...$('sc').children];
     if (lineIdx !== now) {
       now = lineIdx;
@@ -291,7 +333,7 @@
     }
     cards.forEach((c, idx) => {
       c.querySelectorAll('.blk').forEach((b, bi) => {
-        b.classList.toggle('active', idx === lineIdx && bi === blockIdx);
+        b.classList.toggle('active', idx === lineIdx && activeSet.has(bi));
       });
     });
   }
@@ -312,7 +354,7 @@
     }
     stepIdx = idx;
     const st = drillSteps[stepIdx];
-    highlightActive(st.lineIdx, st.blockIdx, true);
+    highlightActive(st.lineIdx, st.blockIndices, true);
     renderDrillBanner(st);
     if (autoPlay) playAudioSegment(st.s, st.e, st.rate);
   }
@@ -418,61 +460,30 @@
   };
   au.ontimeupdate = updateSeekBar;
 
-  // --- Optional On-Demand YouTube Original Clip Drawer ---
-  function ensureYT() {
-    if (yt && ytReady) return Promise.resolve(yt);
-    return new Promise(resolve => {
-      const create = () => {
-        if (yt) return resolve(yt);
-        yt = new YT.Player('yt-player', {
-          playerVars: { playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin },
-          events: {
-            onReady: () => { ytReady = true; resolve(yt); },
-            onStateChange: e => {
-              if (e.data === window.YT.PlayerState.PLAYING) {
-                if (ytPollId) clearInterval(ytPollId);
-                ytPollId = setInterval(() => {
-                  if (yt && ytClipEnd > 0 && yt.getCurrentTime() >= ytClipEnd) {
-                    yt.pauseVideo();
-                    clearInterval(ytPollId);
-                    ytPollId = null;
-                  }
-                }, 100);
-              } else if (ytPollId) {
-                clearInterval(ytPollId);
-                ytPollId = null;
-              }
-            }
-          }
-        });
-      };
-      if (window.YT && window.YT.Player) return create();
-      const prev = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = () => { if (prev) prev(); create(); };
-      if (!ytApiLoading) {
-        ytApiLoading = true;
-        const s = document.createElement('script');
-        s.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(s);
-      }
-    });
-  }
-
-  async function openYouTubeClip(ln) {
+  // --- Optional On-Demand YouTube Original Clip Drawer (fresh iframe per click!) ---
+  function openYouTubeClip(ln) {
     if (!ln || !ln.vid) return;
     stopAllTimers();
     au.pause();
     setPlayUI(false);
+    const startSec = Math.max(0, Math.floor(ln.s || 0));
+    const endSec = Math.max(startSec + 2, Math.ceil(ln.e || startSec + 6));
+    $('ytLabel').textContent = `🎬 영화 원음 · ${ln.ep || ''} (${ln.sp || '원어민'})`;
+    $('ytLink').href = `https://youtu.be/${ln.vid}?t=${startSec}`;
     $('ytDrawer').hidden = false;
-    $('ytLabel').textContent = `🎬 영화 원음 확인 · ${ln.ep || ''} (${ln.sp || '원어민'})`;
-    ytClipEnd = ln.e || 0;
-    const player = await ensureYT();
-    player.loadVideoById({ videoId: ln.vid, startSeconds: Math.max(0, ln.s || 0) });
+    const slot = $('ytSlot');
+    slot.innerHTML = '';
+    const ifr = document.createElement('iframe');
+    ifr.src = `https://www.youtube.com/embed/${encodeURIComponent(ln.vid)}?start=${startSec}&end=${endSec}&autoplay=1&playsinline=1&rel=0&modestbranding=1`;
+    ifr.title = `영화 원음 ${ln.ep || ''}`;
+    ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    ifr.allowFullscreen = true;
+    slot.appendChild(ifr);
   }
 
   function closeYouTube(hide = true) {
-    if (ytPollId) { clearInterval(ytPollId); ytPollId = null; }
-    if (yt && ytReady) { try { yt.pauseVideo(); } catch {} }
+    const slot = $('ytSlot');
+    if (slot) slot.innerHTML = '';
     if (hide) $('ytDrawer').hidden = true;
   }
 
