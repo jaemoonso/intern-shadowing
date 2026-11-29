@@ -461,6 +461,18 @@
   au.ontimeupdate = updateSeekBar;
 
   // --- Optional On-Demand YouTube Original Clip Drawer (fresh iframe per click!) ---
+  function braveUrlFor(vid, startSec) {
+    const webUrl = `https://m.youtube.com/watch?v=${encodeURIComponent(vid)}&t=${startSec}s`;
+    const ua = navigator.userAgent || '';
+    if (/Android/i.test(ua)) {
+      return `intent://m.youtube.com/watch?v=${encodeURIComponent(vid)}&t=${startSec}s#Intent;scheme=https;package=com.brave.browser;S.browser_fallback_url=${encodeURIComponent(webUrl)};end`;
+    }
+    if (/iPhone|iPad|iPod/i.test(ua)) {
+      return `brave://open-url?url=${encodeURIComponent(webUrl)}`;
+    }
+    return `https://www.youtube.com/watch?v=${encodeURIComponent(vid)}&t=${startSec}s`;
+  }
+
   function openYouTubeClip(ln) {
     if (!ln || !ln.vid) return;
     stopAllTimers();
@@ -470,6 +482,10 @@
     const endSec = Math.max(startSec + 2, Math.ceil(ln.e || startSec + 6));
     $('ytLabel').textContent = `🎬 영화 원음 · ${ln.ep || ''} (${ln.sp || '원어민'})`;
     $('ytLink').href = `https://youtu.be/${ln.vid}?t=${startSec}`;
+    const bl = $('braveLink');
+    bl.href = braveUrlFor(ln.vid, startSec);
+    if (!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '')) bl.target = '_blank';
+    else bl.removeAttribute('target');
     $('ytDrawer').hidden = false;
     const slot = $('ytSlot');
     slot.innerHTML = '';
