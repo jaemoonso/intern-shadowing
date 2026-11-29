@@ -1,5 +1,5 @@
-// 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 구버전 캐시 자동 정리
-const SHELL = 'lb-shell-v5';
+// 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 음성은 "저장"한 것만 캐시 + HTTP 206 Range 지원
+const SHELL = 'lb-shell-v6';
 const FILES = [
   './',
   'index.html',
@@ -31,9 +31,32 @@ self.addEventListener('activate', e => {
   );
 });
 
+async function serveAudio(req) {
+  const hit = await (await caches.open('audio')).match(req.url);
+  if (!hit) return fetch(req);
+  const range = /bytes=(\d+)-(\d*)/.exec(req.headers.get('range') || '');
+  if (!range) return hit;
+  const b = await hit.blob();
+  const from = +range[1];
+  const to = range[2] ? Math.min(+range[2], b.size - 1) : b.size - 1;
+  return new Response(b.slice(from, to + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': 'audio/mpeg',
+      'Content-Range': `bytes ${from}-${to}/${b.size}`,
+      'Content-Length': String(to - from + 1),
+      'Accept-Ranges': 'bytes'
+    }
+  });
+}
+
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (u.origin !== location.origin || e.request.method !== 'GET') return;
+  if (u.pathname.endsWith('.mp3')) {
+    if (e.request.destination) e.respondWith(serveAudio(e.request));
+    return;
+  }
   e.respondWith(
     fetch(e.request.url, { cache: 'no-cache' })
       .then(r => {

@@ -15,7 +15,31 @@
       "ipa": "/ɡet ʌp | ɡet ˈaʊt əv ðə haʊs | ən ɡoʊ ˈsʌmwer | ˈeniwer/",
       "pr": "게럽, 게라우러 더 하우스, 앤 고 썸웨어. 애니웨어.",
       "ko": "일어나서 집 밖으로 나가 어디든 가는 거예요. 아무 데나요.",
-      "tip": "get up → '게럽', get out of → '게라우러'로 t가 부드럽게 굴러갑니다."
+      "tip": "get up → '게럽', get out of → '게라우러'로 t가 부드럽게 굴러갑니다.",
+      "as": 0.05,
+      "ae": 3.695,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 0.525,
+          "en": "Get up,"
+        },
+        {
+          "as": 0.782,
+          "ae": 1.675,
+          "en": "get out of the house,"
+        },
+        {
+          "as": 1.807,
+          "ae": 2.688,
+          "en": "and go somewhere."
+        },
+        {
+          "as": 2.97,
+          "ae": 3.655,
+          "en": "Anywhere."
+        }
+      ]
     },
     {
       "ep": "#12",
@@ -27,7 +51,21 @@
       "ipa": "/kʌm reɪn ər ʃaɪn | aɪm æt maɪ ˈstɑːrbʌks baɪ ˈsevən fɪfˈtiːn/",
       "pr": "컴 레이너 샤인, 아맽 마이 스탈벅스 바이 세븐 피프틴.",
       "ko": "비가 오나 눈이 오나 7시 15분이면 단골 스타벅스에 가 있죠.",
-      "tip": "come rain or shine(비가 오나 눈이 오나/무슨 일이 있어도), rain or → '레이너', I'm at → '아맽'."
+      "tip": "come rain or shine(비가 오나 눈이 오나/무슨 일이 있어도), rain or → '레이너', I'm at → '아맽'.",
+      "as": 3.986,
+      "ae": 7.406,
+      "blocks": [
+        {
+          "as": 3.996,
+          "ae": 5.086,
+          "en": "Come rain or shine,"
+        },
+        {
+          "as": 5.393,
+          "ae": 7.366,
+          "en": "I'm at my Starbucks by 7:15."
+        }
+      ]
     },
     {
       "ep": "#13",
@@ -39,7 +77,26 @@
       "ipa": "/aɪ kænt ɪkˈspleɪn ɪt | bət ɪt meɪks mi fiːl pɑːrt əv ˈsʌmθɪŋ/",
       "pr": "아 캐닉스플레이닛, 버릿 멬스미 필 파러 썸씽.",
       "ko": "말로 설명하긴 어렵지만, 어딘가에 속해 있다는 기분이 들거든요.",
-      "tip": "can't explain it → '캐닉스플레이닛', part of → '파러'. feel part of something(소속감을 느끼다)."
+      "tip": "can't explain it → '캐닉스플레이닛', part of → '파러'. feel part of something(소속감을 느끼다).",
+      "as": 7.706,
+      "ae": 10.826,
+      "blocks": [
+        {
+          "as": 7.716,
+          "ae": 8.819,
+          "en": "I can't explain it,"
+        },
+        {
+          "as": 9.076,
+          "ae": 9.937,
+          "en": "but it makes me feel"
+        },
+        {
+          "as": 9.938,
+          "ae": 10.786,
+          "en": "part of something."
+        }
+      ]
     },
     {
       "ep": "#14",
@@ -51,7 +108,26 @@
       "ipa": "/haʊ duː aɪ spend ðə rest əv maɪ deɪz | juː neɪm ɪt/",
       "pr": "하우두아 스펜 더 레스터 마이 데이즈? 유 네이밋.",
       "ko": "남은 하루를 어떻게 보내냐고요? 말만 해 보세요(안 해본 게 없어요).",
-      "tip": "rest of → '레스터', You name it(말만 해, 없는 게 없어/다 해봤어), name it → '네이밋'."
+      "tip": "rest of → '레스터', You name it(말만 해, 없는 게 없어/다 해봤어), name it → '네이밋'.",
+      "as": 11.138,
+      "ae": 13.883,
+      "blocks": [
+        {
+          "as": 11.148,
+          "ae": 12.194,
+          "en": "How do I spend the rest"
+        },
+        {
+          "as": 12.195,
+          "ae": 12.888,
+          "en": "of my days?"
+        },
+        {
+          "as": 13.171,
+          "ae": 13.843,
+          "en": "You name it."
+        }
+      ]
     },
     {
       "ep": "#15",
@@ -63,7 +139,16 @@
       "ipa": "/ɡɑːlf | bʊks | ˈmuːviz | ˈpiːnʌkəl/",
       "pr": "골프, 븤스, 무비즈, 피너클.",
       "ko": "골프, 독서, 영화, 피너클 카드 게임까지요.",
-      "tip": "pinochle(/ˈpiːnʌkəl/)은 미국 시니어들이 즐기는 카드 게임입니다."
+      "tip": "pinochle(/ˈpiːnʌkəl/)은 미국 시니어들이 즐기는 카드 게임입니다.",
+      "as": 14.186,
+      "ae": 16.944,
+      "blocks": [
+        {
+          "as": 14.196,
+          "ae": 16.904,
+          "en": "Golf, books, movies, pinochle."
+        }
+      ]
     },
     {
       "ep": "#16",
@@ -75,7 +160,31 @@
       "ipa": "/traɪd ˈjoʊɡə | lɜːrnd tə kʊk | bɔːt sʌm plænts | tʊk ˈklæsɪz ɪn ˈmændərɪn/",
       "pr": "트라이드 요가, 런터 쿡, 벋썸 플랜츠, 툭 클래시진 맨더린.",
       "ko": "요가도 해 보고, 요리도 배우고, 화분도 키우고, 중국어 수업도 들었죠.",
-      "tip": "learned to → '런터', bought some → '벋썸', classes in → '클래시진'."
+      "tip": "learned to → '런터', bought some → '벋썸', classes in → '클래시진'.",
+      "as": 17.234,
+      "ae": 21.591,
+      "blocks": [
+        {
+          "as": 17.244,
+          "ae": 18.034,
+          "en": "Tried yoga,"
+        },
+        {
+          "as": 18.267,
+          "ae": 18.972,
+          "en": "learned to cook,"
+        },
+        {
+          "as": 19.241,
+          "ae": 20.172,
+          "en": "bought some plants,"
+        },
+        {
+          "as": 20.329,
+          "ae": 21.551,
+          "en": "took classes in Mandarin."
+        }
+      ]
     },
     {
       "ep": "#17",
@@ -87,7 +196,21 @@
       "ipa": "/bɪˈliːv mi | aɪv traɪd ˈevriθɪŋ/",
       "pr": "빌리브미, 아브 트라이 데브리씽.",
       "ko": "믿어 주세요, 정말 안 해 본 게 없어요.",
-      "tip": "I've는 '아브'로 짧게, tried everything → '트라이 데브리씽'으로 이어집니다."
+      "tip": "I've는 '아브'로 짧게, tried everything → '트라이 데브리씽'으로 이어집니다.",
+      "as": 21.89,
+      "ae": 23.898,
+      "blocks": [
+        {
+          "as": 21.9,
+          "ae": 22.578,
+          "en": "Believe me,"
+        },
+        {
+          "as": 22.797,
+          "ae": 23.857,
+          "en": "I've tried everything."
+        }
+      ]
     },
     {
       "ep": "#18",
@@ -99,7 +222,21 @@
       "ipa": "/ən ðen əv kɔːrs | ðer ɑːr ðə ˈfjuːnərəlz/",
       "pr": "앤 덴 업콜스, 데러 더 퓨너럴즈.",
       "ko": "그리고 물론, 장례식들도 있죠.",
-      "tip": "of course → '업콜스', there are → '데러'로 가볍게 축약됩니다."
+      "tip": "of course → '업콜스', there are → '데러'로 가볍게 축약됩니다.",
+      "as": 24.194,
+      "ae": 26.752,
+      "blocks": [
+        {
+          "as": 24.204,
+          "ae": 25.556,
+          "en": "And then, of course,"
+        },
+        {
+          "as": 25.676,
+          "ae": 26.711,
+          "en": "there are the funerals."
+        }
+      ]
     },
     {
       "ep": "#19",
@@ -111,7 +248,21 @@
       "ipa": "/soʊ ˈmeni mɔːr ðən aɪ kʊd ɪˈmædʒɪn/",
       "pr": "쏘 매니 몰 대나이 쿠디매진.",
       "ko": "상상했던 것보다 훨씬 더 많이요.",
-      "tip": "than I → '대나이', could imagine → '쿠디매진'으로 d가 뒤 모음에 붙어 연음됩니다."
+      "tip": "than I → '대나이', could imagine → '쿠디매진'으로 d가 뒤 모음에 붙어 연음됩니다.",
+      "as": 27.05,
+      "ae": 28.907,
+      "blocks": [
+        {
+          "as": 27.06,
+          "ae": 27.881,
+          "en": "So many more"
+        },
+        {
+          "as": 27.882,
+          "ae": 28.867,
+          "en": "than I could imagine."
+        }
+      ]
     },
     {
       "ep": "#20",
@@ -126,22 +277,35 @@
       "tip": "is out to → '이자우터', son and his → h가 탈락해 '써니즈'처럼 들립니다.",
       "blocks": [
         {
-          "s": 11.4,
-          "e": 15.5,
-          "en": "The only traveling I do these days",
-          "ipa": "/ði ˈoʊnli ˈtrævəlɪŋ aɪ duː ðiːz deɪz/",
-          "pr": "디 온리 트래블링 아두 디즈데이즈",
-          "ko": "요즘 제가 하는 여행이라곤"
+          "as": 29.22,
+          "ae": 30.416,
+          "en": "The only traveling I do"
         },
         {
-          "s": 15.5,
-          "e": 20.3,
-          "en": "is out to San Diego to visit my son and his family.",
-          "ipa": "/ɪz aʊt tə sæn diˈeɪɡoʊ tə ˈvɪzɪt maɪ sʌn ən ɪz ˈfæməli/",
-          "pr": "이자우터 샌디에고 터 비짓 마이 써니즈 패밀리.",
-          "ko": "샌디에이고에 아들과 가족 보러 가는 것뿐이에요."
+          "as": 30.417,
+          "ae": 31.303,
+          "en": "these days is out"
+        },
+        {
+          "as": 31.304,
+          "ae": 32.153,
+          "en": "to San Diego"
+        },
+        {
+          "as": 32.154,
+          "ae": 33.134,
+          "en": "to visit my son"
+        },
+        {
+          "as": 33.136,
+          "ae": 33.953,
+          "en": "and his family."
         }
-      ]
+      ],
+      "as": 29.21,
+      "ae": 33.992
     }
-  ]
+  ],
+  "audio": "audio/intern_02.mp3",
+  "audioDuration": 34.25
 }

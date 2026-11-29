@@ -2,6 +2,7 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
+  const au = $('au');
   const get = (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } };
   const put = (k, v) => { try { localStorage.setItem(k, String(v)); } catch {} };
   const el = (tag, cls, text) => {
@@ -14,8 +15,6 @@
     if (!isFinite(s) || s < 0) return '0:00';
     return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   };
-
-  if (location.protocol === 'file:') $('fileWarn').hidden = false;
 
   // App state
   let catalog = { groups: [], lessons: [] };
@@ -30,9 +29,9 @@
   let showIpa = get('lb_ipa', 'on') === 'on';
   let showPr = get('lb_pr', 'on') === 'on';
   let showTip = get('lb_tip', 'on') === 'on';
-  let showVid = get('lb_vid', 'on') === 'on';
+  let showBlks = get('lb_blks', 'on') === 'on';
   let loopAll = false;
-  let sec = +get('lb_sec', 5) || 5;
+  let sec = +get('lb_sec', 3) || 3;
   let preset = get('lb_preset', 'std'); // 'std' | 'fast' | 'blk'
   let slowConfirm = get('lb_slow', 'on') === 'on';
   let blockGap = get('lb_bgap', '1.5');
@@ -40,103 +39,37 @@
   let shadowReps = +get('lb_sreps', 1) || 1;
   let baseRate = +get('lb_rate', '1') || 1;
 
-  // Player & drill state
-  let yt = null;
-  let ytReady = false;
-  let ytLoadedId = '';
-  let pendingRate = null;
-  let apiLoading = false;
+  // Audio playback & drill state
+  let ready = false;
   let pollId = null;
   let pauseTimer = null;
   let pauseAnimId = null;
-  let seekGuardUntil = 0;
   let drag = false;
   let now = -1;
   let ab = [];
-  let playing = false;
-
-  // Drill queue state
   let drillSteps = [];
   let stepIdx = 0;
   let held = false;
   let singleBlockTarget = null;
+  let activeStepEnd = 0;
+
+  // Optional lazy YouTube original clip drawer (only loaded on demand -> 0 ads!)
+  let yt = null;
+  let ytReady = false;
+  let ytApiLoading = false;
+  let ytPollId = null;
+  let ytClipEnd = 0;
 
   const isDone = id => get(`lb_done_${id}`, '0') === '1';
   const setDone = (id, v) => put(`lb_done_${id}`, v ? '1' : '0');
-  const getLineVid = ln => (ln && ln.vid) || (scene && scene.videoId) || '';
-  const isMultiVideo = () => !!(scene && (scene.multiVideo || lines.some(l => l.vid && l.vid !== scene.videoId)));
 
-  // --- YouTube IFrame API loader ---
-  function ensureYT() {
-    if (yt && ytReady) return Promise.resolve(yt);
-    return new Promise(resolve => {
-      const create = () => {
-        if (yt) return resolve(yt);
-        yt = new YT.Player('yt-player', {
-          playerVars: {
-            playsinline: 1,
-            rel: 0,
-            modestbranding: 1,
-            cc_load_policy: 0,
-            iv_load_policy: 3,
-            origin: location.origin
-          },
-          events: {
-            onReady: () => { ytReady = true; resolve(yt); },
-            onStateChange: onYTState,
-            onError: onYTError
-          }
-        });
-      };
-      if (window.YT && window.YT.Player) return create();
-      const prev = window.onYouTubeIframeAPIReady;
-      window.onYouTubeIframeAPIReady = () => {
-        if (prev) prev();
-        create();
-      };
-      if (!apiLoading) {
-        apiLoading = true;
-        const s = document.createElement('script');
-        s.src = 'https://www.youtube.com/iframe_api';
-        document.head.appendChild(s);
-      }
-    });
-  }
+  const PRESETS = {
+    std:  { full1: 3, block: 4, full2: 1 },
+    fast: { full1: 1, block: 2, full2: 1 },
+    blk:  { full1: 0, block: 4, full2: 1 }
+  };
 
-  function onYTError(e) {
-    stopTimers();
-    setPlayUI(false);
-    $('drillBar').hidden = false;
-    $('dbPhase').textContent = `유튜브 재생 오류 (코드 ${e.data})`;
-    $('dbEn').textContent = '이 영상은 현재 환경에서 임베드 재생할 수 없습니다.';
-    $('dbIpa').textContent = '';
-    $('dbSub').textContent = '로컬 파일(file://)이 아닌 http://localhost 또는 HTTPS에서 열었는지 확인해 주세요.';
-    $('dbKo').textContent = '';
-  }
-
-  function onYTState(e) {
-    const S = window.YT.PlayerState;
-    if (e.data === S.PLAYING) {
-      playing = true;
-      setPlayUI(true);
-      if (pendingRate != null) {
-        try { yt.setPlaybackRate(pendingRate); } catch {}
-        pendingRate = null;
-      }
-      if (seekGuardUntil > performance.now() + 260) {
-        seekGuardUntil = performance.now() + 200;
-      }
-      startPoll();
-    } else if (e.data === S.PAUSED || e.data === S.ENDED || e.data === S.CUED) {
-      playing = false;
-      if (!pauseTimer && !held) setPlayUI(false);
-      stopPoll();
-      if (e.data === S.ENDED && mode === 'scene' && loopAll && scene && !isMultiVideo()) {
-        seekAndPlay(scene.clipStart, baseRate, scene.videoId);
-      }
-    }
-  }
-
+  // --- Audio Helpers (0.01s precision, 0 ads) ---
   function setPlayUI(on) {
     $('play').classList.toggle('on', on);
     $('play').setAttribute('aria-label', on ? '일시정지' : '재생');
@@ -144,7 +77,7 @@
 
   function startPoll() {
     if (pollId) return;
-    pollId = setInterval(onTick, 50);
+    pollId = setInterval(onAudioTick, 30);
   }
 
   function stopPoll() {
@@ -157,36 +90,54 @@
     $('dbFill').style.width = '0%';
   }
 
-  function stopTimers() {
+  function stopAllTimers() {
     stopPoll();
     clearPauseWait();
   }
 
-  function seekAndPlay(t, playbackRate, vid) {
-    if (!yt || !ytReady) return;
+  function playAudioSegment(startSec, endSec, playbackRate) {
+    closeYouTube(false);
     clearPauseWait();
     held = false;
-    const targetVid = vid || (scene && scene.videoId);
-    const startSec = Math.max(0, t);
-    try {
-      if (targetVid && targetVid !== ytLoadedId) {
-        ytLoadedId = targetVid;
-        pendingRate = playbackRate != null ? playbackRate : baseRate;
-        seekGuardUntil = performance.now() + 1800;
-        yt.loadVideoById({ videoId: targetVid, startSeconds: startSec });
-      } else {
-        seekGuardUntil = performance.now() + 340;
-        if (playbackRate != null) yt.setPlaybackRate(playbackRate);
-        yt.seekTo(startSec, true);
-        yt.playVideo();
-      }
+    activeStepEnd = endSec;
+    const spd = playbackRate != null ? playbackRate : baseRate;
+    au.playbackRate = au.defaultPlaybackRate = spd;
+    au.currentTime = Math.max(0, startSec);
+    au.play().then(() => {
       setPlayUI(true);
-    } catch {}
+      startPoll();
+    }).catch(() => {});
   }
 
-  // --- Build Smart Drill Steps ---
-  // 통문장(blocks.length <= 1): 원속도 → 0.75× 저속 확인 → 원속도 복귀 (불필요한 미세 절단 없음)
-  // 긴 문장(blocks.length >= 2): 문장 전체 → 긴 블록별(0.75× → 1.0×) → 문장 조립
+  // --- Offline Audio Cache (trilingual_study style) ---
+  async function updateSaveBtn() {
+    if (!('caches' in window) || !scene || !scene.audio) {
+      $('save').hidden = true;
+      return;
+    }
+    $('save').hidden = false;
+    try {
+      const c = await caches.open('audio');
+      const hit = await c.match(scene.audio);
+      $('save').textContent = hit ? '저장 ✓' : '저장';
+    } catch {
+      $('save').textContent = '저장';
+    }
+  }
+
+  $('save').onclick = async () => {
+    if (!scene || !scene.audio) return;
+    $('save').textContent = '저장 중…';
+    try {
+      const c = await caches.open('audio');
+      await c.add(scene.audio);
+      updateSaveBtn();
+    } catch {
+      $('save').textContent = '저장 실패';
+    }
+  };
+
+  // --- Build 소리튠 Listening Block Steps ---
   function getRange() {
     if (ab.length === 2) return [ab[0], ab[1]];
     return [0, lines.length - 1];
@@ -207,11 +158,11 @@
           const isSlow = slowConfirm && r <= 2;
           const spd = isSlow ? slowSpd : baseRate;
           steps.push({
-            lineIdx, blockIdx, vid: getLineVid(ln),
-            phase: '긴 문장 블록 집중',
+            lineIdx, blockIdx,
+            phase: `${ln.ep || ''} · 단일 소리블록 집중`,
             label: `${r}/4 · ${isSlow ? spd + '× 확인' : spd + '× 원속도'}`,
-            s: b.s, e: b.e, rate: spd,
-            en: b.en, ipa: b.ipa || '', pr: b.pr || '', ko: b.ko || ''
+            s: b.as, e: b.ae, rate: spd,
+            en: b.en, ipa: b.ipa || '', pr: b.pr || '', ko: b.ko || ln.ko || ''
           });
         }
       }
@@ -219,64 +170,64 @@
     }
 
     if (mode === 'block') {
+      const cfg = PRESETS[preset] || PRESETS.std;
       for (let i = from; i <= rEnd; i++) {
         const ln = lines[i];
-        const vid = getLineVid(ln);
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
-        const hasMultiBlocks = Array.isArray(ln.blocks) && ln.blocks.length >= 2;
+        const blks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: ln.en }];
 
-        if (!hasMultiBlocks) {
-          // 통문장 스마트 루프
+        if (blks.length === 1) {
+          // 아주 짧은 1블록 문장: 원속도 → 저속 확인 → 원속도 체화
           const seq = preset === 'fast'
             ? (slowConfirm ? [baseRate, slowSpd, baseRate] : [baseRate, baseRate])
-            : preset === 'blk'
-              ? (slowConfirm ? [slowSpd, slowSpd, baseRate, baseRate] : [baseRate, baseRate, baseRate])
-              : (slowConfirm ? [baseRate, baseRate, slowSpd, slowSpd, baseRate, baseRate] : [baseRate, baseRate, baseRate]);
-
+            : (slowConfirm ? [baseRate, baseRate, slowSpd, slowSpd, baseRate, baseRate] : [baseRate, baseRate, baseRate]);
           seq.forEach((spd, idx) => {
             const isSlow = spd < baseRate - 0.01;
-            const stage = isSlow ? '저속 확인' : (idx < 2 && preset === 'std' ? '원속도 듣기' : '원속도 체화');
             steps.push({
-              lineIdx: i, blockIdx: -1, vid,
-              phase: `${tag} · 통문장 (${stage})`,
+              lineIdx: i, blockIdx: 0,
+              phase: `${tag} · 짧은 통문장 (${isSlow ? '저속 확인' : '원속도'})`,
               label: `${idx + 1}/${seq.length} · ${spd}×`,
-              s: ln.s, e: ln.e, rate: spd,
+              s: ln.as, e: ln.ae, rate: spd,
               en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
             });
           });
-        } else {
-          // 긴 문장 리스닝 블록 루프
-          const full1 = preset === 'blk' ? 0 : (preset === 'fast' ? 1 : 2);
-          const blkReps = preset === 'fast' ? 2 : 4;
+          continue;
+        }
 
-          for (let r = 1; r <= full1; r++) {
+        // 1단계: 문장 전체 듣기 (3회 / 1회 / 0회)
+        for (let r = 1; r <= cfg.full1; r++) {
+          steps.push({
+            lineIdx: i, blockIdx: -1,
+            phase: `${tag} · 1단계 문장 전체`,
+            label: `${r}/${cfg.full1} · ${baseRate}×`,
+            s: ln.as, e: ln.ae, rate: baseRate,
+            en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+          });
+        }
+
+        // 2단계: 소리블록별 쪼개기 (0.75× 확인 2회 → 1.0× 원속도 2회)
+        blks.forEach((b, bi) => {
+          const half = Math.ceil(cfg.block / 2);
+          for (let r = 1; r <= cfg.block; r++) {
+            const isSlow = slowConfirm && cfg.block >= 2 && r <= half;
+            const spd = isSlow ? slowSpd : baseRate;
             steps.push({
-              lineIdx: i, blockIdx: -1, vid,
-              phase: `${tag} · 1단계 전체`,
-              label: `${r}/${full1} · ${baseRate}×`,
-              s: ln.s, e: ln.e, rate: baseRate,
-              en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+              lineIdx: i, blockIdx: bi,
+              phase: `${tag} · 2단계 소리블록 ${bi + 1}/${blks.length}`,
+              label: `${r}/${cfg.block} · ${isSlow ? spd + '× 확인' : spd + '× 원속도'}`,
+              s: b.as, e: b.ae, rate: spd,
+              en: b.en, ipa: b.ipa || ln.ipa || '', pr: b.pr || '', ko: b.ko || ln.ko || ''
             });
           }
-          ln.blocks.forEach((b, bi) => {
-            const half = Math.ceil(blkReps / 2);
-            for (let r = 1; r <= blkReps; r++) {
-              const isSlow = slowConfirm && r <= half;
-              const spd = isSlow ? slowSpd : baseRate;
-              steps.push({
-                lineIdx: i, blockIdx: bi, vid,
-                phase: `${tag} · 2단계 블록 ${bi + 1}/${ln.blocks.length}`,
-                label: `${r}/${blkReps} · ${isSlow ? spd + '× 확인' : spd + '× 원속도'}`,
-                s: b.s, e: b.e, rate: spd,
-                en: b.en, ipa: b.ipa || '', pr: b.pr || '', ko: b.ko || ''
-              });
-            }
-          });
+        });
+
+        // 3단계: 문장 전체 재조립 마무리 (1회)
+        for (let r = 1; r <= cfg.full2; r++) {
           steps.push({
-            lineIdx: i, blockIdx: -1, vid,
+            lineIdx: i, blockIdx: -1,
             phase: `${tag} · 3단계 문장 조립`,
             label: `마무리 · ${baseRate}×`,
-            s: ln.s, e: ln.e, rate: baseRate,
+            s: ln.as, e: ln.ae, rate: baseRate,
             en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
           });
         }
@@ -287,14 +238,13 @@
     if (mode === 'shadow') {
       for (let i = from; i <= rEnd; i++) {
         const ln = lines[i];
-        const vid = getLineVid(ln);
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
         for (let r = 1; r <= shadowReps; r++) {
           steps.push({
-            lineIdx: i, blockIdx: -1, vid,
+            lineIdx: i, blockIdx: -1,
             phase: `쉐도잉 · ${tag}`,
             label: shadowReps > 1 ? `${r}/${shadowReps} · ${baseRate}×` : `${baseRate}×`,
-            s: ln.s, e: ln.e, rate: baseRate,
+            s: ln.as, e: ln.ae, rate: baseRate,
             en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
           });
         }
@@ -312,20 +262,20 @@
     }
     $('drillBar').hidden = false;
     if (!st) {
-      $('dbPhase').textContent = mode === 'block' ? '스마트 리스닝 훈련 준비' : '문장 쉐도잉 준비';
+      $('dbPhase').textContent = mode === 'block' ? '소리블록 훈련 준비' : '문장 쉐도잉 준비';
       $('dbStep').textContent = '';
-      $('dbEn').textContent = '재생 버튼을 누르거나 아래 문장을 탭하세요.';
+      $('dbEn').textContent = '재생(▶)을 누르거나 아래 문장·소리블록을 탭하세요.';
       $('dbIpa').textContent = '';
       $('dbSub').textContent = mode === 'block'
-        ? '짧은 문장은 통문장(원속도→저속→원속도), 긴 문장은 블록 단위로 자동 훈련합니다.'
-        : '한 문장을 듣고 쉬는 시간 동안 소리 내어 따라 말해 보세요.';
+        ? '문장 전체(3회) → 소리블록(0.75× 2회 → 1.0× 2회) → 문장 조립(1회)'
+        : '문장을 듣고 쉬는 시간 동안 따라 말해 보세요.';
       $('dbKo').textContent = '';
       return;
     }
     $('dbPhase').textContent = statusText || st.phase;
     $('dbStep').textContent = st.label;
     $('dbEn').textContent = view === 'ko' ? st.ko : (view === 'hide' ? '••• (듣고 따라 말해 보세요)' : st.en);
-    $('dbIpa').textContent = (showIpa && view !== 'ko' && view !== 'hide' && st.ipa) ? st.ipa : '';
+    $('dbIpa').textContent = (showIpa && view !== 'ko' && view !== 'hide' && st.ipa && st.blockIdx < 0) ? st.ipa : '';
     $('dbSub').textContent = (showPr && view !== 'ko' && view !== 'hide' && st.pr) ? st.pr : '';
     $('dbKo').textContent = (view === 'both' && st.ko) ? st.ko : '';
   }
@@ -352,8 +302,8 @@
       if (loopAll || ab.length === 2 || singleBlockTarget) {
         idx = 0;
       } else {
-        stopTimers();
-        if (yt && ytReady) yt.pauseVideo();
+        stopAllTimers();
+        au.pause();
         setPlayUI(false);
         renderDrillBanner(drillSteps[drillSteps.length - 1], '훈련 완료! 상단 ✓ 버튼으로 완료 표시할 수 있어요.');
         stepIdx = 0;
@@ -364,13 +314,13 @@
     const st = drillSteps[stepIdx];
     highlightActive(st.lineIdx, st.blockIdx, true);
     renderDrillBanner(st);
-    if (autoPlay) seekAndPlay(st.s, st.rate, st.vid);
+    if (autoPlay) playAudioSegment(st.s, st.e, st.rate);
   }
 
   function handleStepComplete() {
     const st = drillSteps[stepIdx];
     const gapSetting = mode === 'shadow' ? shadowGap : blockGap;
-    if (yt && ytReady) yt.pauseVideo();
+    au.pause();
     stopPoll();
 
     if (gapSetting === 'auto') {
@@ -381,7 +331,7 @@
       return;
     }
 
-    const waitMs = Math.max(250, (+gapSetting || 1.5) * 1000);
+    const waitMs = Math.max(200, (+gapSetting || 1.5) * 1000);
     setPlayUI(true);
     renderDrillBanner(st, `따라 말해 보세요 (${gapSetting}초)`);
     const started = performance.now();
@@ -398,91 +348,137 @@
     pauseAnimId = requestAnimationFrame(anim);
   }
 
-  // --- Main 50ms playback monitor ---
-  function onTick() {
-    if (!yt || !ytReady || !scene) return;
-    const t = yt.getCurrentTime();
-    updateSeekBar(t);
-
-    if (performance.now() < seekGuardUntil) return;
+  // --- 30ms Audio Monitor ---
+  function onAudioTick() {
+    if (!scene || au.paused) return;
+    const t = au.currentTime;
+    updateSeekBar();
 
     if (mode !== 'scene' || singleBlockTarget) {
-      const st = drillSteps[stepIdx];
-      if (!st) return;
-      if (t >= st.e) handleStepComplete();
-      return;
-    }
-
-    if (isMultiVideo()) {
-      const idx = Math.max(0, now);
-      const ln = lines[idx];
-      if (!ln) return;
-      if (t >= ln.e) {
-        const [rStart, rEnd] = getRange();
-        const nextIdx = idx + 1;
-        if (nextIdx <= rEnd) {
-          highlightActive(nextIdx, -1, true);
-          seekAndPlay(lines[nextIdx].s, baseRate, getLineVid(lines[nextIdx]));
-        } else if (loopAll || ab.length === 2) {
-          highlightActive(rStart, -1, true);
-          seekAndPlay(lines[rStart].s, baseRate, getLineVid(lines[rStart]));
-        } else {
-          yt.pauseVideo();
-          setPlayUI(false);
-        }
+      if (t >= activeStepEnd - 0.015) {
+        handleStepComplete();
       }
       return;
     }
 
+    // Standard 'scene' continuous mode
     const idx = findLineAt(t);
     highlightActive(idx, -1, true);
     put(`lb_pos_${scene.id}`, t.toFixed(1));
 
-    if (ab.length === 2 && t >= lines[ab[1]].e) {
-      seekAndPlay(lines[ab[0]].s, baseRate, getLineVid(lines[ab[0]]));
-      return;
-    }
-    if (t >= scene.clipEnd) {
-      if (loopAll) seekAndPlay(scene.clipStart, baseRate, scene.videoId);
-      else { yt.pauseVideo(); put(`lb_pos_${scene.id}`, scene.clipStart); }
+    if (ab.length === 2 && t >= lines[ab[1]].ae - 0.02) {
+      playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
     }
   }
 
   function findLineAt(t) {
     let k = -1;
     for (let i = 0; i < lines.length; i++) {
-      if (lines[i].s <= t + 0.15) k = i;
+      if (lines[i].as <= t + 0.08) k = i;
       else break;
     }
     return k;
   }
 
-  function updateSeekBar(absTime) {
-    if (!scene) return;
-    if (isMultiVideo()) {
-      const ln = lines[Math.max(0, now)];
-      if (!ln) return;
-      const dur = Math.max(0.1, ln.e - ln.s);
-      const rel = Math.max(0, Math.min(dur, absTime - ln.s));
-      $('seek').max = dur.toFixed(1);
-      $('dur').textContent = clock(dur);
-      if (!drag) {
-        $('seek').value = rel.toFixed(1);
-        $('cur').textContent = clock(rel);
-      }
-      return;
-    }
-    const dur = Math.max(0, scene.clipEnd - scene.clipStart);
-    const rel = Math.max(0, Math.min(dur, absTime - scene.clipStart));
-    $('seek').max = dur.toFixed(1);
+  function updateSeekBar() {
+    const dur = isFinite(au.duration) ? au.duration : (scene && scene.audioDuration) || 0;
+    const cur = ready ? au.currentTime : 0;
+    $('seek').max = dur.toFixed(2);
     $('dur').textContent = clock(dur);
     if (!drag) {
-      $('seek').value = rel.toFixed(1);
-      $('cur').textContent = clock(rel);
+      $('seek').value = cur.toFixed(2);
+      $('cur').textContent = clock(cur);
     }
   }
 
-  // --- Render Scene Transcript ---
+  au.onloadedmetadata = () => {
+    ready = true;
+    au.playbackRate = au.defaultPlaybackRate = baseRate;
+    updateSeekBar();
+  };
+  au.onplay = () => { setPlayUI(true); startPoll(); };
+  au.onpause = () => {
+    stopPoll();
+    if (!pauseTimer && !held) setPlayUI(false);
+  };
+  au.onended = () => {
+    stopPoll();
+    if (mode !== 'scene' || singleBlockTarget) {
+      handleStepComplete();
+      return;
+    }
+    if (ab.length === 2) {
+      playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
+    } else if (loopAll) {
+      playAudioSegment(0, au.duration || 9999, baseRate);
+    } else {
+      setPlayUI(false);
+      put(`lb_pos_${scene.id}`, 0);
+    }
+  };
+  au.ontimeupdate = updateSeekBar;
+
+  // --- Optional On-Demand YouTube Original Clip Drawer ---
+  function ensureYT() {
+    if (yt && ytReady) return Promise.resolve(yt);
+    return new Promise(resolve => {
+      const create = () => {
+        if (yt) return resolve(yt);
+        yt = new YT.Player('yt-player', {
+          playerVars: { playsinline: 1, rel: 0, modestbranding: 1, origin: location.origin },
+          events: {
+            onReady: () => { ytReady = true; resolve(yt); },
+            onStateChange: e => {
+              if (e.data === window.YT.PlayerState.PLAYING) {
+                if (ytPollId) clearInterval(ytPollId);
+                ytPollId = setInterval(() => {
+                  if (yt && ytClipEnd > 0 && yt.getCurrentTime() >= ytClipEnd) {
+                    yt.pauseVideo();
+                    clearInterval(ytPollId);
+                    ytPollId = null;
+                  }
+                }, 100);
+              } else if (ytPollId) {
+                clearInterval(ytPollId);
+                ytPollId = null;
+              }
+            }
+          }
+        });
+      };
+      if (window.YT && window.YT.Player) return create();
+      const prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = () => { if (prev) prev(); create(); };
+      if (!ytApiLoading) {
+        ytApiLoading = true;
+        const s = document.createElement('script');
+        s.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(s);
+      }
+    });
+  }
+
+  async function openYouTubeClip(ln) {
+    if (!ln || !ln.vid) return;
+    stopAllTimers();
+    au.pause();
+    setPlayUI(false);
+    $('ytDrawer').hidden = false;
+    $('ytLabel').textContent = `🎬 영화 원음 확인 · ${ln.ep || ''} (${ln.sp || '원어민'})`;
+    ytClipEnd = ln.e || 0;
+    const player = await ensureYT();
+    player.loadVideoById({ videoId: ln.vid, startSeconds: Math.max(0, ln.s || 0) });
+  }
+
+  function closeYouTube(hide = true) {
+    if (ytPollId) { clearInterval(ytPollId); ytPollId = null; }
+    if (yt && ytReady) { try { yt.pauseVideo(); } catch {} }
+    if (hide) $('ytDrawer').hidden = true;
+  }
+
+  $('ytClose').onclick = () => closeYouTube(true);
+
+  // --- Render Transcript Cards ---
   function renderLines() {
     const sc = $('sc');
     sc.innerHTML = '';
@@ -495,10 +491,15 @@
       card.appendChild(st);
 
       const meta = el('div', 'ln-meta');
-      if (ln.sp) meta.appendChild(el('span', 'sp', ln.sp));
-      meta.appendChild(el('span', '', ln.ep || clock(ln.s - (scene.clipStart || 0))));
-      if (Array.isArray(ln.blocks) && ln.blocks.length >= 2) {
-        meta.appendChild(el('span', '', `· 긴 문장 (${ln.blocks.length}블록)`));
+      const ml = el('span', 'ln-meta-l');
+      if (ln.sp) ml.appendChild(el('span', 'sp', ln.sp));
+      ml.appendChild(el('span', '', ln.ep || `#${k + 1}`));
+      meta.appendChild(ml);
+      if (ln.vid) {
+        const ytb = el('button', 'yt-btn', '🎬 원음');
+        ytb.title = '실제 영화 유튜브 클립으로 원음 확인';
+        ytb.onclick = e => { e.stopPropagation(); openYouTubeClip(ln); };
+        meta.appendChild(ytb);
       }
       card.appendChild(meta);
 
@@ -510,7 +511,6 @@
       if (ln.ko) card.appendChild(el('span', 'ko', ln.ko));
       if (ln.tip) card.appendChild(el('div', 'tip', '💡 ' + ln.tip));
 
-      // 블록 칩은 긴 문장(2개 이상 블록)일 때만 표시
       if (Array.isArray(ln.blocks) && ln.blocks.length >= 2) {
         const bw = el('div', 'blks');
         ln.blocks.forEach((b, bi) => {
@@ -536,7 +536,7 @@
         if (mode === 'scene') {
           renderDrillBanner(null);
           highlightActive(k, -1, false);
-          seekAndPlay(ln.s, baseRate, getLineVid(ln));
+          playAudioSegment(ln.as, au.duration || 9999, baseRate);
         } else {
           drillSteps = buildDrillSteps(k);
           startDrillStep(0, true);
@@ -556,7 +556,7 @@
       singleBlockTarget = null;
       if (mode === 'scene') {
         highlightActive(ab[0], -1, true);
-        seekAndPlay(lines[ab[0]].s, baseRate, getLineVid(lines[ab[0]]));
+        playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
       } else {
         drillSteps = buildDrillSteps(ab[0]);
         startDrillStep(0, true);
@@ -597,14 +597,14 @@
     sc.dataset.ipa = showIpa ? 'on' : 'off';
     sc.dataset.pr = showPr ? 'on' : 'off';
     sc.dataset.tip = showTip ? 'on' : 'off';
-    $('vbox').classList.toggle('folded', !showVid);
+    sc.dataset.blks = showBlks ? 'on' : 'off';
 
     document.querySelectorAll('[data-m]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === mode)));
     document.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === view)));
     $('ipab').setAttribute('aria-pressed', String(showIpa));
     $('prb').setAttribute('aria-pressed', String(showPr));
     $('tipb').setAttribute('aria-pressed', String(showTip));
-    $('vidb').setAttribute('aria-pressed', String(showVid));
+    $('blkb').setAttribute('aria-pressed', String(showBlks));
 
     $('barScene').hidden = mode !== 'scene';
     $('barBlock').hidden = mode !== 'block';
@@ -621,29 +621,26 @@
     put('lb_ipa', showIpa ? 'on' : 'off');
     put('lb_pr', showPr ? 'on' : 'off');
     put('lb_tip', showTip ? 'on' : 'off');
-    put('lb_vid', showVid ? 'on' : 'off');
+    put('lb_blks', showBlks ? 'on' : 'off');
     put('lb_preset', preset);
     put('lb_slow', slowConfirm ? 'on' : 'off');
     put('lb_bgap', blockGap);
     put('lb_sgap', shadowGap);
     put('lb_sreps', shadowReps);
 
-    if (mode === 'scene' && !singleBlockTarget) {
-      $('drillBar').hidden = true;
-    } else if (scene) {
-      renderDrillBanner(drillSteps[stepIdx]);
-    }
+    if (mode === 'scene' && !singleBlockTarget) $('drillBar').hidden = true;
+    else if (scene) renderDrillBanner(drillSteps[stepIdx]);
   }
 
   function resetDrillForCurrentLine(autoPlay = false) {
-    stopTimers();
+    stopAllTimers();
     held = false;
     singleBlockTarget = null;
     const startLn = Math.max(0, now);
     if (mode === 'scene') {
       renderDrillBanner(null);
       highlightActive(startLn, -1, false);
-      if (autoPlay && lines[startLn]) seekAndPlay(lines[startLn].s, baseRate, getLineVid(lines[startLn]));
+      if (autoPlay && lines[startLn]) playAudioSegment(lines[startLn].as, au.duration || 9999, baseRate);
     } else {
       drillSteps = buildDrillSteps(startLn);
       stepIdx = 0;
@@ -656,11 +653,15 @@
   async function openLesson(l) {
     lesson = l;
     put('lb_last_lesson', l.id);
-    stopTimers();
+    stopAllTimers();
+    closeYouTube(true);
+    au.pause();
+    ready = false;
     held = false;
     ab = [];
     now = -1;
     singleBlockTarget = null;
+
     scene = await (await fetch(`data/${l.id}.json`)).json();
     lines = scene.lines || [];
 
@@ -670,42 +671,36 @@
     $('player').hidden = false;
     scrollTo(0, 0);
 
+    au.src = scene.audio || '';
+    au.playbackRate = au.defaultPlaybackRate = baseRate;
+
     renderLines();
     applyOpts();
+    updateSaveBtn();
+    updateSeekBar();
 
-    const player = await ensureYT();
-    const firstLn = lines[0];
-    const startVid = getLineVid(firstLn);
-    const startAt = isMultiVideo()
-      ? (firstLn ? firstLn.s : 0)
-      : (() => {
-          const savedPos = +get(`lb_pos_${scene.id}`, scene.clipStart);
-          return (savedPos >= scene.clipStart && savedPos < scene.clipEnd - 1) ? savedPos : scene.clipStart;
-        })();
-
-    if (startVid && ytLoadedId !== startVid) {
-      ytLoadedId = startVid;
-      player.cueVideoById({ videoId: startVid, startSeconds: startAt });
-    } else if (startVid) {
-      player.pauseVideo();
-      player.seekTo(startAt, true);
-    }
-
-    const startLine = isMultiVideo() ? 0 : Math.max(0, findLineAt(startAt));
-    highlightActive(startLine, -1, false);
-    updateSeekBar(startAt);
+    highlightActive(0, -1, false);
     if (mode !== 'scene') {
-      drillSteps = buildDrillSteps(startLine);
+      drillSteps = buildDrillSteps(0);
       stepIdx = 0;
       renderDrillBanner(drillSteps[0]);
     }
+
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: scene.title,
+        artist: '한 장면, 리스닝 블록 · 인턴',
+        artwork: [{ src: 'icon.svg', sizes: '512x512', type: 'image/svg+xml' }]
+      });
+    }
   }
 
-  // --- Event Handlers ---
+  // --- Controls ---
   $('back').onclick = () => {
-    stopTimers();
+    stopAllTimers();
+    closeYouTube(true);
+    au.pause();
     held = false;
-    if (yt && ytReady) { try { yt.pauseVideo(); } catch {} }
     setPlayUI(false);
     $('player').hidden = true;
     $('home').hidden = false;
@@ -720,24 +715,14 @@
   };
 
   $('play').onclick = () => {
-    if (!yt || !ytReady || !scene) return;
+    if (!scene) return;
     if (pauseTimer) { clearPauseWait(); setPlayUI(false); return; }
     if (held) { held = false; startDrillStep(stepIdx + 1, true); return; }
-    if (playing) { yt.pauseVideo(); setPlayUI(false); return; }
+    if (!au.paused) { au.pause(); setPlayUI(false); return; }
     if (mode === 'scene' && !singleBlockTarget) {
-      if (isMultiVideo()) {
-        const idx = Math.max(0, now);
-        const ln = lines[idx];
-        if (!ln) return;
-        const cur = yt.getCurrentTime();
-        const sameVid = getLineVid(ln) === ytLoadedId;
-        const t = (sameVid && cur >= ln.s && cur < ln.e - 0.2) ? cur : ln.s;
-        seekAndPlay(t, baseRate, getLineVid(ln));
-      } else {
-        const cur = yt.getCurrentTime();
-        const target = (cur < scene.clipStart - 0.5 || cur >= scene.clipEnd - 0.5) ? scene.clipStart : cur;
-        seekAndPlay(target, baseRate, scene.videoId);
-      }
+      closeYouTube(false);
+      au.playbackRate = au.defaultPlaybackRate = baseRate;
+      au.play().catch(() => {});
     } else {
       if (!drillSteps.length) drillSteps = buildDrillSteps(Math.max(0, now));
       startDrillStep(stepIdx, true);
@@ -757,7 +742,7 @@
     const target = Math.max(0, now <= 0 ? 0 : now - 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      seekAndPlay(lines[target].s, baseRate, getLineVid(lines[target]));
+      playAudioSegment(lines[target].as, au.duration || 9999, baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -770,7 +755,7 @@
     const target = Math.min(lines.length - 1, now + 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      seekAndPlay(lines[target].s, baseRate, getLineVid(lines[target]));
+      playAudioSegment(lines[target].as, au.duration || 9999, baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -778,14 +763,10 @@
   };
 
   $('rew').onclick = () => {
-    if (!yt || !ytReady || !scene) return;
+    if (!scene) return;
     if (mode !== 'scene' || singleBlockTarget) { startDrillStep(stepIdx, true); return; }
-    if (isMultiVideo()) {
-      const ln = lines[Math.max(0, now)];
-      if (ln) seekAndPlay(Math.max(ln.s, yt.getCurrentTime() - sec), baseRate, getLineVid(ln));
-      return;
-    }
-    seekAndPlay(Math.max(scene.clipStart, yt.getCurrentTime() - sec), baseRate, scene.videoId);
+    au.currentTime = Math.max(0, au.currentTime - sec);
+    highlightActive(findLineAt(au.currentTime), -1, true);
   };
 
   $('loop').onclick = () => {
@@ -797,8 +778,8 @@
   $('rate').onchange = () => {
     baseRate = +$('rate').value || 1;
     put('lb_rate', baseRate);
-    if (yt && ytReady) { try { yt.setPlaybackRate(baseRate); } catch {} }
-    if (mode !== 'scene') resetDrillForCurrentLine(playing || !!pauseTimer);
+    au.playbackRate = au.defaultPlaybackRate = baseRate;
+    if (mode !== 'scene') resetDrillForCurrentLine(!au.paused || !!pauseTimer);
   };
 
   $('seek').oninput = () => {
@@ -807,23 +788,23 @@
   };
   $('seek').onchange = () => {
     drag = false;
-    if (!yt || !ytReady || !scene) return;
-    if (isMultiVideo()) {
-      const ln = lines[Math.max(0, now)];
-      if (ln) seekAndPlay(ln.s + (+$('seek').value), baseRate, getLineVid(ln));
-      return;
-    }
-    const absT = scene.clipStart + (+$('seek').value);
-    const idx = Math.max(0, findLineAt(absT));
+    if (!scene) return;
+    const t = +$('seek').value;
+    const idx = Math.max(0, findLineAt(t));
     singleBlockTarget = null;
-    if (mode === 'scene') seekAndPlay(absT, baseRate, scene.videoId);
-    else { drillSteps = buildDrillSteps(idx); startDrillStep(0, true); }
+    if (mode === 'scene') {
+      au.currentTime = t;
+      highlightActive(idx, -1, true);
+    } else {
+      drillSteps = buildDrillSteps(idx);
+      startDrillStep(0, true);
+    }
   };
 
   document.querySelectorAll('[data-m]').forEach(b => b.onclick = () => {
     if (mode === b.dataset.m) return;
     mode = b.dataset.m;
-    if (yt && ytReady) { try { yt.pauseVideo(); } catch {} }
+    au.pause();
     setPlayUI(false);
     applyOpts();
     resetDrillForCurrentLine(false);
@@ -838,7 +819,7 @@
   $('ipab').onclick = () => { showIpa = !showIpa; applyOpts(); };
   $('prb').onclick = () => { showPr = !showPr; applyOpts(); };
   $('tipb').onclick = () => { showTip = !showTip; applyOpts(); };
-  $('vidb').onclick = () => { showVid = !showVid; applyOpts(); };
+  $('blkb').onclick = () => { showBlks = !showBlks; applyOpts(); };
   $('abx').onclick = clearAB;
 
   function pickSec(v) {
@@ -853,19 +834,19 @@
   document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
     preset = b.dataset.p;
     applyOpts();
-    resetDrillForCurrentLine(playing || !!pauseTimer);
+    resetDrillForCurrentLine(!au.paused || !!pauseTimer);
   });
   $('slowToggle').onclick = () => {
     slowConfirm = !slowConfirm;
     applyOpts();
-    resetDrillForCurrentLine(playing || !!pauseTimer);
+    resetDrillForCurrentLine(!au.paused || !!pauseTimer);
   };
   document.querySelectorAll('[data-bg]').forEach(b => b.onclick = () => { blockGap = b.dataset.bg; applyOpts(); });
   document.querySelectorAll('[data-sg]').forEach(b => b.onclick = () => { shadowGap = b.dataset.sg; applyOpts(); });
   document.querySelectorAll('[data-sr]').forEach(b => b.onclick = () => {
     shadowReps = +b.dataset.sr;
     applyOpts();
-    resetDrillForCurrentLine(playing || !!pauseTimer);
+    resetDrillForCurrentLine(!au.paused || !!pauseTimer);
   });
 
   const SIZES = [0.8, 0.9, 1, 1.15, 1.3];
@@ -881,7 +862,7 @@
   $('fsp').onclick = () => zoom(1);
   zoom(0);
 
-  // Home navigation (Part -> Scene)
+  // Home navigation
   function card(icon, title, desc, meta, doneText, go) {
     const b = el('button');
     if (icon) {
@@ -963,7 +944,7 @@
   fetch('data/lessons.json')
     .then(r => r.json())
     .then(data => { catalog = data; renderHome(null); })
-    .catch(() => { $('list').textContent = '레슨 목록을 불러오지 못했습니다. 웹 서버(http://localhost)로 열어 주세요.'; });
+    .catch(() => { $('list').textContent = '레슨 목록을 불러오지 못했습니다.'; });
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').catch(() => {});

@@ -15,7 +15,21 @@
       "ipa": "/ðer ɡreɪt | aɪ lʌv ðəm tə ˈpiːsɪz/",
       "pr": "데어 그레잇. 아 러브덤 터 피씨즈.",
       "ko": "정말 좋은 아이들이에요. 너무너무 사랑하죠.",
-      "tip": "love someone to pieces: '(누군가를) 끔찍이/너무너무 사랑하다'. love them → '러브덤'."
+      "tip": "love someone to pieces: '(누군가를) 끔찍이/너무너무 사랑하다'. love them → '러브덤'.",
+      "as": 0.05,
+      "ae": 2.482,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 0.8,
+          "en": "They're great."
+        },
+        {
+          "as": 1.083,
+          "ae": 2.442,
+          "en": "I love them to pieces."
+        }
+      ]
     },
     {
       "ep": "#22",
@@ -30,22 +44,28 @@
       "tip": "but to be → '버터비', relied on them → '릴라이돈덤', way more than(훨씬 더 많이).",
       "blocks": [
         {
-          "s": 9.1,
-          "e": 12.4,
-          "en": "But to be honest, I think I probably relied on them",
-          "ipa": "/bət tə bi ˈɑːnɪst aɪ θɪŋk aɪ ˈprɑːbəbli rɪˈlaɪd ɑːn ðəm/",
-          "pr": "버터비 어니스트, 아 씽카이 프라블리 릴라이돈덤",
-          "ko": "하지만 솔직히, 애들한테 기대었던 것 같아요"
+          "as": 2.796,
+          "ae": 3.748,
+          "en": "But to be honest,"
         },
         {
-          "s": 12.4,
-          "e": 15.8,
-          "en": "way more than I should.",
-          "ipa": "/weɪ mɔːr ðən aɪ ʃʊd/",
-          "pr": "웨이 몰 대나이 슏.",
-          "ko": "그래야 할 것보다 훨씬 더 많이요."
+          "as": 3.894,
+          "ae": 5.342,
+          "en": "I think I probably relied"
+        },
+        {
+          "as": 5.343,
+          "ae": 5.992,
+          "en": "on them way more"
+        },
+        {
+          "as": 5.993,
+          "ae": 6.604,
+          "en": "than I should."
         }
-      ]
+      ],
+      "as": 2.786,
+      "ae": 6.644
     },
     {
       "ep": "#23",
@@ -57,7 +77,21 @@
       "ipa": "/doʊnt ɡet mi rɔːŋ | aɪm nɑːt ən ʌnˈhæpi ˈpɜːrsən/",
       "pr": "돈 겡미 롱, 암 나런 언해피 펄슨.",
       "ko": "오해하지 마세요, 제가 불행한 사람은 아니에요.",
-      "tip": "Don't get me wrong(오해하지 마), not an → '나런'으로 연음됩니다."
+      "tip": "Don't get me wrong(오해하지 마), not an → '나런'으로 연음됩니다.",
+      "as": 6.938,
+      "ae": 9.658,
+      "blocks": [
+        {
+          "as": 6.948,
+          "ae": 7.975,
+          "en": "Don't get me wrong,"
+        },
+        {
+          "as": 8.296,
+          "ae": 9.618,
+          "en": "I'm not an unhappy person."
+        }
+      ]
     },
     {
       "ep": "#24",
@@ -72,22 +106,38 @@
       "tip": "Quite the contrary(정반대야), hole in → '홀린', need to fill it → '니터 필릿'.",
       "blocks": [
         {
-          "s": 14.1,
-          "e": 19.6,
-          "en": "Quite the contrary. I just know there's a hole in my life,",
-          "ipa": "/kwaɪt ðə ˈkɑːntreri aɪ dʒʌst noʊ ðerz ə hoʊl ɪn maɪ laɪf/",
-          "pr": "콰잇 더 컨트레리. 아 저스노 데저 홀린 마이 라이프,",
-          "ko": "정반대예요. 다만 삶에 빈틈이 있다는 걸 알죠,"
+          "as": 9.972,
+          "ae": 11.037,
+          "en": "Quite the contrary."
         },
         {
-          "s": 19.6,
-          "e": 25.5,
-          "en": "and I need to fill it. Soon.",
-          "ipa": "/ən aɪ niːd tə fɪl ɪt suːn/",
-          "pr": "애나이 니터 필릿. 쑨.",
-          "ko": "그리고 그걸 빨리 채워야 해요."
+          "as": 11.319,
+          "ae": 12.505,
+          "en": "I just know there's a hole"
+        },
+        {
+          "as": 12.506,
+          "ae": 13.212,
+          "en": "in my life,"
+        },
+        {
+          "as": 13.407,
+          "ae": 13.805,
+          "en": "and I need"
+        },
+        {
+          "as": 13.806,
+          "ae": 14.362,
+          "en": "to fill it."
+        },
+        {
+          "as": 14.644,
+          "ae": 15.217,
+          "en": "Soon."
         }
-      ]
+      ],
+      "as": 9.962,
+      "ae": 15.257
     },
     {
       "ep": "#25",
@@ -102,22 +152,28 @@
       "tip": "caught your → '커쳐', out of the corner of my eye(눈가/시야 끝으로 우연히 보다).",
       "blocks": [
         {
-          "s": 21.2,
-          "e": 25.7,
-          "en": "Which brings me to today, when I was leaving the market",
-          "ipa": "/wɪtʃ brɪŋz mi tə təˈdeɪ wen aɪ wəz ˈliːvɪŋ ðə ˈmɑːrkɪt/",
-          "pr": "위치 브링즈미 터 투데이, 웨나이 워즈 리빙 더 마킷",
-          "ko": "그래서 오늘로 이어지는데, 마트를 나오다가"
+          "as": 15.564,
+          "ae": 16.791,
+          "en": "Which brings me to today,"
         },
         {
-          "s": 25.7,
-          "e": 30.5,
-          "en": "and caught your flyer out of the corner of my eye.",
-          "ipa": "/ən kɔːt jʊr ˈflaɪər aʊt əv ðə ˈkɔːrnər əv maɪ aɪ/",
-          "pr": "앤 커쳐 플라이어 아우러 더 콜너러 마이 아이.",
-          "ko": "눈가에 귀사 전단지가 딱 들어왔어요."
+          "as": 16.974,
+          "ae": 18.085,
+          "en": "when I was leaving the market"
+        },
+        {
+          "as": 18.086,
+          "ae": 19.222,
+          "en": "and caught your flyer out"
+        },
+        {
+          "as": 19.223,
+          "ae": 20.234,
+          "en": "of the corner of my eye."
         }
-      ]
+      ],
+      "as": 15.554,
+      "ae": 20.274
     },
     {
       "ep": "#26",
@@ -129,7 +185,26 @@
       "ipa": "/hʌm | ˈsiːnjərz bi ən ˈɪntɜːrn/",
       "pr": "흠. 씨니어즈, 비언 인턴.",
       "ko": "흠. '시니어 여러분, 인턴이 되어 보세요.'",
-      "tip": "be an → '비언'으로 자연스럽게 이어집니다."
+      "tip": "be an → '비언'으로 자연스럽게 이어집니다.",
+      "as": 20.57,
+      "ae": 22.79,
+      "blocks": [
+        {
+          "as": 20.58,
+          "ae": 20.991,
+          "en": "Hmm."
+        },
+        {
+          "as": 21.002,
+          "ae": 21.757,
+          "en": "\"Seniors,"
+        },
+        {
+          "as": 21.89,
+          "ae": 22.75,
+          "en": "be an intern.\""
+        }
+      ]
     },
     {
       "ep": "#27",
@@ -141,7 +216,26 @@
       "ipa": "/ben aɪ θɔːt ðæt wəz juː haɪ | heɪ/",
       "pr": "벤, 아 썯 대워쥬. 하이. — 헤이.",
       "ko": "벤, 맞네, 벤인 줄 알았어요. 안녕! — 안녕.",
-      "tip": "thought that was you → '썯 대워쥬'처럼 빠르고 부드럽게 뭉개집니다."
+      "tip": "thought that was you → '썯 대워쥬'처럼 빠르고 부드럽게 뭉개집니다.",
+      "as": 23.09,
+      "ae": 26.334,
+      "blocks": [
+        {
+          "as": 23.1,
+          "ae": 24.64,
+          "en": "Ben, I thought that was you."
+        },
+        {
+          "as": 24.922,
+          "ae": 25.44,
+          "en": "Hi."
+        },
+        {
+          "as": 25.822,
+          "ae": 26.294,
+          "en": "Hey."
+        }
+      ]
     },
     {
       "ep": "#28",
@@ -153,7 +247,16 @@
       "ipa": "/ˈwʌdʒə faɪnd/",
       "pr": "워쥬 파인?",
       "ko": "뭐 발견했어요?",
-      "tip": "What did you → '워쥬(/ˈwʌdʒə/)'로 축약되는 초빈출 구어체입니다."
+      "tip": "What did you → '워쥬(/ˈwʌdʒə/)'로 축약되는 초빈출 구어체입니다.",
+      "as": 26.642,
+      "ae": 27.812,
+      "blocks": [
+        {
+          "as": 26.652,
+          "ae": 27.772,
+          "en": "What'd you find?"
+        }
+      ]
     },
     {
       "ep": "#29",
@@ -165,7 +268,21 @@
       "ipa": "/aɪ θɪŋk ən ˈɪntərnet pleɪs ɪz ˈlʊkɪŋ fər ˈsiːnjər ˈɪntɜːrnz/",
       "pr": "아 씽컨 이너넷 플레이시즈 루킹 퍼 씨니어 인턴즈.",
       "ko": "어떤 인터넷 회사가 시니어 인턴을 구하는 것 같아.",
-      "tip": "think an → '씽컨', Internet은 미국식에서 t를 약화해 '이너넷'으로 들립니다."
+      "tip": "think an → '씽컨', Internet은 미국식에서 t를 약화해 '이너넷'으로 들립니다.",
+      "as": 28.514,
+      "ae": 31.409,
+      "blocks": [
+        {
+          "as": 28.524,
+          "ae": 29.824,
+          "en": "I think an Internet place"
+        },
+        {
+          "as": 29.829,
+          "ae": 31.369,
+          "en": "is looking for senior interns."
+        }
+      ]
     },
     {
       "ep": "#30",
@@ -177,7 +294,23 @@
       "ipa": "/æm aɪ ˈriːdɪŋ ðɪs raɪt | ˈlemi siː/",
       "pr": "애마이 리딩 디스 라잇? — 레미 씨.",
       "ko": "내가 제대로 읽은 거 맞나? — 어디 봐요.",
-      "tip": "Am I → '애마이', Let me see → '레미 씨'로 축약됩니다."
+      "tip": "Am I → '애마이', Let me see → '레미 씨'로 축약됩니다.",
+      "as": 31.706,
+      "ae": 34.485,
+      "blocks": [
+        {
+          "as": 31.716,
+          "ae": 32.881,
+          "en": "Am I reading this right?"
+        },
+        {
+          "as": 33.598,
+          "ae": 34.445,
+          "en": "Let me see."
+        }
+      ]
     }
-  ]
+  ],
+  "audio": "audio/intern_03.mp3",
+  "audioDuration": 35.4
 }

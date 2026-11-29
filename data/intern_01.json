@@ -15,7 +15,31 @@
       "ipa": "/frɔɪd sed | lʌv ən wɜːrk | wɜːrk ən lʌv | ðæts ɔːl ðer ɪz/",
       "pr": "프로잇 쎗, 러븐 웍, 워큰 럽. 댓쏠 데리즈.",
       "ko": "프로이트는 말했죠. '사랑과 일, 일과 사랑. 인생은 그게 전부다.'",
-      "tip": "love and → '러븐', work and → '워큰', that's all → '댓쏠', there is → '데리즈'로 한 호흡에 이어집니다."
+      "tip": "love and → '러븐', work and → '워큰', that's all → '댓쏠', there is → '데리즈'로 한 호흡에 이어집니다.",
+      "as": 0.05,
+      "ae": 4.558,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 0.825,
+          "en": "Freud said,"
+        },
+        {
+          "as": 1.083,
+          "ae": 1.781,
+          "en": "\"Love and work,"
+        },
+        {
+          "as": 1.782,
+          "ae": 3.312,
+          "en": "work and love."
+        },
+        {
+          "as": 3.595,
+          "ae": 4.518,
+          "en": "That's all there is.\""
+        }
+      ]
     },
     {
       "ep": "#02",
@@ -27,7 +51,21 @@
       "ipa": "/wel aɪm rɪˈtaɪərd ən maɪ waɪf ɪz ded/",
       "pr": "웰, 암 리타열든 마이 와이피즈 뎃.",
       "ko": "음, 저는 은퇴했고 아내는 세상을 떠났습니다.",
-      "tip": "I'm은 '암'으로 약하게, retired and → '리타열든', wife is → '와이피즈'로 연음됩니다."
+      "tip": "I'm은 '암'으로 약하게, retired and → '리타열든', wife is → '와이피즈'로 연음됩니다.",
+      "as": 4.85,
+      "ae": 7.62,
+      "blocks": [
+        {
+          "as": 4.86,
+          "ae": 6.312,
+          "en": "Well, I'm retired,"
+        },
+        {
+          "as": 6.433,
+          "ae": 7.58,
+          "en": "and my wife is dead."
+        }
+      ]
     },
     {
       "ep": "#03",
@@ -39,7 +77,26 @@
       "ipa": "/æz juː kən ɪˈmædʒɪn | ðæts ˈɡɪvən mi sʌm taɪm ɑːn maɪ hændz/",
       "pr": "애쥬 커니매진, 댓츠 기븐미 썸 타이몬 마이 핸즈.",
       "ko": "짐작하시겠지만, 덕분에 시간이 꽤 많이 남게 됐죠.",
-      "tip": "as you → '애쥬', can imagine → '커니매진', time on → '타이몬'. time on one's hands(남아도는 시간)."
+      "tip": "as you → '애쥬', can imagine → '커니매진', time on → '타이몬'. time on one's hands(남아도는 시간).",
+      "as": 7.922,
+      "ae": 10.892,
+      "blocks": [
+        {
+          "as": 7.932,
+          "ae": 8.934,
+          "en": "As you can imagine,"
+        },
+        {
+          "as": 9.055,
+          "ae": 10.028,
+          "en": "that's given me some time"
+        },
+        {
+          "as": 10.029,
+          "ae": 10.852,
+          "en": "on my hands."
+        }
+      ]
     },
     {
       "ep": "#04",
@@ -51,7 +108,21 @@
       "ipa": "/maɪ waɪfs bɪn ɡɔːn fər θriː ən ə hæf jɪərz/",
       "pr": "마이 와입스 빈 건 퍼 쓰리애너 해피얼즈.",
       "ko": "아내가 떠난 지 3년 반이 됐어요.",
-      "tip": "for는 약하게 '퍼', three and a → '쓰리애너', half years → '해피얼즈'처럼 이어집니다."
+      "tip": "for는 약하게 '퍼', three and a → '쓰리애너', half years → '해피얼즈'처럼 이어집니다.",
+      "as": 11.186,
+      "ae": 14.031,
+      "blocks": [
+        {
+          "as": 11.196,
+          "ae": 12.279,
+          "en": "My wife's been gone"
+        },
+        {
+          "as": 12.28,
+          "ae": 13.991,
+          "en": "for three and a half years."
+        }
+      ]
     },
     {
       "ep": "#05",
@@ -63,7 +134,21 @@
       "ipa": "/aɪ mɪs ər ɪn ˈevri weɪ | ən rɪˈtaɪərmənt/",
       "pr": "아 미써린 에브리 웨이. 앤 리타열먼?",
       "ko": "모든 면에서 아내가 그리워요. 그리고 은퇴 생활은요?",
-      "tip": "miss her in → h가 탈락해 '미써린' 한 덩어리로 들립니다."
+      "tip": "miss her in → h가 탈락해 '미써린' 한 덩어리로 들립니다.",
+      "as": 14.33,
+      "ae": 16.812,
+      "blocks": [
+        {
+          "as": 14.34,
+          "ae": 15.643,
+          "en": "I miss her in every way."
+        },
+        {
+          "as": 15.925,
+          "ae": 16.772,
+          "en": "And retirement?"
+        }
+      ]
     },
     {
       "ep": "#06",
@@ -75,7 +160,21 @@
       "ipa": "/ðæt ɪz ən ˈɑːnɡoʊɪŋ rɪˈlentləs ˈefərt ɪn ˌkriːeɪˈtɪvəti/",
       "pr": "대리즌 온고잉, 릴렌틀리스 에퍼린 크리에이티비리.",
       "ko": "그건 끊임없이 창의력을 발휘해야 하는 치열한 노력이더군요.",
-      "tip": "that is an → '대리즌', effort in → '에퍼린', creativity 끝의 t는 부드럽게 '리'로 굴러갑니다."
+      "tip": "that is an → '대리즌', effort in → '에퍼린', creativity 끝의 t는 부드럽게 '리'로 굴러갑니다.",
+      "as": 17.114,
+      "ae": 20.122,
+      "blocks": [
+        {
+          "as": 17.124,
+          "ae": 18.177,
+          "en": "That is an ongoing,"
+        },
+        {
+          "as": 18.371,
+          "ae": 20.081,
+          "en": "relentless effort in creativity."
+        }
+      ]
     },
     {
       "ep": "#07",
@@ -90,22 +189,33 @@
       "tip": "novelty of it → '나블티어빗', sort of felt like → '쏘러 펠라익', play hooky(땡땡이치다).",
       "blocks": [
         {
-          "s": 2.8,
-          "e": 6.9,
-          "en": "At first, I admit I enjoyed the novelty of it.",
-          "ipa": "/æt fɜːrst aɪ ədˈmɪt aɪ ɪnˈdʒɔɪd ðə ˈnɑːvəlti əv ɪt/",
-          "pr": "앹 펄스트, 아이엍밋 아인조읻 더 나블티어빗.",
-          "ko": "처음엔 솔직히 그 새로움을 즐겼어요."
+          "as": 20.436,
+          "ae": 21.226,
+          "en": "At first,"
         },
         {
-          "s": 6.9,
-          "e": 11.4,
-          "en": "Sort of felt like I was playing hooky.",
-          "ipa": "/ˈsɔːrt əv felt laɪk aɪ wəz ˈpleɪɪŋ ˈhʊki/",
-          "pr": "쏘러 펠라이카이 워즈 플레잉 후키.",
-          "ko": "왠지 땡땡이치는 기분이었죠."
+          "as": 21.396,
+          "ae": 22.969,
+          "en": "I admit I enjoyed the novelty"
+        },
+        {
+          "as": 22.97,
+          "ae": 23.251,
+          "en": "of it."
+        },
+        {
+          "as": 23.534,
+          "ae": 24.144,
+          "en": "Sort of felt"
+        },
+        {
+          "as": 24.145,
+          "ae": 25.281,
+          "en": "like I was playing hooky."
         }
-      ]
+      ],
+      "as": 20.426,
+      "ae": 25.321
     },
     {
       "ep": "#08",
@@ -117,7 +227,21 @@
       "ipa": "/aɪ juːzd ɔːl ðə maɪlz aɪd seɪvd ən ˈtrævəld ðə ɡloʊb/",
       "pr": "아 유즈돌 더 마일자읻 세이브든 트래블 더 글로웁.",
       "ko": "그동안 모아 둔 마일리지를 다 써서 세계 여행도 했죠.",
-      "tip": "used all → '유즈돌', miles I'd → '마일자읻', saved and → '세이브든', traveled the → d 생략 '트래블 더'."
+      "tip": "used all → '유즈돌', miles I'd → '마일자읻', saved and → '세이브든', traveled the → d 생략 '트래블 더'.",
+      "as": 25.634,
+      "ae": 28.379,
+      "blocks": [
+        {
+          "as": 25.644,
+          "ae": 26.69,
+          "en": "I used all the miles"
+        },
+        {
+          "as": 26.691,
+          "ae": 28.339,
+          "en": "I'd saved and traveled the globe."
+        }
+      ]
     },
     {
       "ep": "#09",
@@ -132,22 +256,38 @@
       "tip": "as soon as I → '애쑤내자이', to be → '러비', like a ton of → '라이커 터너'. hit like a ton of bricks(큰 충격으로 덮치다).",
       "blocks": [
         {
-          "s": 20.1,
-          "e": 23.8,
-          "en": "The problem was, no matter where I went, as soon as I got home,",
-          "ipa": "/ðə ˈprɑːbləm wəz noʊ ˈmætər wer aɪ went æz suːn əz aɪ ɡɑːt hoʊm/",
-          "pr": "더 프라블럼 워즈, 노매러 웨라이 웬, 애쑤내자이 갓 홈,",
-          "ko": "문제는, 어디를 가든 집에 돌아오자마자,"
+          "as": 28.692,
+          "ae": 29.607,
+          "en": "The problem was,"
         },
         {
-          "s": 23.8,
-          "e": 27.6,
-          "en": "the \"nowhere to be\" thing hit me like a ton of bricks.",
-          "ipa": "/ðə ˈnoʊwer tə bi θɪŋ hɪt mi laɪk ə tʌn əv brɪks/",
-          "pr": "더 노웨어러비 씽 힛미 라이커 터너 브릭스.",
-          "ko": "'갈 곳 없음'이란 현실이 벽돌 무더기처럼 나를 덮쳤죠."
+          "as": 29.69,
+          "ae": 30.807,
+          "en": "no matter where I went,"
+        },
+        {
+          "as": 31.027,
+          "ae": 32.245,
+          "en": "as soon as I got home,"
+        },
+        {
+          "as": 32.502,
+          "ae": 33.588,
+          "en": "the \"nowhere to be\" thing"
+        },
+        {
+          "as": 33.589,
+          "ae": 34.375,
+          "en": "hit me like a ton"
+        },
+        {
+          "as": 34.376,
+          "ae": 35.037,
+          "en": "of bricks."
         }
-      ]
+      ],
+      "as": 28.682,
+      "ae": 35.077
     },
     {
       "ep": "#10",
@@ -159,7 +299,23 @@
       "ipa": "/aɪ ˈriːəlaɪzd ðə kiː tə ðɪs hoʊl diːl wəz tə kiːp ˈmuːvɪŋ/",
       "pr": "아 리얼라이즈 더 키러 디스 홀 딜 워즈터 킵 무빙.",
       "ko": "이 모든 일의 핵심은 계속 움직이는 거라는 걸 깨달았어요.",
-      "tip": "key to → '키러', was to → '워즈터'. the key to ~(~의 핵심), keep -ing(계속 ~하다)."
+      "tip": "key to → '키러', was to → '워즈터'. the key to ~(~의 핵심), keep -ing(계속 ~하다).",
+      "as": 35.378,
+      "ae": 38.261,
+      "blocks": [
+        {
+          "as": 35.388,
+          "ae": 36.434,
+          "en": "I realized the key"
+        },
+        {
+          "as": 36.435,
+          "ae": 38.221,
+          "en": "to this whole deal was to keep moving."
+        }
+      ]
     }
-  ]
+  ],
+  "audio": "audio/intern_01.mp3",
+  "audioDuration": 38.52
 }

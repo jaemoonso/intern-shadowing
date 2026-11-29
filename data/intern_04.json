@@ -15,7 +15,21 @@
       "ipa": "/ˈæplɪkənts mʌst bi ˈoʊvər ˈsɪksti faɪv jɪərz əv eɪdʒ/",
       "pr": "애플리컨츠 머스비 오버 식스티파이브 열저베이지,",
       "ko": "지원자는 만 65세 이상이어야 하며,",
-      "tip": "must be → t 탈락 '머스비', years of age → '열저베이지'."
+      "tip": "must be → t 탈락 '머스비', years of age → '열저베이지'.",
+      "as": 0.05,
+      "ae": 2.908,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 2.318,
+          "en": "Applicants must be over 65"
+        },
+        {
+          "as": 2.319,
+          "ae": 2.868,
+          "en": "years of age,"
+        }
+      ]
     },
     {
       "ep": "#32",
@@ -27,7 +41,21 @@
       "ipa": "/hæv ˌɔːrɡənəˈzeɪʃənəl skɪlz | ə ˈdʒenjuɪn ˈɪntrəst ɪn iːˈkɑːmərs/",
       "pr": "해브 올거나이제이셔널 스킬즈, 어 제뉴인 인트러스틴 이커머스,",
       "ko": "정리·조직 능력과 전자상거래에 대한 진정한 관심이 있어야 하고,",
-      "tip": "interest in → '인트러스틴', genuine(진정한/진짜의)."
+      "tip": "interest in → '인트러스틴', genuine(진정한/진짜의).",
+      "as": 3.482,
+      "ae": 7.389,
+      "blocks": [
+        {
+          "as": 3.492,
+          "ae": 5.17,
+          "en": "have organizational skills,"
+        },
+        {
+          "as": 5.202,
+          "ae": 7.349,
+          "en": "a genuine interest in e-commerce,"
+        }
+      ]
     },
     {
       "ep": "#33",
@@ -39,7 +67,21 @@
       "ipa": "/wʌtˈevər ðæt ɪz | ən ə roʊl ʌp jʊr sliːvz ˈætɪtuːd/",
       "pr": "워레버 대리즈, 애너 롤업여 슬리브즈 애리툳.",
       "ko": "그게 뭔진 몰라도요, 그리고 팔을 걷어붙이고 일하는 태도를 갖춘 분.",
-      "tip": "whatever that is → '워레버 대리즈', roll-up-your-sleeves attitude(발 벗고 나서는 적극적 태도)."
+      "tip": "whatever that is → '워레버 대리즈', roll-up-your-sleeves attitude(발 벗고 나서는 적극적 태도).",
+      "as": 7.946,
+      "ae": 11.254,
+      "blocks": [
+        {
+          "as": 7.956,
+          "ae": 9.121,
+          "en": "whatever that is,"
+        },
+        {
+          "as": 9.204,
+          "ae": 11.214,
+          "en": "and a roll-up-your-sleeves attitude."
+        }
+      ]
     },
     {
       "ep": "#34",
@@ -51,7 +93,21 @@
       "ipa": "/əˈbaʊt ðə fɪt dɑːt kɑːm | ˈɪzənt ðæt ði ˈaʊtfɪt ðæt/",
       "pr": "어바웃더핏 닷컴. 이즌댓 디 아웃핏 댓...",
       "ko": "AboutTheFit.com이라… 거기 그 회사 아니야?",
-      "tip": "outfit은 '옷차림' 외에 구어에서 '회사/조직'이라는 뜻으로도 쓰입니다."
+      "tip": "outfit은 '옷차림' 외에 구어에서 '회사/조직'이라는 뜻으로도 쓰입니다.",
+      "as": 11.546,
+      "ae": 14.516,
+      "blocks": [
+        {
+          "as": 11.556,
+          "ae": 12.946,
+          "en": "AboutTheFit.com."
+        },
+        {
+          "as": 13.316,
+          "ae": 14.476,
+          "en": "Isn't that the outfit that..."
+        }
+      ]
     },
     {
       "ep": "#35",
@@ -63,7 +119,26 @@
       "ipa": "/jeə jeə jeə | ðeɪ bɔːt wʌn əv ðoʊz oʊld ˈfæktəriz ɪn red hʊk/",
       "pr": "예 예 예. 데이 벋 워너 도즈 올 팩토리진 레드훅.",
       "ko": "맞아 맞아. 레드훅에 있는 낡은 공장 하나를 사들였대요.",
-      "tip": "one of those → '워너 도즈', factories in → '팩토리진'."
+      "tip": "one of those → '워너 도즈', factories in → '팩토리진'.",
+      "as": 15.266,
+      "ae": 19.511,
+      "blocks": [
+        {
+          "as": 15.276,
+          "ae": 16.691,
+          "en": "Yeah, yeah, yeah."
+        },
+        {
+          "as": 16.974,
+          "ae": 18.147,
+          "en": "They bought one of those old"
+        },
+        {
+          "as": 18.148,
+          "ae": 19.471,
+          "en": "factories in Red Hook."
+        }
+      ]
     },
     {
       "ep": "#36",
@@ -78,22 +153,28 @@
       "tip": "clothes on → '클로존'(th는 거의 묵음), How that works, I have no idea(도대체 어떻게 하는지 감도 안 잡혀).",
       "blocks": [
         {
-          "s": 11.9,
-          "e": 16.9,
-          "en": "My daughter says they sell clothes on the Internet.",
-          "ipa": "/maɪ ˈdɔːtər sez ðeɪ sel kloʊz ɑːn ði ˈɪntərnet/",
-          "pr": "마이 도러 쎄즈 데이 쎌 클로존 디 이너넷.",
-          "ko": "딸 말로는 인터넷으로 옷을 판대요."
+          "as": 19.812,
+          "ae": 21.245,
+          "en": "My daughter says they sell"
         },
         {
-          "s": 16.9,
-          "e": 21.4,
-          "en": "How that works, I have no idea.",
-          "ipa": "/haʊ ðæt wɜːrks aɪ hæv noʊ aɪˈdiːə/",
-          "pr": "하우 댓 웍스, 아 해브 노 아이디아.",
-          "ko": "그게 어떻게 되는 건지 전혀 모르겠어요."
+          "as": 21.246,
+          "ae": 22.39,
+          "en": "clothes on the Internet."
+        },
+        {
+          "as": 22.672,
+          "ae": 23.572,
+          "en": "How that works,"
+        },
+        {
+          "as": 23.597,
+          "ae": 24.695,
+          "en": "I have no idea."
         }
-      ]
+      ],
+      "as": 19.802,
+      "ae": 24.735
     },
     {
       "ep": "#37",
@@ -105,7 +186,16 @@
       "ipa": "/wel juː ˈhæftə ʌpˈloʊd ði ˌæplɪˈkeɪʃən/",
       "pr": "웰, 유 해프터 업로드 디 애플리케이션.",
       "ko": "음, 지원서를 업로드해야 하네.",
-      "tip": "have to → '해프터(/ˈhæftə/)', the application → 모음 앞 the는 '디'."
+      "tip": "have to → '해프터(/ˈhæftə/)', the application → 모음 앞 the는 '디'.",
+      "as": 25.034,
+      "ae": 27.392,
+      "blocks": [
+        {
+          "as": 25.044,
+          "ae": 27.352,
+          "en": "Well, you have to upload the application."
+        }
+      ]
     },
     {
       "ep": "#38",
@@ -117,7 +207,21 @@
       "ipa": "/ðæt kʊd bi ˈtʃælɪndʒɪŋ | ˈlɪsən tə ðɪs/",
       "pr": "댓 쿠비 챌린징. 리쓴터 디스.",
       "ko": "그거 꽤 만만치 않겠는데. 이거 들어 봐.",
-      "tip": "could be → '쿠비', Listen to this → '리쓴터 디스'(상대 주의를 끌 때)."
+      "tip": "could be → '쿠비', Listen to this → '리쓴터 디스'(상대 주의를 끌 때).",
+      "as": 27.698,
+      "ae": 30.181,
+      "blocks": [
+        {
+          "as": 27.708,
+          "ae": 28.861,
+          "en": "That could be challenging."
+        },
+        {
+          "as": 29.143,
+          "ae": 30.141,
+          "en": "Listen to this."
+        }
+      ]
     },
     {
       "ep": "#39",
@@ -132,22 +236,21 @@
       "tip": "letters are → '레러절', Show us → '쇼어스', with a → '위더'.",
       "blocks": [
         {
-          "s": 20.3,
-          "e": 24.4,
+          "as": 30.492,
+          "ae": 32.344,
           "en": "Cover letters are so old-fashioned.",
           "ipa": "/ˈkʌvər ˈletərz ər soʊ oʊldˈfæʃənd/",
           "pr": "커버 레러절 쏘 올드패션드.",
           "ko": "자기소개서는 너무 구식이에요."
         },
         {
-          "s": 24.4,
-          "e": 29.1,
-          "en": "Show us who you are with a cover-letter video.",
-          "ipa": "/ʃoʊ əs huː juː ɑːr wɪð ə ˈkʌvər ˈletər ˈvɪdioʊ/",
-          "pr": "쇼어스 후유알 위더 커버레러 비리오.",
-          "ko": "영상 자소서로 당신을 보여 주세요."
+          "as": 32.627,
+          "ae": 34.624,
+          "en": "Show us who you are with a cover-letter video."
         }
-      ]
+      ],
+      "as": 30.482,
+      "ae": 34.665
     },
     {
       "ep": "#41",
@@ -162,22 +265,30 @@
       "tip": "Upload your → '업로졀', or an → '어런'. (※ #40은 #39와 동일 중복 편이라 생략했습니다.)",
       "blocks": [
         {
-          "s": 30.2,
-          "e": 36.8,
-          "en": "Upload your video to YouTube or Vimeo",
-          "ipa": "/ʌpˈloʊd jʊr ˈvɪdioʊ tə ˈjuːtuːb ər ˈvɪmioʊ/",
-          "pr": "업로졀 비리오 터 유튜브 얼 비메오",
-          "ko": "유튜브나 비메오에 영상을 올리세요"
+          "as": 34.98,
+          "ae": 35.913,
+          "en": "Upload your video"
         },
         {
-          "s": 36.8,
-          "e": 44.0,
-          "en": "using .mov, .avi, or an .mpg file.",
-          "ipa": "/ˈjuːzɪŋ dɑːt mʌv dɑːt eɪ viː aɪ ər ən em peg faɪl/",
-          "pr": "유징 닷무브, 닷에이비아이, 어런 엠펙 파일.",
-          "ko": "mov, avi, 또는 mpg 파일로요."
+          "as": 35.914,
+          "ae": 38.688,
+          "en": "to YouTube or Vimeo using .mov,"
+        },
+        {
+          "as": 38.689,
+          "ae": 39.133,
+          "en": ".avi,"
+        },
+        {
+          "as": 39.29,
+          "ae": 40.825,
+          "en": "or an .mpg file."
         }
-      ]
+      ],
+      "as": 34.97,
+      "ae": 40.865
     }
-  ]
+  ],
+  "audio": "audio/intern_04.mp3",
+  "audioDuration": 41.11
 }
