@@ -1,0 +1,20 @@
+{
+  "groups": [
+    {
+      "id": "intern_100ls",
+      "icon": "映",
+      "name": "인턴 (The Intern) 100LS",
+      "desc": "영화 처음부터 끝까지 · 한 장면씩 리스닝 블록 훈련"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "intern_01",
+      "group": "intern_100ls",
+      "movie": "인턴 (The Intern)",
+      "title": "Scene 1 · 오프닝: 프로이트와 은퇴 생활 (#01~#10)",
+      "desc": "벤의 오프닝 독백 — 사랑과 일, 아내를 떠난 뒤의 은퇴, 계속 움직이는 법",
+      "durationText": "10문장 · #01~#10"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "한 장면, 리스닝 블록",
+  "short_name": "리스닝 블록",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f2",
+  "theme_color": "#1b2a4a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
