@@ -1,11 +1,13 @@
 // 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 음성은 "저장"한 것만 캐시 + HTTP 206 Range 지원
-const SHELL = 'lb-shell-v8';
+const SHELL = 'lb-shell-v9';
 const FILES = [
   './',
   'index.html',
   'app.js',
   'manifest.json',
-  'icon.svg',
+  'icon-192.png',
+  'icon-512.png',
+  'apple-touch-icon.png',
   'data/lessons.json',
   'data/intern_01.json',
   'data/intern_02.json',

@@ -717,7 +717,7 @@
       navigator.mediaSession.metadata = new MediaMetadata({
         title: scene.title,
         artist: '한 장면, 리스닝 블록 · 인턴',
-        artwork: [{ src: 'icon.svg', sizes: '512x512', type: 'image/svg+xml' }]
+        artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }]
       });
     }
   }
