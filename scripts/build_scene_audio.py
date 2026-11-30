@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """
 data/intern_*.json의 모든 문장을 Microsoft Edge Neural TTS(en-US-AndrewNeural / en-US-AvaNeural)로
-자연스러운 통문장 호흡 그대로 생성하고, WordBoundary(0.001초 정밀) 타임스탬프를 이용해
+자연스러운 통문장 호흡 그대로 병렬 생성하고, WordBoundary(0.001초 정밀) 타임스탬프를 이용해
 소리튠 스타일의 소리블록(blocks) 경계를 오차 없이 매핑합니다.
 
-출력:
-  - audio/<scene_id>.mp3 (장면당 단일 경량 MP3, 약 180~260KB)
-  - data/<scene_id>.json 업데이트: scene.audio, 각 문장의 as/ae, 각 소리블록의 as/ae
-    (기존 유튜브 원음용 vid, s, e는 그대로 보존!)
+- 이미 audio/<id>.mp3와 문장별 as/ae가 생성된 장면은 기본적으로 건너뜁니다(--force로 재생성 가능).
 """
+import argparse
 import asyncio
 import json
 import re
@@ -24,7 +22,10 @@ AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 VOICE_MALE = "en-US-AndrewNeural"
 VOICE_FEMALE = "en-US-AvaNeural"
 
-FEMALE_SPEAKERS = {"패티", "줄스", "여성", "케리아", "사만다"}
+FEMALE_SPEAKERS = {
+    "패티", "줄스", "여성", "케리아", "사만다", "피오나", "베키", "페이지",
+    "도리스", "엄마", "아내", "딸", "여자", "리셉션", "안내원", "점원", "미아", "줄스 엄마"
+}
 SPLIT_WORDS = {
     "and", "but", "or", "so", "because", "when", "while", "if", "that", "which", "who",
     "where", "to", "for", "with", "in", "on", "at", "about", "from", "into", "through",
@@ -41,7 +42,6 @@ NO_END_WORDS = {
 
 
 def count_mp3_duration(buf: bytes) -> float:
-    """MPEG-2 Layer 3 (24kHz, 48kbps) CBR 프레임 수를 세어 정확한 길이(초) 반환"""
     i = 0
     frames = 0
     n = len(buf)
@@ -63,8 +63,14 @@ def count_mp3_duration(buf: bytes) -> float:
     return frames * 576 / 24000.0
 
 
+def is_female(sp: str) -> bool:
+    s = (sp or "").strip()
+    if s in FEMALE_SPEAKERS:
+        return True
+    return any(k in s for k in ("줄스", "패티", "피오나", "베키", "페이지", "엄마", "여"))
+
+
 def pick_voices_for_line(sp: str, en: str) -> List[Tuple[str, str]]:
-    """화자와 대사(— 구분 시 대화)를 분석해 (voice, text) 리스트 반환"""
     sp = (sp or "").strip()
     if "—" in en and "&" in sp:
         sp_parts = [x.strip() for x in sp.split("&")]
@@ -72,41 +78,45 @@ def pick_voices_for_line(sp: str, en: str) -> List[Tuple[str, str]]:
         turns = []
         for idx, tx in enumerate(tx_parts):
             who = sp_parts[idx] if idx < len(sp_parts) else sp_parts[-1]
-            v = VOICE_FEMALE if who in FEMALE_SPEAKERS else VOICE_MALE
+            v = VOICE_FEMALE if is_female(who) else VOICE_MALE
             turns.append((v, tx))
         return turns
-    v = VOICE_FEMALE if sp in FEMALE_SPEAKERS else VOICE_MALE
+    v = VOICE_FEMALE if is_female(sp) else VOICE_MALE
     return [(v, en)]
 
 
-async def synth_with_words(text: str, voice: str) -> Tuple[bytes, List[Dict[str, Any]], float]:
-    """문장을 TTS로 생성하고 MP3 바이트, 단어별 WordBoundary, 정확한 전체 길이를 반환"""
+async def synth_with_words(text: str, voice: str, sem: asyncio.Semaphore) -> Tuple[bytes, List[Dict[str, Any]], float]:
     clean_text = text.replace("—", ", ").strip()
-    comm = edge_tts.Communicate(clean_text, voice, boundary="WordBoundary")
-    audio = bytearray()
-    words = []
-    async for chunk in comm.stream():
-        if chunk["type"] == "audio":
-            audio.extend(chunk["data"])
-        elif chunk["type"] == "WordBoundary":
-            st = chunk["offset"] / 1e7
-            en = (chunk["offset"] + chunk["duration"]) / 1e7
-            words.append({"s": st, "e": en, "w": chunk["text"]})
-    raw = bytes(audio)
-    dur = count_mp3_duration(raw)
-    return raw, words, dur
+    if not clean_text:
+        clean_text = "Okay."
+    last_err = None
+    for attempt in range(4):
+        try:
+            async with sem:
+                comm = edge_tts.Communicate(clean_text, voice, boundary="WordBoundary")
+                audio = bytearray()
+                words = []
+                async for chunk in comm.stream():
+                    if chunk["type"] == "audio":
+                        audio.extend(chunk["data"])
+                    elif chunk["type"] == "WordBoundary":
+                        st = chunk["offset"] / 1e7
+                        en = (chunk["offset"] + chunk["duration"]) / 1e7
+                        words.append({"s": st, "e": en, "w": chunk["text"]})
+                raw = bytes(audio)
+                dur = count_mp3_duration(raw)
+                if raw and dur > 0.05:
+                    return raw, words, dur
+        except Exception as e:
+            last_err = e
+            await asyncio.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"TTS failed for {clean_text[:40]!r}: {last_err}")
 
 
 def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, sent_start: float, sent_end: float) -> List[Dict[str, Any]]:
-    """
-    소리튠 스타일 소리블록(2~5단어 호흡 단위) 분할 + WordBoundary 0.001초 정밀 매핑.
-    """
     if not words:
         return [{"as": round(sent_start, 3), "ae": round(sent_end, 3), "en": en}]
 
-    # 1) 원문을 의미·호흡 단위 덩어리로 분할 (대시/마침표/쉼표 우선, 긴 구절은 전치사·접속사 기준)
-    # 원문 토큰과 WordBoundary 매칭을 위해 원문에서 덩어리 텍스트 목록을 생성
-    # 먼저 —, 문장부호(.?!), 쉼표(,) 기준으로 1차 쪼개기
     raw_segs = re.split(r"(?:\s*—\s*|(?<=[.!?])\s+|(?<=,)\s+)", en.strip())
     chunks: List[str] = []
     for seg in raw_segs:
@@ -117,7 +127,6 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
         if len(toks) <= 5:
             chunks.append(seg)
         else:
-            # 6단어 이상 구절은 의미 덩어리(3~5단어)로 나누되, 관사/전치사/소유격 등으로 끝나지 않게 분할
             cur: List[str] = []
             for idx, tok in enumerate(toks):
                 lw = re.sub(r"[^a-zA-Z']", "", tok).lower()
@@ -131,7 +140,6 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
             if cur:
                 chunks.append(" ".join(cur))
 
-    # 너무 짧은(1~2단어) 조각이 앞/뒤와 합쳐도 6단어 이하이면 병합 (단, 독립 문장은 유지)
     merged: List[str] = []
     for ch in chunks:
         if merged and len(ch.split()) <= 2 and not re.search(r"[.!?]$", merged[-1]) and len(merged[-1].split()) + len(ch.split()) <= 6:
@@ -142,9 +150,7 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
         merged[1] = merged[0] + " " + merged[1]
         merged.pop(0)
 
-    # 2) 각 청크의 단어 개수를 WordBoundary 리스트에 정확히 매핑
     def norm_toks(s: str) -> List[str]:
-        # edge-tts WordBoundary는 아포스트로피 단어를 1토큰, 하이픈/숫자 등을 분리할 수 있음
         return [t for t in re.findall(r"[A-Za-z0-9']+", s.lower()) if t]
 
     wb_idx = 0
@@ -159,10 +165,8 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
         if ci == len(merged) - 1:
             end_wb = n_wb - 1
         else:
-            # ch_toks 개수만큼 전진하되, 다음 청크 첫 단어와 일치 여부로 미세 보정
             target_count = max(1, len(ch_toks))
             end_wb = min(n_wb - 1, start_wb + target_count - 1)
-            # 다음 청크 첫 단어 매칭 탐색 (±2 범위)
             nxt_toks = norm_toks(merged[ci + 1])
             if nxt_toks:
                 nxt_first = nxt_toks[0]
@@ -177,7 +181,6 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
 
         b_s = base_offset + words[start_wb]["s"]
         b_e = base_offset + words[end_wb]["e"]
-        # 자연스러운 자음 어택/여운 패딩 (인접 단어와 겹치지 않는 선에서)
         pad_l = 0.04 if start_wb == 0 else min(0.03, max(0.0, (words[start_wb]["s"] - words[start_wb - 1]["e"]) * 0.45))
         pad_r = 0.08 if end_wb == n_wb - 1 else min(0.05, max(0.0, (words[end_wb + 1]["s"] - words[end_wb]["e"]) * 0.45))
         blocks.append({
@@ -190,29 +193,35 @@ def make_sound_blocks(en: str, words: List[Dict[str, Any]], base_offset: float, 
     return blocks if blocks else [{"as": round(sent_start, 3), "ae": round(sent_end, 3), "en": en}]
 
 
-async def build_scene(json_path: Path):
+async def build_scene(json_path: Path, sem: asyncio.Semaphore, force: bool = False):
     scene = json.loads(json_path.read_text(encoding="utf-8"))
     scene_id = scene["id"]
+    mp3_path = AUDIO_DIR / f"{scene_id}.mp3"
     lines = scene.get("lines", [])
-    print(f"=== Building audio for {scene_id} ({len(lines)} lines) ===")
 
-    full_mp3 = bytearray()
-    cur_offset = 0.0
+    if not force and mp3_path.exists() and mp3_path.stat().st_size > 1000 and scene.get("audio") and all("as" in ln for ln in lines):
+        return f"SKIP {scene_id}"
 
-    for idx, ln in enumerate(lines):
+    # Synthesize all turns for this scene concurrently, preserving order
+    async def synth_line(ln):
         turns = pick_voices_for_line(ln.get("sp", ""), ln["en"])
         line_mp3 = bytearray()
         all_words: List[Dict[str, Any]] = []
         turn_offset = 0.0
-
         for voice, tx in turns:
-            raw, words, dur = await synth_with_words(tx, voice)
+            raw, words, dur = await synth_with_words(tx, voice, sem)
             line_mp3.extend(raw)
             for w in words:
                 all_words.append({"s": w["s"] + turn_offset, "e": w["e"] + turn_offset, "w": w["w"]})
             turn_offset += dur
+        return bytes(line_mp3), all_words
 
-        line_dur = count_mp3_duration(bytes(line_mp3))
+    results = await asyncio.gather(*(synth_line(ln) for ln in lines))
+
+    full_mp3 = bytearray()
+    cur_offset = 0.0
+    for ln, (line_bytes, all_words) in zip(lines, results):
+        line_dur = count_mp3_duration(line_bytes)
         if all_words:
             sent_s = cur_offset + max(0.0, all_words[0]["s"] - 0.05)
             sent_e = cur_offset + min(line_dur, all_words[-1]["e"] + 0.12)
@@ -223,9 +232,7 @@ async def build_scene(json_path: Path):
         ln["as"] = round(sent_s, 3)
         ln["ae"] = round(sent_e, 3)
 
-        # 소리튠 스타일 소리블록 생성 및 WordBoundary 정밀 매핑
         new_blocks = make_sound_blocks(ln["en"], all_words, cur_offset, sent_s, sent_e)
-        # 기존 블록에 해석(ko)/발음(pr)/ipa가 있었다면 텍스트 매칭으로 보존
         old_map = {b.get("en", "").strip(): b for b in ln.get("blocks", [])}
         for nb in new_blocks:
             ob = old_map.get(nb["en"].strip())
@@ -235,22 +242,36 @@ async def build_scene(json_path: Path):
                         nb[k] = ob[k]
         ln["blocks"] = new_blocks
 
-        full_mp3.extend(line_mp3)
+        full_mp3.extend(line_bytes)
         cur_offset += line_dur
-        print(f"  {ln.get('ep', idx+1)} ({round(sent_e - sent_s, 2)}s, {len(new_blocks)} blocks): {' | '.join(b['en'] for b in new_blocks)}")
 
-    mp3_path = AUDIO_DIR / f"{scene_id}.mp3"
     mp3_path.write_bytes(bytes(full_mp3))
     scene["audio"] = f"audio/{scene_id}.mp3"
     scene["audioDuration"] = round(cur_offset, 2)
     json_path.write_text(json.dumps(scene, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  -> Saved {mp3_path.name} ({len(full_mp3)//1024} KB, {round(cur_offset, 1)}s)\n")
+    return f"OK {scene_id} ({len(lines)} lines, {len(full_mp3)//1024}KB, {round(cur_offset, 1)}s)"
 
 
 async def main():
-    files = sorted(DATA_DIR.glob("intern_*.json"))
+    p = argparse.ArgumentParser()
+    p.add_argument("--force", action="store_true")
+    p.add_argument("--concurrency", type=int, default=6)
+    p.add_argument("--from-scene", type=int, default=1)
+    p.add_argument("--to-scene", type=int, default=999)
+    args = p.parse_args()
+
+    sem = asyncio.Semaphore(args.concurrency)
+    files = sorted(DATA_DIR.glob("intern_*.json"), key=lambda x: int(re.search(r"(\d+)", x.stem).group(1)))
+    targets = []
     for f in files:
-        await build_scene(f)
+        num = int(re.search(r"(\d+)", f.stem).group(1))
+        if args.from_scene <= num <= args.to_scene:
+            targets.append(f)
+
+    print(f"Target scenes: {len(targets)} (concurrency={args.concurrency})", flush=True)
+    for idx, f in enumerate(targets, 1):
+        msg = await build_scene(f, sem, force=args.force)
+        print(f"  [{idx}/{len(targets)}] {msg}", flush=True)
 
 
 if __name__ == "__main__":

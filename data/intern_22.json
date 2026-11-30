@@ -1,0 +1,346 @@
+{
+  "id": "intern_22",
+  "title": "Scene 22 · 부서 이동 권유를 거절하는 벤 (#221~#230)",
+  "desc": "줄스가 부서 이동을 권유하지만 벤은 그녀를 돕겠다고 거절하고, 이메일 연락과 편한 복장 등 업무 방식을 안내받는다.",
+  "movie": "인턴 (The Intern)",
+  "multiVideo": true,
+  "lines": [
+    {
+      "ep": "#221",
+      "vid": "1meeT0xksLE",
+      "s": 2.8,
+      "e": 6.49,
+      "sp": "줄스",
+      "en": "It's a little bit slower pace, maybe a little bit easier to grasp.",
+      "ipa": "/ɪts ə ˈlɪɾəl bɪt ˈsloʊər peɪs | ˈmeɪbi ə ˈlɪɾəl bɪt ˈiziər tə ɡræsp/",
+      "pr": "잇서 리를 빗 슬로어 페이스, 메이비어 리를 빗 이지어 터 그랲.",
+      "ko": "거긴 속도가 조금 더 느리고, 파악하기도 좀 더 쉬울 거예요.",
+      "tip": "'a little bit'이 빠르게 붙어 '어 리를 빗'처럼 탄설음(/ɾ/)으로 가볍게 들립니다.",
+      "as": 0.05,
+      "ae": 3.97,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 1.8,
+          "en": "It's a little bit slower pace,"
+        },
+        {
+          "as": 1.958,
+          "ae": 3.193,
+          "en": "maybe a little bit easier"
+        },
+        {
+          "as": 3.194,
+          "ae": 3.93,
+          "en": "to grasp."
+        }
+      ]
+    },
+    {
+      "ep": "#222",
+      "vid": "z6wnllvaWJc",
+      "s": 2.8,
+      "e": 8.82,
+      "sp": "줄스",
+      "en": "If you requested a transfer, we can make that happen.",
+      "ipa": "/ɪf jə rɪˈkwɛstɪd ə ˈtrænsfər | wi kən meɪk ðæt ˈhæpən/",
+      "pr": "잎 여 리퀘스티더 트랜스퍼, 위 컨 메익 댓 해픈.",
+      "ko": "부서 이동을 요청하시면, 바로 그렇게 해드릴 수 있어요.",
+      "tip": "'requested a'가 연음되어 '리퀘스티더'로, 'can'은 약화되어 '컨'으로 발음됩니다.",
+      "as": 4.274,
+      "ae": 7.244,
+      "blocks": [
+        {
+          "as": 4.284,
+          "ae": 5.874,
+          "en": "If you requested a transfer,"
+        },
+        {
+          "as": 5.957,
+          "ae": 7.204,
+          "en": "we can make that happen."
+        }
+      ]
+    },
+    {
+      "ep": "#223",
+      "vid": "h6lLTBr4PU0",
+      "s": 2.8,
+      "e": 8.02,
+      "sp": "줄스",
+      "en": "If that's what you prefer. You'll be happier, believe me. I am not so fun to work for.",
+      "ipa": "/ɪf ðæts wətʃə prɪˈfɜːr | jʊl bi ˈhæpiər bɪˈliːv mi | aɪ æm nɑːt soʊ fʌn tə ˈwɜːrk fɔːr/",
+      "pr": "잎 댓츠 워처 프리퍼. 율 비 해피어, 빌맆 미. 아 앰 낫 소 펀 터 웤 포어.",
+      "ko": "그게 더 좋으시다면요. 그게 훨씬 행복하실 거예요, 믿어주세요. 저랑 일하는 건 별로 재미없거든요.",
+      "tip": "'what you'가 구개음화되어 '워처'(/wətʃə/)로 합쳐지는 원어민 대표 연음입니다.",
+      "as": 7.538,
+      "ae": 13.02,
+      "blocks": [
+        {
+          "as": 7.548,
+          "ae": 8.256,
+          "en": "If that's what you prefer."
+        },
+        {
+          "as": 8.257,
+          "ae": 10.938,
+          "en": "You'll be happier, believe me."
+        },
+        {
+          "as": 11.22,
+          "ae": 11.806,
+          "en": "I am not"
+        },
+        {
+          "as": 11.807,
+          "ae": 12.98,
+          "en": "so fun to work for."
+        }
+      ]
+    },
+    {
+      "ep": "#224",
+      "vid": "3ZkdJym5ftM",
+      "s": 2.8,
+      "e": 9.49,
+      "sp": "벤",
+      "en": "That's what I gather, but I can get along with anyone,",
+      "ipa": "/ðæts wəɾaɪ ˈɡæðər | bəɾaɪ kən ˈɡɛɾəˌlɔːŋ wɪð ˈɛniwʌn/",
+      "pr": "댓츠 워라 개더, 버라 컨 게러롱 위드 애니원,",
+      "ko": "그렇다고 들었습니다만, 전 누구와도 잘 어울릴 수 있고,",
+      "tip": "'what I'와 'but I'의 t가 모음 사이에서 탄설음(/ɾ/)으로 변해 '워라', '버라'처럼 들립니다.",
+      "as": 13.322,
+      "ae": 16.255,
+      "blocks": [
+        {
+          "as": 13.332,
+          "ae": 14.309,
+          "en": "That's what I gather,"
+        },
+        {
+          "as": 14.504,
+          "ae": 15.515,
+          "en": "but I can get along"
+        },
+        {
+          "as": 15.516,
+          "ae": 16.214,
+          "en": "with anyone,"
+        }
+      ]
+    },
+    {
+      "ep": "#225",
+      "vid": "zRcc8n9Apt0",
+      "s": 2.8,
+      "e": 7.57,
+      "sp": "벤",
+      "en": "and I'm here to learn about your world, give help where I can, so...",
+      "ipa": "/æn aɪm hɪr tə ˈlɜːrn əˌbaʊtʃər ˈwɜːrld | ɡɪv hɛlp wɛr aɪ kæn soʊ/",
+      "pr": "앤 암 히어 터 런 어바우처 월드, 깁 헬프 웨라 캔, 소...",
+      "ko": "저는 대표님 세상을 배우고, 제가 도울 수 있는 데서 도움을 드리려고 여기 온 거니까요.",
+      "tip": "'about your'는 '어바우처'로 연음되고, 'and'의 d는 자음 앞에서 탈락해 '앤'으로 들립니다.",
+      "as": 16.85,
+      "ae": 20.52,
+      "blocks": [
+        {
+          "as": 16.86,
+          "ae": 17.381,
+          "en": "and I'm here"
+        },
+        {
+          "as": 17.382,
+          "ae": 18.462,
+          "en": "to learn about your world,"
+        },
+        {
+          "as": 18.695,
+          "ae": 20.48,
+          "en": "give help where I can, so..."
+        }
+      ]
+    },
+    {
+      "ep": "#226",
+      "vid": "WB_HEtPGp24",
+      "s": 2.8,
+      "e": 12.33,
+      "sp": "줄스",
+      "en": "So, you don't want to transfer?",
+      "ipa": "/soʊ jə doʊnt ˈwɑːnə ˈtrænsfər/",
+      "pr": "소, 여 돈 워너 트랜스퍼?",
+      "ko": "그러니까, 부서 이동을 원치 않으신다는 거죠?",
+      "tip": "'want to'가 구어체에서 축약되어 '워너'(/ˈwɑːnə/)로 자연스럽게 발음됩니다.",
+      "as": 21.218,
+      "ae": 23.151,
+      "blocks": [
+        {
+          "as": 21.228,
+          "ae": 23.11,
+          "en": "So, you don't want to transfer?"
+        }
+      ]
+    },
+    {
+      "ep": "#227",
+      "vid": "f3aTgM456Pk",
+      "s": 2.8,
+      "e": 12.33,
+      "sp": "벤 & 남성 & 줄스 & 벤",
+      "en": "Not really. — Sir, terribly sorry. Excuse me. — Okay, well, then looks like you're stuck with me. — Great. I'm excited.",
+      "ipa": "/nɑːt ˈrɪli | sɜːr ˈtɛrəbli ˈsɑːri | ɪkˈskjuːz mi | oʊˈkeɪ wɛl ðɛn lʊks laɪk jər ˈstʌk wɪð mi | ɡreɪt aɪm ɪkˈsaɪɾɪd/",
+      "pr": "낫 릴리. — 써, 테러블리 쏘리. 익스큐즈 미. — 오케이, 웰, 덴 룩스 라익 열 스턱 윋 미. — 그레잍. 암 익사이릳.",
+      "ko": "별로요. — 선생님, 정말 죄송합니다. 실례할게요. — 좋아요, 그럼 저랑 같이 지내셔야겠네요. — 좋습니다. 기대되네요.",
+      "tip": "'looks like you're stuck with me'는 '어쩔 수 없이 나와 엮였다'는 뜻의 자주 쓰이는 표현입니다.",
+      "as": 23.45,
+      "ae": 33.268,
+      "blocks": [
+        {
+          "as": 23.46,
+          "ae": 24.188,
+          "en": "Not really."
+        },
+        {
+          "as": 25.342,
+          "ae": 27.022,
+          "en": "Sir, terribly sorry."
+        },
+        {
+          "as": 27.304,
+          "ae": 28.11,
+          "en": "Excuse me."
+        },
+        {
+          "as": 28.51,
+          "ae": 29.59,
+          "en": "Okay, well,"
+        },
+        {
+          "as": 29.772,
+          "ae": 30.746,
+          "en": "then looks like you're stuck"
+        },
+        {
+          "as": 30.747,
+          "ae": 31.215,
+          "en": "with me."
+        },
+        {
+          "as": 31.606,
+          "ae": 32.123,
+          "en": "Great."
+        },
+        {
+          "as": 32.406,
+          "ae": 33.228,
+          "en": "I'm excited."
+        }
+      ]
+    },
+    {
+      "ep": "#228",
+      "vid": "DaD2T6sPXbo",
+      "s": 2.8,
+      "e": 9.49,
+      "sp": "줄스",
+      "en": "I will e-mail you when I have something for you to do.",
+      "ipa": "/aɪ wɪl ˈiːmeɪl jə wɛn aɪ hæv ˈsʌmθɪŋ fər jə tə duː/",
+      "pr": "아 윌 이메일 여 웨나 햅 썸띵 퍼 여 터 두.",
+      "ko": "제가 시킬 일이 생기면 이메일로 연락드릴게요.",
+      "tip": "'when I'는 '웨나'로, 'for you'는 약화되어 '퍼 여'처럼 빠르고 가볍게 이어집니다.",
+      "as": 33.578,
+      "ae": 35.923,
+      "blocks": [
+        {
+          "as": 33.588,
+          "ae": 34.584,
+          "en": "I will e-mail you when"
+        },
+        {
+          "as": 34.585,
+          "ae": 35.146,
+          "en": "I have something"
+        },
+        {
+          "as": 35.147,
+          "ae": 35.883,
+          "en": "for you to do."
+        }
+      ]
+    },
+    {
+      "ep": "#229",
+      "vid": "b1NMQwKtcfY",
+      "s": 2.8,
+      "e": 10.41,
+      "sp": "벤 & 줄스",
+      "en": "Or I could just stop by a few times a day, check in, maybe? — No, I'll e-mail you.",
+      "ipa": "/ɔːr aɪ kəd dʒəs ˈstɑːp baɪ ə fjuː taɪmz ə deɪ | ˈtʃɛk ɪn ˈmeɪbi | noʊ aɪl ˈiːmeɪl juː/",
+      "pr": "오라 컫 저스 스탑 바이어 퓨 탐저 데이, 체킨, 메이비? — 노, 아일 이메일 유.",
+      "ko": "아니면 제가 하루에 몇 번씩 들러서 확인해 볼까요? — 아뇨, 제가 이메일 보낼게요.",
+      "tip": "'just stop'에서 앞의 t가 탈락하고, 'times a'가 연음되어 '탐저'로 들립니다.",
+      "as": 36.218,
+      "ae": 41.778,
+      "blocks": [
+        {
+          "as": 36.228,
+          "ae": 37.136,
+          "en": "Or I could just stop"
+        },
+        {
+          "as": 37.137,
+          "ae": 38.318,
+          "en": "by a few times a day,"
+        },
+        {
+          "as": 38.463,
+          "ae": 39.693,
+          "en": "check in, maybe?"
+        },
+        {
+          "as": 40.078,
+          "ae": 40.693,
+          "en": "No,"
+        },
+        {
+          "as": 40.698,
+          "ae": 41.738,
+          "en": "I'll e-mail you."
+        }
+      ]
+    },
+    {
+      "ep": "#230",
+      "vid": "ZYwDzYavzYY",
+      "s": 2.8,
+      "e": 10.41,
+      "sp": "줄스",
+      "en": "Also, don't feel like you have to dress up. I mean, we're super cas here.",
+      "ipa": "/ˈɔːlsoʊ doʊnt fiːl laɪk jə ˈhæftə drɛs ʌp | aɪ miːn wɪr ˈsuːpər kæʒ hɪr/",
+      "pr": "올소, 돈 필 라익 여 해프터 드레썹. 아 민, 워 수퍼 캐쥐 히어.",
+      "ko": "그리고 굳이 정장 차려입으실 필요 없어요. 우리 회사는 완전 캐주얼하거든요.",
+      "tip": "'have to'가 '해프터'(/ˈhæftə/)로 무성음화되고, 'cas'는 'casual'의 줄임말로 '캐쥐'처럼 발음합니다.",
+      "as": 42.074,
+      "ae": 47.044,
+      "blocks": [
+        {
+          "as": 42.084,
+          "ae": 44.599,
+          "en": "Also, don't feel like you have to dress up."
+        },
+        {
+          "as": 44.882,
+          "ae": 45.549,
+          "en": "I mean,"
+        },
+        {
+          "as": 45.706,
+          "ae": 47.004,
+          "en": "we're super cas here."
+        }
+      ]
+    }
+  ],
+  "audio": "audio/intern_22.mp3",
+  "audioDuration": 47.3
+}

@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 scripts/cache_*.json
-scripts/playlist_index.json
+scripts/playlist_index*.json
+scripts/review_playlist.json
+scripts/raw_*.json

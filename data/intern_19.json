@@ -1,0 +1,326 @@
+{
+  "id": "intern_19",
+  "title": "Scene 19 · 인턴 배정과 줄스와의 면담 예약 (#191~#200)",
+  "desc": "인턴들이 각자 배정받은 부서를 확인하고, 벤이 줄스 오스틴의 전속 인턴으로 배정되어 줄스의 비서 베키를 찾아가는 장면.",
+  "movie": "인턴 (The Intern)",
+  "multiVideo": true,
+  "lines": [
+    {
+      "ep": "#191",
+      "vid": "qC31XucnE1w",
+      "s": 2.8,
+      "e": 8.02,
+      "sp": "도리스",
+      "en": "Oh, I'm in the photo studio.",
+      "ipa": "/oʊ aɪm ɪn ðə ˈfoʊɾoʊ ˈstjuːdioʊ/",
+      "pr": "오, 암 인 더 포우로우 스튜디오우.",
+      "ko": "어, 난 사진 스튜디오팀이네.",
+      "tip": "in the photo studio에서 t가 모음 사이에서 약한 ㄹ(/ɾ/)처럼 들립니다.",
+      "as": 0.05,
+      "ae": 2.133,
+      "blocks": [
+        {
+          "as": 0.06,
+          "ae": 2.093,
+          "en": "Oh, I'm in the photo studio."
+        }
+      ]
+    },
+    {
+      "ep": "#192",
+      "vid": "xT_v24FgPrE",
+      "s": 2.8,
+      "e": 13.66,
+      "sp": "데이비스 & 벤",
+      "en": "Floater. Love. Hey, Ben, what'd you get? — Looks like I'm gonna be a personal intern.",
+      "ipa": "/ˈfloʊɾər lʌv heɪ bɛn wʌdʒə ɡɛt — lʊks laɪk aɪm ˈɡʌnə bi ə ˈpɜːrsənəl ˈɪntɜːrn/",
+      "pr": "플로우러. 러브. 헤이 벤, 와주 겓? — 룩스 라익 암 거너 비어 퍼스널 인턴.",
+      "ko": "여기저기 도는 지원 인턴이래. 참 좋네. 어이 벤, 넌 어디야? — 난 개인 전속 인턴인가 봐.",
+      "tip": "what'd you get이 구어체에서 '와주 겓'으로 축약되고, going to는 gonna(거너)로 줄어듭니다.",
+      "as": 2.426,
+      "ae": 8.709,
+      "blocks": [
+        {
+          "as": 2.436,
+          "ae": 3.038,
+          "en": "Floater."
+        },
+        {
+          "as": 3.321,
+          "ae": 3.851,
+          "en": "Love."
+        },
+        {
+          "as": 4.133,
+          "ae": 5.276,
+          "en": "Hey, Ben,"
+        },
+        {
+          "as": 5.596,
+          "ae": 6.251,
+          "en": "what'd you get?"
+        },
+        {
+          "as": 6.646,
+          "ae": 8.668,
+          "en": "Looks like I'm gonna be a personal intern."
+        }
+      ]
+    },
+    {
+      "ep": "#193",
+      "vid": "zhrOs-rjSKM",
+      "s": 2.8,
+      "e": 12.12,
+      "sp": "제이슨 & 벤 & 남성",
+      "en": "Nice. To? — Jules Ostin. — Unfortunate.",
+      "ipa": "/naɪs tuː — dʒuːlz ˈɔːstɪn — ʌnˈfɔːrtʃənət/",
+      "pr": "나이스. 투? — 줄즈 어스튼. — 언포처넡.",
+      "ko": "멋진데. 누구 전속? — 줄스 오스틴. — 안됐군.",
+      "tip": "Jules Ostin은 s가 다음 모음과 이어져 '줄저스튼'처럼 연음되며, unfortunate는 끝 t가 거의 들리지 않게 멈춥니다.",
+      "as": 9.002,
+      "ae": 13.654,
+      "blocks": [
+        {
+          "as": 9.012,
+          "ae": 9.702,
+          "en": "Nice."
+        },
+        {
+          "as": 9.985,
+          "ae": 10.377,
+          "en": "To?"
+        },
+        {
+          "as": 10.894,
+          "ae": 11.799,
+          "en": "Jules Ostin."
+        },
+        {
+          "as": 12.766,
+          "ae": 13.614,
+          "en": "Unfortunate."
+        }
+      ]
+    },
+    {
+      "ep": "#194",
+      "vid": "eU8OfLP-6Xw",
+      "s": 2.8,
+      "e": 13.66,
+      "sp": "베키",
+      "en": "Hi, Ben. I have secured an appointment for you to meet with Jules Ostin today at 3:55 p.m.",
+      "ipa": "/haɪ bɛn aɪ hæv sɪˈkjʊrd ən əˈpɔɪntmənt fɔːr jə tə miːt wɪð dʒuːlz ˈɔːstɪn təˈdeɪ æt θriː ˈfɪfti faɪv piː ɛm/",
+      "pr": "하이 벤. 아 햅 시큐얼더너포인먼 퍼유러 믿 위드 줄저스튼 터데이 앧 쓰리 핖티파이브 피엠.",
+      "ko": "안녕하세요, 벤. 오늘 오후 3시 55분에 줄스 오스틴 대표님과의 미팅 일정을 잡아 두었습니다.",
+      "tip": "secured an appointment가 '시큐얼더너포인먼'으로 한 덩어리처럼 연음되고, for you to는 '퍼유러'로 약화됩니다.",
+      "as": 14.618,
+      "ae": 20.95,
+      "blocks": [
+        {
+          "as": 14.628,
+          "ae": 15.456,
+          "en": "Hi, Ben."
+        },
+        {
+          "as": 15.738,
+          "ae": 17.061,
+          "en": "I have secured an appointment"
+        },
+        {
+          "as": 17.062,
+          "ae": 17.611,
+          "en": "for you to meet"
+        },
+        {
+          "as": 17.612,
+          "ae": 18.968,
+          "en": "with Jules Ostin today"
+        },
+        {
+          "as": 19.088,
+          "ae": 20.91,
+          "en": "at 3:55 p.m."
+        }
+      ]
+    },
+    {
+      "ep": "#195",
+      "vid": "_5SA8yrIjI8",
+      "s": 2.8,
+      "e": 10.66,
+      "sp": "베키",
+      "en": "Please be prompt, as Jules has another meeting at 4:00 p.m.",
+      "ipa": "/pliːz bi prɑːmpt æz dʒuːlz hæz əˈnʌðər ˈmiːɾɪŋ æt fɔːr piː ɛm/",
+      "pr": "플리즈 비 프람트, 애즈 줄즈 해저나더 미링 앧 포어 피엠.",
+      "ko": "줄스 대표님이 오후 4시에 다른 회의가 있으니 시간 꼭 맞춰 주세요.",
+      "tip": "be prompt(시간을 엄수하다)와 has another의 '해저나더' 연음이 핵심입니다.",
+      "as": 21.242,
+      "ae": 25.162,
+      "blocks": [
+        {
+          "as": 21.252,
+          "ae": 22.292,
+          "en": "Please be prompt,"
+        },
+        {
+          "as": 22.499,
+          "ae": 24.185,
+          "en": "as Jules has another meeting"
+        },
+        {
+          "as": 24.186,
+          "ae": 25.122,
+          "en": "at 4:00 p.m."
+        }
+      ]
+    },
+    {
+      "ep": "#196",
+      "vid": "Wt-YQr5fgEI",
+      "s": 2.8,
+      "e": 9.49,
+      "sp": "베키",
+      "en": "And, uh, merchandising.",
+      "ipa": "/ænd ə ˈmɜːrtʃəndaɪzɪŋ/",
+      "pr": "애너 멀천다이징.",
+      "ko": "그리고, 음, 상품 기획팀이요.",
+      "tip": "And, uh에서 d가 탈락하고 다음 모음과 이어져 '애너'처럼 부드럽게 넘어갑니다.",
+      "as": 25.466,
+      "ae": 27.248,
+      "blocks": [
+        {
+          "as": 25.476,
+          "ae": 27.208,
+          "en": "And, uh, merchandising."
+        }
+      ]
+    },
+    {
+      "ep": "#197",
+      "vid": "QLBa7-rr5NI",
+      "s": 2.8,
+      "e": 9.49,
+      "sp": "베키",
+      "en": "It's perfect. Yes, I'll have her there at five o'clock.",
+      "ipa": "/ɪts ˈpɜːrfɪkt jɛs aɪl hæv ər ðɛr æt faɪv əˈklɑːk/",
+      "pr": "잇츠 퍼핔트. 예스, 알 해버 데어랟 파이브어클랔.",
+      "ko": "완벽해요. 네, 5시까지 그쪽으로 보내 드릴게요.",
+      "tip": "have her의 h가 탈락해 '해버'로 들리고, there at도 '데어랟'으로 이어집니다.",
+      "as": 27.554,
+      "ae": 30.924,
+      "blocks": [
+        {
+          "as": 27.564,
+          "ae": 28.579,
+          "en": "It's perfect."
+        },
+        {
+          "as": 28.861,
+          "ae": 29.437,
+          "en": "Yes,"
+        },
+        {
+          "as": 29.462,
+          "ae": 30.035,
+          "en": "I'll have her there"
+        },
+        {
+          "as": 30.036,
+          "ae": 30.884,
+          "en": "at five o'clock."
+        }
+      ]
+    },
+    {
+      "ep": "#198",
+      "vid": "6MypGCeElvE",
+      "s": 2.8,
+      "e": 11.66,
+      "sp": "베키",
+      "en": "Um, no, wait, I booked her with a vendor at 5:15. I'm sorry.",
+      "ipa": "/ʌm noʊ weɪt aɪ bʊkt ər wɪð ə ˈvɛndər æt faɪv fɪfˈtiːn aɪm ˈsɑːri/",
+      "pr": "엄 노우 웨읻, 아 붘터 위더 벤더랟 파이브 핖틴. 암 싸리.",
+      "ko": "음, 아뇨 잠깐만요, 5시 15분에 거래처랑 일정을 잡았네요. 죄송해요.",
+      "tip": "booked her에서 h가 묵음처럼 약화되고 booked의 t와 합쳐져 '붘터'로 빠르게 발음됩니다.",
+      "as": 31.226,
+      "ae": 36.196,
+      "blocks": [
+        {
+          "as": 31.236,
+          "ae": 32.614,
+          "en": "Um, no, wait,"
+        },
+        {
+          "as": 32.896,
+          "ae": 33.982,
+          "en": "I booked her with a vendor"
+        },
+        {
+          "as": 33.983,
+          "ae": 34.976,
+          "en": "at 5:15."
+        },
+        {
+          "as": 35.258,
+          "ae": 36.156,
+          "en": "I'm sorry."
+        }
+      ]
+    },
+    {
+      "ep": "#199",
+      "vid": "mvmsbidCnls",
+      "s": 2.8,
+      "e": 10.41,
+      "sp": "베키",
+      "en": "I'll call you back.",
+      "ipa": "/aɪl kɔːl jə bæk/",
+      "pr": "알 커유 백.",
+      "ko": "다시 전화드릴게요.",
+      "tip": "I'll은 '아일'보다 짧게 '알'로 약화되고, call you는 '커유'처럼 부드럽게 연결됩니다.",
+      "as": 36.506,
+      "ae": 37.639,
+      "blocks": [
+        {
+          "as": 36.516,
+          "ae": 37.599,
+          "en": "I'll call you back."
+        }
+      ]
+    },
+    {
+      "ep": "#200",
+      "vid": "",
+      "s": 2.8,
+      "e": 8.65,
+      "sp": "벤",
+      "en": "Hi, I'm Ben Whittaker. I have a 3:55 with Ms. Ostin.",
+      "ipa": "/haɪ aɪm bɛn ˈwɪɾəkər aɪ hæv ə θriː ˈfɪfti faɪv wɪð mɪz ˈɔːstɪn/",
+      "pr": "하이, 암 벤 휘러커. 아 해버 쓰리 핖티파이브 위드 미저스튼.",
+      "ko": "안녕하세요, 벤 휘태커입니다. 오스틴 대표님과 3시 55분 약속이 있어서요.",
+      "tip": "시간 자체를 명사처럼 써서 'have a 3:55(3시 55분 약속이 있다)'라고 표현합니다.",
+      "as": 38.378,
+      "ae": 42.523,
+      "blocks": [
+        {
+          "as": 38.388,
+          "ae": 40.016,
+          "en": "Hi, I'm Ben Whittaker."
+        },
+        {
+          "as": 40.298,
+          "ae": 41.946,
+          "en": "I have a 3:55 with Ms."
+        },
+        {
+          "as": 41.947,
+          "ae": 42.483,
+          "en": "Ostin."
+        }
+      ]
+    }
+  ],
+  "audio": "audio/intern_19.mp3",
+  "audioDuration": 42.77
+}
