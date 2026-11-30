@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/traveler_05_en.mp3",
-      "audioDuration": 170.78,
+      "audioDuration": 299.76,
       "lines": [
         {
           "ep": "#01",
@@ -1019,12 +1019,752 @@
               "en": "in top shape soon!"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "민준 씨, 방금 질의응답 겨우 버텼잖아요. 목소리도 완전히 잠겼고 열도 오르는 것 같아요.",
+          "text": "Minjun, you barely got through that Q&A—your voice sounds totally hoarse and you look like you're running a fever.",
+          "ipa": "/ˈmɪndʒʊn juː ˈbɛrli ɡɑt θruː ðæt ˌkjuː ən ˈeɪ jʊr vɔɪs saʊndz ˈtoʊtəli hɔrs ən juː lʊk laɪk jʊr ˈrʌnɪŋ ə ˈfivər/",
+          "pr": "민준 유 베얼리 갓 쓰루 댓 큐 언 에이, 유어 보이스 사운즈 토럴리 호어스 언 유 룩 라익 유어 러닝 어 피버.",
+          "tip": "Q&A는 큐언에이로 약화하고, totally는 플랩T로 토럴리처럼 부드럽게 굴려 발음해요.",
+          "as": 170.834,
+          "ae": 177.354,
+          "blocks": [
+            {
+              "as": 170.844,
+              "ae": 171.547,
+              "en": "Minjun,"
+            },
+            {
+              "as": 171.742,
+              "ae": 172.44,
+              "en": "you barely got"
+            },
+            {
+              "as": 172.441,
+              "ae": 173.522,
+              "en": "through that Q&A"
+            },
+            {
+              "as": 173.767,
+              "ae": 175.547,
+              "en": "your voice sounds totally hoarse"
+            },
+            {
+              "as": 175.667,
+              "ae": 176.09,
+              "en": "and you look"
+            },
+            {
+              "as": 176.091,
+              "ae": 177.314,
+              "en": "like you're running a fever."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "약국 약으로 버틸 수 있을 줄 알았는데, 문 닫기 전에 그 미드타운 클리닉으로 바로 가야겠어요.",
+          "text": "I thought those pharmacy pills would tide me over, so let's head straight to that Midtown clinic before it closes.",
+          "ipa": "/aɪ θɔt ðoʊz ˈfɑrməsi pɪlz wʊd taɪd mi ˈoʊvər soʊ lɛts hɛd streɪt tə ðæt ˈmɪdtaʊn ˈklɪnɪk bɪˈfɔr ɪt ˈkloʊzɪz/",
+          "pr": "아이 쏫 도우즈 파머시 필즈 웃 타이드 미 오우버, 소우 렛츠 헤드 스트레이트 터 댓 미드타운 클리닉 비포어 잇 클로우지즈.",
+          "tip": "tide ~ over(버티게 하다)는 타이 드 미 오우버로 끊기지 않게 부드럽게 연음하세요.",
+          "as": 177.65,
+          "ae": 183.745,
+          "blocks": [
+            {
+              "as": 177.66,
+              "ae": 179.168,
+              "en": "I thought those pharmacy pills"
+            },
+            {
+              "as": 179.169,
+              "ae": 180.175,
+              "en": "would tide me over,"
+            },
+            {
+              "as": 180.458,
+              "ae": 181.406,
+              "en": "so let's head straight"
+            },
+            {
+              "as": 181.407,
+              "ae": 182.618,
+              "en": "to that Midtown clinic"
+            },
+            {
+              "as": 182.619,
+              "ae": 183.705,
+              "en": "before it closes."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "Doctor",
+          "gender": "f",
+          "ko": "들어오세요, 민준 씨. 간호사가 미열이 있다고 적어 놨는데, 오늘 심해진 증상들을 전부 말씀해 주세요.",
+          "text": "Come on in, Minjun—the nurse noted your low-grade fever, so walk me through everything that's been flaring up today.",
+          "ipa": "/kʌm ɑn ɪn ˈmɪndʒʊn ðə nɜrs ˈnoʊɾɪd jʊr ˈloʊˌɡreɪd ˈfivər soʊ wɔk mi θruː ˈɛvriθɪŋ ðæts bɪn ˈflɛrɪŋ ʌp təˈdeɪ/",
+          "pr": "컴 언 인 민준, 더 너스 노우릿 유어 로우그레이드 피버, 소우 웍 미 쓰루 에브리띵 댓츠 빈 플레어링 업 터데이.",
+          "tip": "Come on in과 noted your는 연음하고, walk me through는 한 호흡으로 이어 말해요.",
+          "as": 184.058,
+          "ae": 190.741,
+          "blocks": [
+            {
+              "as": 184.068,
+              "ae": 185.483,
+              "en": "Come on in, Minjun"
+            },
+            {
+              "as": 185.666,
+              "ae": 187.616,
+              "en": "the nurse noted your low-grade fever,"
+            },
+            {
+              "as": 187.641,
+              "ae": 188.301,
+              "en": "so walk me"
+            },
+            {
+              "as": 188.302,
+              "ae": 190.039,
+              "en": "through everything that's been flaring"
+            },
+            {
+              "as": 190.04,
+              "ae": 190.701,
+              "en": "up today."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "어제 JFK 공항에 내린 뒤로 목이 계속 따갑고, 물만 삼켜도 사포로 긁는 것처럼 아파요.",
+          "text": "Ever since landing at JFK yesterday, my throat has felt raw, and swallowing even water feels like scraping sandpaper.",
+          "ipa": "/ˈɛvər sɪns ˈlændɪŋ ət ˌdʒeɪ ɛf ˈkeɪ ˈjɛstərdeɪ maɪ θroʊt həz fɛlt rɔ ən ˈswɑloʊɪŋ ˈivən ˈwɔɾər filz laɪk ˈskreɪpɪŋ ˈsændˌpeɪpər/",
+          "pr": "에버 신스 랜딩 앳 제이 에프 케이 예스터데이, 마이 쓰로우트 해즈 펠트 로, 언 스왈로잉 이븐 워러 필즈 라익 스크레이핑 샌드페이퍼.",
+          "tip": "water는 플랩T로 워러처럼 굴리고, scraping sandpaper의 p 연쇄를 또렷이 살려요.",
+          "as": 191.042,
+          "ae": 198.087,
+          "blocks": [
+            {
+              "as": 191.052,
+              "ae": 192.035,
+              "en": "Ever since landing"
+            },
+            {
+              "as": 192.036,
+              "ae": 193.442,
+              "en": "at JFK yesterday,"
+            },
+            {
+              "as": 193.65,
+              "ae": 194.955,
+              "en": "my throat has felt raw,"
+            },
+            {
+              "as": 195.125,
+              "ae": 196.76,
+              "en": "and swallowing even water feels"
+            },
+            {
+              "as": 196.761,
+              "ae": 198.047,
+              "en": "like scraping sandpaper."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "Doctor",
+          "gender": "f",
+          "ko": "목 주변 림프절도 부어 있네요. 혹시 몸살기나 오한, 아니면 숨이 가쁜 증상도 있었나요?",
+          "text": "I'm also noticing swollen lymph nodes along your neck—have you had any body aches, chills, or shortness of breath?",
+          "ipa": "/aɪm ˈɔlsoʊ ˈnoʊɾəsɪŋ ˈswoʊlən ˈlɪmf noʊdz əˈlɔŋ jʊr nɛk hæv juː hæd ˈɛni ˈbɑdi eɪks tʃɪlz ɔr ˈʃɔrtnəs əv brɛθ/",
+          "pr": "아임 올소우 노러싱 스월런 림프 노우즈 얼롱 유어 넥, 해브 유 해드 에니 바디 에익스 칠즈 오어 쇼트니스 어브 브레쓰?",
+          "tip": "noticing의 t는 플랩T(러)로 약화하고, shortness of breath의 of는 어브로 짧게 연결해요.",
+          "as": 198.386,
+          "ae": 205.206,
+          "blocks": [
+            {
+              "as": 198.396,
+              "ae": 200.242,
+              "en": "I'm also noticing swollen lymph"
+            },
+            {
+              "as": 200.243,
+              "ae": 201.336,
+              "en": "nodes along your neck"
+            },
+            {
+              "as": 201.619,
+              "ae": 202.986,
+              "en": "have you had any body aches,"
+            },
+            {
+              "as": 203.094,
+              "ae": 203.715,
+              "en": "chills,"
+            },
+            {
+              "as": 203.719,
+              "ae": 205.166,
+              "en": "or shortness of breath?"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "정오 무렵부터 관절이 쑤시고 오한이 들기 시작했는데, 다행히 숨쉬는 건 지금까지 전혀 답답하지 않아요.",
+          "text": "My joints started aching around midday and I got the chills, though my breathing feels completely clear so far.",
+          "ipa": "/maɪ dʒɔɪnts ˈstɑrɾɪd ˈeɪkɪŋ əˈraʊnd ˈmɪdˌdeɪ ən aɪ ɡɑt ðə tʃɪlz ðoʊ maɪ ˈbriðɪŋ filz kəmˈplitli klɪr soʊ fɑr/",
+          "pr": "마이 조인츠 스타릿 에이킹 어라운드 미드데이 언 아이 갓 더 칠즈, 도우 마이 브리딩 필즈 컴플리틀리 클리어 소우 파.",
+          "tip": "started의 두 번째 t는 플랩T(리)로 발음하고, though는 유성 th(ㄷ)로 묵직하게 넣어요.",
+          "as": 205.514,
+          "ae": 211.522,
+          "blocks": [
+            {
+              "as": 205.524,
+              "ae": 207.095,
+              "en": "My joints started aching around"
+            },
+            {
+              "as": 207.096,
+              "ae": 208.789,
+              "en": "midday and I got the chills,"
+            },
+            {
+              "as": 208.934,
+              "ae": 210.495,
+              "en": "though my breathing feels completely"
+            },
+            {
+              "as": 210.496,
+              "ae": 211.482,
+              "en": "clear so far."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "Doctor",
+          "gender": "f",
+          "ko": "입을 크게 벌리고 '아' 해 보세요. 혹시 약물 알레르기가 있거나 아까 드신 약이 있나요?",
+          "text": "Open wide and say 'ah' for me—do you have any drug allergies, or did you take anything earlier?",
+          "ipa": "/ˈoʊpən waɪd ən seɪ ˈɑ fɔr mi duː juː hæv ˈɛni drʌɡ ˈælərdʒiz ɔr dɪd juː teɪk ˈɛniθɪŋ ˈɜrliər/",
+          "pr": "오우픈 와이드 언 세이 아 포 미, 두 유 해브 에니 드러그 알러지즈, 오어 디드 유 테익 에니씽 얼리어?",
+          "tip": "allergies는 첫 음절에 강세를 두어 '앨러지즈'처럼 읽고, did you는 '디쥬'로도 축약돼요.",
+          "as": 211.826,
+          "ae": 217.796,
+          "blocks": [
+            {
+              "as": 211.836,
+              "ae": 213.2,
+              "en": "Open wide and say 'ah'"
+            },
+            {
+              "as": 213.202,
+              "ae": 213.689,
+              "en": "for me"
+            },
+            {
+              "as": 213.996,
+              "ae": 215.439,
+              "en": "do you have any drug allergies,"
+            },
+            {
+              "as": 215.659,
+              "ae": 217.756,
+              "en": "or did you take anything earlier?"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "알레르기는 전혀 없고, 점심 먹고 나서 약국에서 산 이 아세트아미노펜 감기약만 딱 한 번 먹었어요.",
+          "text": "No allergies at all, and I only took a single dose of this acetaminophen cold medicine after lunch.",
+          "ipa": "/noʊ ˈælərdʒiz ət ɔl ən aɪ ˈoʊnli tʊk ə ˈsɪŋɡəl doʊs əv ðɪs əˌsiɾəˈmɪnəfən koʊld ˈmɛdɪsən ˈæftər lʌntʃ/",
+          "pr": "노우 알러지즈 앳 올, 언 아이 오운리 툭 어 싱글 도우스 어브 디스 어시러미노펀 코울드 메디슨 애프터 런치.",
+          "tip": "at all은 '애롤'처럼 연음하고, acetaminophen은 '어시러미노펀' 강세 리듬을 익히세요.",
+          "as": 218.09,
+          "ae": 223.26,
+          "blocks": [
+            {
+              "as": 218.1,
+              "ae": 219.217,
+              "en": "No allergies at all,"
+            },
+            {
+              "as": 219.235,
+              "ae": 220.333,
+              "en": "and I only took a single"
+            },
+            {
+              "as": 220.334,
+              "ae": 221.971,
+              "en": "dose of this acetaminophen cold"
+            },
+            {
+              "as": 221.972,
+              "ae": 223.22,
+              "en": "medicine after lunch."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "Doctor",
+          "gender": "f",
+          "ko": "신속 검사에서 연쇄상구균은 음성으로 나왔으니, 건조한 기내 공기 때문에 생긴 급성 바이러스성 인후염으로 보입니다.",
+          "text": "Your rapid swab came back negative for strep, so it looks like acute viral pharyngitis triggered by dry cabin air.",
+          "ipa": "/jʊr ˈræpɪd swɑb keɪm bæk ˈnɛɡəɾɪv fɔr strɛp soʊ ɪt lʊks laɪk əˈkjut ˈvaɪrəl ˌfærənˈdʒaɪɾəs ˈtrɪɡərd baɪ draɪ ˈkæbən ɛr/",
+          "pr": "유어 래피드 스왑 케임 백 네거립 포 스트렙, 소우 잇 룩스 라익 어큣 바이럴 패런자이러스 트리거드 바이 드라이 캐빈 에어.",
+          "tip": "negative와 pharyngitis 속 t를 플랩T(러/리)로 굴리면 훨씬 원어민처럼 들려요.",
+          "as": 223.562,
+          "ae": 230.657,
+          "blocks": [
+            {
+              "as": 223.572,
+              "ae": 225.193,
+              "en": "Your rapid swab came back"
+            },
+            {
+              "as": 225.194,
+              "ae": 226.262,
+              "en": "negative for strep,"
+            },
+            {
+              "as": 226.582,
+              "ae": 227.168,
+              "en": "so it looks"
+            },
+            {
+              "as": 227.169,
+              "ae": 229.38,
+              "en": "like acute viral pharyngitis triggered"
+            },
+            {
+              "as": 229.381,
+              "ae": 230.617,
+              "en": "by dry cabin air."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "세균성이 아니라니 정말 다행이네요. 금요일 귀국 비행기를 타도 괜찮을까요? 그리고 서류도 좀 떼 주실 수 있나요?",
+          "text": "What a relief it isn't bacterial—am I still cleared to fly back on Friday, and could I get paperwork?",
+          "ipa": "/wʌɾə rɪˈlif ɪt ˈɪzənt bækˈtɪriəl æm aɪ stɪl klɪrd tə flaɪ bæk ɑn ˈfraɪdeɪ ən kʊd aɪ ɡɛt ˈpeɪpərˌwɜrk/",
+          "pr": "워러 릴리프 잇 이즌트 백티리얼, 앰 아이 스틸 클리어드 터 플라이 백 언 프라이데이, 언 쿠드 아이 겟 페이퍼워크?",
+          "tip": "What a relief는 '워러 릴리프'로 연음하고, cleared to는 d를 약화해 자연스럽게 이어 주세요.",
+          "as": 230.954,
+          "ae": 236.462,
+          "blocks": [
+            {
+              "as": 230.964,
+              "ae": 232.679,
+              "en": "What a relief it isn't bacterial"
+            },
+            {
+              "as": 232.924,
+              "ae": 233.685,
+              "en": "am I still cleared"
+            },
+            {
+              "as": 233.686,
+              "ae": 235.004,
+              "en": "to fly back on Friday,"
+            },
+            {
+              "as": 235.162,
+              "ae": 236.422,
+              "en": "and could I get paperwork?"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "Doctor",
+          "gender": "f",
+          "ko": "열만 내리면 비행기를 타셔도 무방하고, 프런트에서 진단서와 세부 내역 영수증도 바로 출력해 드릴 겁니다.",
+          "text": "You're cleared to fly once the fever breaks, and our front desk will print your medical certificate and itemized receipt.",
+          "ipa": "/jʊr klɪrd tə flaɪ wʌns ðə ˈfivər breɪks ən aʊr frʌnt dɛsk wɪl prɪnt jʊr ˈmɛdɪkəl sərˈtɪfəkət ənd ˈaɪɾəmaɪzd rɪˈsit/",
+          "pr": "유어 클리어드 터 플라이 원스 더 피버 브레익스, 언 아우어 프런트 데스크 윌 프린트 유어 메디컬 서티피컷 앤드 아일러마이즈드 리시트.",
+          "tip": "itemized는 '아일러마이즈드'처럼 플랩T로 읽고, receipt의 p는 묵음이라 발음하지 않아요.",
+          "as": 236.762,
+          "ae": 243.732,
+          "blocks": [
+            {
+              "as": 236.772,
+              "ae": 238.155,
+              "en": "You're cleared to fly once"
+            },
+            {
+              "as": 238.156,
+              "ae": 239.037,
+              "en": "the fever breaks,"
+            },
+            {
+              "as": 239.082,
+              "ae": 240.793,
+              "en": "and our front desk will print"
+            },
+            {
+              "as": 240.794,
+              "ae": 242.1,
+              "en": "your medical certificate"
+            },
+            {
+              "as": 242.132,
+              "ae": 243.692,
+              "en": "and itemized receipt."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "감사합니다. 진료비 120달러는 지금 카드로 결제하면 될까요? 그리고 근처에 늦게까지 여는 약국이 있나요?",
+          "text": "Thank you—can I settle the 120-dollar visit fee by card now, and is there a late pharmacy nearby?",
+          "ipa": "/θæŋk juː kən aɪ ˈsɛɾəl ðə wʌn ˈtwɛni ˈdɑlər ˈvɪzɪt fi baɪ kɑrd naʊ ənd ɪz ðɛr ə leɪt ˈfɑrməsi ˈnɪrbaɪ/",
+          "pr": "땡큐, 캔 아이 세럴 더 원 트웨니 달러 비짓 피 바이 카드 나우, 앤드 이즈 데어 어 레잇 파머시 니어바이?",
+          "tip": "settle은 '세럴'로 약화하고, twenty는 원어민 구어체에서 '트웨니'처럼 t를 탈락시켜요.",
+          "as": 244.034,
+          "ae": 250.067,
+          "blocks": [
+            {
+              "as": 244.044,
+              "ae": 244.684,
+              "en": "Thank you"
+            },
+            {
+              "as": 244.892,
+              "ae": 246.752,
+              "en": "can I settle the 120-dollar"
+            },
+            {
+              "as": 246.753,
+              "ae": 248.047,
+              "en": "visit fee by card now,"
+            },
+            {
+              "as": 248.317,
+              "ae": 249.04,
+              "en": "and is there a late"
+            },
+            {
+              "as": 249.041,
+              "ae": 250.027,
+              "en": "pharmacy nearby?"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "택시 기다리는 동안 따뜻한 생강차 좀 마셔요. 다음부턴 열이 나는데 혼자 무리해서 버티지 말아요.",
+          "text": "Here's some warm ginger tea while we wait for the cab—next time, don't try to power through a fever alone.",
+          "ipa": "/hɪrz səm wɔrm ˈdʒɪndʒər ti waɪl wi weɪt fɔr ðə kæb nɛkst taɪm doʊnt traɪ tə ˈpaʊər θruː ə ˈfivər əˈloʊn/",
+          "pr": "히어즈 섬 웜 진저 티 와일 위 웨잇 포 더 캡, 넥스트 타임 도운트 트라이 터 파워 쓰루 어 피버 얼로운.",
+          "tip": "power through(~을 억지로 버텨내다)의 th는 무성음으로 공기를 빼며 연결하세요.",
+          "as": 250.37,
+          "ae": 256.803,
+          "blocks": [
+            {
+              "as": 250.38,
+              "ae": 251.963,
+              "en": "Here's some warm ginger tea"
+            },
+            {
+              "as": 251.964,
+              "ae": 252.576,
+              "en": "while we wait"
+            },
+            {
+              "as": 252.577,
+              "ae": 254.245,
+              "en": "for the cab next time,"
+            },
+            {
+              "as": 254.528,
+              "ae": 255.488,
+              "en": "don't try to power"
+            },
+            {
+              "as": 255.489,
+              "ae": 256.763,
+              "en": "through a fever alone."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "할 말이 없네요. 지연 씨가 뒤에서 든든하게 받쳐 주지 않았으면 이번 뉴욕 출장을 어떻게 감당했을지 몰라요.",
+          "text": "Guilty as charged—I honestly don't know how I would've handled this New York trip without you backing me up.",
+          "ipa": "/ˈɡɪlti əz tʃɑrdʒd aɪ ˈɑnəstli doʊnt noʊ haʊ aɪ ˈwʊdəv ˈhændəld ðɪs nuː jɔrk trɪp wɪˈðaʊt juː ˈbækɪŋ mi ʌp/",
+          "pr": "길티 애즈 차지드, 아이 아네스틀리 도운 노우 하우 아이 우러브 핸들드 디스 뉴욕 트립 위다웃 유 배킹 미 업.",
+          "tip": "honestly와 don't의 t는 탈락시키고, would've는 '우러브'처럼 가볍게 축약해 말해요.",
+          "as": 257.114,
+          "ae": 262.497,
+          "blocks": [
+            {
+              "as": 257.124,
+              "ae": 258.277,
+              "en": "Guilty as charged"
+            },
+            {
+              "as": 258.434,
+              "ae": 259.507,
+              "en": "I honestly don't know how"
+            },
+            {
+              "as": 259.508,
+              "ae": 260.557,
+              "en": "I would've handled this New"
+            },
+            {
+              "as": 260.558,
+              "ae": 261.97,
+              "en": "York trip without you backing"
+            },
+            {
+              "as": 261.971,
+              "ae": 262.457,
+              "en": "me up."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "원래 파트너가 이럴 때 있으라고 있는 거죠. 고객사에도 회의 요약본 이미 보내 뒀으니까 오늘 밤엔 일 생각 접어요.",
+          "text": "That's literally what partners are for, and I already sent the client our recap so you can unplug tonight.",
+          "ipa": "/ðæts ˈlɪɾərəli wʌt ˈpɑrtnərz ɑr fɔr ənd aɪ ɔlˈrɛdi sɛnt ðə ˈklaɪənt aʊr ˈriˌkæp soʊ juː kən ʌnˈplʌɡ təˈnaɪt/",
+          "pr": "댓츠 리러럴리 왓 파트너즈 아 포, 앤드 아이 올레디 센트 더 클라이언트 아우어 리캡 소우 유 캔 언플러그 터나이트.",
+          "tip": "literally는 미국식으로 '리러럴리'처럼 플랩T와 r을 부드럽게 굴려 발음해 보세요.",
+          "as": 262.802,
+          "ae": 268.885,
+          "blocks": [
+            {
+              "as": 262.812,
+              "ae": 264.902,
+              "en": "That's literally what partners are for,"
+            },
+            {
+              "as": 265.16,
+              "ae": 266.608,
+              "en": "and I already sent the client"
+            },
+            {
+              "as": 266.609,
+              "ae": 268.845,
+              "en": "our recap so you can unplug tonight."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "집에서 수천 마일 떨어진 곳에서 아프니까 처음엔 겁이 덜컥 났는데, 여기 분들은 다 가족처럼 대해 주시네요.",
+          "text": "Getting sick thousands of miles from home freaked me out at first, yet everyone here treated me like family.",
+          "ipa": "/ˈɡɛɾɪŋ sɪk ˈθaʊzəndz əv maɪlz frʌm hoʊm frikt mi aʊt ət fɜrst jɛt ˈɛvriwʌn hɪr ˈtriɾɪd mi laɪk ˈfæməli/",
+          "pr": "게링 식 싸우전즈 어브 마일즈 프럼 호움 프릭트 미 아웃 앳 퍼스트, 옛 에브리원 히어 트리릿 미 라익 패밀리.",
+          "tip": "Getting과 treated의 t를 모두 플랩T(링/릿)로 굴리고, freaked me out을 연음하세요.",
+          "as": 269.186,
+          "ae": 274.694,
+          "blocks": [
+            {
+              "as": 269.196,
+              "ae": 270.729,
+              "en": "Getting sick thousands of miles"
+            },
+            {
+              "as": 270.73,
+              "ae": 271.829,
+              "en": "from home freaked me out"
+            },
+            {
+              "as": 271.83,
+              "ae": 272.424,
+              "en": "at first,"
+            },
+            {
+              "as": 272.681,
+              "ae": 273.892,
+              "en": "yet everyone here treated me"
+            },
+            {
+              "as": 273.893,
+              "ae": 274.654,
+              "en": "like family."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "내일 아침 8시 조찬 미팅은 건너뛰고 늦잠 자요. 오전 마무리는 내가 맡고 점심때 따뜻한 수프 사다 줄게요.",
+          "text": "Skip tomorrow's eight a.m. breakfast check-in and sleep in—I'll cover the morning wrap-up and bring soup up at noon.",
+          "ipa": "/skɪp təˈmɑroʊz eɪt eɪ ˈɛm ˈbrɛkfəst ˈtʃɛk ɪn ən slip ɪn aɪl ˈkʌvər ðə ˈmɔrnɪŋ ˈræp ʌp ən brɪŋ sup ʌp ət nun/",
+          "pr": "스킵 투마로우즈 에잇 에이 엠 브렉퍼스트 첵인 앤 슬립 인, 아일 커버 더 모닝 랩업 앤 브링 수프 업 앳 눈.",
+          "tip": "sleep in과 wrap-up, soup up처럼 동사·명사 뒤 전치사 연음을 끊지 말고 한 번에 이어 주세요.",
+          "as": 274.994,
+          "ae": 281.664,
+          "blocks": [
+            {
+              "as": 275.004,
+              "ae": 276.512,
+              "en": "Skip tomorrow's eight a.m."
+            },
+            {
+              "as": 276.513,
+              "ae": 278.194,
+              "en": "breakfast check-in and sleep in"
+            },
+            {
+              "as": 278.527,
+              "ae": 280.083,
+              "en": "I'll cover the morning wrap-up"
+            },
+            {
+              "as": 280.102,
+              "ae": 281.624,
+              "en": "and bring soup up at noon."
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "좋아요, 이 감기만 털어 내면 금요일 귀국 비행기 타기 전에 제가 근사한 저녁 꼭 살게요.",
+          "text": "Deal—once I kick this cold, I owe you a proper dinner before we catch our flight home on Friday.",
+          "ipa": "/dil wʌns aɪ kɪk ðɪs koʊld aɪ oʊ juː ə ˈprɑpər ˈdɪnər bɪˈfɔr wi kætʃ aʊr flaɪt hoʊm ɑn ˈfraɪdeɪ/",
+          "pr": "딜, 원스 아이 킥 디스 코울드, 아이 오우 유 어 프라퍼 디너 비포어 위 캣치 아우어 플라이트 호움 언 프라이데이.",
+          "tip": "owe you a는 모음이 부드럽게 이어져 '오우 유 어'로 연결되고, flight home은 t를 약하게 끊어요.",
+          "as": 281.978,
+          "ae": 287.473,
+          "blocks": [
+            {
+              "as": 281.988,
+              "ae": 283.903,
+              "en": "Deal once I kick this cold,"
+            },
+            {
+              "as": 284.148,
+              "ae": 285.021,
+              "en": "I owe you a proper"
+            },
+            {
+              "as": 285.022,
+              "ae": 286.534,
+              "en": "dinner before we catch our flight"
+            },
+            {
+              "as": 286.535,
+              "ae": 287.433,
+              "en": "home on Friday."
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "그 약속 꼭 지키는 거예요. 아, 저기 클리닉 입구 바로 앞에 우리가 부른 노란 택시 딱 도착했네요.",
+          "text": "I'm holding you to that promise—and look, our yellow cab just pulled up right outside the clinic entrance.",
+          "ipa": "/aɪm ˈhoʊldɪŋ juː tə ðæt ˈprɑməs ən lʊk aʊr ˈjɛloʊ kæb dʒʌst pʊld ʌp raɪt ˌaʊtˈsaɪd ðə ˈklɪnɪk ˈɛntrəns/",
+          "pr": "아임 호울딩 유 터 댓 프라미스, 앤 룩 아우어 옐로우 캡 저스트 풀드 업 라잇 아웃사이드 더 클리닉 엔트런스.",
+          "tip": "pulled up은 '풀덥'으로 연음하고, just의 t는 탈락시켜 '저스 풀덥'처럼 가볍게 읽어요.",
+          "as": 287.786,
+          "ae": 293.806,
+          "blocks": [
+            {
+              "as": 287.796,
+              "ae": 289.459,
+              "en": "I'm holding you to that promise"
+            },
+            {
+              "as": 289.464,
+              "ae": 290.074,
+              "en": "and look,"
+            },
+            {
+              "as": 290.306,
+              "ae": 291.817,
+              "en": "our yellow cab just pulled"
+            },
+            {
+              "as": 291.818,
+              "ae": 293.766,
+              "en": "up right outside the clinic entrance."
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "오늘 내내 신경 써 줘서 고마워요. 오늘 밤 푹 자고 나면 내일 아침엔 날아갈 듯이 개운해질 거예요.",
+          "text": "Thanks for looking out for me today—after a good night's sleep, I'll wake up feeling like a million bucks.",
+          "ipa": "/θæŋks fɔr ˈlʊkɪŋ aʊt fɔr mi təˈdeɪ ˈæftər ə ɡʊd naɪts slip aɪl weɪk ʌp ˈfilɪŋ laɪk ə ˈmɪljən bʌks/",
+          "pr": "땡스 포 루킹 아웃 포 미 터데이, 애프터 어 굿 나잇츠 슬립, 아일 웨익 업 필링 라익 어 밀리언 벅스.",
+          "tip": "looking out은 '루킹 아웃'으로 연결하고, wake up feeling을 리듬감 있게 끊어 말하세요.",
+          "as": 294.098,
+          "ae": 299.506,
+          "blocks": [
+            {
+              "as": 294.108,
+              "ae": 295.091,
+              "en": "Thanks for looking out"
+            },
+            {
+              "as": 295.092,
+              "ae": 295.748,
+              "en": "for me today"
+            },
+            {
+              "as": 296.018,
+              "ae": 297.273,
+              "en": "after a good night's sleep,"
+            },
+            {
+              "as": 297.656,
+              "ae": 298.366,
+              "en": "I'll wake up feeling"
+            },
+            {
+              "as": 298.367,
+              "ae": 299.466,
+              "en": "like a million bucks."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/traveler_05_ja.mp3",
-      "audioDuration": 247.92,
+      "audioDuration": 436.56,
       "lines": [
         {
           "ep": "#01",
@@ -2030,12 +2770,717 @@
               "en": "戻ってみせますね！"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "민준 씨, 방금 질의응답도 간신히 버텼잖아요. 목소리도 완전히 쉬었고 열도 오르는 것 같아요.",
+          "text": "ミンジュンさん、今の質疑応答もギリギリだったじゃないですか。声も完全に枯れてるし、熱も上がってそうですよ。",
+          "ipa": "みんじゅんさん いまの しつぎおうとうも ぎりぎりだったじゃないですか。 こえも かんぜんに かれてるし ねつも あがってそうですよ。",
+          "pr": "민준상 이마노 시츠기오토모 기리기리닷타자나이데스카. 코에모 칸젠니 카레테루시 네츠모 아갓테소데스요.",
+          "tip": "質疑応答(しつぎおうとう)의 おう는 오 장음이고, 枯れてる는 회화체 생략형이에요.",
+          "as": 247.995,
+          "ae": 256.827,
+          "blocks": [
+            {
+              "as": 248.005,
+              "ae": 248.845,
+              "en": "ミンジュンさん、"
+            },
+            {
+              "as": 249.09,
+              "ae": 250.976,
+              "en": "今の質疑応答もギリギリ"
+            },
+            {
+              "as": 250.977,
+              "ae": 252.208,
+              "en": "だったじゃないですか。"
+            },
+            {
+              "as": 253.065,
+              "ae": 254.833,
+              "en": "声も完全に枯れてるし、"
+            },
+            {
+              "as": 255.09,
+              "ae": 256.787,
+              "en": "熱も上がってそうですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "약국 약으로 버틸 수 있을 줄 알았는데, 문 닫기 전에 그 신주쿠 클리닉으로 바로 가죠.",
+          "text": "薬局の薬で持ちこたえられると思ったんですが、閉まる前にあの新宿のクリニックへ直行しましょう。",
+          "ipa": "やっきょくの くすりで もちこたえられると おもったんですが しまるまえに あの しんじゅくの くりにっくへ ちょっこうしましょう。",
+          "pr": "얏쿄쿠노 쿠스리데 모치코타에라레루토 오못탄데스가 시마루마에니 아노 신주쿠노 쿠리닛쿠에 촛코시마쇼.",
+          "tip": "薬局(やっきょく)와 直行(ちょっこう)의 촉음 っ를 한 박자 쉬어 정확히 끊어 주세요.",
+          "as": 257.618,
+          "ae": 264.275,
+          "blocks": [
+            {
+              "as": 257.628,
+              "ae": 259.343,
+              "en": "薬局の薬で持ちこたえら"
+            },
+            {
+              "as": 259.343,
+              "ae": 260.656,
+              "en": "れると思ったんですが、"
+            },
+            {
+              "as": 260.976,
+              "ae": 262.443,
+              "en": "閉まる前にあの新宿の"
+            },
+            {
+              "as": 262.443,
+              "ae": 264.235,
+              "en": "クリニックへ直行しましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "医師",
+          "gender": "f",
+          "ko": "들어오세요, 민준 씨. 간호사한테 미열이 있다고 들었는데, 오늘 심해진 증상을 전부 말씀해 주시겠어요?",
+          "text": "どうぞお入りください、ミンジュンさん。看護師から微熱があると聞いていますが、今日つらくなった症状をすべて教えていただけますか。",
+          "ipa": "どうぞ おはいりください みんじゅんさん。 かんごしから びねつが あると きいていますが きょう つらくなった しょうじょうを すべて おしえていただけますか。",
+          "pr": "도조 오하이리쿠다사이 민준상. 칸고시카라 비네츠가 아루토 키이테이마스가 쿄 츠라쿠낫타 쇼조오 스베테 오시에테이타다케마스카.",
+          "tip": "お入りください의 お~ください와 症状(しょうじょう)의 장음 ょう 길이를 지켜 주세요.",
+          "as": 265.011,
+          "ae": 275.006,
+          "blocks": [
+            {
+              "as": 265.021,
+              "ae": 266.511,
+              "en": "どうぞお入りください、"
+            },
+            {
+              "as": 266.719,
+              "ae": 267.611,
+              "en": "ミンジュンさん。"
+            },
+            {
+              "as": 268.456,
+              "ae": 269.679,
+              "en": "看護師から微熱が"
+            },
+            {
+              "as": 269.68,
+              "ae": 271.061,
+              "en": "あると聞いていますが、"
+            },
+            {
+              "as": 271.206,
+              "ae": 272.958,
+              "en": "今日つらくなった症状を"
+            },
+            {
+              "as": 272.964,
+              "ae": 274.966,
+              "en": "すべて教えていただけますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "어제 하네다 공항에 도착한 뒤로 계속 목이 따끔거리고, 물만 삼켜도 사포로 문지르는 것처럼 아파요.",
+          "text": "昨日羽田空港に着いてからずっと喉がヒリヒリしていて、水を飲み込むだけでも紙やすりで擦られるみたいに痛いんです。",
+          "ipa": "きのう はねだくうこうに ついてから ずっと のどが ひりひりしていて みずを のみこむだけでも かみやすりで こすられるみたいに いたいんです。",
+          "pr": "키노 하네다쿠코니 츠이테카라 즛토 노도가 히리히리시테이테 미즈오 노미코무다케데모 카미야스리데 코스라레루미타이니 이타인데스.",
+          "tip": "ヒリヒリ(따끔따끔)처럼 의태어는 첫 박에 강세를 두어 생생한 통증감을 살려 말해요.",
+          "as": 275.81,
+          "ae": 283.33,
+          "blocks": [
+            {
+              "as": 275.82,
+              "ae": 277.603,
+              "en": "昨日羽田空港に着いてから"
+            },
+            {
+              "as": 277.604,
+              "ae": 279.21,
+              "en": "ずっと喉がヒリヒリしていて、"
+            },
+            {
+              "as": 279.593,
+              "ae": 281.597,
+              "en": "水を飲み込むだけでも紙やすりで"
+            },
+            {
+              "as": 281.597,
+              "ae": 283.29,
+              "en": "擦られるみたいに痛いんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "医師",
+          "gender": "f",
+          "ko": "목 주변 림프절도 조금 부어 있네요. 온몸이 나른하거나 오한, 혹은 숨이 답답한 증상도 있었나요?",
+          "text": "首の周りのリンパ節も少し腫れていますね。全身のだるさや悪寒、それか息苦しさを感じることはありましたか。",
+          "ipa": "くびの まわりの りんぱせつも すこし はれていますね。 ぜんしんの だるさや おかん それか いきぐるしさを かんじることは ありましたか。",
+          "pr": "쿠비노 마와리노 린파세츠모 스코시 하레테이마스네. 젠신노 다루사야 오칸 소레카 이키구루시사오 칸지루코토와 아리마시타카.",
+          "tip": "息苦しさ(いきぐるしさ)는 연탁으로 く가 ぐ로 탁음화되니 발음 변화에 주의하세요.",
+          "as": 284.067,
+          "ae": 293.362,
+          "blocks": [
+            {
+              "as": 284.077,
+              "ae": 285.876,
+              "en": "首の周りのリンパ節も"
+            },
+            {
+              "as": 285.887,
+              "ae": 287.367,
+              "en": "少し腫れていますね。"
+            },
+            {
+              "as": 288.174,
+              "ae": 289.854,
+              "en": "全身のだるさや悪寒、"
+            },
+            {
+              "as": 290.125,
+              "ae": 291.498,
+              "en": "それか息苦しさを"
+            },
+            {
+              "as": 291.499,
+              "ae": 293.322,
+              "en": "感じることはありましたか。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "점심 무렵부터 관절이 쑤시고 한기도 들기 시작했는데, 지금까지는 호흡 자체는 전혀 문제없이 괜찮아요.",
+          "text": "昼ごろから関節が痛み出して寒気もしてきたんですが、今のところ呼吸自体はまったく問題なくできています。",
+          "ipa": "ひるごろから かんせつが いたみだして さむけも してきたんですが いまのところ こきゅうじたいは まったく もんだいなく できています。",
+          "pr": "히루고로카라 칸세츠가 이타미다시테 사무케모 시테키탄데스가 이마노토코로 코큐지타이와 맛타쿠 몬다이나쿠 데키테이마스.",
+          "tip": "寒気(さむけ, 한기)의 어휘 읽기에 주의하고 呼吸(こきゅう)의 ゅう 장음을 정확히 내요.",
+          "as": 294.17,
+          "ae": 301.202,
+          "blocks": [
+            {
+              "as": 294.18,
+              "ae": 296.07,
+              "en": "昼ごろから関節が痛み出して"
+            },
+            {
+              "as": 296.07,
+              "ae": 297.445,
+              "en": "寒気もしてきたんですが、"
+            },
+            {
+              "as": 297.752,
+              "ae": 299.231,
+              "en": "今のところ呼吸自体は"
+            },
+            {
+              "as": 299.234,
+              "ae": 301.162,
+              "en": "まったく問題なくできています。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "医師",
+          "gender": "f",
+          "ko": "입을 크게 벌리고 '아' 해 보세요. 약물 알레르기가 있거나 아까 드신 약이 있나요?",
+          "text": "口を大きく開けて『あー』と言ってくださいね。薬のアレルギーがあったり、先ほど何か薬を飲んだりしましたか。",
+          "ipa": "くちを おおきく あけて あーと いってくださいね。 くすりの あれるぎーが あったり さきほど なにか くすりを のんだり しましたか。",
+          "pr": "쿠치오 오키쿠 아케테 아토 잇테쿠다사이네. 쿠스리노 아레루기가 앗타리 사키호도 나니카 쿠스리오 논다리 시마시타카.",
+          "tip": "アレルギー(알레르기)는 외래어 발음으로 ギ에 장음을 넣어 '아레루기-'로 길게 말해요.",
+          "as": 301.96,
+          "ae": 311.305,
+          "blocks": [
+            {
+              "as": 301.97,
+              "ae": 303.498,
+              "en": "口を大きく開けて『"
+            },
+            {
+              "as": 303.655,
+              "ae": 305.535,
+              "en": "あー』と言ってくださいね。"
+            },
+            {
+              "as": 306.343,
+              "ae": 308.148,
+              "en": "薬のアレルギーがあったり、"
+            },
+            {
+              "as": 308.418,
+              "ae": 311.265,
+              "en": "先ほど何か薬を飲んだりしましたか。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "알레르기는 전혀 없고, 점심 식사 후에 약국에서 산 이 아세트아미노펜 성분의 감기약만 딱 한 번 먹었어요.",
+          "text": "アレルギーは一切なくて、お昼ご飯のあとに薬局で買ったこのアセトアミノフェン配合の風邪薬を一度だけ飲みました。",
+          "ipa": "あれるぎーは いっさいなくて おひるごはんの あとに やっきょくで かった この あせとあみのふぇん はいごうの かぜぐすりを いちどだけ のみました。",
+          "pr": "아레루기와 잇사이나쿠테 오히루고한노 아토니 얏쿄쿠데 캇타 코노 아세토아미노펜 하이고노 카제구스리오 이치도다케 노미마시타.",
+          "tip": "風邪薬(かぜぐすり)는 연탁으로 く가 ぐ로 변하며, 一切(いっさい)는 촉음을 꾹 눌러 발음해요.",
+          "as": 312.098,
+          "ae": 319.605,
+          "blocks": [
+            {
+              "as": 312.108,
+              "ae": 313.61,
+              "en": "アレルギーは一切なくて、"
+            },
+            {
+              "as": 313.98,
+              "ae": 317.11,
+              "en": "お昼ご飯のあとに薬局で買ったこのアセトアミノフェン"
+            },
+            {
+              "as": 317.11,
+              "ae": 319.565,
+              "en": "配合の風邪薬を一度だけ飲みました。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "医師",
+          "gender": "f",
+          "ko": "신속 검사에서 연쇄상구균은 음성으로 나왔으니, 기내 건조함 등으로 생긴 급성 바이러스성 인후염으로 보입니다.",
+          "text": "迅速検査で溶連菌は陰性でしたから、機内の乾燥などで起きた急性のウイルス性咽頭炎だと思われます。",
+          "ipa": "じんそくけんさで ようれんきんは いんせいでしたから きないの かんそうなどで おきた きゅうせいの ういるすせい いんとうえんだと おもわれます。",
+          "pr": "진소쿠켄사데 요렌킨와 인세이데시타카라 키나이노 칸소나도데 오키타 큐세이노 우이루스세이 인토엔다토 오모와레마스.",
+          "tip": "溶連菌(ようれんきん)과 陰性(いんせい)의 비음 ん 뒤 모음 연결이 뭉개지지 않게 주의하세요.",
+          "as": 320.355,
+          "ae": 328.775,
+          "blocks": [
+            {
+              "as": 320.365,
+              "ae": 323.567,
+              "en": "迅速検査で溶連菌は陰性でしたから、"
+            },
+            {
+              "as": 323.712,
+              "ae": 326.098,
+              "en": "機内の乾燥などで起きた急性の"
+            },
+            {
+              "as": 326.099,
+              "ae": 328.735,
+              "en": "ウイルス性咽頭炎だと思われます。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "세균성이 아니라니 정말 안심이 되네요. 금요일 귀국편을 타도 괜찮을까요? 그리고 진단서도 부탁드릴 수 있을까요?",
+          "text": "細菌性じゃなくてホッとしました。金曜日の帰国便に乗っても大丈夫でしょうか。それと診断書もお願いできますか。",
+          "ipa": "さいきんせいじゃなくて ほっとしました。 きんようびの きこくびんに のっても だいじょうぶでしょうか。 それと しんだんしょも おねがいできますか。",
+          "pr": "사이킨세이자나쿠테 홋토시마시타. 킨요비노 키코쿠빈니 놋테모 다이조부데쇼카. 소레토 신단쇼모 오네가이데키마스카.",
+          "tip": "ホッとする(안도하다)는 촉음을 길게 끌어 안심하는 감정과 숨소리를 실어 표현하면 좋아요.",
+          "as": 329.57,
+          "ae": 338.44,
+          "blocks": [
+            {
+              "as": 329.58,
+              "ae": 331.657,
+              "en": "細菌性じゃなくてホッとしました。"
+            },
+            {
+              "as": 332.377,
+              "ae": 333.683,
+              "en": "金曜日の帰国便に"
+            },
+            {
+              "as": 333.683,
+              "ae": 335.47,
+              "en": "乗っても大丈夫でしょうか。"
+            },
+            {
+              "as": 336.178,
+              "ae": 338.4,
+              "en": "それと診断書もお願いできますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "医師",
+          "gender": "f",
+          "ko": "열만 내리면 탑승하셔도 문제없고, 접수처에서 진단서와 세부 내역이 담긴 영수증도 바로 발급해 드릴게요.",
+          "text": "熱が下がれば搭乗は問題ありませんし、受付で診断書と明細付きの領収書もすぐ発行しますからね。",
+          "ipa": "ねつが さがれば とうじょうは もんだいありませんし うけつけで しんだんしょと めいさいつきの りょうしゅうしょも すぐ はっこうしますからね。",
+          "pr": "네츠가 사가레바 토조와 몬다이아리마센시 우케츠케데 신단쇼토 메이사이츠키노 료슈쇼모 스구 핫코시마스카라네.",
+          "tip": "領収書(りょうしゅうしょ)처럼 요음과 장음이 연달아 나올 때 리듬이 흐트러지지 않게 연습해요.",
+          "as": 339.219,
+          "ae": 347.526,
+          "blocks": [
+            {
+              "as": 339.229,
+              "ae": 340.929,
+              "en": "熱が下がれば搭乗は"
+            },
+            {
+              "as": 340.934,
+              "ae": 342.332,
+              "en": "問題ありませんし、"
+            },
+            {
+              "as": 342.477,
+              "ae": 344.737,
+              "en": "受付で診断書と明細付きの"
+            },
+            {
+              "as": 344.738,
+              "ae": 347.486,
+              "en": "領収書もすぐ発行しますからね。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "감사합니다. 진료비 8,500엔은 지금 카드로 결제할 수 있나요? 그리고 이 근처에 늦게까지 여는 약국이 있나요?",
+          "text": "ありがとうございます。診察料の八千五百円は今カードで精算できますか。それと、この近くで遅くまで開いている薬局はありますか。",
+          "ipa": "ありがとうございます。 しんさつりょうの はっせんごひゃくえんは いま かーどで せいさんできますか。 それと この ちかくで おそくまで あいている やっきょくは ありますか。",
+          "pr": "아리가토고자이마스. 신사츠료노 핫센고햐쿠엔와 이마 카도데 세이산데키마스카. 소레토 코노 치카쿠데 오소쿠마데 아이테이루 얏쿄쿠와 아리마스카.",
+          "tip": "八千五百円의 八千은 촉음이 들어가 はっせん(핫센)으로 읽히는 숫자 변음에 주의하세요.",
+          "as": 348.338,
+          "ae": 359.171,
+          "blocks": [
+            {
+              "as": 348.348,
+              "ae": 349.751,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 350.471,
+              "ae": 352.451,
+              "en": "診察料の八千五百円は"
+            },
+            {
+              "as": 352.621,
+              "ae": 355.675,
+              "en": "今カードで精算できますか。それと、"
+            },
+            {
+              "as": 356.021,
+              "ae": 357.713,
+              "en": "この近くで遅くまで開いて"
+            },
+            {
+              "as": 357.713,
+              "ae": 359.13,
+              "en": "いる薬局はありますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "택시 기다리는 동안 따뜻한 생강차 좀 마세요. 다음부턴 열이 나는데 혼자 무리해서 버티려 하지 말아요.",
+          "text": "タクシーを待つ間に温かい生姜湯をどうぞ。今度からは熱があるのに一人で無理して乗り切ろうとしないでくださいね。",
+          "ipa": "たくしーを まつあいだに あたたかい しょうがゆを どうぞ。 こんどからは ねつが あるのに ひとりで むりして のりきろうと しないでくださいね。",
+          "pr": "타쿠시오 마츠아이다니 아타타카이 쇼가유오 도조. 콘도카라와 네츠가 아루노니 히토리데 무리시테 노리키로토 시나이데쿠다사이네.",
+          "tip": "生姜湯(しょうがゆ)는 생강차의 전통 표현이며 乗り切ろう의 장음 おう 길이를 충분히 유지해요.",
+          "as": 359.931,
+          "ae": 368.701,
+          "blocks": [
+            {
+              "as": 359.941,
+              "ae": 361.362,
+              "en": "タクシーを待つ間に"
+            },
+            {
+              "as": 361.363,
+              "ae": 363.206,
+              "en": "温かい生姜湯をどうぞ。"
+            },
+            {
+              "as": 364.051,
+              "ae": 366.655,
+              "en": "今度からは熱があるのに一人で無理して"
+            },
+            {
+              "as": 366.657,
+              "ae": 368.661,
+              "en": "乗り切ろうとしないでくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "그 말씀이 맞아서 할 말이 없네요. 지연 씨가 받쳐 주지 않았으면 이번 도쿄 출장을 어떻게 버텼을지 몰라요.",
+          "text": "おっしゃる通りで返す言葉もありません。ジヨンさんが支えてくれなかったら、この東京出張をどう乗り切れていたか分かりませんよ。",
+          "ipa": "おっしゃる とおりで かえす ことばも ありません。 じよんさんが ささえてくれなかったら この とうきょうしゅっちょうを どう のりきれていたか わかりませんよ。",
+          "pr": "옷샤루 토리데 카에스 코토바모 아리마센. 지욘상가 사사에테쿠레나캇타라 코노 토쿄슛초오 도 노리키레테이타카 와카리마센요.",
+          "tip": "東京出張(とうきょうしゅっちょう)는 장음과 촉음이 겹치므로 한 박자씩 정확히 짚어 주세요.",
+          "as": 369.506,
+          "ae": 378.288,
+          "blocks": [
+            {
+              "as": 369.516,
+              "ae": 370.41,
+              "en": "おっしゃる通りで"
+            },
+            {
+              "as": 370.414,
+              "ae": 371.906,
+              "en": "返す言葉もありません。"
+            },
+            {
+              "as": 372.626,
+              "ae": 374.681,
+              "en": "ジヨンさんが支えてくれなかったら、"
+            },
+            {
+              "as": 374.976,
+              "ae": 376.931,
+              "en": "この東京出張をどう乗り切れて"
+            },
+            {
+              "as": 376.931,
+              "ae": 378.248,
+              "en": "いたか分かりませんよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "원래 한 팀으로 움직이니까 당연한 거죠. 거래처에도 회의록 보내 뒀으니까 오늘 밤엔 일 잊고 푹 쉬어요.",
+          "text": "チームで動いているんですから当然ですよ。先方にも議事録を送っておいたので、今夜は仕事を忘れて休んでください。",
+          "ipa": "ちーむで うごいているんですから とうぜんですよ。 せんぽうにも ぎじろくを おくっておいたので こんやは しごとを わすれて やすんでください。",
+          "pr": "치무데 우고이테이룬데스카라 토젠데스요. 센포니모 기지로쿠오 오쿳테오이타노데 콘야와 시고토오 와스레테 야슨데쿠다사이.",
+          "tip": "先方(せんぽう)의 ん은 뒤 p음의 영향으로 '셈포-'에 가깝게 양순비음으로 자연히 동화돼요.",
+          "as": 379.011,
+          "ae": 388.219,
+          "blocks": [
+            {
+              "as": 379.021,
+              "ae": 379.954,
+              "en": "チームで動いて"
+            },
+            {
+              "as": 379.955,
+              "ae": 381.724,
+              "en": "いるんですから当然ですよ。"
+            },
+            {
+              "as": 382.531,
+              "ae": 385.174,
+              "en": "先方にも議事録を送っておいたので、"
+            },
+            {
+              "as": 385.431,
+              "ae": 388.179,
+              "en": "今夜は仕事を忘れて休んでください。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "집에서 멀리 떨어진 곳에서 아프니까 처음엔 불안했는데, 다들 가족처럼 따뜻하게 대해 주셔서 정말 큰 힘이 됐어요.",
+          "text": "家から遠く離れた場所で体調を崩して最初は不安でしたが、皆さん家族みたいに親身に接してくれて本当に救われました。",
+          "ipa": "いえから とおく はなれた ばしょで たいちょうを くずして さいしょは ふあんでしたが みなさん かぞくみたいに しんみに せっしてくれて ほんとうに すくわれました。",
+          "pr": "이에카라 토쿠 하나레타 바쇼데 타이초오 쿠즈시테 사이쇼와 후안데시타가 미나상 카조쿠미타이니 신미니 셋시테쿠레테 혼토니 스쿠와레마시타.",
+          "tip": "遠く(とおく)의 お 장음과 接して(せっして)의 촉음을 또렷이 살려 감사의 진심을 전해요.",
+          "as": 389.018,
+          "ae": 397.226,
+          "blocks": [
+            {
+              "as": 389.028,
+              "ae": 391.093,
+              "en": "家から遠く離れた場所で体調を"
+            },
+            {
+              "as": 391.093,
+              "ae": 392.918,
+              "en": "崩して最初は不安でしたが、"
+            },
+            {
+              "as": 393.363,
+              "ae": 395.418,
+              "en": "皆さん家族みたいに親身に接して"
+            },
+            {
+              "as": 395.418,
+              "ae": 397.185,
+              "en": "くれて本当に救われました。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "내일 아침 8시 조찬 미팅은 빠지고 푹 자요. 오전 마무리는 내가 맡고 점심때 수프 사다 줄게요.",
+          "text": "明日の朝八時の朝食ミーティングは抜けてゆっくり寝てください。午前の締めは私が引き受けて、昼にスープを届けますね。",
+          "ipa": "あしたの あさ はちじの ちょうしょくみーてぃんぐは ぬけて ゆっくり ねてください。 ごぜんの しめは わたしが ひきうけて ひるに すーぷを とどけますね。",
+          "pr": "아시타노 아사 하치지노 초쇼쿠미팅구와 누케테 윳쿠리 네테쿠다사이. 고젠노 시메와 와타시가 히키우케테 히루니 수푸오 토도케마스네.",
+          "tip": "朝食(ちょうしょく)의 두 요음 ちょう와 しょく를 같은 길이와 높이로 정갈하게 발음하세요.",
+          "as": 397.971,
+          "ae": 407.904,
+          "blocks": [
+            {
+              "as": 397.981,
+              "ae": 400.713,
+              "en": "明日の朝八時の朝食ミーティングは"
+            },
+            {
+              "as": 400.717,
+              "ae": 402.596,
+              "en": "抜けてゆっくり寝てください。"
+            },
+            {
+              "as": 403.404,
+              "ae": 405.746,
+              "en": "午前の締めは私が引き受けて、"
+            },
+            {
+              "as": 405.929,
+              "ae": 407.863,
+              "en": "昼にスープを届けますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "약속이에요. 이 감기만 나으면 금요일 귀국편 타기 전에 제대로 된 저녁 한 끼 꼭 살게요.",
+          "text": "約束ですよ。この風邪を治したら、金曜日に帰国便へ乗る前にちゃんとしたご馳走をお礼に奢らせてください。",
+          "ipa": "やくそくですよ。 この かぜを なおしたら きんようびに きこくびんへ のるまえに ちゃんとした ごちそうを おれいに おごらせてください。",
+          "pr": "야쿠소쿠데스요. 코노 카제오 나오시타라 킨요비니 키코쿠빈에 노루마에니 찬토시타 고치소오 오레이니 오고라세테쿠다사이.",
+          "tip": "ご馳走(ごちそう)의 そう는 장음으로 길게 빼고, 奢らせて(한턱내게 해)는 사역형 활용이에요.",
+          "as": 408.698,
+          "ae": 416.506,
+          "blocks": [
+            {
+              "as": 408.708,
+              "ae": 409.761,
+              "en": "約束ですよ。"
+            },
+            {
+              "as": 410.468,
+              "ae": 411.698,
+              "en": "この風邪を治したら、"
+            },
+            {
+              "as": 412.031,
+              "ae": 414.236,
+              "en": "金曜日に帰国便へ乗る前にちゃんと"
+            },
+            {
+              "as": 414.236,
+              "ae": 416.466,
+              "en": "したご馳走をお礼に奢らせてください。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "그 약속 꼭 기억해 둘 거예요. 아, 마침 클리닉 현관 바로 앞에 우리가 부른 택시가 도착했네요.",
+          "text": "その言葉、忘れずに覚えておきますからね。あ、ちょうどクリニックの玄関前に予約したタクシーが着きましたよ。",
+          "ipa": "その ことば わすれずに おぼえておきますからね。 あ ちょうど くりにっくの げんかんまえに よやくした たくしーが つきましたよ。",
+          "pr": "소노 코토바 와스레즈니 오보에테오키마스카라네. 아 초도 쿠리닛쿠노 겐칸마에니 요야쿠시타 타쿠시가 츠키마시타요.",
+          "tip": "ちょうど(마침)는 ちょう가 장음이고, 着きました의 き는 무성화되어 '츠키마시타'에 가깝게 들려요.",
+          "as": 417.267,
+          "ae": 426.012,
+          "blocks": [
+            {
+              "as": 417.277,
+              "ae": 418.13,
+              "en": "その言葉、"
+            },
+            {
+              "as": 418.375,
+              "ae": 421.617,
+              "en": "忘れずに覚えておきますからね。あ、"
+            },
+            {
+              "as": 421.837,
+              "ae": 423.835,
+              "en": "ちょうどクリニックの玄関前に"
+            },
+            {
+              "as": 423.836,
+              "ae": 425.972,
+              "en": "予約したタクシーが着きましたよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "오늘 하루 종일 신경 써 줘서 정말 고마워요. 오늘 밤 푹 자고 나면 내일 아침엔 몰라보게 거뜬해질 거예요.",
+          "text": "今日は一日気にかけてくれて本当にありがとう。今夜ぐっすり眠れば、明日の朝には見違えるほど元気になっているはずです。",
+          "ipa": "きょうは いちにち きにかけてくれて ほんとうに ありがとう。 こんや ぐっすり ねむれば あしたの あさには みちがえるほど げんきに なっている はずです。",
+          "pr": "쿄와 이치니치 키니카케테쿠레테 혼토니 아리가토. 콘야 굿스리 네무레바 아시타노 아사니와 미치가에루호도 겐키니 낫테이루 하즈데스.",
+          "tip": "ぐっすり(푹)의 촉음을 살려 편안한 느낌을 주고, 一日는 기간을 뜻해 いちにち로 읽어요.",
+          "as": 426.818,
+          "ae": 435.901,
+          "blocks": [
+            {
+              "as": 426.828,
+              "ae": 428.243,
+              "en": "今日は一日気にかけて"
+            },
+            {
+              "as": 428.243,
+              "ae": 429.943,
+              "en": "くれて本当にありがとう。"
+            },
+            {
+              "as": 430.638,
+              "ae": 431.931,
+              "en": "今夜ぐっすり眠れば、"
+            },
+            {
+              "as": 432.276,
+              "ae": 434.618,
+              "en": "明日の朝には見違えるほど元気に"
+            },
+            {
+              "as": 434.618,
+              "ae": 435.861,
+              "en": "なっているはずです。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/traveler_05_zh.mp3",
-      "audioDuration": 212.09,
+      "audioDuration": 366.38,
       "lines": [
         {
           "ep": "#01",
@@ -2961,8 +4406,664 @@
               "en": "会彻底好起来的！"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "민준, 방금 질의응답 겨우 버텼잖아요. 목소리도 완전히 쉬었고 고열이 나는 것 같아요.",
+          "text": "民俊，刚才那轮答疑你差点儿没撑住，嗓子都哑透了，看着也像在发高烧呢。",
+          "ipa": "Mínjùn, gāngcái nà lún dáyí nǐ chàdiǎnr méi chēngzhù, sǎngzi dōu yǎ tòu le, kànzhe yě xiàng zài fā gāoshāo ne.",
+          "pr": "민쥔 캉차이 나 룬 타이 니 차뎬얼 메이 청주, 상즈 떠우 야 터우 러, 칸저 예 샹 자이 파 까오샤오 너.",
+          "tip": "差点儿没(거의 ~할 뻔했다)는 얼화 발음으로 자연스럽게 혀를 말아 이어 주세요.",
+          "as": 212.138,
+          "ae": 218.908,
+          "blocks": [
+            {
+              "as": 212.148,
+              "ae": 215.5,
+              "en": "民俊，刚才那轮答疑你差点儿没撑住，"
+            },
+            {
+              "as": 215.683,
+              "ae": 216.9,
+              "en": "嗓子都哑透了，"
+            },
+            {
+              "as": 217.133,
+              "ae": 218.868,
+              "en": "看着也像在发高烧呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "약국에서 산 약으로 한동안 버틸 줄 알았는데, 징안 그 클리닉 문 닫기 전에 얼른 가야겠네요.",
+          "text": "我原以为药店买的药能顶一阵子，看来还是趁静安那家诊所没关门赶紧过去一趟吧。",
+          "ipa": "Wǒ yuányǐwéi yàodiàn mǎi de yào néng dǐng yízhènzi, kànlái háishi chèn Jìng'ān nà jiā zhěnsuǒ méi guānmén gǎnjǐn guòqù yítàng ba.",
+          "pr": "워 위안이웨이 야오뎬 마이 더 야오 능 딩 이전즈, 칸라이 하이스 천 징안 나 지아 전수어 메이 관먼 간진 구어취 이탕 바.",
+          "tip": "一阵子와 一趟 앞의 一는 4성 앞이라 2성(yí)으로 성조가 변하는 점에 유의하세요.",
+          "as": 219.41,
+          "ae": 225.555,
+          "blocks": [
+            {
+              "as": 219.42,
+              "ae": 220.472,
+              "en": "我原以为药店买的"
+            },
+            {
+              "as": 220.472,
+              "ae": 221.497,
+              "en": "药能顶一阵子，"
+            },
+            {
+              "as": 222.005,
+              "ae": 223.646,
+              "en": "看来还是趁静安那家诊所"
+            },
+            {
+              "as": 223.649,
+              "ae": 225.515,
+              "en": "没关门赶紧过去一趟吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "医生",
+          "gender": "f",
+          "ko": "민준 씨 들어오세요. 간호사가 미열이 있다고 적어 놨는데, 오늘 불편한 증상들을 다 말씀해 주세요.",
+          "text": "民俊先生请进，护士已经记下您有点儿低烧了，麻烦把今天觉得不舒服的症状都跟我说说吧。",
+          "ipa": "Mínjùn xiānsheng qǐng jìn, hùshi yǐjīng jìxià nín yǒudiǎnr dīshāo le, máfan bǎ jīntiān juéde bù shūfu de zhèngzhuàng dōu gēn wǒ shuōshuo ba.",
+          "pr": "민쥔 셴성 칭 진, 후스 이징 지샤 닌 여우뎬얼 디샤오 러, 마판 바 진톈 쥐에더 부 수푸 더 정좡 떠우 건 워 슈어슈어 바.",
+          "tip": "护士(hùshi)와 舒服(shūfu)의 둘째 음절은 경성이라 힘을 빼고 가볍게 찍어 주세요.",
+          "as": 226.346,
+          "ae": 234.003,
+          "blocks": [
+            {
+              "as": 226.356,
+              "ae": 227.646,
+              "en": "民俊先生请进，"
+            },
+            {
+              "as": 227.928,
+              "ae": 230.296,
+              "en": "护士已经记下您有点儿低烧了，"
+            },
+            {
+              "as": 230.428,
+              "ae": 232.264,
+              "en": "麻烦把今天觉得不舒服的"
+            },
+            {
+              "as": 232.265,
+              "ae": 233.963,
+              "en": "症状都跟我说说吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "어제 푸둥 공항에 내리자마자 목이 화끈거리며 아프더니, 지금은 물 한 모금 마셔도 사포로 긁는 것처럼 괴로워요.",
+          "text": "昨天一落地浦东机场我就觉得嗓子火辣辣地疼，现在连喝口水都像拿砂纸刮一样难受。",
+          "ipa": "Zuótiān yí luòdì Pǔdōng Jīchǎng wǒ jiù juéde sǎngzi huǒlàlà de téng, xiànzài lián hē kǒu shuǐ dōu xiàng ná shāzhǐ guā yíyàng nánshòu.",
+          "pr": "주어톈 이 루어디 푸둥 지창 워 지우 쥐에더 상즈 후어라라 더 텅, 셴자이 롄 허 커우 수이 떠우 샹 나 사즈 과 이양 난서우.",
+          "tip": "火辣辣(화끈거리다)의 辣는 4성으로 강하게 끊어 주고 地는 경성 de로 가볍게 넘겨요.",
+          "as": 234.506,
+          "ae": 241.676,
+          "blocks": [
+            {
+              "as": 234.516,
+              "ae": 236.806,
+              "en": "昨天一落地浦东机场我"
+            },
+            {
+              "as": 236.806,
+              "ae": 238.381,
+              "en": "就觉得嗓子火辣辣地疼，"
+            },
+            {
+              "as": 238.676,
+              "ae": 240.312,
+              "en": "现在连喝口水都像"
+            },
+            {
+              "as": 240.313,
+              "ae": 241.636,
+              "en": "拿砂纸刮一样难受。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "医生",
+          "gender": "f",
+          "ko": "목 주변 림프절도 만져 보니 좀 부어 있네요. 이틀 동안 온몸이 쑤시거나 오한이 들고 숨이 찬 적은 없었나요?",
+          "text": "您脖子这儿的淋巴结也摸着有点儿肿，这两天有没有浑身酸痛、打寒战或者喘不上气的情况？",
+          "ipa": "Nín bózi zhèr de línbājié yě mōzhe yǒudiǎnr zhǒng, zhè liǎng tiān yǒu méiyǒu húnshēn suāntòng, dǎ hánzhàn huòzhě chuǎnbushàngqì de qíngkuàng?",
+          "pr": "닌 부어즈 절 더 린바지에 예 무어저 여우뎬얼 종, 저 량 톈 여우 메이여우 훈션 쏸통, 다 한잔 후어저 촨부상치 더 칭쾅?",
+          "tip": "这儿의 儿는 앞 모음에 자연스레 혀를 말아 붙이고, 浑身酸痛은 권설음과 혀끝음을 구분해요.",
+          "as": 242.498,
+          "ae": 250.093,
+          "blocks": [
+            {
+              "as": 242.508,
+              "ae": 244.043,
+              "en": "您脖子这儿的淋巴结"
+            },
+            {
+              "as": 244.068,
+              "ae": 245.16,
+              "en": "也摸着有点儿肿，"
+            },
+            {
+              "as": 245.43,
+              "ae": 247.51,
+              "en": "这两天有没有浑身酸痛、"
+            },
+            {
+              "as": 247.618,
+              "ae": 250.053,
+              "en": "打寒战或者喘不上气的情况？"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "점심 무렵부터 관절이 쑤시고 으슬으슬 춥기 시작했는데, 지금까지는 다행히 숨쉬는 건 전혀 답답하지 않고 편해요.",
+          "text": "中午左右开始关节发酸、一阵阵发冷，不过到目前为止呼吸倒是还挺顺畅的，一点儿也不闷。",
+          "ipa": "Zhōngwǔ zuǒyòu kāishǐ guānjié fāsuān, yízhènzhèn fālěng, búguò dào mùqián wéizhǐ hūxī dàoshi hái tǐng shùnchàng de, yìdiǎnr yě bù mēn.",
+          "pr": "종우 주어여우 카이스 관지에 파쏸, 이전전 파렁, 부구어 다오 무치엔 웨이즈 후시 다오스 하이 팅 순창 더, 이뎬얼 예 부 먼.",
+          "tip": "闷은 '답답하다'는 뜻일 때 1성(mēn)으로 발음하며, 一阵阵의 一는 2성(yí)으로 변조해요.",
+          "as": 250.61,
+          "ae": 258.155,
+          "blocks": [
+            {
+              "as": 250.62,
+              "ae": 252.61,
+              "en": "中午左右开始关节发酸、"
+            },
+            {
+              "as": 252.805,
+              "ae": 253.76,
+              "en": "一阵阵发冷，"
+            },
+            {
+              "as": 254.042,
+              "ae": 255.878,
+              "en": "不过到目前为止呼吸"
+            },
+            {
+              "as": 255.879,
+              "ae": 257.072,
+              "en": "倒是还挺顺畅的，"
+            },
+            {
+              "as": 257.23,
+              "ae": 258.115,
+              "en": "一点儿也不闷。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "医生",
+          "gender": "f",
+          "ko": "입 크게 벌리고 '아' 소리 내 보세요. 약물 알레르기가 있거나 오시기 전에 드신 약이 있나요?",
+          "text": "张大嘴发一下‘啊’的音我看看——您有药物过敏史吗？或者来之前吃过什么药没有？",
+          "ipa": "Zhāng dà zuǐ fā yíxià 'a' de yīn wǒ kànkan—nín yǒu yàowù guòmǐnshǐ ma? Huòzhě lái zhīqián chīguo shénme yào méiyǒu?",
+          "pr": "장 다 쭈이 파 이샤 아 더 인 워 칸칸, 닌 여우 야오우 구어민스 마? 후어저 라이 즈치엔 츠구어 션머 야오 메이여우?",
+          "tip": "看看처럼 동사 중첩 시 뒤 음절은 경성으로 가볍게 떨어뜨려 부드럽게 진찰하는 어조를 내요.",
+          "as": 258.962,
+          "ae": 265.757,
+          "blocks": [
+            {
+              "as": 258.972,
+              "ae": 260.555,
+              "en": "张大嘴发一下‘啊’的音我"
+            },
+            {
+              "as": 260.556,
+              "ae": 262.774,
+              "en": "看看——您有药物过敏史吗？"
+            },
+            {
+              "as": 263.257,
+              "ae": 265.717,
+              "en": "或者来之前吃过什么药没有？"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "알레르기는 전혀 없고, 점심 식사 후에 약국에서 사 온 이 아세트아미노펜 감기약만 한 번 먹었어요.",
+          "text": "没有任何过敏史，我只是午饭后吃过一次药店买来的这种对乙酰氨基酚感冒药。",
+          "ipa": "Méiyǒu rènhé guòmǐnshǐ, wǒ zhǐshì wǔfànhòu chīguo yícì yàodiàn mǎilái de zhè zhǒng duìyǐxiān'ānjīfēn gǎnmàoyào.",
+          "pr": "메이여우 런허 구어민스, 워 즈스 우판허우 츠구어 이츠 야오뎬 마이라이 더 저 종 뚜이이셴안지펀 간마오야오.",
+          "tip": "对乙酰氨基酚(아세트아미노펜)은 뜻단위로 끊어 읽으면 긴 약품명도 또렷하게 전달돼요.",
+          "as": 266.282,
+          "ae": 272.014,
+          "blocks": [
+            {
+              "as": 266.292,
+              "ae": 267.594,
+              "en": "没有任何过敏史，"
+            },
+            {
+              "as": 267.814,
+              "ae": 269.7,
+              "en": "我只是午饭后吃过一次药店"
+            },
+            {
+              "as": 269.701,
+              "ae": 271.974,
+              "en": "买来的这种对乙酰氨基酚感冒药。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "医生",
+          "gender": "f",
+          "ko": "신속 검사에서 연쇄상구균은 음성으로 나왔으니, 기내 공기가 너무 건조해서 유발된 급성 바이러스성 인후염일 가능성이 높아요.",
+          "text": "快检显示链球菌是阴性的，多半是机舱空气太干燥诱发的急性病毒性咽炎。",
+          "ipa": "Kuàijiǎn xiǎnshì liànqiújūn shì yīnxìng de, duōbàn shì jīcāng kōngqì tài gānzào yòufā de jíxìng bìngdúxìng yānyán.",
+          "pr": "콰이젠 셴스 롄치우쥔 스 인싱 더, 뚜어반 스 지창 콩치 타이 간자오 여우파 더 지싱 빙두싱 옌얜.",
+          "tip": "咽炎은 yānyán(1성+2성)으로 읽으니 구별하고, 链球菌은 치음과 권설음을 깔끔히 나눠요.",
+          "as": 272.834,
+          "ae": 280.054,
+          "blocks": [
+            {
+              "as": 272.844,
+              "ae": 275.409,
+              "en": "快检显示链球菌是阴性的，"
+            },
+            {
+              "as": 275.716,
+              "ae": 277.816,
+              "en": "多半是机舱空气太干燥"
+            },
+            {
+              "as": 277.841,
+              "ae": 280.014,
+              "en": "诱发的急性病毒性咽炎。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "세균 감염이 아니라니 한숨 놓이네요! 금요일에 비행기 타고 귀국해도 괜찮을까요? 겸사겸사 진단서도 좀 떼 주실 수 있나요?",
+          "text": "不是细菌感染我就松了口气！我周五坐飞机回国没问题吧？顺便能给我开张诊断证明吗？",
+          "ipa": "Búshì xìjūn gǎnrǎn wǒ jiù sōng le kǒu qì! Wǒ zhōuwǔ zuò fēijī huíguó méi wèntí ba? Shùnbiàn néng gěi wǒ kāi zhāng zhěnduàn zhèngmíng ma?",
+          "pr": "부스 시쥔 간란 워 지우 송 러 커우 치! 워 저우우 주어 페이지 후이구어 메이 원티 바? 순볜 능 게이 워 카이 장 전돤 정밍 마?",
+          "tip": "松了口气(한숨 놓다)의 了는 경성으로 가볍게 지나가고 细菌(xìjūn)의 4성+1성 대비를 살려요.",
+          "as": 280.562,
+          "ae": 288.382,
+          "blocks": [
+            {
+              "as": 280.572,
+              "ae": 282.774,
+              "en": "不是细菌感染我就松了口气！"
+            },
+            {
+              "as": 283.269,
+              "ae": 285.749,
+              "en": "我周五坐飞机回国没问题吧？"
+            },
+            {
+              "as": 286.219,
+              "ae": 288.342,
+              "en": "顺便能给我开张诊断证明吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "医生",
+          "gender": "f",
+          "ko": "열만 내리면 비행기 타시는 건 문제없고, 데스크에서 진단서와 세부 영수증을 바로 출력해 드릴 거예요.",
+          "text": "只要退了烧坐飞机就没问题，前台马上就能把诊断证明和明细发票一起给您打印出来。",
+          "ipa": "Zhǐyào tuì le shāo zuò fēijī jiù méi wèntí, qiántái mǎshàng jiù néng bǎ zhěnduàn zhèngmíng hé míngxì fāpiào yìqǐ gěi nín dǎyìn chūlái.",
+          "pr": "즈야오 투이 러 샤오 주어 페이지 지우 메이 원티, 치엔타이 마상 지우 능 바 전돤 정밍 허 밍시 파퍄오 이치 게이 닌 다인 추라이.",
+          "tip": "打印出来에서 出来는 방향보어로 가볍고 자연스럽게 이어 주며 退烧 중간의 了는 경성이에요.",
+          "as": 289.178,
+          "ae": 296.548,
+          "blocks": [
+            {
+              "as": 289.188,
+              "ae": 291.428,
+              "en": "只要退了烧坐飞机就没问题，"
+            },
+            {
+              "as": 291.685,
+              "ae": 294.009,
+              "en": "前台马上就能把诊断证明和"
+            },
+            {
+              "as": 294.01,
+              "ae": 296.508,
+              "en": "明细发票一起给您打印出来。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "정말 감사합니다! 진료비 320위안은 지금 카드로 결제하면 될까요? 근처에 늦게까지 여는 약국이 또 있나요?",
+          "text": "太感谢您了！这三百二十块钱诊费我现在就能刷卡吗？附近还有开得比较晚的药房吗？",
+          "ipa": "Tài gǎnxiè nín le! Zhè sānbǎi èrshí kuài qián zhěnfèi wǒ xiànzài jiù néng shuākǎ ma? Fùjìn hái yǒu kāi de bǐjiào wǎn de yàofáng ma?",
+          "pr": "타이 간셰 닌 러! 저 싼바이 얼스 콰이 치엔 전페이 워 셴자이 지우 능 슈아카 마? 푸진 하이 여우 카이 더 비자오 완 더 야오팡 마?",
+          "tip": "开得比较晚에서 정도보어 표지 得는 경성 de로 약하게 붙이고 刷卡의 3성+3성 변조를 살려요.",
+          "as": 297.074,
+          "ae": 304.344,
+          "blocks": [
+            {
+              "as": 297.084,
+              "ae": 298.149,
+              "en": "太感谢您了！"
+            },
+            {
+              "as": 298.631,
+              "ae": 299.886,
+              "en": "这三百二十块钱诊费"
+            },
+            {
+              "as": 299.886,
+              "ae": 301.649,
+              "en": "我现在就能刷卡吗？"
+            },
+            {
+              "as": 302.131,
+              "ae": 304.304,
+              "en": "附近还有开得比较晚的药房吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "택시 기다리는 동안 따뜻한 생강차 한 모금 마셔요. 다음부턴 열 나는데 혼자서 억지로 버티려 하지 말아요.",
+          "text": "等出租车的工夫先喝口热姜茶暖暖吧，下次发烧可别再一个人硬扛着撑全场了。",
+          "ipa": "Děng chūzūchē de gōngfu xiān hē kǒu rè jiāngchá nuǎnnuan ba, xià cì fāshāo kě bié zài yígè rén yìng kángzhe chēng quánchǎng le.",
+          "pr": "덩 추주차 더 공푸 셴 허 커우 러 장차 누안누안 바, 샤 츠 파샤오 커 비에 자이 이거 런 잉 캉저 청 취안창 러.",
+          "tip": "硬扛着(억지로 버티다)의 扛은 2성(káng)으로 치켜 올리고 暖暖의 뒤 음절은 경성으로 읽어요.",
+          "as": 305.138,
+          "ae": 312.32,
+          "blocks": [
+            {
+              "as": 305.148,
+              "ae": 306.85,
+              "en": "等出租车的工夫先"
+            },
+            {
+              "as": 306.85,
+              "ae": 308.563,
+              "en": "喝口热姜茶暖暖吧，"
+            },
+            {
+              "as": 308.883,
+              "ae": 310.675,
+              "en": "下次发烧可别再一个"
+            },
+            {
+              "as": 310.675,
+              "ae": 312.28,
+              "en": "人硬扛着撑全场了。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "이번엔 완전 항복이에요. 지연 씨가 뒤에서 챙겨 주지 않았으면 이번 상하이 출장을 어떻게 버텼을지 몰라요.",
+          "text": "这回我彻底服气了，要不是有你在背后兜着，真不知道这趟上海出差我该怎么撑下来。",
+          "ipa": "Zhè huí wǒ chèdǐ fúqì le, yàobúshì yǒu nǐ zài bèihòu dōuzhe, zhēn bù zhīdào zhè tàng Shànghǎi chūchāi wǒ gāi zěnme chēng xiàlái.",
+          "pr": "저 후이 워 처디 푸치 러, 야오부스 여우 니 자이 베이허우 떠우저, 전 부 즈다오 저 탕 상하이 추차이 워 가이 전머 청 샤라이.",
+          "tip": "兜着(뒤에서 수습해 주다)는 입을 동그랗게 오므려 dōu를 발음하고 着는 경성으로 붙여요.",
+          "as": 312.818,
+          "ae": 319.138,
+          "blocks": [
+            {
+              "as": 312.828,
+              "ae": 314.205,
+              "en": "这回我彻底服气了，"
+            },
+            {
+              "as": 314.488,
+              "ae": 315.993,
+              "en": "要不是有你在背后兜着，"
+            },
+            {
+              "as": 316.276,
+              "ae": 317.411,
+              "en": "真不知道这趟上海"
+            },
+            {
+              "as": 317.412,
+              "ae": 319.098,
+              "en": "出差我该怎么撑下来。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "파트너가 이럴 때 도우라고 있는 거죠. 고객사에도 회의 요약 이미 보냈으니까 오늘 밤엔 완전 로그오프하고 쉬어요.",
+          "text": "搭档不就是干这个的嘛，我已经把会议纪要发给客户了，今晚你就彻底关机休息吧。",
+          "ipa": "Dādàng bú jiùshì gàn zhège de ma, wǒ yǐjīng bǎ huìyì jìyào fāgěi kèhù le, jīnwǎn nǐ jiù chèdǐ guānjī xiūxi ba.",
+          "pr": "다당 부 지우스 간 저거 더 마, 워 이징 바 후이이 지야오 파게이 커후 러, 진완 니 지우 처디 관지 시우시 바.",
+          "tip": "不就是의 不는 뒤에 4성(jiù)이 오므로 2성(bú)으로 올리고 嘛는 말끝을 가볍게 띄워요.",
+          "as": 319.946,
+          "ae": 326.541,
+          "blocks": [
+            {
+              "as": 319.956,
+              "ae": 321.658,
+              "en": "搭档不就是干这个的嘛，"
+            },
+            {
+              "as": 321.891,
+              "ae": 324.171,
+              "en": "我已经把会议纪要发给客户了，"
+            },
+            {
+              "as": 324.416,
+              "ae": 326.501,
+              "en": "今晚你就彻底关机休息吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "집에서 이렇게 먼 곳에서 아파서 처음엔 가슴이 덜컥 내려앉았는데, 약사부터 의사, 지연 씨까지 다 가족처럼 챙겨 주네요.",
+          "text": "刚在离家这么远的地方病倒时心里直发慌，可从药师到医生还有你都像家人一样照应我。",
+          "ipa": "Gāng zài líjiā zhème yuǎn de dìfang bìngdǎo shí xīnlǐ zhí fāhuāng, kě cóng yàoshī dào yīshēng háiyǒu nǐ dōu xiàng jiārén yíyàng zhàoyìng wǒ.",
+          "pr": "강 자이 리지아 저머 위안 더 디팡 빙다오 스 신리 즈 파황, 커 총 야오스 다오 이성 하이여우 니 떠우 샹 지아런 이양 자오잉 워.",
+          "tip": "直发慌에서 直는 '계속'이란 부사이고, 地方의 方은 경성으로 힘 빼고 이어 주면 자연스러워요.",
+          "as": 327.05,
+          "ae": 334.12,
+          "blocks": [
+            {
+              "as": 327.06,
+              "ae": 328.081,
+              "en": "刚在离家这么远的"
+            },
+            {
+              "as": 328.082,
+              "ae": 330.062,
+              "en": "地方病倒时心里直发慌，"
+            },
+            {
+              "as": 330.457,
+              "ae": 332.55,
+              "en": "可从药师到医生还有你"
+            },
+            {
+              "as": 332.582,
+              "ae": 334.08,
+              "en": "都像家人一样照应我。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "내일 아침 8시 조찬 미팅은 빠지고 푹 자요. 오전 마무리는 내가 맡고 점심때 따뜻한 국 사 들고 올라갈게요.",
+          "text": "明早八点的早餐碰头会你就别去了，安心睡个懒觉，上午的收尾交给我，中午我给你带热汤上去。",
+          "ipa": "Míngzǎo bā diǎn de zǎocān pèngtóuhuì nǐ jiù bié qù le, ānxīn shuì ge lǎnjiào, shàngwǔ de shōuwěi jiāogěi wǒ, zhōngwǔ wǒ gěi nǐ dài rètāng shàngqù.",
+          "pr": "밍자오 바 뎬 더 자오찬 펑터우후이 니 지우 비에 취 러, 안신 수이 거 란지아오, 상우 더 서우웨이 지아오게이 워, 종우 워 게이 니 다이 러탕 상취.",
+          "tip": "睡个懒觉에서 个는 경성으로 짧게 지나가고, 懒觉의 3성+4성 억양 대비를 또렷하게 살려요.",
+          "as": 334.922,
+          "ae": 343.254,
+          "blocks": [
+            {
+              "as": 334.932,
+              "ae": 336.233,
+              "en": "明早八点的早餐"
+            },
+            {
+              "as": 336.236,
+              "ae": 337.797,
+              "en": "碰头会你就别去了，"
+            },
+            {
+              "as": 338.067,
+              "ae": 339.309,
+              "en": "安心睡个懒觉，"
+            },
+            {
+              "as": 339.542,
+              "ae": 341.072,
+              "en": "上午的收尾交给我，"
+            },
+            {
+              "as": 341.192,
+              "ae": 343.214,
+              "en": "中午我给你带热汤上去。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "약속해요! 이 감기만 완전히 털어 내면 금요일에 비행기 타고 귀국하기 전에 제대로 된 저녁 꼭 살게요.",
+          "text": "一言为定！等我把这感冒彻底熬过去，周五飞回国之前一定请你吃顿像样的大餐。",
+          "ipa": "Yìyánwéidìng! Děng wǒ bǎ zhè gǎnmào chèdǐ áoguòqù, zhōuwǔ fēi huíguó zhīqián yídìng qǐng nǐ chī dùn xiàngyàng de dàcān.",
+          "pr": "이옌웨이딩! 덩 워 바 저 간마오 처디 아오구어취, 저우우 페이 후이구어 즈치엔 이딩 칭 니 츠 둔 샹양 더 다찬.",
+          "tip": "一言为定의 一는 4성(yì), 一定의 一는 4성 앞이라 2성(yí)으로 바뀌는 성조 규칙을 챙기세요.",
+          "as": 343.754,
+          "ae": 350.886,
+          "blocks": [
+            {
+              "as": 343.764,
+              "ae": 344.766,
+              "en": "一言为定！"
+            },
+            {
+              "as": 345.261,
+              "ae": 346.991,
+              "en": "等我把这感冒彻底熬过去，"
+            },
+            {
+              "as": 347.324,
+              "ae": 349.035,
+              "en": "周五飞回国之前一定"
+            },
+            {
+              "as": 349.036,
+              "ae": 350.846,
+              "en": "请你吃顿像样的大餐。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "그 약속 마음에 새겨 둘 거예요! 어, 저기 우리가 부른 택시가 딱 클리닉 문 앞에 섰네요.",
+          "text": "我可把这话记心里了啊——快看，咱们叫的出租车正好停在诊所门口了。",
+          "ipa": "Wǒ kě bǎ zhè huà jì xīnlǐ le a—kuài kàn, zánmen jiào de chūzūchē zhènghǎo tíng zài zhěnsuǒ ménkǒu le.",
+          "pr": "워 커 바 저 화 지 신리 러 아, 콰이 칸, 잔먼 지아오 더 추주차 정하오 팅 자이 전수어 먼커우 러.",
+          "tip": "了啊는 이어 말할 때 자연히 la처럼 붙고, 咱们의 咱은 권설음이 아닌 평설음 zán이에요.",
+          "as": 351.698,
+          "ae": 357.38,
+          "blocks": [
+            {
+              "as": 351.708,
+              "ae": 352.86,
+              "en": "我可把这话记心"
+            },
+            {
+              "as": 352.86,
+              "ae": 354.048,
+              "en": "里了啊——快看，"
+            },
+            {
+              "as": 354.268,
+              "ae": 355.966,
+              "en": "咱们叫的出租车正好"
+            },
+            {
+              "as": 355.967,
+              "ae": 357.34,
+              "en": "停在诊所门口了。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "오늘 하루 종일 챙겨 줘서 정말 고마워요. 밤에 푹 자고 나면 내일 아침엔 기운이 펄펄 넘쳐 완전 회복될 거예요!",
+          "text": "今天忙前忙后全靠你照应了，晚上踏实睡一觉，明早醒来我肯定能精神百倍、满血复活！",
+          "ipa": "Jīntiān mángqiánmánghòu quán kào nǐ zhàoyìng le, wǎnshang tāshi shuì yí jiào, míngzǎo xǐnglái wǒ kěndìng néng jīngshén bǎibèi, mǎnxuè fùhuó!",
+          "pr": "진톈 망치엔망허우 취안 카오 니 자오잉 러, 완상 타스 수이 이 지아오, 밍자오 싱라이 워 컨딩 능 징션 바이베이, 만쉐 푸후어!",
+          "tip": "踏实(tāshi)는 안심하다/든든하다 뜻일 때 뒷음절이 경성이며 睡一觉의 一는 2성(yí)이에요.",
+          "as": 357.89,
+          "ae": 365.623,
+          "blocks": [
+            {
+              "as": 357.9,
+              "ae": 360.29,
+              "en": "今天忙前忙后全靠你照应了，"
+            },
+            {
+              "as": 360.598,
+              "ae": 361.827,
+              "en": "晚上踏实睡一觉，"
+            },
+            {
+              "as": 362.147,
+              "ae": 364.44,
+              "en": "明早醒来我肯定能精神百倍、"
+            },
+            {
+              "as": 364.585,
+              "ae": 365.582,
+              "en": "满血复活！"
+            }
+          ]
         }
       ]
     }
-  }
+  },
+  "localized_cjk": true
 }

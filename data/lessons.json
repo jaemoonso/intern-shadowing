@@ -3,29 +3,29 @@
     {
       "id": "startup",
       "icon": "社",
-      "name": "브루클린 스타트업 (Brooklyn Startup)",
-      "desc": "《인턴》 감성 오피스 드라마 · cover for you, heads up, touch base 등 살아있는 직장 구어체",
+      "name": "브루클린 스타트업 (오피스 드라마)",
+      "desc": "《인턴》 감성 오피스 50문장 풀에피소드 · EN 브루클린 / 日 도쿄(시부야) / 中 쑤저우·상하이 현지화",
       "badge": "EN·日·中"
     },
     {
       "id": "soho",
       "icon": "雨",
-      "name": "소호의 비 오는 날 (Rainy Day in Soho)",
-      "desc": "《어바웃 타임·노팅 힐》 감성 일상 로맨스 · 카페·서점·공원의 따뜻한 감정 표현과 리액션",
+      "name": "소호의 비 오는 날 (일상 로맨스)",
+      "desc": "《어바웃 타임·노팅 힐》 감성 50문장 풀에피소드 · EN 런던 소호 / 日 교토·오사카 / 中 쑤저우·항저우·광저우 현지화",
       "badge": "EN·日·中"
     },
     {
       "id": "soundlab",
       "icon": "音",
       "name": "원어민 연음 마스터 극장 (Native Sound Lab)",
-      "desc": "리스닝 귀 뚫기 집중 2인 상황극 · gonna/could've/didja 연음·구동사 + 日·中 구어 축약",
+      "desc": "귀 뚫기 특화 50문장 2인 상황극 · EN 시애틀·뉴욕 / 日 오사카·도쿄 / 中 광저우·쑤저우 현지화",
       "badge": "EN·日·中"
     },
     {
       "id": "traveler",
       "icon": "旅",
       "name": "해외 출장 & 여행 돌발상황 (Global Traveler)",
-      "desc": "실전 서바이벌 상황극 · 공항 수하물 분실, 호텔 방 교체, 식당 알레르기, 렌터카·약국 대응",
+      "desc": "실전 서바이벌 50문장 풀에피소드 · EN 뉴욕·런던 / 日 도쿄·오사카·교토 / 中 광저우·쑤저우·상하이 현지화",
       "badge": "EN·日·中"
     },
     {
@@ -42,28 +42,28 @@
       "movie": "startup",
       "icon": "S1",
       "name": "Season 1 · 첫 출근부터 프로젝트 성공까지",
-      "desc": "1~5화 · 오피스 투어, 커피챗, 회의 의견, 이메일·Zoom 수습, 야근과 회식"
+      "desc": "1~5화(화당 50문장) · 오피스 투어, 커피챗, 회의 반대의견, 이메일·Zoom 수습, 야근과 회식"
     },
     {
       "id": "soho_s1",
       "movie": "soho",
       "icon": "S1",
       "name": "Season 1 · 우연한 만남과 진심",
-      "desc": "1~5화 · 카페 주문 해프닝, 독립 서점 재회, 주말 산책, 오해와 사과, 공항 배웅"
+      "desc": "1~5화(화당 50문장) · 카페 주문 해프닝, 독립 서점 재회, 주말 산책, 오해와 사과, 공항 배웅"
     },
     {
       "id": "soundlab_s1",
       "movie": "soundlab",
       "icon": "S1",
       "name": "Season 1 · 핵심 연음·축약·구동사 5대 공식",
-      "desc": "1~5화 · gonna/wanna/gotta, could've/should've, didja/whatcha, get/take/run, kind of/out of"
+      "desc": "1~5화(화당 50문장) · gonna/wanna/gotta, could've/should've, didja/whatcha, get/take/run, kind of/out of"
     },
     {
       "id": "traveler_s1",
       "movie": "traveler",
       "icon": "S1",
       "name": "Season 1 · 공항부터 병원까지 필수 5대 돌발상황",
-      "desc": "1~5화 · 입국·수하물 분실, 호텔 객실 교체, 식당 컴플레인, 렌터카 긴급지원, 현지 약국·병원"
+      "desc": "1~5화(화당 50문장) · 입국·수하물 분실, 호텔 객실 교체, 식당 컴플레인, 렌터카 긴급지원, 현지 약국·병원"
     },
     {
       "id": "part1",
@@ -98,82 +98,82 @@
     {
       "id": "startup_01",
       "group": "startup_s1",
-      "movie": "브루클린 스타트업 (Brooklyn Startup)",
+      "movie": "브루클린 스타트업 (오피스 드라마)",
       "title": "Ep 1 · 첫 출근과 오피스 투어",
       "desc": "65세 시니어 인턴 샘의 설레는 첫 출근날, CEO 마야가 오픈 오피스를 안내하며 긴장을 풀어주는 따뜻한 환영 대화입니다.",
-      "durationText": "30문장 · 2:38 · EN·日·中"
+      "durationText": "50문장 · 4:44 · EN·日·中"
     },
     {
       "id": "startup_02",
       "group": "startup_s1",
-      "movie": "브루클린 스타트업 (Brooklyn Startup)",
+      "movie": "브루클린 스타트업 (오피스 드라마)",
       "title": "Ep 2 · 커피챗 스몰톡과 협업 방식",
       "desc": "점심시간 사내 카페에서 시니어 인턴 샘과 CEO 마야가 가벼운 스몰톡을 나누며 서로의 협업 방식을 맞춰 가는 대화입니다.",
-      "durationText": "30문장 · 2:46 · EN·日·中"
+      "durationText": "50문장 · 4:57 · EN·日·中"
     },
     {
       "id": "startup_03",
       "group": "startup_s1",
-      "movie": "브루클린 스타트업 (Brooklyn Startup)",
+      "movie": "브루클린 스타트업 (오피스 드라마)",
       "title": "Ep 3 · 회의에서 부드럽게 반대의견 내기",
       "desc": "신규 앱 런칭 회의에서 기분 상하지 않게 현실적인 대안을 제시하는 3개국어 오피스 드라마 10문장",
-      "durationText": "30문장 · 2:49 · EN·日·中"
+      "durationText": "50문장 · 4:59 · EN·日·中"
     },
     {
       "id": "startup_04",
       "group": "startup_s1",
-      "movie": "브루클린 스타트업 (Brooklyn Startup)",
+      "movie": "브루클린 스타트업 (오피스 드라마)",
       "title": "Ep 4 · 이메일 실수와 Zoom 회의 트러블",
       "desc": "클라이언트 이메일 첨부파일 실수 수습과 Zoom 화상회의 돌발상황 대처 10문장",
-      "durationText": "30문장 · 2:54 · EN·日·中"
+      "durationText": "50문장 · 4:51 · EN·日·中"
     },
     {
       "id": "startup_05",
       "group": "startup_s1",
-      "movie": "브루클린 스타트업 (Brooklyn Startup)",
+      "movie": "브루클린 스타트업 (오피스 드라마)",
       "title": "Ep 5 · 마감 야근 피자와 프로젝트 성공 회식",
       "desc": "런칭 전날 밤 피자를 나눠 먹으며 버틴 야근과, 대박 성과를 이룬 다음 날 팀 회식에서 나누는 감격의 건배 대화입니다.",
-      "durationText": "30문장 · 2:43 · EN·日·中"
+      "durationText": "50문장 · 5:00 · EN·日·中"
     },
     {
       "id": "soho_01",
       "group": "soho_s1",
-      "movie": "소호의 비 오는 날 (Rainy Day in Soho)",
+      "movie": "소호의 비 오는 날 (일상 로맨스)",
       "title": "Ep 1 · 비 오는 날 카페 주문 해프닝",
       "desc": "갑작스러운 소나기가 쏟아지던 오후, 소호의 작은 카페에서 커피가 바뀌면서 시작된 노아와 클라라의 설레는 첫 만남입니다.",
-      "durationText": "30문장 · 3:00 · EN·日·中"
+      "durationText": "50문장 · 5:07 · EN·日·中"
     },
     {
       "id": "soho_02",
       "group": "soho_s1",
-      "movie": "소호의 비 오는 날 (Rainy Day in Soho)",
+      "movie": "소호의 비 오는 날 (일상 로맨스)",
       "title": "Ep 2 · 독립 서점에서의 재회와 첫 약속",
       "desc": "소호의 아담한 독립 서점에서 우연히 다시 마주친 노아와 클라라. 좋아하는 책을 추천하며 대화를 나누다 자연스럽게 주말 저녁 약속까지 잡는 설레는 순간.",
-      "durationText": "30문장 · 2:56 · EN·日·中"
+      "durationText": "50문장 · 4:59 · EN·日·中"
     },
     {
       "id": "soho_03",
       "group": "soho_s1",
-      "movie": "소호의 비 오는 날 (Rainy Day in Soho)",
+      "movie": "소호의 비 오는 날 (일상 로맨스)",
       "title": "Ep 3 · 주말 공원 산책과 취미·음악 수다",
       "desc": "비 갠 토요일 오후, 상쾌한 공원을 함께 걸으며 서로의 음악 취향과 아껴두던 로맨스 영화, 엉뚱하지만 사랑스러운 일상 습관까지 나누며 한층 가까워지는 대화.",
-      "durationText": "30문장 · 2:54 · EN·日·中"
+      "durationText": "50문장 · 4:59 · EN·日·中"
     },
     {
       "id": "soho_04",
       "group": "soho_s1",
-      "movie": "소호의 비 오는 날 (Rainy Day in Soho)",
+      "movie": "소호의 비 오는 날 (일상 로맨스)",
       "title": "Ep 4 · 사소한 오해와 진심 어린 사과",
       "desc": "연락이 엇갈려 서운했던 마음을 솔직하게 털어놓고 화해하는 밤 산책 대화",
-      "durationText": "30문장 · 2:46 · EN·日·中"
+      "durationText": "50문장 · 4:47 · EN·日·中"
     },
     {
       "id": "soho_05",
       "group": "soho_s1",
-      "movie": "소호의 비 오는 날 (Rainy Day in Soho)",
+      "movie": "소호의 비 오는 날 (일상 로맨스)",
       "title": "Ep 5 · 연애 수다와 공항 배웅",
       "desc": "클라라의 3개월 파리 출장을 앞두고 공항 게이트 앞에서 나눈 애틋하고 담백한 작별 인사",
-      "durationText": "30문장 · 2:47 · EN·日·中"
+      "durationText": "50문장 · 4:51 · EN·日·中"
     },
     {
       "id": "soundlab_01",
@@ -181,7 +181,7 @@
       "movie": "원어민 연음 마스터 극장 (Native Sound Lab)",
       "title": "Ep 1 · gonna / wanna / gotta 연음 정복",
       "desc": "주말 브런치와 장보기 계획을 짜며 gonna, wanna, gotta, hafta, lemme 등 원어민 필수 축약 연음을 귀에 익히는 룸메이트의 생생한 상황극.",
-      "durationText": "30문장 · 2:44 · EN·日·中"
+      "durationText": "50문장 · 4:54 · EN·日·中"
     },
     {
       "id": "soundlab_02",
@@ -189,7 +189,7 @@
       "movie": "원어민 연음 마스터 극장 (Native Sound Lab)",
       "title": "Ep 2 · could've / should've / would've 후회와 추측",
       "desc": "콘서트 티켓 예매 실패와 우산 안 챙긴 사건을 계기로 could've, should've, would've 등 조동사+have 연음을 집중 훈련하는 상황극.",
-      "durationText": "30문장 · 2:41 · EN·日·中"
+      "durationText": "50문장 · 4:47 · EN·日·中"
     },
     {
       "id": "soundlab_03",
@@ -197,7 +197,7 @@
       "movie": "원어민 연음 마스터 극장 (Native Sound Lab)",
       "title": "Ep 3 · didja / wouldja / whatcha 빠른 질문",
       "desc": "깜짝 생일 파티를 준비하며 쏟아지는 원어민의 빠른 구개음화(t/d + y) 질문과 구어 연음을 집중 훈련합니다.",
-      "durationText": "30문장 · 2:38 · EN·日·中"
+      "durationText": "50문장 · 4:43 · EN·日·中"
     },
     {
       "id": "soundlab_04",
@@ -205,7 +205,7 @@
       "movie": "원어민 연음 마스터 극장 (Native Sound Lab)",
       "title": "Ep 4 · get / take / run 원어민 만능 구동사",
       "desc": "바쁜 월요일 아침 출근길에 쏟아지는 원어민 핵심 구동사(get·take·run)와 연음 덩어리를 집중 훈련합니다.",
-      "durationText": "30문장 · 2:43 · EN·日·中"
+      "durationText": "50문장 · 4:36 · EN·日·中"
     },
     {
       "id": "soundlab_05",
@@ -213,7 +213,7 @@
       "movie": "원어민 연음 마스터 극장 (Native Sound Lab)",
       "title": "Ep 5 · kind of / sort of / out of 완곡·연음",
       "desc": "새로 이사한 집을 구경하며 원어민이 입에 달고 사는 완곡 표현과 of 탈락 연음을 익혀 봅니다.",
-      "durationText": "30문장 · 2:27 · EN·日·中"
+      "durationText": "50문장 · 4:35 · EN·日·中"
     },
     {
       "id": "traveler_01",
@@ -221,7 +221,7 @@
       "movie": "해외 출장 & 여행 돌발상황 (Global Traveler)",
       "title": "Ep 1 · 공항 입국심사와 수하물 분실 신고",
       "desc": "장거리 비행 후 수하물이 나오지 않았을 때 당황하지 않고 분실 신고부터 호텔 배송까지 처리하는 실전 대화입니다.",
-      "durationText": "30문장 · 2:56 · EN·日·中"
+      "durationText": "50문장 · 4:55 · EN·日·中"
     },
     {
       "id": "traveler_02",
@@ -229,7 +229,7 @@
       "movie": "해외 출장 & 여행 돌발상황 (Global Traveler)",
       "title": "Ep 2 · 호텔 체크인과 객실 문제·방 교체",
       "desc": "에어컨 소음과 예약과 다른 침대 타입 등 호텔 체크인 및 객실 문제를 정중하고 명확하게 해결하는 실전 대화",
-      "durationText": "30문장 · 3:05 · EN·日·中"
+      "durationText": "50문장 · 5:10 · EN·日·中"
     },
     {
       "id": "traveler_03",
@@ -237,7 +237,7 @@
       "movie": "해외 출장 & 여행 돌발상황 (Global Traveler)",
       "title": "Ep 3 · 식당 알레르기 확인과 잘못 나온 메뉴",
       "desc": "견과류 알레르기 사전 확인부터 잘못 나온 메뉴의 정중한 교체 요청, 계산서 분할까지 이어지는 실전 식당 대화",
-      "durationText": "30문장 · 3:10 · EN·日·中"
+      "durationText": "50문장 · 5:29 · EN·日·中"
     },
     {
       "id": "traveler_04",
@@ -245,7 +245,7 @@
       "movie": "해외 출장 & 여행 돌발상황 (Global Traveler)",
       "title": "Ep 4 · 렌터카 타이어 펑크와 긴급 지원",
       "desc": "교외 도로에서 타이어가 펑크 났을 때 긴급 출동 요청부터 보험 적용 확인, 대차 신청까지 침착하게 해결하는 실전 대화입니다.",
-      "durationText": "30문장 · 2:47 · EN·日·中"
+      "durationText": "50문장 · 4:50 · EN·日·中"
     },
     {
       "id": "traveler_05",
@@ -253,7 +253,7 @@
       "movie": "해외 출장 & 여행 돌발상황 (Global Traveler)",
       "title": "Ep 5 · 현지 약국과 클리닉 증상 설명",
       "desc": "출장 중 갑작스러운 몸살과 복통으로 약국을 찾아 증상을 설명하고, 복용법과 여행자 보험용 세부 영수증까지 요청하는 실전 대화입니다.",
-      "durationText": "30문장 · 2:50 · EN·日·中"
+      "durationText": "50문장 · 4:59 · EN·日·中"
     },
     {
       "id": "intern_01",

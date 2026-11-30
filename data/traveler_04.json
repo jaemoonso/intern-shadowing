@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/traveler_04_en.mp3",
-      "audioDuration": 167.83,
+      "audioDuration": 290.64,
       "lines": [
         {
           "ep": "#01",
@@ -1094,12 +1094,712 @@
               "en": "and enjoy the rest of your trip."
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "Driver",
+          "gender": "m",
+          "ko": "가드레일 뒤에서 안전하게 계셔서 다행이네요. 제가 차를 견인차에 싣는 동안 뒤로 조금만 물러나 계세요.",
+          "text": "Glad to see you're safe behind the guardrail—just step back a bit while I load your car up.",
+          "ipa": "/ɡlæd tə siː jʊr seɪf bɪˈhaɪnd ðə ˈɡɑːrdˌreɪl dʒʌst stɛp bæk ə bɪt waɪl aɪ loʊd jʊr kɑːr ʌp/",
+          "pr": "글래드 러 시 유어 세잎 비하인 더 가드레일 저슽 스텝 배커 빛 와일 아이 로우드 유어 카럽",
+          "tip": "to가 약해져 러처럼 들리고, back a bit은 연음으로 배커 빛, car up은 카럽으로 자연스럽게 이어집니다.",
+          "as": 167.882,
+          "ae": 172.439,
+          "blocks": [
+            {
+              "as": 167.892,
+              "ae": 168.975,
+              "en": "Glad to see you're safe"
+            },
+            {
+              "as": 168.976,
+              "ae": 170.07,
+              "en": "behind the guardrail"
+            },
+            {
+              "as": 170.277,
+              "ae": 171.213,
+              "en": "just step back a bit"
+            },
+            {
+              "as": 171.214,
+              "ae": 172.4,
+              "en": "while I load your car up."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "여기 스마트키예요. 솔직히 JFK 공항으로 가는 저녁 퇴근길 정체를 피할 수 있길 바라고 있어요.",
+          "text": "Here's the key fob, and honestly, I'm praying we can beat the evening rush heading toward JFK.",
+          "ipa": "/hɪrz ðə ˈkiː fɑːb ænd ˈɑːnəstli aɪm ˈpreɪɪŋ wiː kən biːt ði ˈiːvnɪŋ rʌʃ ˈhɛdɪŋ tɔːrd ˌdʒeɪ ɛf ˈkeɪ/",
+          "pr": "히어즈 더 키 팝 앤 아너스틀리 아임 프레잉 위 컨 빝 디 이브닝 러시 헤딩 토드 제이 에프 케이",
+          "tip": "honestly의 첫 글자 h는 묵음이고 t도 약화되어 아너스틀리로 발음되며, can은 약화형 컨으로 읽습니다.",
+          "as": 172.73,
+          "ae": 178.562,
+          "blocks": [
+            {
+              "as": 172.74,
+              "ae": 175.25,
+              "en": "Here's the key fob, and honestly,"
+            },
+            {
+              "as": 175.275,
+              "ae": 176.348,
+              "en": "I'm praying we can beat"
+            },
+            {
+              "as": 176.349,
+              "ae": 178.523,
+              "en": "the evening rush heading toward JFK."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "Driver",
+          "gender": "m",
+          "ko": "걱정 마세요. 벨트 파크웨이 정체를 피하는 지름길을 알고 있으니 가방만 챙기시면 돼요.",
+          "text": "Don't sweat it—I know a shortcut off the Belt Parkway to dodge that gridlock, so grab your bags.",
+          "ipa": "/doʊnt ˈswɛt ɪt aɪ noʊ ə ˈʃɔːrtkʌt ɔːf ðə bɛlt ˈpɑːrkweɪ tə dɑːdʒ ðæt ˈɡrɪdlɑːk soʊ ɡræb jʊr bæɡz/",
+          "pr": "돈 스웨릿 아이 노우 어 쇼트컷 오프 더 벨트 파크웨이 터 다지 댓 그리들락 소우 그랩 유어 백즈",
+          "tip": "Don't의 t는 탈락해 돈처럼 들리고, sweat it은 플랩 T 연음으로 스웨릿으로 매끄럽게 이어집니다.",
+          "as": 178.874,
+          "ae": 184.332,
+          "blocks": [
+            {
+              "as": 178.884,
+              "ae": 179.467,
+              "en": "Don't sweat it"
+            },
+            {
+              "as": 179.468,
+              "ae": 180.93,
+              "en": "I know a shortcut off"
+            },
+            {
+              "as": 180.931,
+              "ae": 181.717,
+              "en": "the Belt Parkway"
+            },
+            {
+              "as": 181.718,
+              "ae": 182.874,
+              "en": "to dodge that gridlock,"
+            },
+            {
+              "as": 183.169,
+              "ae": 184.292,
+              "en": "so grab your bags."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "캐리어 옮기는 걸 도와주셔서 감사해요. 펑크는 난생처음인데 대체 뭐가 타이어를 이렇게 찢어 놓은 걸까요?",
+          "text": "Thanks for helping with my suitcase—this is my first blowout ever, so what could've shredded it?",
+          "ipa": "/θæŋks fər ˈhɛlpɪŋ wɪð maɪ ˈsuːtkeɪs ðɪs ɪz maɪ fɜːrst ˈbloʊˌaʊt ˈɛvər soʊ wʌt ˈkʊdəv ˈʃrɛdɪd ɪt/",
+          "pr": "땡스 퍼 헬핑 위드 마이 수트케이스 디시즈 마이 퍼슽 블로우아웃 에버 소우 웟 쿠더브 쉐레딧",
+          "tip": "this is는 디스 이즈보다 디시즈로 붙고, could've는 조동사 축약형으로 쿠더브처럼 짧게 뭉개집니다.",
+          "as": 184.634,
+          "ae": 189.804,
+          "blocks": [
+            {
+              "as": 184.644,
+              "ae": 185.452,
+              "en": "Thanks for helping"
+            },
+            {
+              "as": 185.453,
+              "ae": 186.447,
+              "en": "with my suitcase"
+            },
+            {
+              "as": 186.691,
+              "ae": 188.33,
+              "en": "this is my first blowout ever,"
+            },
+            {
+              "as": 188.341,
+              "ae": 189.764,
+              "en": "so what could've shredded it?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "Driver",
+          "gender": "m",
+          "ko": "그 진입로에 공사 잔해가 자주 튀어 오르거든요. 휠 상할 위험을 무릅쓰고 계속 안 달리고 차를 세우신 건 정말 잘하셨어요.",
+          "text": "Construction debris gets kicked up on that ramp a lot, so good call pulling over instead of risking the rim.",
+          "ipa": "/kənˈstrʌkʃən dəˈbriː ɡɛts kɪkt ʌp ɑːn ðæt ræmp ə lɑːt soʊ ɡʊd kɔːl ˈpʊlɪŋ ˈoʊvər ɪnˈstɛd əv ˈrɪskɪŋ ðə rɪm/",
+          "pr": "컨스트럭션 더브리 겓스 킥텁 온 댓 램퍼 랃 소우 굿 콜 풀링 오우버 인스태더브 리스킹 더 림",
+          "tip": "debris는 s가 묵음이라 더브리로 읽고, kicked up은 킥텁, instead of는 인스태더브로 연음됩니다.",
+          "as": 190.106,
+          "ae": 195.788,
+          "blocks": [
+            {
+              "as": 190.116,
+              "ae": 191.837,
+              "en": "Construction debris gets kicked up"
+            },
+            {
+              "as": 191.838,
+              "ae": 192.819,
+              "en": "on that ramp a lot,"
+            },
+            {
+              "as": 193.126,
+              "ae": 194.374,
+              "en": "so good call pulling over"
+            },
+            {
+              "as": 194.375,
+              "ae": 195.749,
+              "en": "instead of risking the rim."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "방금 민준 씨가 발이 묶였냐고 문자를 보냈는데, 렌터카 지점까지는 몇 분 정도 남았나요?",
+          "text": "Minjun just texted asking if I'm stranded—how many minutes do we have left until the rental branch?",
+          "ipa": "/ˈmɪndʒʊn dʒʌst ˈtɛkstɪd ˈæskɪŋ ɪf aɪm ˈstrændɪd haʊ ˈmɛni ˈmɪnɪts duː wiː hæv lɛft ənˈtɪl ðə ˈrɛntəl bræntʃ/",
+          "pr": "민준 저슽 텍스틷 애스킹 이파임 스트랜딛 하우 메니 미니츠 두 위 해브 렢턴틸 더 렌럴 브랜치",
+          "tip": "if I'm은 이파임처럼 연결되고, rental은 미국식 발음에서 t가 약화되어 렌럴 또는 렌틀로 소리 납니다.",
+          "as": 196.082,
+          "ae": 201.764,
+          "blocks": [
+            {
+              "as": 196.092,
+              "ae": 197.638,
+              "en": "Minjun just texted asking"
+            },
+            {
+              "as": 197.639,
+              "ae": 198.545,
+              "en": "if I'm stranded"
+            },
+            {
+              "as": 198.927,
+              "ae": 200.368,
+              "en": "how many minutes do we have left"
+            },
+            {
+              "as": 200.371,
+              "ae": 201.725,
+              "en": "until the rental branch?"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "Driver",
+          "gender": "m",
+          "ko": "지금 바로 렌터카 단지로 들어가고 있어요. 익스프레스 카운터 앞에 내리시면 차량 인계는 제가 처리할게요.",
+          "text": "We're pulling into the rental plaza right now, so hop out at the express counter and I'll handle the drop-off.",
+          "ipa": "/wɪr ˈpʊlɪŋ ˈɪntuː ðə ˈrɛntəl ˈplɑːzə raɪt naʊ soʊ hɑːp aʊt æt ði ɪkˈsprɛs ˈkaʊntər ænd aɪl ˈhændəl ðə ˈdrɑːp ɔːf/",
+          "pr": "위어 풀링 인투 더 렌럴 플라자 라잇 나우 소우 하파우랫 디 익스프레스 카우너 앤 아일 핸들 더 드라팦",
+          "tip": "hop out at은 하파우랫으로 연음과 플랩 T가 겹치고, counter는 미국식에서 t가 약해져 카우너처럼 들립니다.",
+          "as": 202.058,
+          "ae": 207.541,
+          "blocks": [
+            {
+              "as": 202.068,
+              "ae": 203.314,
+              "en": "We're pulling into the rental"
+            },
+            {
+              "as": 203.315,
+              "ae": 204.308,
+              "en": "plaza right now,"
+            },
+            {
+              "as": 204.541,
+              "ae": 205.076,
+              "en": "so hop out"
+            },
+            {
+              "as": 205.077,
+              "ae": 206.208,
+              "en": "at the express counter"
+            },
+            {
+              "as": 206.278,
+              "ae": 207.501,
+              "en": "and I'll handle the drop-off."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "이렇게 빨리 도와주셔서 정말 감사드려요. 남은 근무 시간 동안에도 도로 위에서 항상 안전 운행하세요!",
+          "text": "I really appreciate you bailing me out so quickly—stay safe out there for the rest of your shift!",
+          "ipa": "/aɪ ˈrɪli əˈpriːʃieɪt juː ˈbeɪlɪŋ miː aʊt soʊ ˈkwɪkli steɪ seɪf aʊt ðɛr fər ðə rɛst əv jʊr ʃɪft/",
+          "pr": "아이 릴리 어프리시에이츄 베일링 미 아웉 소우 퀴클리 스테이 세잎 아웉 데어 퍼 더 레스터브 유어 쉬프트",
+          "tip": "appreciate you는 구개음화로 어프리시에이츄처럼 연결되고, rest of는 레스터브로 자연스럽게 이어집니다.",
+          "as": 207.842,
+          "ae": 213.149,
+          "blocks": [
+            {
+              "as": 207.852,
+              "ae": 209.51,
+              "en": "I really appreciate you bailing"
+            },
+            {
+              "as": 209.511,
+              "ae": 210.555,
+              "en": "me out so quickly"
+            },
+            {
+              "as": 210.687,
+              "ae": 211.735,
+              "en": "stay safe out there"
+            },
+            {
+              "as": 211.736,
+              "ae": 213.11,
+              "en": "for the rest of your shift!"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "Agent",
+          "gender": "m",
+          "ko": "어서 오세요, 박 고객님. 긴급 지원팀에서 미리 메모를 남겨 두었으니 배정된 SUV 외관만 잠깐 같이 확인하시죠.",
+          "text": "Welcome in, Ms. Park—our roadside team flagged your file, so let's do a quick walk-around on your SUV.",
+          "ipa": "/ˈwɛlkəm ɪn mɪz pɑːrk aʊr ˈroʊdˌsaɪd tiːm flæɡd jʊr faɪl soʊ lɛts duː ə kwɪk ˈwɔːk əˌraʊnd ɑːn jʊr ˌɛs juː ˈviː/",
+          "pr": "웰커민 미즈 파크 아워 로욷사이드 팀 플래그드 유어 파일 소우 레츠 두 어 퀵 워커라운드 온 유어 에스유비",
+          "tip": "Welcome in은 웰커민으로, walk-around는 끝 자음 k가 뒤 모음과 붙어 워커라운드로 매끄럽게 이어집니다.",
+          "as": 213.458,
+          "ae": 219.666,
+          "blocks": [
+            {
+              "as": 213.468,
+              "ae": 214.539,
+              "en": "Welcome in, Ms."
+            },
+            {
+              "as": 214.54,
+              "ae": 215.021,
+              "en": "Park"
+            },
+            {
+              "as": 215.278,
+              "ae": 217.071,
+              "en": "our roadside team flagged your file,"
+            },
+            {
+              "as": 217.353,
+              "ae": 218.189,
+              "en": "so let's do a quick"
+            },
+            {
+              "as": 218.19,
+              "ae": 219.626,
+              "en": "walk-around on your SUV."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "뒤 범퍼에 있는 이 작은 긁힘도 기록해 주시고, 보증금도 문제없이 그대로 이월됐는지 한 번 더 확인해 주시겠어요?",
+          "text": "Can you log this tiny scuff on the rear bumper, and double-check that my deposit rolled over cleanly?",
+          "ipa": "/kæn juː lɔːɡ ðɪs ˈtaɪni skʌf ɑːn ðə rɪr ˈbʌmpər ænd ˈdʌbəl tʃɛk ðæt maɪ dɪˈpɑːzɪt roʊld ˈoʊvər ˈkliːnli/",
+          "pr": "캔 유 로그 디스 타이니 스커폰 더 리어 범퍼 앤 더블 첵 댓 마이 디파짇 로울도버 클린리",
+          "tip": "scuff on은 스커폰, rolled over는 로울도버처럼 앞 단어 끝 자음이 뒤 모음과 붙어 리듬을 살립니다.",
+          "as": 219.962,
+          "ae": 225.507,
+          "blocks": [
+            {
+              "as": 219.972,
+              "ae": 221.155,
+              "en": "Can you log this tiny"
+            },
+            {
+              "as": 221.156,
+              "ae": 222.466,
+              "en": "scuff on the rear bumper,"
+            },
+            {
+              "as": 222.47,
+              "ae": 224.355,
+              "en": "and double-check that my deposit"
+            },
+            {
+              "as": 224.356,
+              "ae": 225.467,
+              "en": "rolled over cleanly?"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "Agent",
+          "gender": "m",
+          "ko": "추가 요금 없이 모두 기록됐고 주유비도 면제해 드렸으니, 급행 램프를 타고 4번 터미널로 바로 가시면 됩니다.",
+          "text": "All logged with zero extra fees—we even waived the fuel charge, so take the express ramp straight to Terminal Four.",
+          "ipa": "/ɔːl lɔːɡd wɪð ˈzɪroʊ ˈɛkstrə fiːz wiː ˈiːvən weɪvd ðə ˈfjuːəl tʃɑːrdʒ soʊ teɪk ði ɪkˈsprɛs ræmp streɪt tə ˈtɜːrmənəl fɔːr/",
+          "pr": "올 로그드 위드 지로우 엑스트라 피즈 위 이븐 웨이브드 더 퓨얼 차지 소우 테잌 디 익스프레스 램프 스트레잍 터 터미널 포",
+          "tip": "the는 모음 앞 express와 만나 디로 바뀌며, fuel은 퓨얼처럼 유(ju) 음가를 살려 2음절로 읽습니다.",
+          "as": 225.818,
+          "ae": 232.363,
+          "blocks": [
+            {
+              "as": 225.828,
+              "ae": 227.893,
+              "en": "All logged with zero extra fees"
+            },
+            {
+              "as": 227.988,
+              "ae": 229.531,
+              "en": "we even waived the fuel charge,"
+            },
+            {
+              "as": 229.726,
+              "ae": 230.986,
+              "en": "so take the express ramp"
+            },
+            {
+              "as": 230.987,
+              "ae": 232.323,
+              "en": "straight to Terminal Four."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "덕분에 엉망이 될 뻔한 오후가 완전히 살아났어요. 공항 반납 구역에 차를 대고 출발층에서 민준 씨를 만날게요.",
+          "text": "You guys really turned my afternoon around—I'll drop this off at the airport return and meet Minjun at departures.",
+          "ipa": "/juː ɡaɪz ˈrɪli tɜːrnd maɪ ˌæftərˈnuːn əˈraʊnd aɪl drɑːp ðɪs ɔːf æt ði ˈɛrpɔːrt rɪˈtɜːrn ænd miːt ˈmɪndʒʊn æt dɪˈpɑːrtʃərz/",
+          "pr": "유 가이즈 릴리 턴드 마이 애프터누너라운드 아일 드랍 디소프 앧 디 에어포트 리턴 앤 믿 민주넫 디파처즈",
+          "tip": "afternoon around는 애프터누너라운드, this off는 디소프로 끝 자음을 뒤 모음에 붙여 읽습니다.",
+          "as": 232.658,
+          "ae": 239.228,
+          "blocks": [
+            {
+              "as": 232.668,
+              "ae": 234.946,
+              "en": "You guys really turned my afternoon around"
+            },
+            {
+              "as": 235.316,
+              "ae": 236.189,
+              "en": "I'll drop this off"
+            },
+            {
+              "as": 236.19,
+              "ae": 237.426,
+              "en": "at the airport return"
+            },
+            {
+              "as": 237.427,
+              "ae": 239.188,
+              "en": "and meet Minjun at departures."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "잠깐만요, 한 시간 전에 타이어가 터졌다더니 어떻게 JFK 공항에 새 SUV를 타고 등장한 거예요?",
+          "text": "Wait, you had a blowout an hour ago and still rolled up to JFK in a brand-new SUV?",
+          "ipa": "/weɪt juː hæd ə ˈbloʊˌaʊt ən ˈaʊər əˈɡoʊ ænd stɪl roʊld ʌp tə ˌdʒeɪ ɛf ˈkeɪ ɪn ə brænd nuː ˌɛs juː ˈviː/",
+          "pr": "웨잍 유 해더 블로우아우런 아우어라고우 앤 스틸 로울덥 터 제이 에프 케이 인 어 브랜 뉴 에스유비",
+          "tip": "hour의 h는 묵음이라 an hour ago가 어나우어라고우처럼 이어지고, brand-new는 d가 탈락해 브랜 뉴로 읽습니다.",
+          "as": 239.522,
+          "ae": 244.829,
+          "blocks": [
+            {
+              "as": 239.532,
+              "ae": 241.39,
+              "en": "Wait, you had a blowout an hour"
+            },
+            {
+              "as": 241.391,
+              "ae": 242.64,
+              "en": "ago and still rolled up"
+            },
+            {
+              "as": 242.641,
+              "ae": 244.79,
+              "en": "to JFK in a brand-new SUV?"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "짧게 말하자면 긴급 출동팀이 저를 진정시켜 주려고 기대 이상으로 애써 준 데다 무료 업그레이드까지 해 줬거든요.",
+          "text": "Long story short, the roadside team went above and beyond to calm me down and threw in a free upgrade.",
+          "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt ðə ˈroʊdˌsaɪd tiːm wɛnt əˈbʌv ænd bɪˈjɑːnd tə kɑːm miː daʊn ænd θruː ɪn ə friː ˈʌpˌɡreɪd/",
+          "pr": "롱 스토리 쇼트 더 로욷사이드 팀 웬터버밴 비욘드 터 캄 미 다운 앤 쓰루 인 어 프리 업그레이드",
+          "tip": "went above and는 웬터버밴처럼 연음과 d 탈락이 함께 일어나며, calm은 l이 묵음이라 캄으로 발음합니다.",
+          "as": 245.138,
+          "ae": 251.596,
+          "blocks": [
+            {
+              "as": 245.148,
+              "ae": 246.438,
+              "en": "Long story short,"
+            },
+            {
+              "as": 246.608,
+              "ae": 248.283,
+              "en": "the roadside team went above"
+            },
+            {
+              "as": 248.308,
+              "ae": 249.494,
+              "en": "and beyond to calm me"
+            },
+            {
+              "as": 249.495,
+              "ae": 250.381,
+              "en": "down and threw"
+            },
+            {
+              "as": 250.382,
+              "ae": 251.556,
+              "en": "in a free upgrade."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "밖에서 기다리는 내내 조마조마했는데, 보안 검색대 통과하자마자 따뜻한 라떼 한 잔 사 마시자고요.",
+          "text": "I was on pins and needles waiting by the curb, so let's grab a hot latte once we clear security.",
+          "ipa": "/aɪ wəz ɑːn pɪnz ænd ˈniːdəlz ˈweɪtɪŋ baɪ ðə kɜːrb soʊ lɛts ɡræb ə hɑːt ˈlɑːteɪ wʌns wiː klɪr sɪˈkjʊrəti/",
+          "pr": "아이 워존 핀즌 니들즈 웨이링 바이 더 커브 소우 레츠 그랩 어 핟 라테이 원스 위 클리어 시큐어러리",
+          "tip": "pins and needles는 핀즌 니들즈로 축약 연음되고, waiting과 security는 플랩 T로 부드럽게 발음합니다.",
+          "as": 251.906,
+          "ae": 257.489,
+          "blocks": [
+            {
+              "as": 251.916,
+              "ae": 252.787,
+              "en": "I was on pins"
+            },
+            {
+              "as": 252.788,
+              "ae": 254.319,
+              "en": "and needles waiting by the curb,"
+            },
+            {
+              "as": 254.601,
+              "ae": 255.674,
+              "en": "so let's grab a hot"
+            },
+            {
+              "as": 255.675,
+              "ae": 257.449,
+              "en": "latte once we clear security."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "라떼 정말 좋죠. 당황하지 않고 바로 사진부터 찍어 둔 게 오늘 정말 큰 역할을 했어요.",
+          "text": "A latte sounds amazing, and keeping my cool while snapping photos right away totally saved the day today.",
+          "ipa": "/ə ˈlɑːteɪ saʊndz əˈmeɪzɪŋ ænd ˈkiːpɪŋ maɪ kuːl waɪl ˈsnæpɪŋ ˈfoʊtoʊz raɪt əˈweɪ ˈtoʊtəli seɪvd ðə deɪ təˈdeɪ/",
+          "pr": "어 라테이 사운즈 어메이징 앤 키핑 마이 쿨 와일 스내핑 포우로우즈 라잇 어웨이 토우럴리 세이브드 더 데이 러데이",
+          "tip": "right away는 라잇 어웨이(라이러웨이)로, photos와 totally는 플랩 T가 적용되어 매끄럽게 이어집니다.",
+          "as": 257.786,
+          "ae": 264.356,
+          "blocks": [
+            {
+              "as": 257.796,
+              "ae": 259.436,
+              "en": "A latte sounds amazing,"
+            },
+            {
+              "as": 259.619,
+              "ae": 260.717,
+              "en": "and keeping my cool"
+            },
+            {
+              "as": 260.718,
+              "ae": 262.417,
+              "en": "while snapping photos right away"
+            },
+            {
+              "as": 262.418,
+              "ae": 264.316,
+              "en": "totally saved the day today."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "여행하다 보면 예기치 못한 일이 한두 번은 생기죠. 그나저나 0달러 정산 영수증은 이메일로 벌써 들어왔나요?",
+          "text": "Travel always throws a curveball or two, by the way—did that zero-balance receipt land in your inbox yet?",
+          "ipa": "/ˈtrævəl ˈɔːlweɪz θroʊz ə ˈkɜːrvˌbɔːl ər tuː baɪ ðə weɪ dɪd ðæt ˈzɪroʊ ˈbæləns rɪˈsiːt lænd ɪn jʊr ˈɪnbɑːks jɛt/",
+          "pr": "트래블 올웨이즈 쓰로우즈 어 커브볼 어 투 바이 더 웨이 딛 댓 지로우 밸런스 리싵 랜딘 유어 인박스 옏",
+          "tip": "receipt의 p는 묵음이라 리싵으로 읽고, land in은 랜딘으로 자음과 모음을 자연스럽게 연결합니다.",
+          "as": 264.65,
+          "ae": 270.608,
+          "blocks": [
+            {
+              "as": 264.66,
+              "ae": 266.399,
+              "en": "Travel always throws a curveball"
+            },
+            {
+              "as": 266.401,
+              "ae": 266.875,
+              "en": "or two,"
+            },
+            {
+              "as": 267.108,
+              "ae": 267.675,
+              "en": "by the way"
+            },
+            {
+              "as": 267.858,
+              "ae": 269.593,
+              "en": "did that zero-balance receipt land"
+            },
+            {
+              "as": 269.594,
+              "ae": 270.567,
+              "en": "in your inbox yet?"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "네, 방금 0달러 확정 메일이 떴어요. 이제 이번 여행에서 무슨 일이 생겨도 다 헤쳐 나갈 수 있을 것 같아요.",
+          "text": "Yep, the zero-dollar confirmation just popped up, so I feel ready for whatever else this trip throws at us.",
+          "ipa": "/jɛp ðə ˈzɪroʊ ˈdɑːlər ˌkɑːnfərˈmeɪʃən dʒʌst pɑːpt ʌp soʊ aɪ fiːl ˈrɛdi fər wʌtˈɛvər ɛls ðɪs trɪp θroʊz æt ʌs/",
+          "pr": "옾 더 지로우 달러 컨퍼메이션 저슽 팝텁 소우 아이 필 레디 퍼 워레버 엘스 디스 트립 쓰로우잳 어스",
+          "tip": "popped up은 팝텁, whatever는 플랩 T로 워레버, throws at us는 쓰로우잳 어스로 부드럽게 이어집니다.",
+          "as": 270.914,
+          "ae": 277.497,
+          "blocks": [
+            {
+              "as": 270.924,
+              "ae": 274.014,
+              "en": "Yep, the zero-dollar confirmation just popped up,"
+            },
+            {
+              "as": 274.284,
+              "ae": 275.27,
+              "en": "so I feel ready"
+            },
+            {
+              "as": 275.271,
+              "ae": 276.582,
+              "en": "for whatever else this trip"
+            },
+            {
+              "as": 276.583,
+              "ae": 277.457,
+              "en": "throws at us."
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "역시 그 자세예요. 탑승까지 아직 40분이나 남았으니 한숨 돌리는 동안 기내용 가방은 제가 들게요.",
+          "text": "That's the spirit—we still have forty minutes before boarding, so let me take your bag while you catch your breath.",
+          "ipa": "/ðæts ðə ˈspɪrɪt wiː stɪl hæv ˈfɔːrti ˈmɪnɪts bɪˈfɔːr ˈbɔːrdɪŋ soʊ lɛt miː teɪk jʊr bæɡ waɪl juː kætʃ jʊr brɛθ/",
+          "pr": "댓츠 더 스피릳 위 스틸 해브 포리 미니츠 비포 보딩 소우 레미 테잌 유어 백 와일 유 캧 유어 브레쓰",
+          "tip": "forty는 플랩 T로 포리처럼, let me는 레미로 축약되며, breath의 th는 무성음으로 바람을 빼 줍니다.",
+          "as": 277.802,
+          "ae": 283.747,
+          "blocks": [
+            {
+              "as": 277.812,
+              "ae": 278.764,
+              "en": "That's the spirit"
+            },
+            {
+              "as": 279.01,
+              "ae": 280.258,
+              "en": "we still have forty minutes"
+            },
+            {
+              "as": 280.259,
+              "ae": 281.077,
+              "en": "before boarding,"
+            },
+            {
+              "as": 281.447,
+              "ae": 282.545,
+              "en": "so let me take your bag"
+            },
+            {
+              "as": 282.546,
+              "ae": 283.707,
+              "en": "while you catch your breath."
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "주변에 친절한 사람들이 있으면 타이어 펑크조차 멋진 추억이 되네요. 자, 이제 우리 탑승구로 가요.",
+          "text": "Even a blown tire turns into a great story with kind people around—come on, let's head to our gate.",
+          "ipa": "/ˈiːvən ə bloʊn ˈtaɪər tɜːrnz ˈɪntuː ə ɡreɪt ˈstɔːri wɪð kaɪnd ˈpiːpəl əˈraʊnd kʌm ɑːn lɛts hɛd tə aʊr ɡeɪt/",
+          "pr": "이븐 어 블로운 타이어 턴진투 어 그레잍 스토리 위드 카인드 피플 어라운드 커몬 레츠 헤드 투 아워 게잍",
+          "tip": "turns into는 턴진투, come on은 커몬으로 연음되며, head to our gate를 힘 있게 내려 마무리합니다.",
+          "as": 284.042,
+          "ae": 290.387,
+          "blocks": [
+            {
+              "as": 284.052,
+              "ae": 285.573,
+              "en": "Even a blown tire turns"
+            },
+            {
+              "as": 285.574,
+              "ae": 286.698,
+              "en": "into a great story"
+            },
+            {
+              "as": 286.699,
+              "ae": 288.83,
+              "en": "with kind people around come on,"
+            },
+            {
+              "as": 289.137,
+              "ae": 290.347,
+              "en": "let's head to our gate."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/traveler_04_ja.mp3",
-      "audioDuration": 250.82,
+      "audioDuration": 433.03,
       "lines": [
         {
           "ep": "#01",
@@ -1755,13 +2455,13 @@
           "ep": "#21",
           "sp": "지연",
           "gender": "f",
-          "ko": "오, 방금 추적 링크가 떴네요! 기사님이 지금 저한테서 딱 10마일 떨어진 곳까지 오셨어요.",
-          "text": "あっ、今リンクが表示されました！運転手さんは今、ここからちょうど十マイルくらいの所まで来ていますね。",
-          "ipa": "あっ、 いま りんくが ひょうじ されました！ うんてんしゅさんは いま、 ここから ちょうど じゅうまいる くらいの ところまで きて いますね。",
-          "pr": "앗, 이마 링쿠가 효오지 사레마시타! 운텐슈상와 이마, 코코카라 쵸오도 쥬우마이루 쿠라이노 토코로마데 키테 이마스네.",
+          "ko": "오, 방금 추적 링크가 떴네요! 기사님이 지금 저한테서 딱 10킬로 떨어진 곳까지 오셨어요.",
+          "text": "あっ、今リンクが表示されました！運転手さんは今、ここからちょうど十キロくらいの所まで来ていますね。",
+          "ipa": "あっ、 いま りんくが ひょうじされました！ うんてんしゅさんは いま、 ここから ちょうど じゅっきろくらいの ところまで きていますね。",
+          "pr": "앗, 이마 린쿠가 효오지사레마시타! 운텐슈상와 이마, 코코카라 초오도 죽키로쿠라이노 토코로마데 키테이마스네.",
           "tip": "`表示される`는 화면에 표시되다라는 뜻이며, `〜まで来ています`는 상대가 어느 지점까지 도달했음을 생생하게 전합니다.",
           "as": 159.269,
-          "ae": 167.702,
+          "ae": 167.639,
           "blocks": [
             {
               "as": 159.279,
@@ -1770,17 +2470,17 @@
             },
             {
               "as": 162.489,
-              "ae": 163.894,
+              "ae": 163.882,
               "en": "運転手さんは今、"
             },
             {
-              "as": 164.151,
-              "ae": 165.712,
-              "en": "ここからちょうど十マイル"
+              "as": 164.139,
+              "ae": 165.637,
+              "en": "ここからちょうど十キロ"
             },
             {
-              "as": 165.713,
-              "ae": 167.662,
+              "as": 165.638,
+              "ae": 167.599,
               "en": "くらいの所まで来ていますね。"
             }
           ]
@@ -1794,27 +2494,27 @@
           "ipa": "おもったより ずっと はやいですね。 おかし する おくるまも こんぱくと えすゆーぶいに あっぷぐれーど しましたので、 ゆったり のれますよ。",
           "pr": "오못타요리 즛토 하야이데스네. 오카시 스루 오쿠루마모 콤파쿠토 에스유우부이니 압푸구레에도 시마시타노데, 윳타리 노레마스요.",
           "tip": "`お貸しするお車`는 대여해 드리는 차량이라는 정중 표현이며, `ゆったり`는 좌석이나 공간이 넉넉하고 여유롭다는 부사입니다.",
-          "as": 168.506,
-          "ae": 176.676,
+          "as": 168.434,
+          "ae": 176.604,
           "blocks": [
             {
-              "as": 168.516,
-              "ae": 170.369,
+              "as": 168.444,
+              "ae": 170.297,
               "en": "思ったよりずっと早いですね。"
             },
             {
-              "as": 171.101,
-              "ae": 173.524,
+              "as": 171.029,
+              "ae": 173.452,
               "en": "お貸しするお車もコンパクトSUVに"
             },
             {
-              "as": 173.525,
-              "ae": 175.006,
+              "as": 173.453,
+              "ae": 174.934,
               "en": "アップグレードしましたので、"
             },
             {
-              "as": 175.401,
-              "ae": 176.636,
+              "as": 175.329,
+              "ae": 176.564,
               "en": "ゆったり乗れますよ。"
             }
           ]
@@ -1828,27 +2528,27 @@
           "ipa": "ほんとうですか。 にもつが おおくて せまいんじゃないかと すこし ふあんだったので、 おきづかいに すごく すくわれました。",
           "pr": "혼토오데스카. 니모츠가 오오쿠테 세마인쟈나이카토 스코시 후안닷타노데, 오키즈카이니 스고쿠 스쿠와레마시타.",
           "tip": "`〜んじゃないかと`는 '~이지 않을까 하고' 걱정하는 심리를 드러내며, `救われました`는 큰 위안이 됐다는 감사 표현입니다.",
-          "as": 177.411,
-          "ae": 185.694,
+          "as": 177.339,
+          "ae": 185.621,
           "blocks": [
             {
-              "as": 177.421,
-              "ae": 178.511,
+              "as": 177.349,
+              "ae": 178.439,
               "en": "本当ですか。"
             },
             {
-              "as": 179.319,
-              "ae": 180.979,
+              "as": 179.246,
+              "ae": 180.907,
               "en": "荷物が多くて狭いんじゃ"
             },
             {
-              "as": 180.98,
-              "ae": 183.149,
+              "as": 180.908,
+              "ae": 183.077,
               "en": "ないかと少し不安だったので、"
             },
             {
-              "as": 183.394,
-              "ae": 185.654,
+              "as": 183.322,
+              "ae": 185.582,
               "en": "お気遣いにすごく救われました。"
             }
           ]
@@ -1862,27 +2562,27 @@
           "ipa": "りょこうちゅうに こんな とらぶるに あえば だれでも どうよう しますよ。 のこりの にっていは なにごともなく じゅんちょうに すすむと いいですね。",
           "pr": "료코오츄우니 콘나 토라부루니 아에바 다레데모 도오요오 시마스요. 노코리노 닛테이와 나니고토모나쿠 쥰쵸오니 스스무토 이이데스네.",
           "tip": "`トラブルに遭う`는 문제를 겪다는 뜻의 단골 연어이며, `何事もなく`는 아무 일 없이 무사히라는 관용적 표현입니다.",
-          "as": 186.506,
-          "ae": 194.401,
+          "as": 186.434,
+          "ae": 194.329,
           "blocks": [
             {
-              "as": 186.516,
-              "ae": 188.069,
+              "as": 186.444,
+              "ae": 187.997,
               "en": "旅行中にこんなトラブルに"
             },
             {
-              "as": 188.069,
-              "ae": 189.944,
+              "as": 187.997,
+              "ae": 189.872,
               "en": "遭えば誰でも動揺しますよ。"
             },
             {
-              "as": 190.639,
-              "ae": 193.206,
+              "as": 190.567,
+              "ae": 193.134,
               "en": "残りの日程は何事もなく順調に"
             },
             {
-              "as": 193.206,
-              "ae": 194.361,
+              "as": 193.134,
+              "ae": 194.289,
               "en": "進むといいですね。"
             }
           ]
@@ -1896,27 +2596,27 @@
           "ipa": "さっき ぱんく した しゅんかんは てが ふるえるほど あせりましたが、 おかげで いまは きもちが すっかり かるく なりました。",
           "pr": "삿키 팡쿠 시타 슌칸와 테가 후루에루호도 아세리마시타가, 오카게데 이마와 키모치가 슷카리 카루쿠 나리마시타.",
           "tip": "`〜ほど`는 정도를 강조해 '손이 떨릴 만큼'을 뜻하며, `すっかり`는 기분이 완전히 달라졌음을 나타내는 부사입니다.",
-          "as": 195.171,
-          "ae": 202.366,
+          "as": 195.099,
+          "ae": 202.294,
           "blocks": [
             {
-              "as": 195.181,
-              "ae": 197.327,
+              "as": 195.109,
+              "ae": 197.255,
               "en": "さっきパンクした瞬間は手が"
             },
             {
-              "as": 197.328,
-              "ae": 199.096,
+              "as": 197.256,
+              "ae": 199.024,
               "en": "震えるほど焦りましたが、"
             },
             {
-              "as": 199.241,
-              "ae": 200.689,
+              "as": 199.169,
+              "ae": 200.617,
               "en": "おかげで今は気持ちが"
             },
             {
-              "as": 200.69,
-              "ae": 202.326,
+              "as": 200.618,
+              "ae": 202.254,
               "en": "すっかり軽くなりました。"
             }
           ]
@@ -1930,32 +2630,32 @@
           "ipa": "おちついて たいおう された おきゃくさまの おかげでも ありますよ。 だいしゃに のりかえても、 もとの けいやく ないようと ほしょうは そのまま ひきつがれます。",
           "pr": "오치츠이테 타이오오 사레타 오캬쿠사마노 오카게데모 아리마스요. 다이샤니 노리카에테모, 모토노 케이야쿠 나이요오토 호쇼오와 소노마마 히키츠가레마스.",
           "tip": "`引き継がれる`는 기존 조건이나 권리가 그대로 승계·유지된다는 수동형으로 계약 안내 시 자주 쓰이는 표현입니다.",
-          "as": 203.162,
-          "ae": 212.195,
+          "as": 203.09,
+          "ae": 212.123,
           "blocks": [
             {
-              "as": 203.172,
-              "ae": 204.899,
+              "as": 203.1,
+              "ae": 204.827,
               "en": "落ち着いて対応されたお客"
             },
             {
-              "as": 204.899,
-              "ae": 206.512,
+              "as": 204.827,
+              "ae": 206.44,
               "en": "様のおかげでもありますよ。"
             },
             {
-              "as": 207.207,
-              "ae": 208.4,
+              "as": 207.135,
+              "ae": 208.328,
               "en": "代車に乗り換えても、"
             },
             {
-              "as": 208.807,
-              "ae": 210.603,
+              "as": 208.735,
+              "ae": 210.531,
               "en": "元の契約内容と補償は"
             },
             {
-              "as": 210.609,
-              "ae": 212.155,
+              "as": 210.537,
+              "ae": 212.083,
               "en": "そのまま引き継がれます。"
             }
           ]
@@ -1969,32 +2669,32 @@
           "ipa": "なるほど、 では てんぽに ついてから あたらしく けいやくしょを かきなおす ひつようは なく、 さいんを ひとつ するだけで いいんですね。",
           "pr": "나루호도, 데와 템포니 츠이테카라 아타라시쿠 케이야쿠쇼오 카키나오스 히츠요오와 나쿠, 사잉오 히토츠 스루다케데 이인데스네.",
           "tip": "`書き直す`는 다시 작성한다는 복합 동사이며, `〜だけでいい`는 '~하기만 하면 된다'고 절차를 확인할 때 유용합니다.",
-          "as": 212.931,
-          "ae": 221.076,
+          "as": 212.859,
+          "ae": 221.004,
           "blocks": [
             {
-              "as": 212.941,
-              "ae": 213.656,
+              "as": 212.869,
+              "ae": 213.584,
               "en": "なるほど、"
             },
             {
-              "as": 213.888,
-              "ae": 215.362,
+              "as": 213.816,
+              "ae": 215.29,
               "en": "では店舗に着いてから"
             },
             {
-              "as": 215.363,
-              "ae": 218.481,
+              "as": 215.291,
+              "ae": 218.409,
               "en": "新しく契約書を書き直す必要はなく、"
             },
             {
-              "as": 218.588,
-              "ae": 220.124,
+              "as": 218.516,
+              "ae": 220.052,
               "en": "サインを一つするだけで"
             },
             {
-              "as": 220.125,
-              "ae": 221.036,
+              "as": 220.053,
+              "ae": 220.964,
               "en": "いいんですね。"
             }
           ]
@@ -2008,27 +2708,27 @@
           "ipa": "その とおりです。 すたっふと くるまの きずだけ いっしょに かくにん して すぐ しゅっぱつ できますから、 ひこうきにも よゆうで まにあいますよ。",
           "pr": "소노 토오리데스. 스탓후토 쿠루마노 키즈다케 잇쇼니 카쿠닝 시테 스구 슛파츠 데키마스카라, 히코오키니모 요유우데 마니아이마스요.",
           "tip": "`傷だけ確認して`는 차량 흠집만 체크한다는 뜻이고, `余裕で間に合う`는 시간 여유를 두고 거뜬히 제시간에 맞춘다는 말입니다.",
-          "as": 221.882,
-          "ae": 230.377,
+          "as": 221.81,
+          "ae": 230.305,
           "blocks": [
             {
-              "as": 221.892,
-              "ae": 223.044,
+              "as": 221.82,
+              "ae": 222.972,
               "en": "その通りです。"
             },
             {
-              "as": 223.739,
-              "ae": 225.607,
+              "as": 223.667,
+              "ae": 225.535,
               "en": "スタッフと車の傷だけ一緒に"
             },
             {
-              "as": 225.607,
-              "ae": 227.732,
+              "as": 225.535,
+              "ae": 227.66,
               "en": "確認してすぐ出発できますから、"
             },
             {
-              "as": 228.064,
-              "ae": 230.337,
+              "as": 227.992,
+              "ae": 230.265,
               "en": "飛行機にも余裕で間に合いますよ。"
             }
           ]
@@ -2042,27 +2742,27 @@
           "ipa": "あっ、 とおくに おれんじいろの ぱとらんぷを つけた くるまが ちかづいて くるのが みえました！ さいごまで ていねいに ごたいおう くださり かんしゃ します。",
           "pr": "앗, 토오쿠니 오렌지이로노 파토람푸오 츠케타 쿠루마가 치카즈이테 쿠루노가 미에마시타! 사이고마데 테이네이니 고타이오오 쿠다사리 칸샤 시마스.",
           "tip": "`パトランプ`는 회전 경광등을 뜻하는 일본식 외래어이며, `ご対応くださり`는 끝까지 잘 응대해 주셔서 감사하다는 격식 표현입니다.",
-          "as": 231.137,
-          "ae": 240.719,
+          "as": 231.065,
+          "ae": 240.647,
           "blocks": [
             {
-              "as": 231.147,
-              "ae": 233.692,
+              "as": 231.075,
+              "ae": 233.62,
               "en": "あっ、遠くにオレンジ色のパトランプを"
             },
             {
-              "as": 233.693,
-              "ae": 236.437,
+              "as": 233.621,
+              "ae": 236.365,
               "en": "点けた車が近づいてくるのが見えました！"
             },
             {
-              "as": 237.244,
-              "ae": 238.58,
+              "as": 237.172,
+              "ae": 238.508,
               "en": "最後まで丁寧に"
             },
             {
-              "as": 238.581,
-              "ae": 240.679,
+              "as": 238.509,
+              "ae": 240.607,
               "en": "ご対応くださり感謝します。"
             }
           ]
@@ -2076,33 +2776,733 @@
           "ipa": "ここからは たのもしい うんてんしゅに おまかせ ください。 くうこうまで どうぞ おきを つけて、 のこりの ごりょこうも すばらしい ものに なりますように。",
           "pr": "코코카라와 타노모시이 운텐슈니 오마카세 쿠다사이. 쿠우코오마데 도오조 오키오 츠케테, 노코리노 고료코오모 스바라시이 모노니 나리마스요오니.",
           "tip": "`頼もしい`는 믿음직스럽다는 뜻이며, `〜ますように`로 끝맺으면 진심 어린 기원과 여운을 남기는 마무리 표현이 됩니다.",
-          "as": 241.514,
-          "ae": 250.159,
+          "as": 241.442,
+          "ae": 250.087,
           "blocks": [
             {
-              "as": 241.524,
-              "ae": 243.302,
+              "as": 241.452,
+              "ae": 243.23,
               "en": "ここからは頼もしい運転手に"
             },
             {
-              "as": 243.302,
-              "ae": 244.264,
+              "as": 243.23,
+              "ae": 244.192,
               "en": "お任せください。"
             },
             {
-              "as": 244.996,
-              "ae": 246.802,
+              "as": 244.924,
+              "ae": 246.73,
               "en": "空港までどうぞお気をつけて、"
             },
             {
-              "as": 247.221,
-              "ae": 249.214,
+              "as": 247.149,
+              "ae": 249.142,
               "en": "残りのご旅行も素晴らしいものに"
             },
             {
-              "as": 249.214,
-              "ae": 250.119,
+              "as": 249.142,
+              "ae": 250.047,
               "en": "なりますように。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "運転手",
+          "gender": "m",
+          "ko": "가드레일 안쪽에 계셔서 안심했습니다. 차를 견인차에 싣는 동안 뒤로 조금만 물러나 계세요.",
+          "text": "ガードレールの内側にいて安心しました。お車を積載車に載せる間、少し後ろへ下がっていてくださいね。",
+          "ipa": "がーどれーる の うちがわ に いて あんしん しました。おくるま を せきさいしゃ に のせる あいだ、すこし うしろ へ さがって いて くださいね。",
+          "pr": "가도레루노 우치가와니 이테 안신 시마시타. 오쿠루마오 세키사이샤니 노세루 아이다, 스코시 우시로에 사갓테 이테 쿠다사이네.",
+          "tip": "~ている의 회화 축약 ていて는 테이테로 또렷이 발음하고, 少し는 스코시에서 스 모음이 약화됩니다.",
+          "as": 250.802,
+          "ae": 258.735,
+          "blocks": [
+            {
+              "as": 250.812,
+              "ae": 252.127,
+              "en": "ガードレールの内側に"
+            },
+            {
+              "as": 252.127,
+              "ae": 253.427,
+              "en": "いて安心しました。"
+            },
+            {
+              "as": 254.122,
+              "ae": 256.19,
+              "en": "お車を積載車に載せる間、"
+            },
+            {
+              "as": 256.497,
+              "ae": 258.695,
+              "en": "少し後ろへ下がっていてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "스마트키 드릴게요. 솔직히 하네다 공항으로 가는 저녁 정체에 휘말리지 않을지 걱정되네요.",
+          "text": "スマートキーをお渡しします。正直なところ、羽田空港へ向かう夕方の渋滞に巻き込まれないか心配なんです。",
+          "ipa": "すまーときー を おわたし します。しょうじきな ところ、はねだ くうこう へ むかう ゆうがた の じゅうたい に まきこまれないか しんぱい なんです。",
+          "pr": "스마토키오 오와타시 시마스. 쇼지키나 토코로, 하네다 쿠코에 무카우 유가타노 주타이니 마키코마레나이카 신파이 난데스.",
+          "tip": "羽田空港へ에서 조사 へ는 헤가 아닌 에로 발음하고, 夕方와 渋滞의 장음 유·주도 한 박 더 길게 끕니다.",
+          "as": 259.467,
+          "ae": 268.712,
+          "blocks": [
+            {
+              "as": 259.477,
+              "ae": 261.529,
+              "en": "スマートキーをお渡しします。"
+            },
+            {
+              "as": 262.337,
+              "ae": 263.605,
+              "en": "正直なところ、"
+            },
+            {
+              "as": 263.85,
+              "ae": 266.446,
+              "en": "羽田空港へ向かう夕方の渋滞に"
+            },
+            {
+              "as": 266.45,
+              "ae": 268.672,
+              "en": "巻き込まれないか心配なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "運転手",
+          "gender": "m",
+          "ko": "괜찮습니다. 수도고속도로 정체를 피하는 우회도로를 알고 있으니 짐만 먼저 꺼내 주세요.",
+          "text": "大丈夫ですよ。首都高の渋滞を避ける裏道を知っていますから、お荷物だけ先に取り出してください。",
+          "ipa": "だいじょうぶ ですよ。しゅとこう の じゅうたい を さける うらみち を しっています から、おにもつ だけ さき に とりだして ください。",
+          "pr": "다이조부 데스요. 슈토코노 주타이오 사케루 우라미치오 싯테 이마스카라, 오니모쓰다케 사키니 토리다시테 쿠다사이.",
+          "tip": "知っています는 촉음(っ)을 한 박 쉬어 싯테로 읽고, 取り出して의 し는 스에 가깝게 가볍게 처리합니다.",
+          "as": 269.522,
+          "ae": 276.804,
+          "blocks": [
+            {
+              "as": 269.532,
+              "ae": 270.685,
+              "en": "大丈夫ですよ。"
+            },
+            {
+              "as": 271.38,
+              "ae": 273.385,
+              "en": "首都高の渋滞を避ける裏道を"
+            },
+            {
+              "as": 273.385,
+              "ae": 274.347,
+              "en": "知っていますから、"
+            },
+            {
+              "as": 274.605,
+              "ae": 276.764,
+              "en": "お荷物だけ先に取り出してください。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "캐리어 옮겨 주셔서 살았어요. 펑크는 태어나서 처음인데 대체 뭐 때문에 이렇게 찢어진 걸까요?",
+          "text": "スーツケースを運んでくださり助かります。パンクは生まれて初めてなんですが、何が原因で裂けたんでしょうか。",
+          "ipa": "すーつけーす を はこんで くださり たすかります。ぱんく は うまれて はじめて なんですが、なに が げんいん で さけたんでしょうか。",
+          "pr": "스쓰케스오 하콘데 쿠다사리 타스카리마스. 판쿠와 우마레테 하지메테 난데스가, 나니가 겐인데 사케탄데쇼카.",
+          "tip": "原因의 ん은 뒤 모음 い와 만날 때 겐-인처럼 비음 ㄴ·ㅇ 느낌으로 부드럽게 이어 주는 것이 포인트입니다.",
+          "as": 277.563,
+          "ae": 285.846,
+          "blocks": [
+            {
+              "as": 277.573,
+              "ae": 278.981,
+              "en": "スーツケースを運んで"
+            },
+            {
+              "as": 278.982,
+              "ae": 280.375,
+              "en": "くださり助かります。"
+            },
+            {
+              "as": 281.183,
+              "ae": 283.438,
+              "en": "パンクは生まれて初めてなんですが、"
+            },
+            {
+              "as": 283.708,
+              "ae": 285.805,
+              "en": "何が原因で裂けたんでしょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "運転手",
+          "gender": "m",
+          "ko": "이 합류 지점에는 공사 파편이 자주 떨어져 있거든요. 휠이 망가지기 전에 바로 갓길에 세우신 건 정말 잘하신 거예요.",
+          "text": "この合流地点は工事の破片がよく落ちているんです。ホイールを傷めずにすぐ路肩へ寄せたのは大正解ですよ。",
+          "ipa": "この ごうりゅう ちてん は こうじ の はへん が よく おちているんです。ほいーる を いためず に すぐ ろかた へ よせた の は だいせいかい ですよ。",
+          "pr": "코노 고류 치텐와 코지노 하헨가 요쿠 오치테 이룬데스. 호이루오 이타메즈니 스구 로카타에 요세타노와 다이세카이 데스요.",
+          "tip": "合流와 工事는 각각 고류·코지처럼 장음이 들어가므로 박자를 줄이지 말고 길게 빼 주어야 자연스럽습니다.",
+          "as": 286.658,
+          "ae": 294.49,
+          "blocks": [
+            {
+              "as": 286.668,
+              "ae": 288.901,
+              "en": "この合流地点は工事の破片が"
+            },
+            {
+              "as": 288.902,
+              "ae": 290.171,
+              "en": "よく落ちているんです。"
+            },
+            {
+              "as": 290.853,
+              "ae": 291.951,
+              "en": "ホイールを傷めずに"
+            },
+            {
+              "as": 291.952,
+              "ae": 294.45,
+              "en": "すぐ路肩へ寄せたのは大正解ですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "방금 민준 씨한테 오도 가도 못 하고 있느냐고 연락이 왔는데, 지점까지 앞으로 몇 분 정도 걸릴까요?",
+          "text": "さっきミンジュンさんから立ち往生していないか連絡が来たのですが、営業所まであと何分くらいかかりますか。",
+          "ipa": "さっき みんじゅんさん から たちおうじょう していないか れんらく が きた の ですが、えいぎょうしょ まで あと なんぷん くらい かかりますか。",
+          "pr": "삿키 민준상카라 타치오조 시테 이나이카 렌라쿠가 키타노 데스가, 에교쇼마데 아토 난푼 쿠라이 카카리마스카.",
+          "tip": "何分은 난분이 아니라 반탁음 ぷ(푸)가 되어 난푼으로 읽히며, 営業所는 에교쇼로 장음을 살려 줍니다.",
+          "as": 295.227,
+          "ae": 302.859,
+          "blocks": [
+            {
+              "as": 295.237,
+              "ae": 297.608,
+              "en": "さっきミンジュンさんから立ち往生して"
+            },
+            {
+              "as": 297.609,
+              "ae": 299.664,
+              "en": "いないか連絡が来たのですが、"
+            },
+            {
+              "as": 299.81,
+              "ae": 301.57,
+              "en": "営業所まであと何分"
+            },
+            {
+              "as": 301.571,
+              "ae": 302.819,
+              "en": "くらいかかりますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "運転手",
+          "gender": "m",
+          "ko": "마침 지점 부지로 들어가는 중입니다. 익스프레스 접수처 앞에서 내리시면 차량 인계는 제가 마저 처리할게요.",
+          "text": "ちょうど営業所の敷地に入るところですよ。エクスプレス受付の前で降りてください、車の引き渡しは私が済ませます。",
+          "ipa": "ちょうど えいぎょうしょ の しきち に はいる ところ ですよ。えくすぷれす うけつけ の まえ で おりて ください、くるま の ひきわたし は わたし が すませます。",
+          "pr": "초도 에교쇼노 시키치니 하이루 토코로 데스요. 에쿠스푸레스 우케쓰케노 마에데 오리테 쿠다사이, 쿠루마노 히키와타시와 와타시가 스마세마스.",
+          "tip": "入る(들어가다)는 하이루(はいる)로 읽으며, ちょうど는 오 장음을 살려 초도라고 여유 있게 발음합니다.",
+          "as": 303.65,
+          "ae": 312.207,
+          "blocks": [
+            {
+              "as": 303.66,
+              "ae": 305.1,
+              "en": "ちょうど営業所の敷地に"
+            },
+            {
+              "as": 305.1,
+              "ae": 306.262,
+              "en": "入るところですよ。"
+            },
+            {
+              "as": 306.97,
+              "ae": 308.512,
+              "en": "エクスプレス受付の前で"
+            },
+            {
+              "as": 308.512,
+              "ae": 309.438,
+              "en": "降りてください、"
+            },
+            {
+              "as": 309.657,
+              "ae": 312.167,
+              "en": "車の引き渡しは私が済ませます。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "이렇게 빨리 달려와 주셔서 정말 감사드립니다. 남은 근무 시간도 부디 안전 운전하시길 바라요.",
+          "text": "こんなに早く駆けつけてくださり本当に感謝しています。残りの勤務もどうか安全運転でお過ごしください。",
+          "ipa": "こんなに はやく かけつけて くださり ほんとう に かんしゃ しています。のこり の きんむ も どうか あんぜん うんてん で おすごし ください。",
+          "pr": "콘나니 하야쿠 카케쓰케테 쿠다사리 혼토니 칸샤 시테 이마스. 노코리노 킨무모 도카 안젠 운텐데 오스고시 쿠다사이.",
+          "tip": "安全運転의 ん은 뒤 음에 따라 앞은 비음 ㄴ, 뒤는 비음 ㅇ 느낌으로 발음되어 안젠 운텐이 됩니다.",
+          "as": 312.976,
+          "ae": 321.546,
+          "blocks": [
+            {
+              "as": 312.986,
+              "ae": 314.495,
+              "en": "こんなに早く駆けつけて"
+            },
+            {
+              "as": 314.496,
+              "ae": 316.864,
+              "en": "くださり本当に感謝しています。"
+            },
+            {
+              "as": 317.671,
+              "ae": 320.307,
+              "en": "残りの勤務もどうか安全運転で"
+            },
+            {
+              "as": 320.308,
+              "ae": 321.506,
+              "en": "お過ごしください。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "スタッフ",
+          "gender": "m",
+          "ko": "어서 오세요, 박 고객님. 긴급 출동팀에서 인계가 끝났으니 대차용 SUV 외관만 가볍게 한 바퀴 확인하시죠.",
+          "text": "いらっしゃいませ、パク様。ロードサービスから引き継ぎ済みですので、代車のSUVを軽く一周確認しましょう。",
+          "ipa": "いらっしゃいませ、ぱくさま。ろーどさーびす から ひきつぎ ずみ ですので、だいしゃ の えすゆーぶい を かるく いっしゅう かくにん しましょう。",
+          "pr": "이랏샤이마세, 파쿠사마. 로도사비스카라 히키쓰기 즈미 데스노데, 다이샤노 에스유부이오 카루쿠 잇슈 카쿠닌 시마쇼.",
+          "tip": "一周는 촉음(っ)과 요음·장음이 겹치므로 잇-슈처럼 한 박 쉬었다가 길게 빼 주어야 정확합니다.",
+          "as": 322.346,
+          "ae": 330.728,
+          "blocks": [
+            {
+              "as": 322.356,
+              "ae": 324.321,
+              "en": "いらっしゃいませ、パク様。"
+            },
+            {
+              "as": 325.029,
+              "ae": 326.002,
+              "en": "ロードサービスから"
+            },
+            {
+              "as": 326.003,
+              "ae": 327.183,
+              "en": "引き継ぎ済みですので、"
+            },
+            {
+              "as": 327.591,
+              "ae": 328.784,
+              "en": "代車のSUVを"
+            },
+            {
+              "as": 328.784,
+              "ae": 330.688,
+              "en": "軽く一周確認しましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "뒤 범퍼에 있는 작은 긁힘도 기록해 주실 수 있을까요? 그리고 보증금도 그대로 승계됐는지 확인하고 싶어요.",
+          "text": "後ろのバンパーの小さな擦り傷も記録してもらえますか。あと、デポジットがそのまま引き継がれているかも確認したいです。",
+          "ipa": "うしろ の ばんぱー の ちいさな すりきず も きろく して もらえますか。あと、でぽじっと が そのまま ひきつがれている か も かくにん したい です。",
+          "pr": "우시로노 반파노 치사나 스리키즈모 키로쿠 시테 모라에마스카. 아토, 데포짓토가 소노마마 히키쓰가레테 이루카모 카쿠닌 시타이 데스.",
+          "tip": "小さな는 작은 박자 치에 い 장음을 더해 치사나로 길게 읽고, 擦り傷는 츠보다 가벼운 스리키즈로 발음합니다.",
+          "as": 331.467,
+          "ae": 341.075,
+          "blocks": [
+            {
+              "as": 331.477,
+              "ae": 333.523,
+              "en": "後ろのバンパーの小さな擦り"
+            },
+            {
+              "as": 333.524,
+              "ae": 336.954,
+              "en": "傷も記録してもらえますか。あと、"
+            },
+            {
+              "as": 337.225,
+              "ae": 339.273,
+              "en": "デポジットがそのまま引き継がれて"
+            },
+            {
+              "as": 339.274,
+              "ae": 341.034,
+              "en": "いるかも確認したいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "スタッフ",
+          "gender": "m",
+          "ko": "추가 요금 없이 기록을 마쳤고 주유비도 면제해 드렸으니, 이대로 연결 도로를 타고 하네다 제3터미널로 가시면 됩니다.",
+          "text": "追加料金なしで記録完了です。給油代も免除しましたので、このまま連絡通路から羽田の第3ターミナルへどうぞ。",
+          "ipa": "ついか りょうきん なし で きろく かんりょう です。きゅうゆだい も めんじょ しました ので、このまま れんらく つうろ から はねだ の だいさん たーみなる へ どうぞ。",
+          "pr": "쓰이카 료킨 나시데 키로쿠 칸료 데스. 큐유다이모 멘조 시마시타노데, 코노마마 렌라쿠 쓰로카라 하네다노 다이산 타미나루에 도조.",
+          "tip": "給油代(きゅうゆだい)는 큐유다이로 앞 음절 장음을 살리고, 第3ターミナル의 へ는 에로 부드럽게 발음합니다.",
+          "as": 341.882,
+          "ae": 350.702,
+          "blocks": [
+            {
+              "as": 341.892,
+              "ae": 344.32,
+              "en": "追加料金なしで記録完了です。"
+            },
+            {
+              "as": 345.014,
+              "ae": 346.782,
+              "en": "給油代も免除しましたので、"
+            },
+            {
+              "as": 347.177,
+              "ae": 348.563,
+              "en": "このまま連絡通路から"
+            },
+            {
+              "as": 348.564,
+              "ae": 350.662,
+              "en": "羽田の第3ターミナルへどうぞ。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "덕분에 망칠 뻔한 오후가 완전히 살아났네요. 공항 반납장에 차를 반납하고 출발 로비에서 민준 씨와 합류할게요.",
+          "text": "おかげで台無しになりかけた午後がすっかり救われました。空港の返却口に車を戻して出発ロビーでミンジュンさんと合流します。",
+          "ipa": "おかげで だいなし に なりかけた ごご が すっかり すくわれました。くうこう の へんきゃくぐち に くるま を もどして しゅっぱつ ろびー で みんじゅんさん と ごうりゅう します。",
+          "pr": "오카게데 다이나시니 나리카케타 고고가 숫카리 스쿠와레마시타. 쿠코노 헨캬쿠구치니 쿠루마오 모도시테 슛파쓰 로비데 민준상토 고류 시마스.",
+          "tip": "返却口는 연탁이 일어나 へんきゃくくち가 아닌 헨캬쿠구치로, 出発는 촉음 っ를 살려 슛파쓰로 발음합니다.",
+          "as": 351.449,
+          "ae": 361.894,
+          "blocks": [
+            {
+              "as": 351.459,
+              "ae": 353.592,
+              "en": "おかげで台無しになりかけた午後が"
+            },
+            {
+              "as": 353.593,
+              "ae": 355.036,
+              "en": "すっかり救われました。"
+            },
+            {
+              "as": 355.881,
+              "ae": 359.874,
+              "en": "空港の返却口に車を戻して出発ロビーで"
+            },
+            {
+              "as": 359.906,
+              "ae": 361.853,
+              "en": "ミンジュンさんと合流します。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "잠깐만요, 한 시간 전에 펑크가 났다면서 어떻게 하네다 공항에 번쩍번쩍한 SUV를 타고 나타난 거예요?",
+          "text": "ちょっと待って、一時間前にパンクしたばかりなのに、どうして羽田空港にピカピカのSUVで乗り付けたんですか。",
+          "ipa": "ちょっと まって、いちじかんまえ に ぱんく した ばかり なのに、どうして はねだ くうこう に ぴかぴか の えすゆーぶい で のりつけたんですか。",
+          "pr": "촛토 맛테, 이치지칸마에니 판쿠 시타 바카리 나노니, 도시테 하네다 쿠코니 피카피카노 에스유부이데 노리쓰케탄데스카.",
+          "tip": "ちょっと待って는 두 단어 모두 촉음(っ)을 한 박씩 머물러 리듬감을 살리고, どうして는 도 장음을 유지합니다.",
+          "as": 362.69,
+          "ae": 370.022,
+          "blocks": [
+            {
+              "as": 362.7,
+              "ae": 363.478,
+              "en": "ちょっと待って、"
+            },
+            {
+              "as": 363.86,
+              "ae": 366.015,
+              "en": "一時間前にパンクしたばかりなのに、"
+            },
+            {
+              "as": 366.385,
+              "ae": 368.19,
+              "en": "どうして羽田空港にピカピカの"
+            },
+            {
+              "as": 368.19,
+              "ae": 369.982,
+              "en": "SUVで乗り付けたんですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "간단히 말하면 지원팀 분들이 저를 안심시키려고 기대 이상으로 세심하게 챙겨 주시고 무료 업그레이드까지 해 주셨거든요.",
+          "text": "手短に言うと、サポートの方たちが私を安心させようと至れり尽くせりで対応してくれて、無料アップグレードまでしてくれたんです。",
+          "ipa": "てみじか に いう と、さぽーと の かたたち が わたし を あんしん させよう と いたれりつくせり で たいおう して くれて、むりょう あっぷぐれーど まで してくれたんです。",
+          "pr": "테미지카니 이우토, 사포토노 카타타치가 와타시오 안신 사세요토 이타레리쓰쿠세리데 타이오 시테 쿠레테, 무료 압푸구레도마데 시테 쿠레탄데스.",
+          "tip": "言うと는 ゆう토가 아닌 이우토(いうと)가 표준 발음이며, 至れり尽くせり는 끊어지지 않게 한 호흡으로 읽습니다.",
+          "as": 370.805,
+          "ae": 380.425,
+          "blocks": [
+            {
+              "as": 370.815,
+              "ae": 371.98,
+              "en": "手短に言うと、"
+            },
+            {
+              "as": 372.188,
+              "ae": 375.411,
+              "en": "サポートの方たちが私を安心させようと"
+            },
+            {
+              "as": 375.412,
+              "ae": 377.768,
+              "en": "至れり尽くせりで対応してくれて、"
+            },
+            {
+              "as": 377.875,
+              "ae": 379.473,
+              "en": "無料アップグレードまでして"
+            },
+            {
+              "as": 379.474,
+              "ae": 380.385,
+              "en": "くれたんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "밖에서 기다리는 내내 조마조마했거든요. 보안 검색대 통과하자마자 따뜻한 라떼라도 한 잔 사 마셔요.",
+          "text": "外で待っている間ずっと気が気じゃなかったんですよ。保安検査を抜けたらすぐ温かいラテでも買いましょう。",
+          "ipa": "そと で まっている あいだ ずっと き が き じゃなかったんですよ。ほあん けんさ を ぬけたら すぐ あたたかい らて でも かいましょう。",
+          "pr": "소토데 맛테 이루 아이다 즛토 키가 키 자나캇탄데스요. 호안 켄사오 누케타라 스구 아타타카이 라테데모 카이마쇼.",
+          "tip": "保安検査의 ん은 뒤의 k음 영향으로 비음 ㅇ에 가깝게 소리 나고, ずっと는 촉음을 길게 끌어 강조합니다.",
+          "as": 381.218,
+          "ae": 388.238,
+          "blocks": [
+            {
+              "as": 381.228,
+              "ae": 382.992,
+              "en": "外で待っている間ずっと気が"
+            },
+            {
+              "as": 382.994,
+              "ae": 384.268,
+              "en": "気じゃなかったんですよ。"
+            },
+            {
+              "as": 384.963,
+              "ae": 386.505,
+              "en": "保安検査を抜けたらすぐ"
+            },
+            {
+              "as": 386.505,
+              "ae": 388.198,
+              "en": "温かいラテでも買いましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "라떼 너무 좋죠. 당황하지 않고 현장에서 사진부터 찍어 둔 게 오늘은 정말 신의 한 수였어요.",
+          "text": "ラテいいですね。慌てずにその場で写真を撮っておいたのが、今日は本当に功を奏しましたよ。",
+          "ipa": "らて いい ですね。あわてずに そのば で しゃしん を とって おいた の が、きょう は ほんとう に こう を そう しました よ。",
+          "pr": "라테 이 데스네. 아와테즈니 소노바데 샤신오 톳테 오이타노가, 쿄와 혼토니 코오 소 시마시타요.",
+          "tip": "功を奏しました는 장음 코(こう)와 소(そう)가 연달아 나오므로 박자가 뭉개지지 않게 길이를 구분하세요.",
+          "as": 388.971,
+          "ae": 396.641,
+          "blocks": [
+            {
+              "as": 388.981,
+              "ae": 390.159,
+              "en": "ラテいいですね。"
+            },
+            {
+              "as": 391.004,
+              "ae": 392.727,
+              "en": "慌てずにその場で写真を"
+            },
+            {
+              "as": 392.728,
+              "ae": 393.809,
+              "en": "撮っておいたのが、"
+            },
+            {
+              "as": 394.029,
+              "ae": 396.601,
+              "en": "今日は本当に功を奏しましたよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "여행에는 크고 작은 해프닝이 늘 따라다니잖아요. 그런데 청구액 0엔 최종 명세서는 이메일로 벌써 도착했나요?",
+          "text": "旅にはちょっとしたハプニングがつきものですからね。ところで、請求額ゼロ円の最終明細はメールに届きましたか。",
+          "ipa": "たび には ちょっとした はぷにんぐ が つきもの です からね。ところで、せいきゅうがく ぜろえん の さいしゅう めいさい は めーる に とどきましたか。",
+          "pr": "타비니와 촛토시타 하푸닝구가 쓰키모노 데스카라네. 토코로데, 세큐가쿠 제로엔노 사이슈 메사이와 메루니 토도키마시타카.",
+          "tip": "請求額과 最終明細는 각각 세큐·사이슈·메사이처럼 장음이 연달아 나타나니 두 박자씩 또렷이 끄세요.",
+          "as": 397.442,
+          "ae": 405.737,
+          "blocks": [
+            {
+              "as": 397.452,
+              "ae": 399.292,
+              "en": "旅にはちょっとしたハプニングが"
+            },
+            {
+              "as": 399.292,
+              "ae": 400.38,
+              "en": "つきものですからね。"
+            },
+            {
+              "as": 401.1,
+              "ae": 401.642,
+              "en": "ところで、"
+            },
+            {
+              "as": 402.075,
+              "ae": 404.278,
+              "en": "請求額ゼロ円の最終明細は"
+            },
+            {
+              "as": 404.281,
+              "ae": 405.697,
+              "en": "メールに届きましたか。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "네, 마침 0엔 확정 메일이 와서 앞으로 어떤 트러블이 생겨도 거뜬히 넘길 수 있을 것 같아요.",
+          "text": "はい、ちょうどゼロ円の確定メールが来たので、この先どんなトラブルが起きても乗り越えられそうな気がします。",
+          "ipa": "はい、ちょうど ぜろえん の かくてい めーる が きた ので、この さき どんな とらぶる が おきても のりこえられそうな き が します。",
+          "pr": "하이, 초도 제로엔노 카쿠테 메루가 키타노데, 코노 사키 돈나 토라부루가 오키테모 노리코에라레소나 키가 시마스.",
+          "tip": "乗り越えられそう는 가능형 어미가 길어지므로 노리코에라레-소처럼 박자를 일정하게 유지해 읽으세요.",
+          "as": 406.491,
+          "ae": 413.911,
+          "blocks": [
+            {
+              "as": 406.501,
+              "ae": 408.622,
+              "en": "はい、ちょうどゼロ円の確定"
+            },
+            {
+              "as": 408.623,
+              "ae": 409.704,
+              "en": "メールが来たので、"
+            },
+            {
+              "as": 409.849,
+              "ae": 411.905,
+              "en": "この先どんなトラブルが起きても"
+            },
+            {
+              "as": 411.924,
+              "ae": 413.871,
+              "en": "乗り越えられそうな気がします。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "바로 그 기세죠. 탑승까지 아직 40분 남았으니까 한숨 돌리는 동안 기내용 가방도 제가 들게요.",
+          "text": "その意気ですね。搭乗までまだ四十分ありますから、一息つく間は機内持ち込みバッグも私が持ちますよ。",
+          "ipa": "その いき ですね。とうじょう まで まだ よんじゅっぷん あります から、ひといき つく あいだ は きない もちこみ ばっぐ も わたし が もちます よ。",
+          "pr": "소노 이키 데스네. 토조마데 마다 욘쥽푼 아리마스카라, 히토이키 쓰쿠 아이다와 키나이 모치코미 박구모 와타시가 모치마스요.",
+          "tip": "四十分은 표준 읽기 よんじゅっぷん(욘쥽푼)을 쓰고, 機内持ち込み는 한 단어처럼 띄지 않고 이어 말합니다.",
+          "as": 414.722,
+          "ae": 422.605,
+          "blocks": [
+            {
+              "as": 414.732,
+              "ae": 415.785,
+              "en": "その意気ですね。"
+            },
+            {
+              "as": 416.517,
+              "ae": 418.772,
+              "en": "搭乗までまだ四十分ありますから、"
+            },
+            {
+              "as": 419.042,
+              "ae": 420.835,
+              "en": "一息つく間は機内持ち込み"
+            },
+            {
+              "as": 420.835,
+              "ae": 422.565,
+              "en": "バッグも私が持ちますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "친절한 분들을 만나면 타이어 펑크조차 좋은 추억이 되네요. 자, 이제 우리 탑승구로 향해요.",
+          "text": "親切な人たちに出会えれば、タイヤのパンクさえ良い思い出になりますね。さあ、そろそろ搭乗口へ向かいましょう。",
+          "ipa": "しんせつな ひとたち に であえれば、たいや の ぱんく さえ よい おもいで に なります ね。さあ、そろそろ とうじょうぐち へ むかいましょう。",
+          "pr": "신세쓰나 히토타치니 데아에레바, 타야노 판쿠사에 요이 오모이데니 나리마스네. 사아, 소로소로 토조구치에 무카이마쇼.",
+          "tip": "良い는 회화에서 이(いい)보다 격식 있는 요이(よい)로 읽고, 搭乗口는 연탁이 붙어 토조구치로 발음합니다.",
+          "as": 423.339,
+          "ae": 432.284,
+          "blocks": [
+            {
+              "as": 423.349,
+              "ae": 425.377,
+              "en": "親切な人たちに出会えれば、"
+            },
+            {
+              "as": 425.634,
+              "ae": 427.057,
+              "en": "タイヤのパンクさえ良い"
+            },
+            {
+              "as": 427.058,
+              "ae": 429.689,
+              "en": "思い出になりますね。さあ、"
+            },
+            {
+              "as": 429.859,
+              "ae": 432.244,
+              "en": "そろそろ搭乗口へ向かいましょう。"
             }
           ]
         }
@@ -2110,7 +3510,7 @@
     },
     "zh": {
       "audio": "audio/traveler_04_zh.mp3",
-      "audioDuration": 215.54,
+      "audioDuration": 376.01,
       "lines": [
         {
           "ep": "#01",
@@ -2691,13 +4091,13 @@
           "ep": "#21",
           "sp": "지연",
           "gender": "f",
-          "ko": "오, 방금 추적 링크가 떴네요! 기사님이 지금 저한테서 딱 10마일 떨어진 곳까지 오셨어요.",
-          "text": "哎呀，刚收到追踪链接了！我看地图上显示，司机师傅现在离我只有十英里远了。",
-          "ipa": "Āiyā, gāng shōudào zhuīzōng liànjiē le! Wǒ kàn dìtú shàng xiǎnshì, sījī shīfu xiànzài lí wǒ zhǐyǒu shí yīnglǐ yuǎn le.",
-          "pr": "아이야, 강 서우다오 줴이종 롄제 러! 워 칸 디투 상 셴스, 스지 스푸 셴자이 리 워 즈여우 스 잉리 위안 러.",
+          "ko": "오, 방금 추적 링크가 떴네요! 기사님이 지금 저한테서 딱 10킬로 떨어진 곳까지 오셨어요.",
+          "text": "哎呀，刚收到追踪链接了！我看地图上显示，司机师傅现在离我只有十公里远了。",
+          "ipa": "Āiyā, gāng shōudào zhuīzōng liànjiē le! Wǒ kàn dìtú shàng xiǎnshì, sījī shīfu xiànzài lí wǒ zhǐyǒu shí gōnglǐ yuǎn le.",
+          "pr": "아이야, 깡 서우따오 줴이쭝 리엔지에 러! 워 칸 띠투 상 시엔스, 쓰지 스푸 시엔짜이 리 워 즈여우 스 꽁리 위엔 러.",
           "tip": "중국에서는 택시나 견인 기사를 예의 바르게 `师傅`라고 부르며, `离…只有…远`은 거리가 얼마 안 남았음을 나타냅니다.",
           "as": 134.954,
-          "ae": 142.199,
+          "ae": 142.274,
           "blocks": [
             {
               "as": 134.964,
@@ -2711,13 +4111,13 @@
             },
             {
               "as": 139.462,
-              "ae": 140.822,
+              "ae": 140.86,
               "en": "司机师傅现在离我"
             },
             {
-              "as": 140.823,
-              "ae": 142.159,
-              "en": "只有十英里远了。"
+              "as": 140.861,
+              "ae": 142.234,
+              "en": "只有十公里远了。"
             }
           ]
         },
@@ -2730,27 +4130,27 @@
           "ipa": "Shīfu kāi de bǐ yùxiǎng de hái yào kuài ne. Wǒmen hái bǎ nín de bèiyòngchē miǎnfèi shēngjí chéng le jǐncòuxíng SUV, zhèyàng nín fàng xínglǐ yě kuānchǎng.",
           "pr": "스푸 카이 더 비 위샹 더 하이 야오 콰이 너. 워먼 하이 바 닌 더 베이융처 미엔페이 성지 청 러 진처우싱 에스유비, 저양 닌 팡 싱리 예 콴창.",
           "tip": "`比预想的还要快`는 예상보다 더 빠르다는 비교 구문이고, `升级成`은 어떤 등급으로 업그레이드되다는 뜻입니다.",
-          "as": 142.706,
-          "ae": 150.751,
+          "as": 142.778,
+          "ae": 150.823,
           "blocks": [
             {
-              "as": 142.716,
-              "ae": 144.644,
+              "as": 142.788,
+              "ae": 144.716,
               "en": "师傅开得比预想的还要快呢。"
             },
             {
-              "as": 145.126,
-              "ae": 146.874,
+              "as": 145.198,
+              "ae": 146.946,
               "en": "我们还把您的备用车免费"
             },
             {
-              "as": 146.875,
-              "ae": 148.944,
+              "as": 146.947,
+              "ae": 149.016,
               "en": "升级成了紧凑型SUV，"
             },
             {
-              "as": 149.176,
-              "ae": 150.711,
+              "as": 149.248,
+              "ae": 150.783,
               "en": "这样您放行李也宽敞。"
             }
           ]
@@ -2764,27 +4164,27 @@
           "ipa": "Zhēn de ma? Wǒ gāngcái hái dānxīn xínglǐ tài duō zuòzhe jǐ ne, nín kǎolǜ de zhème zhōudào, zhēn shì bāng le wǒ dàmáng le.",
           "pr": "전 더 마? 워 강차이 하이 단신 싱리 타이 둬 쭤저 지 너, 닌 카오뤼 더 저머 저우다오, 전 스 방 러 워 다망 러.",
           "tip": "`考虑得这么周到`는 배려가 매우 세심하다는 칭찬이며, `帮大忙`은 큰 도움을 주었다는 구어적 감사 표현입니다.",
-          "as": 151.562,
-          "ae": 158.72,
+          "as": 151.634,
+          "ae": 158.792,
           "blocks": [
             {
-              "as": 151.572,
-              "ae": 154.243,
+              "as": 151.644,
+              "ae": 154.315,
               "en": "真的吗？我刚才还担心行李"
             },
             {
-              "as": 154.244,
-              "ae": 155.412,
+              "as": 154.316,
+              "ae": 155.484,
               "en": "太多坐着挤呢，"
             },
             {
-              "as": 155.72,
-              "ae": 157.1,
+              "as": 155.792,
+              "ae": 157.172,
               "en": "您考虑得这么周到，"
             },
             {
-              "as": 157.245,
-              "ae": 158.68,
+              "as": 157.317,
+              "ae": 158.752,
               "en": "真是帮了我大忙了。"
             }
           ]
@@ -2798,32 +4198,32 @@
           "ipa": "Chūmén zàiwài yùdào zhèzhǒng tūfā zhuàngkuàng shéi dōu huì huāng de, zhù nín jiē xiàlái de xíngchéng yíqiè shùnshùnlìlì, píngpíng'ān'ān.",
           "pr": "추먼 자이와이 위다오 저종 투파 좡쾅 셰이 더우 후이 황 더, 주 닌 제 샤라이 더 싱청 이치에 슌슌리리, 핑핑안안.",
           "tip": "`出门在外`는 타지·여행 중에 있다는 관용구이며, `顺顺利利`처럼 형용사를 AABB로 겹치면 다정한 축복 어감이 됩니다.",
-          "as": 159.218,
-          "ae": 166.751,
+          "as": 159.29,
+          "ae": 166.823,
           "blocks": [
             {
-              "as": 159.228,
-              "ae": 160.779,
+              "as": 159.3,
+              "ae": 160.851,
               "en": "出门在外遇到这种"
             },
             {
-              "as": 160.782,
-              "ae": 162.731,
+              "as": 160.854,
+              "ae": 162.803,
               "en": "突发状况谁都会慌的，"
             },
             {
-              "as": 163.088,
-              "ae": 164.438,
+              "as": 163.16,
+              "ae": 164.51,
               "en": "祝您接下来的行程"
             },
             {
-              "as": 164.463,
-              "ae": 165.793,
+              "as": 164.535,
+              "ae": 165.865,
               "en": "一切顺顺利利、"
             },
             {
-              "as": 165.913,
-              "ae": 166.711,
+              "as": 165.985,
+              "ae": 166.783,
               "en": "平平安安。"
             }
           ]
@@ -2837,22 +4237,22 @@
           "ipa": "Gāngcái bàotāi nà yí kè wǒ shǒu dōu fādǒu le, duōkuī yǒu nín bāngmáng, wǒ xiànzài xīnlǐ tāshi duō le.",
           "pr": "강차이 바오타이 나 이 커 워 서우 더우 파더우 러, 둬쿠이 여우 닌 방망, 워 셴자이 신리 타스 둬 러.",
           "tip": "`多亏有您`는 '당신 덕분에 다행히'라는 고마움의 표현이고, `心里踏实多了`는 마음이 한결 든든하고 놓인다는 말입니다.",
-          "as": 167.57,
-          "ae": 173.465,
+          "as": 167.642,
+          "ae": 173.537,
           "blocks": [
             {
-              "as": 167.58,
-              "ae": 170.245,
+              "as": 167.652,
+              "ae": 170.317,
               "en": "刚才爆胎那一刻我手都发抖了，"
             },
             {
-              "as": 170.528,
-              "ae": 171.733,
+              "as": 170.6,
+              "ae": 171.805,
               "en": "多亏有您帮忙，"
             },
             {
-              "as": 171.878,
-              "ae": 173.425,
+              "as": 171.95,
+              "ae": 173.497,
               "en": "我现在心里踏实多了。"
             }
           ]
@@ -2866,32 +4266,32 @@
           "ipa": "Zhè yě duōkuī nín dāngshí chǔlǐ de lěngjìng. Shùnbiàn shuō yíxià, huàn le xīnchē zhīhòu, nín yuánlái de hétong tiáokuǎn hé bǎoxiǎn quányì dōu huì zhàocháng shēngxiào.",
           "pr": "저 예 둬쿠이 닌 당시 추리 더 렁징. 슌볜 수어 이샤, 환 러 신청 즈허우, 닌 위안라이 더 허통 탸오콴 허 바오셴 취안이 더우 후이 자오창 성샤오.",
           "tip": "`处理得冷静`은 정도보어를 써서 침착하게 대처했음을 칭찬하며, `照常生效`는 변함없이 효력이 유지됨을 뜻합니다.",
-          "as": 173.978,
-          "ae": 182.961,
+          "as": 174.05,
+          "ae": 183.033,
           "blocks": [
             {
-              "as": 173.988,
-              "ae": 176.078,
+              "as": 174.06,
+              "ae": 176.15,
               "en": "这也多亏您当时处理得冷静。"
             },
             {
-              "as": 176.573,
-              "ae": 177.528,
+              "as": 176.645,
+              "ae": 177.6,
               "en": "顺便说一下，"
             },
             {
-              "as": 177.798,
-              "ae": 178.928,
+              "as": 177.87,
+              "ae": 179.0,
               "en": "换了新车之后，"
             },
             {
-              "as": 179.236,
-              "ae": 180.834,
+              "as": 179.308,
+              "ae": 180.906,
               "en": "您原来的合同条款和"
             },
             {
-              "as": 180.835,
-              "ae": 182.921,
+              "as": 180.907,
+              "ae": 182.993,
               "en": "保险权益都会照常生效。"
             }
           ]
@@ -2905,22 +4305,22 @@
           "ipa": "Míngbai le, nà wǒ dào le méndiàn yǐhòu jiù bú yòng chóngxīn tián dānzi le, zhǐyào zài qiān gè zì quèrèn jiù xíng le ba?",
           "pr": "밍바이 러, 나 워 다오 러 먼뎬 이후 지우 부 용 충신 톈 단즈 러, 즈야오 자이 첸 거 즈 취에런 지우 싱 러 바?",
           "tip": "`填单子`는 서류 양식을 작성한다는 일상 회화 표현이고, `签个字`는 가볍게 서명 한 번 한다는 자연스러운 구어입니다.",
-          "as": 183.77,
-          "ae": 190.015,
+          "as": 183.842,
+          "ae": 190.087,
           "blocks": [
             {
-              "as": 183.78,
-              "ae": 186.358,
+              "as": 183.852,
+              "ae": 186.43,
               "en": "明白了，那我到了门店以后就"
             },
             {
-              "as": 186.358,
-              "ae": 187.733,
+              "as": 186.43,
+              "ae": 187.805,
               "en": "不用重新填单子了，"
             },
             {
-              "as": 188.003,
-              "ae": 189.975,
+              "as": 188.075,
+              "ae": 190.047,
               "en": "只要再签个字确认就行了吧？"
             }
           ]
@@ -2934,22 +4334,22 @@
           "ipa": "Méicuò, nín hé gōngzuò rényuán yìqǐ rào chē jiǎnchá yíbiàn wàiguān jiù kěyǐ zhíjiē kāizǒu, kěndìng néng wěnwěn gǎnshàng hángbān.",
           "pr": "메이춰, 닌 허 공쭤 런위안 이치 라오 처 젠차 이볜 와이관 지우 커이 즈지에 카이저우, 컨딩 넝 원원 간상 항반.",
           "tip": "`绕车检查`는 차 주위를 돌며 살피는 것이고, `稳稳赶上`은 넉넉하고 확실하게 비행기 시간에 맞춘다는 생생한 표현입니다.",
-          "as": 190.514,
-          "ae": 197.609,
+          "as": 190.586,
+          "ae": 197.681,
           "blocks": [
             {
-              "as": 190.524,
-              "ae": 193.42,
+              "as": 190.596,
+              "ae": 193.492,
               "en": "没错，您和工作人员一起绕车检查"
             },
             {
-              "as": 193.421,
-              "ae": 195.589,
+              "as": 193.493,
+              "ae": 195.661,
               "en": "一遍外观就可以直接开走，"
             },
             {
-              "as": 195.797,
-              "ae": 197.569,
+              "as": 195.869,
+              "ae": 197.641,
               "en": "肯定能稳稳赶上航班。"
             }
           ]
@@ -2963,27 +4363,27 @@
           "ipa": "Āi, wǒ kàndào yuǎnchù shǎnshuòzhe chéngsè jǐngshìdēng de chē zhèng kāi guòlái ne! Tài gǎnxiè nín yìzhí zhème nàixīn de bāng wǒ chǔlǐ le.",
           "pr": "아이, 워 칸다오 위안추 산숴저 청서 징스덩 더 처 정 카이 궈라이 너! 타이 간시에 닌 이즈 저머 나이신 더 방 워 추리 러.",
           "tip": "`闪烁着…开过来`는 불빛을 반짝이며 다가오는 장면을 생생히 묘사하며, `耐心`은 인내심 있고 친절하게 대함을 뜻합니다.",
-          "as": 198.434,
-          "ae": 206.504,
+          "as": 198.506,
+          "ae": 206.576,
           "blocks": [
             {
-              "as": 198.444,
-              "ae": 201.052,
+              "as": 198.516,
+              "ae": 201.124,
               "en": "哎，我看到远处闪烁着橙色"
             },
             {
-              "as": 201.053,
-              "ae": 203.059,
+              "as": 201.125,
+              "ae": 203.131,
               "en": "警示灯的车正开过来呢！"
             },
             {
-              "as": 203.542,
-              "ae": 205.04,
+              "as": 203.614,
+              "ae": 205.112,
               "en": "太感谢您一直这么"
             },
             {
-              "as": 205.041,
-              "ae": 206.464,
+              "as": 205.113,
+              "ae": 206.536,
               "en": "耐心地帮我处理了。"
             }
           ]
@@ -2997,32 +4397,723 @@
           "ipa": "Jiē xiàlái jiù fàngxīn jiāogěi kàopǔ de sījī shīfu ba. Zhù nín yílù píng'ān dǐdá jīchǎng, shèngxià de lǚchéng yě shùnxīn yúkuài.",
           "pr": "제 샤라이 지우 팡신 자오게이 카오푸 더 스지 스푸 바. 주 닌 이루 핑안 디다 지창, 성샤 더 뤼청 예 슌신 위콰이.",
           "tip": "`靠谱`는 믿음직스럽고 확실하다는 인기 구어이고, `一路平安`은 안전하게 잘 가라는 대표적 작별 인사입니다.",
-          "as": 207.002,
-          "ae": 214.772,
+          "as": 207.074,
+          "ae": 214.844,
           "blocks": [
             {
-              "as": 207.012,
-              "ae": 208.663,
+              "as": 207.084,
+              "ae": 208.735,
               "en": "接下来就放心交给"
             },
             {
-              "as": 208.666,
-              "ae": 210.077,
+              "as": 208.738,
+              "ae": 210.149,
               "en": "靠谱的司机师傅吧。"
             },
             {
-              "as": 210.56,
-              "ae": 212.427,
+              "as": 210.632,
+              "ae": 212.499,
               "en": "祝您一路平安抵达机场，"
             },
             {
-              "as": 212.672,
-              "ae": 214.732,
+              "as": 212.744,
+              "ae": 214.804,
               "en": "剩下的旅程也顺心愉快。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "救援师傅",
+          "gender": "m",
+          "ko": "가드레일 뒤에 계신 걸 보니 안심이 되네요. 제가 차를 견인차에 싣는 동안 뒤로 몇 걸음 물러서 계세요.",
+          "text": "看到您在护栏后面我就放心了，我把车装上拖车的时候，麻烦您往后退几步站稳。",
+          "ipa": "Kàndào nín zài hùlán hòumiàn wǒ jiù fàngxīn le, wǒ bǎ chē zhuāngshàng tuōchē de shíhou, máfan nín wǎng hòu tuì jǐ bù zhànwěn.",
+          "pr": "칸다오 닌 짜이 후란 허우몐 워 지우 팡신 러, 워 바 처 좡상 퉈처 더 스허우, 마판 닌 왕 허우 투이 지 부 잔원.",
+          "tip": "装上은 좡상으로 권설음을 유지하고, 往后退에서 往(3성)은 반3성으로 낮게 깔아 退(4성)를 강조합니다.",
+          "as": 215.666,
+          "ae": 221.686,
+          "blocks": [
+            {
+              "as": 215.676,
+              "ae": 217.916,
+              "en": "看到您在护栏后面我就放心了，"
+            },
+            {
+              "as": 218.136,
+              "ae": 219.766,
+              "en": "我把车装上拖车的时候，"
+            },
+            {
+              "as": 219.961,
+              "ae": 221.646,
+              "en": "麻烦您往后退几步站稳。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "차 키 여기 있어요. 솔직히 푸둥 공항 방향으로 가는 퇴근길 정체를 피할 수 있길 바라고 있어요.",
+          "text": "车钥匙给您。说实话，我真祈祷咱们能避开去浦东机场方向的晚高峰堵车。",
+          "ipa": "Chē yàoshi gěi nín. Shuō shíhuà, wǒ zhēn qídǎo zánmen néng bìkāi qù Pǔdōng Jīchǎng fāngxiàng de wǎngāofēng dǔchē.",
+          "pr": "처 야오스 게이 닌. 숴 스화, 워 전 치다오 잔먼 넝 비카이 취 푸둥 지창 팡샹 더 완가오펑 두처.",
+          "tip": "说实话는 권설음 숴·스로 혀를 말고, 浦东机场은 3성(푸) 뒤 1성(둥·지)과 3성(창) 높낮이를 구분합니다.",
+          "as": 222.506,
+          "ae": 229.526,
+          "blocks": [
+            {
+              "as": 222.516,
+              "ae": 224.919,
+              "en": "车钥匙给您。说实话，"
+            },
+            {
+              "as": 225.151,
+              "ae": 227.487,
+              "en": "我真祈祷咱们能避开去浦东"
+            },
+            {
+              "as": 227.488,
+              "ae": 229.486,
+              "en": "机场方向的晚高峰堵车。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "救援师傅",
+          "gender": "m",
+          "ko": "걱정 마세요. 외환선 정체를 피해 가는 지름길을 아니까 트렁크에서 짐부터 꺼내세요.",
+          "text": "别担心，我知道一条能绕开外环堵车的近路，您先把后备箱里的行李拿出来吧。",
+          "ipa": "Bié dānxīn, wǒ zhīdào yì tiáo néng ràokāi Wàihuán dǔchē de jìnlù, nín xiān bǎ hòubèixiāng lǐ de xíngli ná chūlái ba.",
+          "pr": "비에 단신, 워 즈다오 이 탸오 넝 라오카이 와이환 두처 더 진루, 닌 셴 바 허우베이샹 리 더 싱리 나 추라이 바.",
+          "tip": "一条의 一는 뒤 2성(tiáo) 앞에서 4성(yì)으로 변조되며, 行李의 李는 경성으로 가볍게 내립니다.",
+          "as": 230.042,
+          "ae": 235.975,
+          "blocks": [
+            {
+              "as": 230.052,
+              "ae": 232.203,
+              "en": "别担心，我知道一条能绕开"
+            },
+            {
+              "as": 232.206,
+              "ae": 233.317,
+              "en": "外环堵车的近路，"
+            },
+            {
+              "as": 233.587,
+              "ae": 234.935,
+              "en": "您先把后备箱里的"
+            },
+            {
+              "as": 234.936,
+              "ae": 235.935,
+              "en": "行李拿出来吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "캐리어 옮기는 걸 도와주셔서 감사해요. 살면서 펑크는 처음인데 대체 뭐가 타이어를 이렇게 찢어 놓은 걸까요?",
+          "text": "谢谢您帮我搬行李箱。我长这么大还是头一次遇到爆胎，到底是什么把轮胎划成这样的？",
+          "ipa": "Xièxie nín bāng wǒ bān xínglixiāng. Wǒ zhǎng zhème dà háishì tóu yí cì yùdào bàotāi, dàodǐ shì shénme bǎ lúntāi huáchéng zhèyàng de?",
+          "pr": "셰셰 닌 방 워 반 싱리샹. 워 장 저머 다 하이스 터우 이 츠 위다오 바오타이, 다오디 스 선머 바 룬타이 화청 저양 더?",
+          "tip": "一次의 一는 4성(cì) 앞에서 2성(yí)으로 바뀌며, 长(zhǎng)은 자라다 뜻일 때 3성 권설음입니다.",
+          "as": 236.786,
+          "ae": 244.619,
+          "blocks": [
+            {
+              "as": 236.796,
+              "ae": 238.586,
+              "en": "谢谢您帮我搬行李箱。"
+            },
+            {
+              "as": 239.069,
+              "ae": 240.404,
+              "en": "我长这么大还是"
+            },
+            {
+              "as": 240.405,
+              "ae": 241.724,
+              "en": "头一次遇到爆胎，"
+            },
+            {
+              "as": 242.019,
+              "ae": 244.579,
+              "en": "到底是什么把轮胎划成这样的？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "救援师傅",
+          "gender": "m",
+          "ko": "이 진입로에는 공사 잔해가 자주 떨어져 있거든요. 무리해서 달리지 않고 바로 갓길에 세우신 건 정말 잘하셨어요.",
+          "text": "这段匝道上经常有施工掉下来的碎料，您没有硬撑着开而是立刻靠边停车，这一步做得非常对。",
+          "ipa": "Zhè duàn zādào shàng jīngcháng yǒu shīgōng diào xiàlái de suìliào, nín méiyǒu yìng chēngzhe kāi érshì lìkè kàobiān tíngchē, zhè yí bù zuò de fēicháng duì.",
+          "pr": "저 돤 짜다오 상 징창 여우 스공 댜오 샤라이 더 쒸랴오, 닌 메이여우 잉 청저 카이 얼스 리커 카오볜 팅처, 저 이 부 쭤 더 페이창 뚜이.",
+          "tip": "匝道는 평설음 짜다오로 혀끝을 윗잇몸에 대고, 这一步의 一는 4성(步) 앞이라 2성(이)으로 변조합니다.",
+          "as": 245.114,
+          "ae": 252.634,
+          "blocks": [
+            {
+              "as": 245.124,
+              "ae": 246.863,
+              "en": "这段匝道上经常有"
+            },
+            {
+              "as": 246.865,
+              "ae": 248.202,
+              "en": "施工掉下来的碎料，"
+            },
+            {
+              "as": 248.497,
+              "ae": 249.802,
+              "en": "您没有硬撑着开而"
+            },
+            {
+              "as": 249.834,
+              "ae": 251.227,
+              "en": "是立刻靠边停车，"
+            },
+            {
+              "as": 251.334,
+              "ae": 252.594,
+              "en": "这一步做得非常对。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "민준 씨가 방금 길에 발이 묶였냐고 메시지를 보냈는데, 렌터카 매장까지 앞으로 몇 분쯤 걸릴까요?",
+          "text": "民俊刚发微信问我是不是被困在半路了，请问我们到租车门店大概还要几分钟呀？",
+          "ipa": "Mínjùn gāng fā Wēixìn wèn wǒ shìbushì bèi kùn zài bànlù le, qǐngwèn wǒmen dào zūchē méndiàn dàgài hái yào jǐ fēnzhōng ya?",
+          "pr": "민쥔 강 파 웨이신 원 워 스부스 베이 쿤 자이 반루 러, 칭원 워먼 다오 주처 먼뎬 다까이 하이 야오 지 펀중 야?",
+          "tip": "是不是의 不는 두 4성 사이에서 경성(부)으로 가볍게 읽고, 租车는 평설음 주(zū)와 권설음 처(chē)를 구별합니다.",
+          "as": 253.442,
+          "ae": 260.425,
+          "blocks": [
+            {
+              "as": 253.452,
+              "ae": 255.181,
+              "en": "民俊刚发微信问我"
+            },
+            {
+              "as": 255.2,
+              "ae": 256.667,
+              "en": "是不是被困在半路了，"
+            },
+            {
+              "as": 256.975,
+              "ae": 258.925,
+              "en": "请问我们到租车门店"
+            },
+            {
+              "as": 258.95,
+              "ae": 260.385,
+              "en": "大概还要几分钟呀？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "救援师傅",
+          "gender": "m",
+          "ko": "마침 렌터카 단지로 막 들어가고 있어요. 익스프레스 카운터 앞에서 내리시면 차량 인계는 제가 현장 팀에 넘길게요.",
+          "text": "咱们刚好拐进租车服务区了，您在快速柜台门口下车就行，车子的交接手续我来跟车场对接。",
+          "ipa": "Zánmen gānghǎo guǎijìn zūchē fúwùqū le, nín zài kuàisù guìtái ménkǒu xiàchē jiù xíng, chēzi de jiāojiē shǒuxù wǒ lái gēn chēchǎng duìjiē.",
+          "pr": "잔먼 강하오 과이진 주처 푸우취 러, 닌 자이 콰이수 꾸이타이 먼커우 샤처 지우 싱, 처즈 더 자오제 서우쉬 워 라이 건 처창 뚜이제.",
+          "tip": "服务区의 区(qū)는 입술을 동그랗게 오므린 취로 발음하고, 手续는 3성과 4성을 또렷이 구분해 줍니다.",
+          "as": 260.93,
+          "ae": 268.175,
+          "blocks": [
+            {
+              "as": 260.94,
+              "ae": 262.893,
+              "en": "咱们刚好拐进租车服务区了，"
+            },
+            {
+              "as": 263.15,
+              "ae": 265.293,
+              "en": "您在快速柜台门口下车就行，"
+            },
+            {
+              "as": 265.575,
+              "ae": 266.893,
+              "en": "车子的交接手续"
+            },
+            {
+              "as": 266.925,
+              "ae": 268.135,
+              "en": "我来跟车场对接。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "이렇게 빨리 와서 위기를 넘기게 해 주셔서 정말 감사해요! 오늘 남은 근무도 안전 운전하시길 바랄게요!",
+          "text": "真的太感谢您这么快赶过来替我解围了！祝您今天剩下的班次一路顺风、注意安全！",
+          "ipa": "Zhēnde tài gǎnxiè nín zhème kuài gǎn guòlái tì wǒ jiěwéi le! Zhù nín jīntiān shèngxià de bāncì yílù shùnfēng, zhùyì ānquán!",
+          "pr": "전더 타이 간셰 닌 저머 콰이 간 꿔라이 티 워 제웨이 러! 주 닌 진톈 성샤 더 반츠 이루 순펑, 주이 안취안!",
+          "tip": "一路의 一는 4성(lù) 앞이라 2성(yí)으로 읽으며, 解围(jiěwéi)는 3성 반 톤 뒤 2성을 올려 줍니다.",
+          "as": 268.994,
+          "ae": 276.564,
+          "blocks": [
+            {
+              "as": 269.004,
+              "ae": 270.65,
+              "en": "真的太感谢您这么快"
+            },
+            {
+              "as": 270.651,
+              "ae": 272.294,
+              "en": "赶过来替我解围了！"
+            },
+            {
+              "as": 272.764,
+              "ae": 275.457,
+              "en": "祝您今天剩下的班次一路顺风、"
+            },
+            {
+              "as": 275.577,
+              "ae": 276.524,
+              "en": "注意安全！"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "店员",
+          "gender": "m",
+          "ko": "어서 오세요, 박 고객님. 긴급 출동팀에서 서류를 미리 표시해 두었으니 이 SUV 주변을 잠깐 돌아보며 외관 확인하시죠.",
+          "text": "您好，朴女士，道路救援那边已经把您的档案标好了，咱们先绕着这辆SUV快速检查一圈外观吧。",
+          "ipa": "Nínhǎo, Piáo nǚshì, dàolù jiùyuán nàbiān yǐjīng bǎ nín de dàng'àn biāohǎo le, zánmen xiān ràozhe zhè liàng SUV kuàisù jiǎnchá yì quān wàiguān ba.",
+          "pr": "닌하오, 퍄오 뉘스, 다오루 지우위안 나볜 이징 바 닌 더 당안 뱌오하오 러, 잔먼 셴 라오저 저 량 에스유브이 콰이수 젠차 이 취안 와이관 바.",
+          "tip": "한국 성씨 朴(박)은 중국어로 Piáo(2성)로 읽고, 一圈은 1성(quān) 앞에서 一를 4성(yì)으로 내립니다.",
+          "as": 277.082,
+          "ae": 284.802,
+          "blocks": [
+            {
+              "as": 277.092,
+              "ae": 278.607,
+              "en": "您好，朴女士，"
+            },
+            {
+              "as": 278.89,
+              "ae": 280.138,
+              "en": "道路救援那边已经"
+            },
+            {
+              "as": 280.139,
+              "ae": 281.182,
+              "en": "把您的档案标好了，"
+            },
+            {
+              "as": 281.515,
+              "ae": 283.263,
+              "en": "咱们先绕着这辆SUV"
+            },
+            {
+              "as": 283.264,
+              "ae": 284.762,
+              "en": "快速检查一圈外观吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "뒤 범퍼에 난 이 작은 긁힘도 기록해 주시고, 보증금도 그대로 넘어왔는지 다시 한번 확인해 주실래요?",
+          "text": "麻烦把后保险杠上这点小擦痕也登记一下，再帮我核对下押金是不是原封不动转过来了？",
+          "ipa": "Máfan bǎ hòu bǎoxiǎngàng shàng zhè diǎn xiǎo cāhén yě dēngjì yíxià, zài bāng wǒ héduì xià yājīn shìbushì yuánfēng-búdòng zhuǎn guòlái le?",
+          "pr": "마판 바 허우 바오셴강 상 저 뎬 샤오 차헌 예 덩지 이샤, 자이 방 워 허뚜이 샤 야진 스부스 위안펑 부둥 좐 꿔라이 러?",
+          "tip": "一下는 4성 앞 一 변조로 이샤(yíxià)가 되고, 原封不动은 不가 4성(dòng) 앞이라 2성(bú)으로 바뀝니다.",
+          "as": 285.602,
+          "ae": 292.985,
+          "blocks": [
+            {
+              "as": 285.612,
+              "ae": 287.408,
+              "en": "麻烦把后保险杠上这点"
+            },
+            {
+              "as": 287.409,
+              "ae": 289.227,
+              "en": "小擦痕也登记一下，"
+            },
+            {
+              "as": 289.547,
+              "ae": 291.451,
+              "en": "再帮我核对下押金是不是"
+            },
+            {
+              "as": 291.453,
+              "ae": 292.945,
+              "en": "原封不动转过来了？"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "店员",
+          "gender": "m",
+          "ko": "추가 비용 없이 다 기록했고 주유비도 면제해 드렸으니, 급행 램프로 가시면 푸둥 T2 터미널로 바로 이어집니다.",
+          "text": "都登记好了，没有任何额外费用，连加油费也给您免了，您走快速匝道就能直达浦东T2航站楼。",
+          "ipa": "Dōu dēngjì hǎo le, méiyǒu rènhé éwài fèiyòng, lián jiāyóufèi yě gěi nín miǎn le, nín zǒu kuàisù zādào jiù néng zhídá Pǔdōng T2 hángzhànlóu.",
+          "pr": "더우 덩지 하오 러, 메이여우 런허 어와이 페이융, 롄 자여우페이 예 게이 닌 몐 러, 닌 저우 콰이수 짜다오 지우 넝 즈다 푸둥 티얼 항잔러우.",
+          "tip": "T2는 중국어 화자들이 티얼(T èr)로 읽는 경우가 많으며, 任何(rènhé)의 r은 혀를 말고 성대를 울립니다.",
+          "as": 293.498,
+          "ae": 301.531,
+          "blocks": [
+            {
+              "as": 293.508,
+              "ae": 294.548,
+              "en": "都登记好了，"
+            },
+            {
+              "as": 294.806,
+              "ae": 296.148,
+              "en": "没有任何额外费用，"
+            },
+            {
+              "as": 296.256,
+              "ae": 297.748,
+              "en": "连加油费也给您免了，"
+            },
+            {
+              "as": 298.056,
+              "ae": 299.729,
+              "en": "您走快速匝道就能"
+            },
+            {
+              "as": 299.73,
+              "ae": 301.491,
+              "en": "直达浦东T2航站楼。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "정말 감사해요, 망칠 뻔한 오후를 완전히 되살려 주셨네요! 공항 반납장에 차를 세우고 출발층에서 민준 씨를 만날게요.",
+          "text": "太谢谢你们了，真是把我这一下午的坏心情全扭转过来了！我这就去机场还车点，然后去出发层和民俊汇合。",
+          "ipa": "Tài xièxie nǐmen le, zhēnshì bǎ wǒ zhè yí xiàwǔ de huài xīnqíng quán niǔzhuǎn guòlái le! Wǒ zhè jiù qù jīchǎng huánchēdiǎn, ránhòu qù chūfācéng hé Mínjùn huìhé.",
+          "pr": "타이 셰셰 니먼 러, 전스 바 워 저 이 샤우 더 화이 신칭 취안 니우좐 꿔라이 러! 워 저 지우 취 지창 환처뎬, 란허우 취 추파청 허 민쥔 후이허.",
+          "tip": "还车点의 还은 반납하다 뜻일 때 hái가 아닌 huán(2성)으로 읽고, 扭转은 3성 두 개가 2성+3성으로 변합니다.",
+          "as": 302.33,
+          "ae": 311.925,
+          "blocks": [
+            {
+              "as": 302.34,
+              "ae": 303.393,
+              "en": "太谢谢你们了，"
+            },
+            {
+              "as": 303.663,
+              "ae": 304.898,
+              "en": "真是把我这一下午的"
+            },
+            {
+              "as": 304.899,
+              "ae": 306.93,
+              "en": "坏心情全扭转过来了！"
+            },
+            {
+              "as": 307.413,
+              "ae": 309.105,
+              "en": "我这就去机场还车点，"
+            },
+            {
+              "as": 309.35,
+              "ae": 311.885,
+              "en": "然后去出发层和民俊汇合。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "잠깐만요, 한 시간 전에 타이어가 터졌다더니 어떻게 푸둥 공항에 반짝반짝한 새 SUV를 몰고 온 거예요?",
+          "text": "等会儿，你一小时前不是刚爆胎吗，怎么最后还开着一辆崭新的SUV到浦东机场了？",
+          "ipa": "Děnghuìr, nǐ yì xiǎoshí qián búshì gāng bàotāi ma, zěnme zuìhòu hái kāizhe yí liàng zhǎnxīn de SUV dào Pǔdōng Jīchǎng le?",
+          "pr": "덩훠얼, 니 이 샤오스 쳰 부스 강 바오타이 마, 전머 쮀이허우 하이 카이저 이 량 잔신 더 에스유브이 다오 푸둥 지창 러?",
+          "tip": "等会儿는 얼화음(huìr)을 혀를 말아 훠얼로 내고, 一辆은 4성(liàng) 앞이라 2성(yí)으로 읽습니다.",
+          "as": 312.434,
+          "ae": 319.242,
+          "blocks": [
+            {
+              "as": 312.444,
+              "ae": 315.147,
+              "en": "等会儿，你一小时前不是刚爆胎吗，"
+            },
+            {
+              "as": 315.392,
+              "ae": 317.392,
+              "en": "怎么最后还开着一辆崭新的"
+            },
+            {
+              "as": 317.417,
+              "ae": 319.202,
+              "en": "SUV到浦东机场了？"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "긴 말 줄이고, 출동 상담원이랑 기사님이 저를 진정시키려고 기대 이상으로 신경 써 준 데다 무료 업그레이드까지 해 줬어요.",
+          "text": "长话短说，救援客服和司机师傅为了安抚我特别上心，不仅全程帮忙，还免费给我升了级。",
+          "ipa": "Chánghuà-duǎnshuō, jiùyuán kèfú hé sījī shīfu wèile ānfǔ wǒ tèbié shàngxīn, bùjǐn quánchéng bāngmáng, hái miǎnfèi gěi wǒ shēng le jí.",
+          "pr": "창화 돤숴, 지우위안 커푸 허 쓰지 스푸 웨일러 안푸 워 터비에 상신, 부진 취안청 방망, 하이 몐페이 게이 워 성 러 지.",
+          "tip": "师傅의 傅는 경성으로 짧게 내리고, 不仅(bùjǐn)은 3성(jǐn) 앞에서 不를 본래 4성으로 또렷이 읽습니다.",
+          "as": 320.042,
+          "ae": 328.225,
+          "blocks": [
+            {
+              "as": 320.052,
+              "ae": 321.042,
+              "en": "长话短说，"
+            },
+            {
+              "as": 321.287,
+              "ae": 323.275,
+              "en": "救援客服和司机师傅"
+            },
+            {
+              "as": 323.3,
+              "ae": 325.017,
+              "en": "为了安抚我特别上心，"
+            },
+            {
+              "as": 325.25,
+              "ae": 326.517,
+              "en": "不仅全程帮忙，"
+            },
+            {
+              "as": 326.65,
+              "ae": 328.185,
+              "en": "还免费给我升了级。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "밖에서 기다리는 내내 조마조마했어요. 보안 검색 통과하자마자 따뜻한 라떼 한 잔 사 마시면서 놀란 가슴 좀 달래요.",
+          "text": "我在航站楼外面等得提心吊胆的，等过了安检咱们赶紧去买杯热拿铁压压惊吧。",
+          "ipa": "Wǒ zài hángzhànlóu wàimiàn děng de tíxīn-diàodǎn de, děng guò le ānjiǎn zánmen gǎnjǐn qù mǎi bēi rè nátiě yāyajīng ba.",
+          "pr": "워 자이 항잔러우 와이미엔 덩 더 티신 댜오단 더, 덩 꿔 러 안젠 잔먼 간진 취 마이 베이 러 나톄 야야징 바.",
+          "tip": "压压惊처럼 AAB 첩어 구조는 두 번째 压를 경성(야)으로 가볍게 넘겨 리듬을 살려 발음합니다.",
+          "as": 328.73,
+          "ae": 335.05,
+          "blocks": [
+            {
+              "as": 328.74,
+              "ae": 330.013,
+              "en": "我在航站楼外面"
+            },
+            {
+              "as": 330.038,
+              "ae": 331.243,
+              "en": "等得提心吊胆的，"
+            },
+            {
+              "as": 331.588,
+              "ae": 333.168,
+              "en": "等过了安检咱们赶紧去"
+            },
+            {
+              "as": 333.168,
+              "ae": 335.01,
+              "en": "买杯热拿铁压压惊吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "라떼 너무 좋죠! 오늘 당황하지 않고 바로 사진부터 찍어 둔 게 결정적인 순간에 정말 큰 도움이 됐어요.",
+          "text": "喝杯拿铁太好了！今天幸好我没慌神，第一时间拍了照片留底，关键时刻真管用。",
+          "ipa": "Hē bēi nátiě tài hǎo le! Jīntiān xìnghǎo wǒ méi huāngshén, dì-yī shíjiān pāi le zhàopiàn liúdǐ, guānjiàn shíkè zhēn guǎnyòng.",
+          "pr": "허 베이 나톄 타이 하오 러! 진톈 싱하오 워 메이 황선, 디이 스젠 파이 러 자오폔 리우디, 관젠 스크 전 관융.",
+          "tip": "第一의 一는 서수 표기여서 변조 없이 본래 1성(yī)으로 읽고, 没慌神의 没는 2성(메이)으로 올려 줍니다.",
+          "as": 335.858,
+          "ae": 343.453,
+          "blocks": [
+            {
+              "as": 335.868,
+              "ae": 337.371,
+              "en": "喝杯拿铁太好了！"
+            },
+            {
+              "as": 337.853,
+              "ae": 339.433,
+              "en": "今天幸好我没慌神，"
+            },
+            {
+              "as": 339.703,
+              "ae": 341.583,
+              "en": "第一时间拍了照片留底，"
+            },
+            {
+              "as": 341.778,
+              "ae": 343.413,
+              "en": "关键时刻真管用。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "여행 다니다 보면 예상치 못한 일이 한두 번 생기기 마련이죠. 그런데 0위안 정산 영수증은 메일함에 벌써 들어왔나요?",
+          "text": "出门在外难免会遇到一两个小插曲嘛。对了，零元结清的最终账单已经发到你邮箱了吗？",
+          "ipa": "Chūmén zàiwài nánmiǎn huì yùdào yì liǎng gè xiǎo chāqǔ ma. Duìle, líng yuán jiéqīng de zuìzhōng zhàngdān yǐjīng fā dào nǐ yóuxiāng le ma?",
+          "pr": "추먼 자이와이 난몐 후이 위다오 이 량 거 샤오 차취 마. 뚜일러, 링 위안 제칭 더 쮀이중 장단 이징 파 다오 니 여우샹 러 마?",
+          "tip": "一两의 一는 3성(liǎng) 앞에서 4성(yì)으로 읽고, 插曲의 曲(노래·곡조)은 3성 취(qǔ)로 발음합니다.",
+          "as": 343.946,
+          "ae": 351.166,
+          "blocks": [
+            {
+              "as": 343.956,
+              "ae": 345.845,
+              "en": "出门在外难免会遇到"
+            },
+            {
+              "as": 345.847,
+              "ae": 347.996,
+              "en": "一两个小插曲嘛。对了，"
+            },
+            {
+              "as": 348.266,
+              "ae": 349.834,
+              "en": "零元结清的最终账单"
+            },
+            {
+              "as": 349.866,
+              "ae": 351.126,
+              "en": "已经发到你邮箱了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "네, 방금 0위안 확정 메일이 떴어요. 이제 남은 일정에 무슨 일이 생겨도 거뜬히 대처할 수 있을 것 같아요.",
+          "text": "嗯，零元确认邮件刚弹出来，现在感觉不管后面旅程再出什么状况，我都能从容应对了。",
+          "ipa": "Ǹg, líng yuán quèrèn yóujiàn gāng tán chūlái, xiànzài gǎnjué bùguǎn hòumiàn lǚchéng zài chū shénme zhuàngkuàng, wǒ dōu néng cóngróng yìngduì le.",
+          "pr": "응, 링 위안 취에런 여우젠 강 탄 추라이, 셴자이 간쥐에 부관 허우몐 뤼청 자이 추 선머 좡쾅, 워 더우 넝 총룽 잉뚜이 러.",
+          "tip": "弹出来의 弹은 튀어나오다 뜻일 때 2성 탄(tán)으로 읽고, 从容은 2성(총)과 2성(룽)을 나란히 올립니다.",
+          "as": 351.962,
+          "ae": 359.857,
+          "blocks": [
+            {
+              "as": 351.972,
+              "ae": 354.662,
+              "en": "嗯，零元确认邮件刚弹出来，"
+            },
+            {
+              "as": 354.957,
+              "ae": 356.63,
+              "en": "现在感觉不管后面"
+            },
+            {
+              "as": 356.631,
+              "ae": 358.15,
+              "en": "旅程再出什么状况，"
+            },
+            {
+              "as": 358.345,
+              "ae": 359.817,
+              "en": "我都能从容应对了。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "바로 그 기세죠! 탑승까지 아직 40분이나 남았으니 잠깐 숨 돌리는 동안 기내용 캐리어도 제가 끌게요.",
+          "text": "这才对嘛！离登机还有四十分钟呢，你先喘口气歇会儿，登机箱也交给我来推吧。",
+          "ipa": "Zhè cái duì ma! Lí dēngjī hái yǒu sìshí fēnzhōng ne, nǐ xiān chuǎn kǒu qì xiēhuìr, dēngjīxiāng yě jiāogěi wǒ lái tuī ba.",
+          "pr": "저 차이 뚜이 마! 리 덩지 하이 여우 쓰스 펀중 너, 니 셴 촨 커우 치 셰훠얼, 덩지샹 예 자오게이 워 라이 투이 바.",
+          "tip": "喘口气의 喘(3성)과 口(3성)가 이어질 때 앞의 喘을 2성(촨)으로 올려 촨 커우 치로 읽습니다.",
+          "as": 360.362,
+          "ae": 367.145,
+          "blocks": [
+            {
+              "as": 360.372,
+              "ae": 361.425,
+              "en": "这才对嘛！"
+            },
+            {
+              "as": 361.907,
+              "ae": 363.65,
+              "en": "离登机还有四十分钟呢，"
+            },
+            {
+              "as": 363.882,
+              "ae": 365.237,
+              "en": "你先喘口气歇会儿，"
+            },
+            {
+              "as": 365.507,
+              "ae": 367.105,
+              "en": "登机箱也交给我来推吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "길 위에서 친절한 분들을 만나면 타이어 펑크조차 소중한 경험이 되네요. 자, 이제 함께 탑승구로 가요!",
+          "text": "只要一路上遇到热心人，连爆胎都能变成一段难忘的经历呢。走吧，咱们一起去登机口！",
+          "ipa": "Zhǐyào yílùshang yùdào rèxīnrén, lián bàotāi dōu néng biànchéng yí duàn nánwàng de jīnglì ne. Zǒu ba, zánmen yìqǐ qù dēngjīkǒu!",
+          "pr": "즈야오 이루상 위다오 러신런, 롄 바오타이 더우 넝 볜청 이 돤 난왕 더 징리 너. 저우 바, 잔먼 이치 취 덩지커우!",
+          "tip": "一段은 4성(duàn) 앞 一가 2성(yí)으로 변하며, 一起는 3성(qǐ) 앞이라 4성(yì)으로 강하게 내립니다.",
+          "as": 367.946,
+          "ae": 375.579,
+          "blocks": [
+            {
+              "as": 367.956,
+              "ae": 369.871,
+              "en": "只要一路上遇到热心人，"
+            },
+            {
+              "as": 370.066,
+              "ae": 371.402,
+              "en": "连爆胎都能变成"
+            },
+            {
+              "as": 371.403,
+              "ae": 373.821,
+              "en": "一段难忘的经历呢。走吧，"
+            },
+            {
+              "as": 374.054,
+              "ae": 375.539,
+              "en": "咱们一起去登机口！"
             }
           ]
         }
       ]
     }
-  }
+  },
+  "localized_cjk": true
 }

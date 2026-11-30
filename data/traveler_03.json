@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/traveler_03_en.mp3",
-      "audioDuration": 190.25,
+      "audioDuration": 329.64,
       "lines": [
         {
           "ep": "#01",
@@ -1109,12 +1109,747 @@
               "en": "and enjoy your night!"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "Server",
+          "gender": "f",
+          "ko": "다시 한번 감사드리고 산책 즐겁게 하세요! 나중에 따뜻한 게 당기시면 저 다리 바로 지나서 아늑한 심야 베이커리가 있어요.",
+          "text": "Thanks again, and enjoy your walk! If you crave something warm later, there's a cozy late-night bakery right past that bridge.",
+          "ipa": "/θæŋks əˈɡɛn, ænd ɪnˈdʒɔɪ jʊɹ wɔk! ɪf ju kɹeɪv ˈsʌmθɪŋ wɔɹm ˈleɪɾɚ, ðɛɹz ə ˈkoʊzi ˌleɪtˈnaɪt ˈbeɪkɚi ˌɹaɪt ˈpæst ðæt bɹɪdʒ./",
+          "pr": "땡쓰 어겐, 앤 인조이 여 워크! 이프 유 크레이브 썸띵 웜 레이러, 데어즈 어 코지 레잇나잇 베이커리 라잇 패스트 댓 브릿지.",
+          "tip": "crave는 '간절히 당기다'라는 뜻이며, right past는 '바로 지나서'를 뜻합니다.",
+          "as": 190.298,
+          "ae": 197.418,
+          "blocks": [
+            {
+              "as": 190.308,
+              "ae": 191.123,
+              "en": "Thanks again,"
+            },
+            {
+              "as": 191.193,
+              "ae": 192.273,
+              "en": "and enjoy your walk!"
+            },
+            {
+              "as": 192.555,
+              "ae": 194.385,
+              "en": "If you crave something warm later,"
+            },
+            {
+              "as": 194.443,
+              "ae": 196.054,
+              "en": "there's a cozy late-night bakery"
+            },
+            {
+              "as": 196.055,
+              "ae": 197.378,
+              "en": "right past that bridge."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "휴, 아까 그쪽에서 소스를 두 번이나 확인해 줘서 정말 다행이야. 안 그랬으면 오늘 밤 내내 속이 완전히 뒤집어졌을 텐데.",
+          "text": "Whew, I'm so glad you double-checked the sauce back there, because my stomach would've been completely wrecked all night otherwise.",
+          "ipa": "/fju, aɪm soʊ ɡlæd ju ˈdʌbəlˌtʃɛkt ðə sɔs bæk ðɛɹ, bɪˈkəz maɪ ˈstʌmɪk ˈwʊdəv bɪn kəmˈplitli ɹɛkt ɔl naɪt ˈʌðɚˌwaɪz./",
+          "pr": "휴, 아임 소 글래드 유 더블쳌트 더 쏘스 백 데어, 비커즈 마이 스터믹 우더브 빈 컴플릿리 렉트 올 나잇 아더와이즈.",
+          "tip": "would've been wrecked는 과거 사실의 반대를 가정하는 표현이며, 우더브로 약화됩니다.",
+          "as": 197.714,
+          "ae": 204.571,
+          "blocks": [
+            {
+              "as": 197.724,
+              "ae": 199.945,
+              "en": "Whew, I'm so glad you double-checked"
+            },
+            {
+              "as": 199.946,
+              "ae": 200.989,
+              "en": "the sauce back there,"
+            },
+            {
+              "as": 201.096,
+              "ae": 203.02,
+              "en": "because my stomach would've been completely"
+            },
+            {
+              "as": 203.021,
+              "ae": 204.531,
+              "en": "wrecked all night otherwise."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "미리 말하는 게 막연히 추측하는 것보다 항상 낫지. 솔직히 나도 몇 년 전 정신없던 경유 여행 때 호되게 겪고 배웠거든.",
+          "text": "Speaking up early always beats guessing, and honestly I learned that the hard way during a chaotic layover trip years ago.",
+          "ipa": "/ˈspikɪŋ ʌp ˈɝli ˈɔlweɪz bits ˈɡɛsɪŋ, ænd ˈɑnɪstli aɪ lɝnd ðæt ðə hɑɹd weɪ ˈdʊɹɪŋ ə keɪˈɑɾɪk ˈleɪˌoʊvɚ tɹɪp jɪɹz əˈɡoʊ./",
+          "pr": "스피킹 업 얼리 올웨이즈 비츠 게싱, 앤 어니슬리 아이 런드 댓 더 하드 웨이 듀링 어 케이아릭 레이오버 트립 이어즈 어고.",
+          "tip": "learn something the hard way는 '어렵게 호된 경험을 통해 깨닫다'라는 관용구입니다.",
+          "as": 204.866,
+          "ae": 211.198,
+          "blocks": [
+            {
+              "as": 204.876,
+              "ae": 207.128,
+              "en": "Speaking up early always beats guessing,"
+            },
+            {
+              "as": 207.336,
+              "ae": 208.322,
+              "en": "and honestly I learned"
+            },
+            {
+              "as": 208.323,
+              "ae": 209.309,
+              "en": "that the hard way during"
+            },
+            {
+              "as": 209.31,
+              "ae": 211.158,
+              "en": "a chaotic layover trip years ago."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "다리 조명 아래 허드슨강이 반짝이는 것 좀 봐. JFK로 길게 날아온 뒤에 맞는 이 선선한 밤바람이 정말 끝내준다.",
+          "text": "Look how the Hudson River sparkles under those bridge lights—this cool evening breeze feels incredible after our long flight into JFK.",
+          "ipa": "/lʊk haʊ ðə ˈhʌdsən ˈɹɪvɚ ˈspɑɹkəlz ˈʌndɚ ðoʊz bɹɪdʒ laɪts—ðɪs kul ˈivnɪŋ bɹiz filz ɪnˈkɹɛdəbəl ˈæftɚ aʊɚ lɔŋ flaɪt ˈɪntə ˌdʒeɪˌɛfˈkeɪ./",
+          "pr": "룩 하우 더 허드슨 리버 스파클즈 언더 도즈 브릿지 라이츠—디스 쿨 이브닝 브리즈 필즈 인크레더블 애프터 아워 롱 플라잇 인투 제이에프케이.",
+          "tip": "bridge lights에서 /dʒ/와 /l/이 이어질 때 끊지 않고 부드럽게 연결해 발음합니다.",
+          "as": 211.49,
+          "ae": 219.572,
+          "blocks": [
+            {
+              "as": 211.5,
+              "ae": 212.758,
+              "en": "Look how the Hudson River"
+            },
+            {
+              "as": 212.759,
+              "ae": 214.552,
+              "en": "sparkles under those bridge lights"
+            },
+            {
+              "as": 214.835,
+              "ae": 216.496,
+              "en": "this cool evening breeze feels"
+            },
+            {
+              "as": 216.497,
+              "ae": 218.458,
+              "en": "incredible after our long flight"
+            },
+            {
+              "as": 218.459,
+              "ae": 219.532,
+              "en": "into JFK."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "다리 건너 저 베이커리 가서 차 한잔 마시자. 이번엔 네가 직접 재료가 뭔지 물어볼 차례야.",
+          "text": "Let's cross over to that bakery for some tea, and this time it's your turn to ask about the ingredients yourself.",
+          "ipa": "/lɛts kɹɔs ˈoʊvɚ tə ðæt ˈbeɪkɚi fɚ sʌm ti, ænd ðɪs taɪm ɪts jʊɹ tɝn tu æsk əˈbaʊt ði ɪnˈɡɹidiənts jʊɹˈsɛlf./",
+          "pr": "렛츠 크로스 오버 터 댓 베이커리 퍼 썸 티, 앤 디스 타임 잇츠 여 턴 투 애스크 어바웃 디 인그리디언츠 여셀프.",
+          "tip": "the ingredients처럼 모음 앞의 the는 /ði/(디)로 발음하며 연음으로 자연스럽게 잇습니다.",
+          "as": 219.866,
+          "ae": 225.648,
+          "blocks": [
+            {
+              "as": 219.876,
+              "ae": 220.734,
+              "en": "Let's cross over"
+            },
+            {
+              "as": 220.735,
+              "ae": 221.484,
+              "en": "to that bakery"
+            },
+            {
+              "as": 221.485,
+              "ae": 222.228,
+              "en": "for some tea,"
+            },
+            {
+              "as": 222.398,
+              "ae": 223.509,
+              "en": "and this time it's your turn"
+            },
+            {
+              "as": 223.51,
+              "ae": 225.608,
+              "en": "to ask about the ingredients yourself."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "도전 받아들일게! 유제품 안 들어간 페이스트리가 먹고 싶은데, 안에 젤라틴이나 견과류 오일이 몰래 들어있지 않은지 꼭 확인할 거야.",
+          "text": "Challenge accepted! I'm craving a dairy-free pastry, and I'll make sure there's no hidden gelatin or nut oil lurking inside.",
+          "ipa": "/ˈtʃælɪndʒ ækˈsɛptɪd! aɪm ˈkɹeɪvɪŋ ə ˈdɛɹiˌfɹi ˈpeɪstɹi, ænd aɪl meɪk ʃʊɹ ðɛɹz noʊ ˈhɪdən ˈdʒɛlətɪn ɔɹ nʌt ɔɪl ˈlɝkɪŋ ɪnˈsaɪd./",
+          "pr": "챌린지 억셉티드! 아임 크레이빙 어 데어리프리 페이스트리, 앤 아일 메익 슈어 데어즈 노 히든 젤러틴 오어 넛 오일 러킹 인사이드.",
+          "tip": "dairy-free는 '유제품 미포함', lurking inside는 '안에 숨어 있는'이라는 생생한 묘사입니다.",
+          "as": 225.962,
+          "ae": 234.119,
+          "blocks": [
+            {
+              "as": 225.972,
+              "ae": 227.299,
+              "en": "Challenge accepted!"
+            },
+            {
+              "as": 227.582,
+              "ae": 229.687,
+              "en": "I'm craving a dairy-free pastry,"
+            },
+            {
+              "as": 229.844,
+              "ae": 231.618,
+              "en": "and I'll make sure there's no hidden"
+            },
+            {
+              "as": 231.619,
+              "ae": 234.079,
+              "en": "gelatin or nut oil lurking inside."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "안녕하세요! 여기 다크 초콜릿 타르트가 비건 메뉴인가요, 아니면 버터나 생크림이 들어가나요?",
+          "text": "Hi there! Could you tell me if your dark chocolate tart is vegan, or does it contain butter and heavy cream?",
+          "ipa": "/haɪ ðɛɹ! kʊd ju tɛl mi ɪf jʊɹ dɑɹk ˈtʃɑklət tɑɹt ɪz ˈviɡən, ɔɹ dʌz ɪt kənˈteɪn ˈbʌɾɚ ænd ˈhɛvi kɹim?/",
+          "pr": "하이 데어! 쿠쥬 텔 미 이프 여 다크 차클릿 타트 이즈 비건, 오어 더짓 컨테인 버러 앤 헤비 크림?",
+          "tip": "chocolate은 3음절이 아닌 2음절(/ˈtʃɑklət/)로 짧게 발음하고, butter는 플랩T로 냅니다.",
+          "as": 234.41,
+          "ae": 240.517,
+          "blocks": [
+            {
+              "as": 234.42,
+              "ae": 235.085,
+              "en": "Hi there!"
+            },
+            {
+              "as": 235.367,
+              "ae": 235.966,
+              "en": "Could you tell me"
+            },
+            {
+              "as": 235.967,
+              "ae": 237.103,
+              "en": "if your dark chocolate tart"
+            },
+            {
+              "as": 237.104,
+              "ae": 237.735,
+              "en": "is vegan,"
+            },
+            {
+              "as": 237.98,
+              "ae": 239.471,
+              "en": "or does it contain butter"
+            },
+            {
+              "as": 239.474,
+              "ae": 240.477,
+              "en": "and heavy cream?"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "Clerk",
+          "gender": "m",
+          "ko": "물어보시길 정말 잘하셨어요. 그 타르트에는 아몬드 가루랑 크림이 들어가서, 대신 레몬 로프 케이크를 추천해 드리고 싶네요.",
+          "text": "Good thing you asked—that tart uses almond flour and cream, so I'd steer you toward our lemon loaf instead.",
+          "ipa": "/ɡʊd θɪŋ ju æskt—ðæt tɑɹt ˈjuzɪz ˈɑmənd flaʊɚ ænd kɹim, soʊ aɪd stɪɹ ju tɔɹd aʊɚ ˈlɛmən loʊf ɪnˈstɛd./",
+          "pr": "굿 띵 유 애스크트—댓 타트 유지즈 아먼드 플라워 앤 크림, 소 아잇 스티어 유 토드 아워 레몬 로프 인스테드.",
+          "tip": "almond는 /l/이 묵음(/ˈɑmənd/)이고, steer someone toward는 '권유·안내하다'라는 뜻입니다.",
+          "as": 240.818,
+          "ae": 246.675,
+          "blocks": [
+            {
+              "as": 240.828,
+              "ae": 241.818,
+              "en": "Good thing you asked"
+            },
+            {
+              "as": 241.938,
+              "ae": 243.524,
+              "en": "that tart uses almond flour"
+            },
+            {
+              "as": 243.525,
+              "ae": 244.118,
+              "en": "and cream,"
+            },
+            {
+              "as": 244.4,
+              "ae": 245.399,
+              "en": "so I'd steer you toward"
+            },
+            {
+              "as": 245.4,
+              "ae": 246.635,
+              "en": "our lemon loaf instead."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "아몬드 가루 알려주셔서 감사해요! 혹시 그 레몬 로프는 땅콩이나 참깨가 들어간 제품과 같은 트레이에서 굽나요?",
+          "text": "Thanks for flagging the almond flour! Is that lemon loaf baked on the same tray as anything with peanuts or sesame?",
+          "ipa": "/θæŋks fɚ ˈflæɡɪŋ ði ˈɑmənd flaʊɚ! ɪz ðæt ˈlɛmən loʊf beɪkt ɑn ðə seɪm tɹeɪ æz ˈɛniˌθɪŋ wɪð ˈpinʌts ɔɹ ˈsɛsəmi?/",
+          "pr": "땡쓰 퍼 플래깅 디 아먼드 플라워! 이즈 댓 레몬 로프 베이크트 온 더 세임 트레이 애즈 애니띵 윋 피넛츠 오어 세서미?",
+          "tip": "flag는 '주의가 필요한 부분을 짚어 알리다'라는 뜻이고, sesame는 /ˈsɛsəmi/로 읽습니다.",
+          "as": 246.986,
+          "ae": 253.781,
+          "blocks": [
+            {
+              "as": 246.996,
+              "ae": 248.886,
+              "en": "Thanks for flagging the almond flour!"
+            },
+            {
+              "as": 249.168,
+              "ae": 250.467,
+              "en": "Is that lemon loaf baked"
+            },
+            {
+              "as": 250.468,
+              "ae": 251.442,
+              "en": "on the same tray"
+            },
+            {
+              "as": 251.443,
+              "ae": 253.741,
+              "en": "as anything with peanuts or sesame?"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "Clerk",
+          "gender": "m",
+          "ko": "전혀 아니에요. 시트러스 로프 케이크는 견과류 없는 별도 구역에서 굽고요, 원하시면 개별 포장도 해드릴 수 있어요.",
+          "text": "Not at all—we bake our citrus loaves in a separate nut-free zone, and I can wrap yours individually.",
+          "ipa": "/nɑt æt ɔl—wi beɪk aʊɚ ˈsɪtɹəs loʊvz ɪn ə ˈsɛpɚət nʌt fɹi zoʊn, ænd aɪ kæn ɹæp jʊɹz ˌɪndəˈvɪdʒuəli./",
+          "pr": "나랫올—위 베이크 아워 시트러스 로브즈 인 어 세퍼릿 넛프리 존, 앤 아이 캔 랩 유어즈 인더비주얼리.",
+          "tip": "Not at all은 t가 플랩T로 연음되어 '나랫올'처럼 들리며, separate는 형용사로 '-릿'입니다.",
+          "as": 254.09,
+          "ae": 259.672,
+          "blocks": [
+            {
+              "as": 254.1,
+              "ae": 254.777,
+              "en": "Not at all"
+            },
+            {
+              "as": 255.072,
+              "ae": 256.333,
+              "en": "we bake our citrus loaves"
+            },
+            {
+              "as": 256.334,
+              "ae": 257.727,
+              "en": "in a separate nut-free zone,"
+            },
+            {
+              "as": 258.048,
+              "ae": 259.632,
+              "en": "and I can wrap yours individually."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "너무 좋네요, 그럼 레몬 로프 한 조각이랑 캐모마일 티 두 잔 주세요. 전부 얼마인가요?",
+          "text": "That's awesome, I'll take one slice of lemon loaf and two chamomile teas, please—how much does everything come to?",
+          "ipa": "/ðæts ˈɔsəm, aɪl teɪk wʌn slaɪs əv ˈlɛmən loʊf ænd tu ˈkæməˌmil tiz, pliz—haʊ mʌtʃ dʌz ˈɛvɹiθɪŋ kʌm tu?/",
+          "pr": "댓츠 오썸, 아일 테익 원 슬라이섭 레몬 로프 앤 투 캐머밀 티즈, 플리즈—하우 머치 더즈 에브리띵 컴 투?",
+          "tip": "chamomile은 '캐모마일'(/ˈkæməˌmil/)로 읽으며, come to는 '총액이 ~가 되다'입니다.",
+          "as": 259.97,
+          "ae": 267.427,
+          "blocks": [
+            {
+              "as": 259.98,
+              "ae": 260.92,
+              "en": "That's awesome,"
+            },
+            {
+              "as": 261.14,
+              "ae": 262.538,
+              "en": "I'll take one slice of lemon"
+            },
+            {
+              "as": 262.539,
+              "ae": 265.295,
+              "en": "loaf and two chamomile teas, please"
+            },
+            {
+              "as": 265.515,
+              "ae": 267.387,
+              "en": "how much does everything come to?"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "Clerk",
+          "gender": "m",
+          "ko": "총 14달러 딱 떨어지네요. 위층 발코니로 올라가시면 강 전체가 한눈에 내려다보이니까 편하게 자리 잡으세요.",
+          "text": "Your total comes to fourteen dollars even, and feel free to head upstairs where the balcony overlooks the whole river.",
+          "ipa": "/jʊɹ ˈtoʊɾəl kʌmz tə ˌfɔɹˈtin ˈdɑlɚz ˈivən, ænd fil fɹi tə hɛd ˌʌpˈstɛɹz wɛɹ ðə ˈbælkəni ˌoʊvɚˈlʊks ðə hoʊl ˈɹɪvɚ./",
+          "pr": "여 토럴 컴즈 터 포틴 달러즈 이븐, 앤 필 프리 터 헤드 업스테어즈 웨어 더 밸커니 오버룩스 더 홀 리버.",
+          "tip": "even은 금액 뒤에서 '딱 떨어지는'을 뜻하고, overlook은 '내려다보다'라는 동사입니다.",
+          "as": 267.722,
+          "ae": 273.629,
+          "blocks": [
+            {
+              "as": 267.732,
+              "ae": 267.978,
+              "en": "Your total comes"
+            },
+            {
+              "as": 267.979,
+              "ae": 269.972,
+              "en": "to fourteen dollars even,"
+            },
+            {
+              "as": 270.255,
+              "ae": 270.828,
+              "en": "and feel free"
+            },
+            {
+              "as": 270.829,
+              "ae": 271.565,
+              "en": "to head upstairs"
+            },
+            {
+              "as": 271.566,
+              "ae": 273.589,
+              "en": "where the balcony overlooks the whole river."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "방금 카드 결제했어. 어색한 정적이나 불안한 추측 하나 없이 이렇게 매끄럽게 넘어가다니 믿겨?",
+          "text": "I just tapped my card—can you believe how effortlessly that went without a single awkward pause or nervous guess?",
+          "ipa": "/aɪ dʒʌst tæpt maɪ kɑɹd—kæn ju bɪˈliv haʊ ˈɛfɚtləsli ðæt wɛnt wɪˈðaʊt ə ˈsɪŋɡəl ˈɔkwɚd pɔz ɔɹ ˈnɝvəs ɡɛs?/",
+          "pr": "아이 저스트 탭트 마이 카드—캔 유 빌리브 하우 에퍼틀리슬리 댓 웬트 위다웃 어 싱걸 오쿼드 포즈 오어 너버스 게스?",
+          "tip": "tap은 비접촉 카드를 대고 결제할 때 쓰며, effortlessly는 /t/가 약하게 들립니다.",
+          "as": 273.938,
+          "ae": 280.296,
+          "blocks": [
+            {
+              "as": 273.948,
+              "ae": 275.275,
+              "en": "I just tapped my card"
+            },
+            {
+              "as": 275.433,
+              "ae": 276.919,
+              "en": "can you believe how effortlessly"
+            },
+            {
+              "as": 276.92,
+              "ae": 278.081,
+              "en": "that went without a single"
+            },
+            {
+              "as": 278.082,
+              "ae": 280.255,
+              "en": "awkward pause or nervous guess?"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "말투를 완전히 제대로 잡았더라. 따뜻하면서도 핵심만 딱 짚으니까 직원 입장에서도 도와주기가 열 배는 쉽거든.",
+          "text": "You completely nailed the tone—warm, direct, and specific, which makes it ten times easier for the staff to help.",
+          "ipa": "/ju kəmˈplitli neɪld ðə toʊn—wɔɹm, dɪˈɹɛkt, ænd spəˈsɪfɪk, wɪtʃ meɪks ɪt tɛn taɪmz ˈiziɚ fɚ ðə stæf tə hɛlp./",
+          "pr": "유 컴플릿리 네일드 더 톤—웜, 디렉트, 앤 스퍼시픽, 위치 메익씻 텐 타임즈 이지어 퍼 더 스태프 터 헬프.",
+          "tip": "nail something은 '완벽하게 해내다'라는 구어 표현이며, makes it은 연음으로 붙습니다.",
+          "as": 280.586,
+          "ae": 287.368,
+          "blocks": [
+            {
+              "as": 280.596,
+              "ae": 282.761,
+              "en": "You completely nailed the tone warm,"
+            },
+            {
+              "as": 282.981,
+              "ae": 284.486,
+              "en": "direct, and specific,"
+            },
+            {
+              "as": 284.781,
+              "ae": 285.929,
+              "en": "which makes it ten times"
+            },
+            {
+              "as": 285.93,
+              "ae": 287.328,
+              "en": "easier for the staff to help."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "솔직히 예전엔 내 식단 제한을 꺼낼 때마다 왠지 죄책감이 들었어. 마치 내가 까다롭게 구는 손님이라도 된 것처럼.",
+          "text": "Honestly, I used to feel weirdly guilty bringing up my restrictions, almost like I was being a high-maintenance customer.",
+          "ipa": "/ˈɑnɪstli, aɪ just tə fil ˈwɪɹdli ˈɡɪlti ˈbɹɪŋɪŋ ʌp maɪ ɹɪˈstɹɪkʃənz, ˈɔlmoʊst laɪk aɪ wəz ˈbiɪŋ ə ˌhaɪˈmeɪntənəns ˈkʌstəmɚ./",
+          "pr": "어니슬리, 아이 유스 터 필 위어들리 길티 브링잉 업 마이 리스트릭션즈, 올모스트 라이크 아이 워즈 비잉 어 하이메인터넌스 커스터머.",
+          "tip": "used to는 /just tə/(유스 터)로 줄어 발음되며, high-maintenance는 '손이 많이 가는'입니다.",
+          "as": 287.666,
+          "ae": 294.361,
+          "blocks": [
+            {
+              "as": 287.676,
+              "ae": 288.407,
+              "en": "Honestly,"
+            },
+            {
+              "as": 288.413,
+              "ae": 289.559,
+              "en": "I used to feel weirdly"
+            },
+            {
+              "as": 289.56,
+              "ae": 291.478,
+              "en": "guilty bringing up my restrictions,"
+            },
+            {
+              "as": 291.761,
+              "ae": 292.884,
+              "en": "almost like I was being"
+            },
+            {
+              "as": 292.885,
+              "ae": 294.321,
+              "en": "a high-maintenance customer."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "자기 건강 챙기는 게 왜 까다로운 거야. 제대로 된 주방이라면 나중에 허둥지둥하는 것보다 미리 아는 걸 훨씬 반기지.",
+          "text": "Looking out for your health isn't being picky at all, and solid kitchens would much rather know upfront than scramble later.",
+          "ipa": "/ˈlʊkɪŋ aʊt fɚ jʊɹ hɛlθ ˈɪzənt ˈbiɪŋ ˈpɪki æt ɔl, ænd ˈsɑlɪd ˈkɪtʃənz wʊd mʌtʃ ˈɹæðɚ noʊ ˌʌpˈfɹʌnt ðæn ˈskɹæmbəl ˈleɪɾɚ./",
+          "pr": "루킹 아웃 퍼 여 헬쓰 이즌트 비잉 피키 앳 올, 앤 솔리드 키친즈 우드 머치 래더 노 업프런트 댄 스크램블 레이러.",
+          "tip": "look out for는 '~을 챙기다·보호하다', upfront는 '미리·사전에'라는 뜻의 부사입니다.",
+          "as": 294.674,
+          "ae": 300.669,
+          "blocks": [
+            {
+              "as": 294.684,
+              "ae": 295.884,
+              "en": "Looking out for your health"
+            },
+            {
+              "as": 295.889,
+              "ae": 297.136,
+              "en": "isn't being picky at all,"
+            },
+            {
+              "as": 297.332,
+              "ae": 298.68,
+              "en": "and solid kitchens would much"
+            },
+            {
+              "as": 298.681,
+              "ae": 299.605,
+              "en": "rather know upfront"
+            },
+            {
+              "as": 299.606,
+              "ae": 300.629,
+              "en": "than scramble later."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "그 말 듣고 보니 진짜 그렇네! 이제 내일 테라스 점심이랑 거기 전체 알레르기 안내표 보는 게 완전 기대돼.",
+          "text": "That makes so much sense! Now I'm actually excited for tomorrow's patio lunch and checking out their full allergen guide.",
+          "ipa": "/ðæt meɪks soʊ mʌtʃ sɛns! naʊ aɪm ˈæktʃuəli ɪkˈsaɪɾɪd fɚ təˈmɑɹoʊz ˈpæɾioʊ lʌntʃ ænd ˈtʃɛkɪŋ aʊt ðɛɹ fʊl ˈælɚdʒən ɡaɪd./",
+          "pr": "댓 메익스 소 머치 센스! 나우 아임 액추얼리 익사이릿 퍼 투마로우즈 패리오 런치 앤 체킹 아웃 데어 풀 알러전 가이드.",
+          "tip": "patio(/ˈpæɾioʊ/)와 excited(/ɪkˈsaɪɾɪd/) 모두 모음 사이 t가 플랩T로 부드럽게 납니다.",
+          "as": 300.962,
+          "ae": 308.32,
+          "blocks": [
+            {
+              "as": 300.972,
+              "ae": 302.674,
+              "en": "That makes so much sense!"
+            },
+            {
+              "as": 302.957,
+              "ae": 304.443,
+              "en": "Now I'm actually excited"
+            },
+            {
+              "as": 304.444,
+              "ae": 306.012,
+              "en": "for tomorrow's patio lunch"
+            },
+            {
+              "as": 306.07,
+              "ae": 307.368,
+              "en": "and checking out their full"
+            },
+            {
+              "as": 307.369,
+              "ae": 308.279,
+              "en": "allergen guide."
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "까먹기 전에 내일 첼시 마켓 구경 가기 전에 휴대폰에 핵심 알레르기 표현 몇 개 저장해 둘게.",
+          "text": "Before I forget, let me save key allergy phrases on my phone before we explore Chelsea Market tomorrow.",
+          "ipa": "/bɪˈfɔɹ aɪ fɚˈɡɛt, lɛt mi seɪv ki ˈælɚdʒi ˈfɹeɪzɪz ɑn maɪ foʊn bɪˈfɔɹ wi ɪkˈsplɔɹ ˈtʃɛlsi ˈmɑɹkɪt təˈmɑɹoʊ./",
+          "pr": "비포어 아이 퍼겟, 렛 미 세이브 키 알러지 프레이지즈 온 마이 폰 비포어 위 익스플로어 첼시 마켓 투마로우.",
+          "tip": "let me는 회화에서 '레미'처럼 줄여 발음하고, phrases는 복수형 /-zɪz/를 살려 줍니다.",
+          "as": 308.618,
+          "ae": 314.375,
+          "blocks": [
+            {
+              "as": 308.628,
+              "ae": 309.693,
+              "en": "Before I forget,"
+            },
+            {
+              "as": 309.875,
+              "ae": 310.986,
+              "en": "let me save key allergy"
+            },
+            {
+              "as": 310.987,
+              "ae": 312.086,
+              "en": "phrases on my phone"
+            },
+            {
+              "as": 312.087,
+              "ae": 314.335,
+              "en": "before we explore Chelsea Market tomorrow."
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "Jiyeon",
+          "gender": "f",
+          "ko": "센스 있는 여행 파트너가 어떤 가이드북보다 낫네. 오늘 밤은 벌써 몇 년 동안 웃으며 떠올릴 추억 같아.",
+          "text": "Having a thoughtful travel partner beats any guidebook, and tonight already feels like a memory we'll laugh about for years.",
+          "ipa": "/ˈhævɪŋ ə ˈθɔtfəl ˈtʃɹævəl ˈpɑɹtnɚ bits ˈɛni ˈɡaɪdˌbʊk, ænd təˈnaɪt ɔlˈɹɛdi filz laɪk ə ˈmɛmɚi wil læf əˈbaʊt fɚ jɪɹz./",
+          "pr": "해빙 어 쏫펄 트래블 파트너 비츠 애니 가이드북, 앤 투나잇 올레디 필즈 라이크 어 메모리 윌 래프 어바웃 퍼 이어즈.",
+          "tip": "laugh about은 /læf əˈbaʊt/가 연음되어 '래퍼바웃'처럼 들리고, travel은 /tɹ/로 시작합니다.",
+          "as": 314.666,
+          "ae": 321.698,
+          "blocks": [
+            {
+              "as": 314.676,
+              "ae": 316.447,
+              "en": "Having a thoughtful travel partner"
+            },
+            {
+              "as": 316.448,
+              "ae": 317.603,
+              "en": "beats any guidebook,"
+            },
+            {
+              "as": 317.824,
+              "ae": 319.409,
+              "en": "and tonight already feels"
+            },
+            {
+              "as": 319.41,
+              "ae": 320.658,
+              "en": "like a memory we'll laugh"
+            },
+            {
+              "as": 320.662,
+              "ae": 321.658,
+              "en": "about for years."
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "Minjun",
+          "gender": "m",
+          "ko": "동의해! 오늘 밤 맨해튼 스카이라인을 바라보면서, 안전한 식사와 좋은 동행, 그리고 잊지 못할 뉴욕 여행을 위하여!",
+          "text": "Agreed! Looking at the Manhattan skyline tonight, here's to safe meals, good company, and an unforgettable New York trip.",
+          "ipa": "/əˈɡɹid! ˈlʊkɪŋ æt ðə mænˈhæɾən ˈskaɪˌlaɪn təˈnaɪt, hɪɹz tə seɪf milz, ɡʊd ˈkʌmpəni, ænd ən ˌʌnfɚˈɡɛɾəbəl nu jɔɹk tɹɪp./",
+          "pr": "어그리드! 루킹 앳 더 맨해른 스카이라인 투나잇, 히어즈 터 세이프 밀즈, 굿 컴퍼니, 앤 언 언퍼게러블 뉴욕 트립.",
+          "tip": "here's to ~는 건배하거나 기념할 때 쓰며, Manhattan과 unforgettable에 플랩T가 적용됩니다.",
+          "as": 322.01,
+          "ae": 329.38,
+          "blocks": [
+            {
+              "as": 322.02,
+              "ae": 322.66,
+              "en": "Agreed!"
+            },
+            {
+              "as": 322.942,
+              "ae": 325.01,
+              "en": "Looking at the Manhattan skyline tonight,"
+            },
+            {
+              "as": 325.317,
+              "ae": 327.373,
+              "en": "here's to safe meals, good company,"
+            },
+            {
+              "as": 327.58,
+              "ae": 329.34,
+              "en": "and an unforgettable New York trip."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/traveler_03_ja.mp3",
-      "audioDuration": 281.71,
+      "audioDuration": 478.68,
       "lines": [
         {
           "ep": "#01",
@@ -2190,12 +2925,747 @@
               "en": "どうぞ素敵な夜をお過ごしください。"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "店員",
+          "gender": "f",
+          "ko": "저야말로요, 산책 즐겁게 다녀오세요! 혹시 나중에 따뜻한 게 드시고 싶어지면 저 다리 건너자마자 모퉁이에 심야 베이커리가 있어요.",
+          "text": "こちらこそ、お散歩楽しんできてくださいね！もし後で温かいものが欲しくなったら、あの橋を渡ってすぐの角に深夜ベーカリーがありますよ。",
+          "ipa": "こちらこそ、 おさんぽ たのしんで きて くださいね！ もし あとで あたたかい ものが ほしく なったら、 あの はしを わたって すぐの かどに しんや べーかりーが ありますよ。",
+          "pr": "코치라코소, 오산포 타노신데 키테 쿠다사이네! 모시 아토데 아타타카이 모노가 호시쿠 낫타라, 아노 하시오 와탓테 스구노 카도니 신야 베카리가 아리마스요.",
+          "tip": "「〜てみてください」와 달리「〜てきてください」는 다녀오라는 뉘앙스를 줍니다.",
+          "as": 281.837,
+          "ae": 292.844,
+          "blocks": [
+            {
+              "as": 281.847,
+              "ae": 282.562,
+              "en": "こちらこそ、"
+            },
+            {
+              "as": 282.782,
+              "ae": 284.974,
+              "en": "お散歩楽しんできてくださいね！"
+            },
+            {
+              "as": 285.782,
+              "ae": 287.543,
+              "en": "もし後で温かいものが"
+            },
+            {
+              "as": 287.544,
+              "ae": 288.562,
+              "en": "欲しくなったら、"
+            },
+            {
+              "as": 288.67,
+              "ae": 290.862,
+              "en": "あの橋を渡ってすぐの角に"
+            },
+            {
+              "as": 290.894,
+              "ae": 292.804,
+              "en": "深夜ベーカリーがありますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "휴, 아까 식당에서 소스를 꼼꼼히 확인해 줘서 정말 살았어. 안 그랬으면 오늘 밤 내내 배탈 나서 누워 있을 뻔했잖아.",
+          "text": "ふう、さっきお店でソースを念入りに確認してくれて本当に助かったわ。じゃないと今夜はずっとお腹を壊して寝込んでたところよ。",
+          "ipa": "ふう、 さっき おみせで そーすを ねんいりに かくにんして くれて ほんとうに たすかったわ。 じゃないと こんやは ずっと おなかを こわして ねこんでた ところよ。",
+          "pr": "후우, 삿키 오미세데 소오스오 넨이리니 카쿠닌시테 쿠레테 혼토니 타스캇타와. 자나이토 콘야와 즛토 오나카오 코와시테 네콘데타 토코로요.",
+          "tip": "「〜たところだ」는 '하마터면 ~할 뻔했다'는 아찔한 상황을 강조하는 회화체입니다.",
+          "as": 293.667,
+          "ae": 303.95,
+          "blocks": [
+            {
+              "as": 293.677,
+              "ae": 296.535,
+              "en": "ふう、さっきお店でソースを念入りに"
+            },
+            {
+              "as": 296.536,
+              "ae": 299.192,
+              "en": "確認してくれて本当に助かったわ。"
+            },
+            {
+              "as": 300.0,
+              "ae": 302.073,
+              "en": "じゃないと今夜はずっとお腹を"
+            },
+            {
+              "as": 302.074,
+              "ae": 303.909,
+              "en": "壊して寝込んでたところよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "어림짐작으로 시키는 것보다 먼저 물어보는 게 최고야. 솔직히 나도 몇 년 전 정신없던 환승 여행 때 크게 데어 보고 배웠거든.",
+          "text": "当てずっぽうに頼むより先に聞くのが一番だよ。正直、僕も数年前の慌ただしい乗り継ぎ旅で痛い目を見て学んだんだ。",
+          "ipa": "あてずっぽうに たのむより さきに きくのが いちばんだよ。 しょうじき、 ぼくも すうねんまえの あわただしい のりつぎたびで いたいめを みて まなんだんだ。",
+          "pr": "아테즛포니 타노무요리 사키니 키쿠노가 이치반다요. 쇼지키, 보쿠모 수넨마에노 아와타다시이 노리츠기타비데 이타이메오 미테 마난단다.",
+          "tip": "「痛い目を見る(いたいめをみる)」는 '호된 꼴을 당하다, 쓴맛을 보다'라는 관용구입니다.",
+          "as": 304.754,
+          "ae": 313.587,
+          "blocks": [
+            {
+              "as": 304.764,
+              "ae": 306.466,
+              "en": "当てずっぽうに頼むより先に"
+            },
+            {
+              "as": 306.466,
+              "ae": 309.179,
+              "en": "聞くのが一番だよ。正直、"
+            },
+            {
+              "as": 309.499,
+              "ae": 311.966,
+              "en": "僕も数年前の慌ただしい乗り継ぎ旅で"
+            },
+            {
+              "as": 311.966,
+              "ae": 313.546,
+              "en": "痛い目を見て学んだんだ。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "다리 조명을 받아서 스미다강이 반짝반짝 빛나고 있어. 하네다에서 길게 이동한 뒤에 맞는 이 밤바람이 정말 최고로 상쾌하네.",
+          "text": "橋のライトに照らされて隅田川がキラキラ光ってるよ。羽田からの長い移動のあとに浴びるこの夜風が最高に気持ちいいね。",
+          "ipa": "はしの らいとに てらされて すみだがわが きらきら ひかってるよ。 はねだからの ながい いどうの あとに あびる この よかぜが さいこうに きもちいいね。",
+          "pr": "하시노 라이토니 테라사레테 스미다가와가 키라키라 히캇테루요. 하네다카라노 나가이 이도노 아토니 아비루 코노 요카제가 사이코니 키모치이이네.",
+          "tip": "「照らされる」는 수동형으로 '조명을 받다'이며, 「浴びる」는 바람이나 햇빛을 쐴 때 씁니다.",
+          "as": 314.307,
+          "ae": 323.94,
+          "blocks": [
+            {
+              "as": 314.317,
+              "ae": 315.973,
+              "en": "橋のライトに照らされて"
+            },
+            {
+              "as": 315.979,
+              "ae": 318.22,
+              "en": "隅田川がキラキラ光ってるよ。"
+            },
+            {
+              "as": 319.027,
+              "ae": 321.013,
+              "en": "羽田からの長い移動のあとに"
+            },
+            {
+              "as": 321.014,
+              "ae": 323.899,
+              "en": "浴びるこの夜風が最高に気持ちいいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "다리 건너 저 베이커리 가서 차 한잔하자. 이번에는 지연이가 직접 점원한테 재료를 물어볼 차례야.",
+          "text": "橋を渡ってあのベーカリーでお茶しようよ。今度はジヨンが自分で店員さんに材料を聞いてみる番だね。",
+          "ipa": "はしを わたって あの べーかりーで おちゃしようよ。 こんどは じよんが じぶんで てんいんさんに ざいりょうを きいてみる ばんだね。",
+          "pr": "하시오 와탓테 아노 베카리데 오차시요요. 콘도와 지욘가 지분데 텐인산니 자이료오 키이테미루 반다네.",
+          "tip": "「〜てみる番だ」는 '~해 볼 차례다'라는 뜻으로 상대를 가볍게 격려할 때 자연스럽습니다.",
+          "as": 324.746,
+          "ae": 332.004,
+          "blocks": [
+            {
+              "as": 324.756,
+              "ae": 326.584,
+              "en": "橋を渡ってあのベーカリーで"
+            },
+            {
+              "as": 326.584,
+              "ae": 327.496,
+              "en": "お茶しようよ。"
+            },
+            {
+              "as": 328.179,
+              "ae": 330.27,
+              "en": "今度はジヨンが自分で店員さんに"
+            },
+            {
+              "as": 330.272,
+              "ae": 331.964,
+              "en": "材料を聞いてみる番だね。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "도전 받아들일게! 유제품이 빠진 구운 과자가 먹고 싶으니까, 젤라틴이나 견과류 오일이 숨어 있지 않은지 확실히 확인해 볼게.",
+          "text": "受けて立つわ！乳製品抜きの焼き菓子が食べたいから、ゼラチンやナッツオイルが隠れていないかちゃんと確認してみるね。",
+          "ipa": "うけて たつわ！ にゅうせいひんぬきの やきがしが たべたいから、 ぜらちんや なっつおいるが かくれて いないか ちゃんと かくにんして みるね。",
+          "pr": "우케테 타츠와! 뉴세이힌누키노 야키가시가 타베타이카라, 제라친야 낫츠오이루가 카쿠레테 이나이카 찬토 카쿠닌시테 미루네.",
+          "tip": "「受けて立つ」는 '도전을 받아들이다', 「〜抜き(ぬき)」는 특정 재료를 뺀 메뉴를 말할 때 씁니다.",
+          "as": 332.763,
+          "ae": 341.833,
+          "blocks": [
+            {
+              "as": 332.773,
+              "ae": 333.826,
+              "en": "受けて立つわ！"
+            },
+            {
+              "as": 334.633,
+              "ae": 336.431,
+              "en": "乳製品抜きの焼き菓子が"
+            },
+            {
+              "as": 336.432,
+              "ae": 337.351,
+              "en": "食べたいから、"
+            },
+            {
+              "as": 337.458,
+              "ae": 339.531,
+              "en": "ゼラチンやナッツオイルが隠れて"
+            },
+            {
+              "as": 339.532,
+              "ae": 341.793,
+              "en": "いないかちゃんと確認してみるね。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "안녕하세요! 여기 다크 초콜릿 타르트는 비건 메뉴인가요, 아니면 버터나 생크림이 들어가나요?",
+          "text": "こんばんは！こちらのダークチョコレートタルトはヴィーガン対応ですか、それともバターや生クリームが使われていますか。",
+          "ipa": "こんばんは！ こちらの だーく ちょこれーと たるとは ゔぃーがん たいおうですか、 それとも ばたーや なまくりーむが つかわれて いますか。",
+          "pr": "콘반와! 코치라노 다아쿠 초코레토 타루토와 비간 타이오데스카, 소레토모 바타야 나마쿠리무가 츠카와레테 이마스카.",
+          "tip": "「〜対応(たいおう)」는 '해당 조건(비건·알레르기 등)에 맞춘 메뉴인지' 물을 때 매우 유용합니다.",
+          "as": 342.701,
+          "ae": 351.371,
+          "blocks": [
+            {
+              "as": 342.711,
+              "ae": 343.476,
+              "en": "こんばんは！"
+            },
+            {
+              "as": 344.334,
+              "ae": 346.426,
+              "en": "こちらのダークチョコレートタルトは"
+            },
+            {
+              "as": 346.459,
+              "ae": 347.989,
+              "en": "ヴィーガン対応ですか、"
+            },
+            {
+              "as": 348.096,
+              "ae": 350.044,
+              "en": "それともバターや生クリームが"
+            },
+            {
+              "as": 350.045,
+              "ae": 351.331,
+              "en": "使われていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "店員",
+          "gender": "m",
+          "ko": "물어봐 주셔서 정말 다행이에요. 그 타르트에는 아몬드 가루와 생크림이 들어가서, 대신 레몬 파운드케이크를 추천해 드릴게요.",
+          "text": "聞いてくださってよかったです。そちらはアーモンドパウダーと生クリーム入りなので、代わりにレモンパウンドケーキがおすすめですよ。",
+          "ipa": "きいて くださって よかったです。 そちらは あーもんど ぱうだーと なまくりーむいりなので、 かわりに れもん ぱうんどけーきが おすすめですよ。",
+          "pr": "키이테 쿠다삿테 요캇타데스. 소치라와 아몬도 파우다토 나마쿠리무이리나노데, 카와리니 레몬 파운도케키가 오스스메데스요.",
+          "tip": "「〜入り(いり)」는 명사 뒤에 붙여 '~가 들어간 제품'이라는 뜻으로 식당에서 자주 쓰입니다.",
+          "as": 352.178,
+          "ae": 360.536,
+          "blocks": [
+            {
+              "as": 352.188,
+              "ae": 353.953,
+              "en": "聞いてくださってよかったです。"
+            },
+            {
+              "as": 354.673,
+              "ae": 356.184,
+              "en": "そちらはアーモンドパウダーと"
+            },
+            {
+              "as": 356.185,
+              "ae": 357.453,
+              "en": "生クリーム入りなので、"
+            },
+            {
+              "as": 357.811,
+              "ae": 359.491,
+              "en": "代わりにレモンパウンドケーキが"
+            },
+            {
+              "as": 359.491,
+              "ae": 360.496,
+              "en": "おすすめですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "아몬드 알려주셔서 정말 감사해요! 혹시 그 레몬 케이크는 땅콩이나 깨가 들어간 제품과 같은 오븐 팬에서 굽나요?",
+          "text": "アーモンドを教えてくださって助かります！そのレモンケーキは、ピーナッツやゴマを使った商品と同じ天板で焼いていますか。",
+          "ipa": "あーもんどを おしえて くださって たすかります！ その れもんけーきは、 ぴーなっつや ごまを つかった しょうひんと おなじ てんばんで やいて いますか。",
+          "pr": "아몬도오 오시에테 쿠다삿테 타스카리마스! 소노 레몬케키와, 피낫츠야 고마오 츠캇타 쇼힌토 오나지 텐반데 야이테 이마스카.",
+          "tip": "「天板(てんばん)」은 베이킹 오븐 트레이를 뜻하며, 굽다(焼く)와 함께 세트로 외우면 좋습니다.",
+          "as": 361.289,
+          "ae": 370.759,
+          "blocks": [
+            {
+              "as": 361.299,
+              "ae": 362.457,
+              "en": "アーモンドを教えて"
+            },
+            {
+              "as": 362.458,
+              "ae": 363.901,
+              "en": "くださって助かります！"
+            },
+            {
+              "as": 364.709,
+              "ae": 366.064,
+              "en": "そのレモンケーキは、"
+            },
+            {
+              "as": 366.309,
+              "ae": 368.569,
+              "en": "ピーナッツやゴマを使った商品と"
+            },
+            {
+              "as": 368.57,
+              "ae": 370.719,
+              "en": "同じ天板で焼いていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "店員",
+          "gender": "m",
+          "ko": "아니요, 시트러스 계열 구운 과자는 견과류를 쓰지 않는 전용 구역에서 굽고요, 원하시면 개별 밀봉 포장도 해드릴 수 있어요.",
+          "text": "いいえ、柑橘系の焼き菓子はナッツ類を扱わない専用エリアで焼いていまして、個別に密封包装でお渡しできますよ。",
+          "ipa": "いいえ、 かんきつけいの やきがしは なっつるいを あつかわない せんよう えりあで やいて いまして、 こべつに みっぷう ほうそうで おわたし できますよ。",
+          "pr": "이이에, 칸키츠케이노 야키가시와 낫츠루이오 아츠카와나이 센요 에리아데 야이테 이마시테, 코베츠니 밋푸 호소데 오와타시 데키마스요.",
+          "tip": "「扱う(あつかう)」는 '취급하다/사용하다'로, 알레르기 유발 식재료를 다루는지 설명할 때 씁니다.",
+          "as": 371.57,
+          "ae": 379.715,
+          "blocks": [
+            {
+              "as": 371.58,
+              "ae": 374.383,
+              "en": "いいえ、柑橘系の焼き菓子はナッツ類を"
+            },
+            {
+              "as": 374.383,
+              "ae": 376.67,
+              "en": "扱わない専用エリアで焼いていまして、"
+            },
+            {
+              "as": 377.015,
+              "ae": 379.675,
+              "en": "個別に密封包装でお渡しできますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "정말 안심이네요! 그럼 레몬 케이크 한 조각이랑 캐모마일 티 두 잔 주세요. 전부 얼마인가요?",
+          "text": "それは安心ですね！ではレモンケーキを一切れとカモミールティーを二つお願いします。全部でおいくらになりますか。",
+          "ipa": "それは あんしん ですね！ では れもんけーきを ひときれと かもみーるてぃーを ふたつ おねがいします。 ぜんぶで おいくらに なりますか。",
+          "pr": "소레와 안신데스네! 데와 레몬케키오 히토키레토 카모미루티오 후타츠 오네가이시마스. 젠부데 오이쿠라니 나리마스카.",
+          "tip": "「一切れ(ひときれ)」는 자른 케이크나 빵 조각을 세는 단위이며, 「おいくら」는 정중한 가격 문의입니다.",
+          "as": 380.489,
+          "ae": 389.909,
+          "blocks": [
+            {
+              "as": 380.499,
+              "ae": 382.051,
+              "en": "それは安心ですね！"
+            },
+            {
+              "as": 382.859,
+              "ae": 384.707,
+              "en": "ではレモンケーキを一切れと"
+            },
+            {
+              "as": 384.708,
+              "ae": 387.051,
+              "en": "カモミールティーを二つお願いします。"
+            },
+            {
+              "as": 387.859,
+              "ae": 389.869,
+              "en": "全部でおいくらになりますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "店員",
+          "gender": "m",
+          "ko": "계산은 딱 1,800엔입니다. 2층 테라스석으로 올라가시면 강 전체가 내려다보이니까 편하게 이용하세요.",
+          "text": "お会計はちょうど千八百円になります。二階のテラス席に上がっていただくと川全体が見渡せますので、ぜひそちらへどうぞ。",
+          "ipa": "おかいけいは ちょうど せんはっぴゃくえんに なります。 にかいの てらすせきに あがって いただくと かわ ぜんたいが みわたせますので、 ぜひ そちらへ どうぞ。",
+          "pr": "오카이케이와 초도 센핫퍄쿠엔니 나리마스. 니카이노 테라스세키니 아갓테 이타다쿠토 카와 젠타이가 미와타세마스노데, 제히 소치라에 도조.",
+          "tip": "「千八百(せんはっぴゃく)」의 促音(っ)과 반탁음(ぴゃ) 발음 변화에 주의하세요.",
+          "as": 390.722,
+          "ae": 400.017,
+          "blocks": [
+            {
+              "as": 390.732,
+              "ae": 392.947,
+              "en": "お会計はちょうど千八百円に"
+            },
+            {
+              "as": 392.947,
+              "ae": 393.585,
+              "en": "なります。"
+            },
+            {
+              "as": 394.292,
+              "ae": 395.828,
+              "en": "二階のテラス席に上がって"
+            },
+            {
+              "as": 395.829,
+              "ae": 398.16,
+              "en": "いただくと川全体が見渡せますので、"
+            },
+            {
+              "as": 398.58,
+              "ae": 399.977,
+              "en": "ぜひそちらへどうぞ。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "방금 터치 결제 마쳤어. 어색한 침묵이나 불안한 어림짐작도 없이 이렇게 매끄럽게 주문하다니 믿기지가 않아.",
+          "text": "今タッチ決済を済ませたところよ。気まずい沈黙も不安な当てずっぽうもなく、こんなにスムーズに注文できるなんて信じられないわ。",
+          "ipa": "いま たっちけっさいを すませた ところよ。 きまずい ちんもくも ふあんな あてずっぽうもなく、 こんなに すむーずに ちゅうもん できるなんて しんじられないわ。",
+          "pr": "이마 탓치켓사이오 스마세타 토코로요. 키마즈이 친모쿠모 후안나 아테즛포모 나쿠, 콘나니 스무즈니 추몬 데키루난테 신지라레나이와.",
+          "tip": "「〜たところ」는 '방금 ~했다'는 뜻이고, 「気まずい」는 '어색하고 민망한'이라는 형용사입니다.",
+          "as": 400.769,
+          "ae": 410.863,
+          "blocks": [
+            {
+              "as": 400.779,
+              "ae": 403.194,
+              "en": "今タッチ決済を済ませたところよ。"
+            },
+            {
+              "as": 404.039,
+              "ae": 405.649,
+              "en": "気まずい沈黙も不安な"
+            },
+            {
+              "as": 405.65,
+              "ae": 406.969,
+              "en": "当てずっぽうもなく、"
+            },
+            {
+              "as": 407.176,
+              "ae": 408.324,
+              "en": "こんなにスムーズに"
+            },
+            {
+              "as": 408.325,
+              "ae": 410.823,
+              "en": "注文できるなんて信じられないわ。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "말투가 정말 완벽했어. 정중하면서도 요점이 명확하니까 점원 입장에서도 열 배는 더 도와주기 쉬워지거든.",
+          "text": "聞き方のトーンが完璧だったよ。丁寧で要点がはっきりしているから、店員さんのほうも十倍対応しやすくなるんだ。",
+          "ipa": "ききかたの とーんが かんぺき だったよ。 ていねいで ようてんが はっきりして いるから、 てんいんさんの ほうも じゅうばい たいおう しやすく なるんだ。",
+          "pr": "키키카타노 톤가 칸페키닷타요. 테이네이데 요텐가 핫키리시테 이루카라, 텐인산노 호모 주바이 타이오 시야스쿠 나룬다.",
+          "tip": "「〜やすい」는 동사 마스형 뒤에 붙어 '~하기 쉽다'라는 뜻의 형용사를 만듭니다.",
+          "as": 411.674,
+          "ae": 419.957,
+          "blocks": [
+            {
+              "as": 411.684,
+              "ae": 413.649,
+              "en": "聞き方のトーンが完璧だったよ。"
+            },
+            {
+              "as": 414.382,
+              "ae": 416.624,
+              "en": "丁寧で要点がはっきりしているから、"
+            },
+            {
+              "as": 416.844,
+              "ae": 418.487,
+              "en": "店員さんのほうも十倍"
+            },
+            {
+              "as": 418.487,
+              "ae": 419.916,
+              "en": "対応しやすくなるんだ。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "솔직히 예전에는 식단 제한 이야기를 꺼낼 때마다 괜히 내가 까다로운 손님이 된 것 같아서 미안한 마음이 들었거든.",
+          "text": "正直なところ、昔は食事制限のことを切り出すたびに、自分がわがままな客になった気がして後ろめたかったのよね。",
+          "ipa": "しょうじきな ところ、 むかしは しょくじ せいげんの ことを きりだす たびに、 じぶんが わがままな きゃくに なった きがして うしろめたかったのよね。",
+          "pr": "쇼지키나 토코로, 무카시와 쇼쿠지 세이겐노 코토오 키리다스 타비니, 지분가 와가마마나 캬쿠니 낫타 키가시테 우시로메타캇타노요네.",
+          "tip": "「切り出す(きりだす)」는 조심스럽게 말을 꺼내다, 「後ろめたい」는 찔리고 미안하다는 뜻입니다.",
+          "as": 420.675,
+          "ae": 429.583,
+          "blocks": [
+            {
+              "as": 420.685,
+              "ae": 421.925,
+              "en": "正直なところ、"
+            },
+            {
+              "as": 422.195,
+              "ae": 424.231,
+              "en": "昔は食事制限のことを"
+            },
+            {
+              "as": 424.232,
+              "ae": 425.275,
+              "en": "切り出すたびに、"
+            },
+            {
+              "as": 425.383,
+              "ae": 427.568,
+              "en": "自分がわがままな客になった気が"
+            },
+            {
+              "as": 427.569,
+              "ae": 429.543,
+              "en": "して後ろめたかったのよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "자기 몸을 챙기는 건 절대 유난 떠는 게 아니야. 제대로 된 가게라면 나중에 당황하는 것보다 처음부터 아는 걸 훨씬 좋아할걸.",
+          "text": "自分の体を守るのはわがままなんかじゃないよ。ちゃんとしたお店なら、後から慌てるより最初に知っておきたいはずさ。",
+          "ipa": "じぶんの からだを まもるのは わがまま なんかじゃないよ。 ちゃんとした おみせなら、 あとから あわてるより さいしょに しって おきたい はずさ。",
+          "pr": "지분노 카라다오 마모루노와 와가마마 난카자나이요. 찬토시타 오미세나라, 아토카라 아와테루요리 사이쇼니 싯테 오키타이 하즈사.",
+          "tip": "「〜なんかじゃない」는 상대방의 걱정을 강하게 부정하며 위로할 때 쓰는 구어 표현입니다.",
+          "as": 430.394,
+          "ae": 438.652,
+          "blocks": [
+            {
+              "as": 430.404,
+              "ae": 431.932,
+              "en": "自分の体を守るのは"
+            },
+            {
+              "as": 432.102,
+              "ae": 433.494,
+              "en": "わがままなんかじゃないよ。"
+            },
+            {
+              "as": 434.189,
+              "ae": 435.407,
+              "en": "ちゃんとしたお店なら、"
+            },
+            {
+              "as": 435.702,
+              "ae": 437.257,
+              "en": "後から慌てるより最初に"
+            },
+            {
+              "as": 437.257,
+              "ae": 438.612,
+              "en": "知っておきたいはずさ。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "듣고 보니 정말 그렇네! 덕분에 내일 테라스석 점심이랑 거기 자세한 알레르기 안내표 보는 게 벌써부터 기대된다.",
+          "text": "確かにその通りね！おかげで明日のテラス席ランチと、あそこの詳しいアレルゲン一覧表を見るのが今から楽しみになってきたわ。",
+          "ipa": "たしかに そのとおりね！ おかげで あしたの てらすせき らんちと、 あそこの くわしい あれるげん いちらんひょうを みるのが いまから たのしみに なってきたわ。",
+          "pr": "타시카니 소노 토오리네! 오카게데 아시타노 테라스세키 란치토, 아소코노 쿠와시이 아레루겐 이치란효오 미루노가 이마카라 타노시미니 낫테키타와.",
+          "tip": "「おかげで」는 긍정적인 결과에 대한 감사를, 「〜になってきた」는 기분의 점진적 변화를 나타냅니다.",
+          "as": 439.409,
+          "ae": 449.704,
+          "blocks": [
+            {
+              "as": 439.419,
+              "ae": 440.959,
+              "en": "確かにその通りね！"
+            },
+            {
+              "as": 441.804,
+              "ae": 444.334,
+              "en": "おかげで明日のテラス席ランチと、"
+            },
+            {
+              "as": 444.479,
+              "ae": 446.902,
+              "en": "あそこの詳しいアレルゲン一覧表を"
+            },
+            {
+              "as": 446.903,
+              "ae": 449.664,
+              "en": "見るのが今から楽しみになってきたわ。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "잊어버리기 전에 내일 츠키지 시장 돌아다니기 전에 스마트폰에 핵심 알레르기 표현들을 메모해 둘게.",
+          "text": "忘れないうちに、明日築地の市場を歩き回る前に、スマホに大事なアレルギー表現をメモしておこう。",
+          "ipa": "わすれない うちに、 あした つきじの いちばを あるきまわる まえに、 すまほに だいじな あれるぎー ひょうげんを めもして おこう。",
+          "pr": "와스레나이 우치니, 아시타 츠키지노 이치바오 아루키마와루 마에니, 스마호니 다이지나 아레루기 효겐오 메모시테 오코.",
+          "tip": "「〜ないうちに」는 '~하기 전에', 「〜ておこう」는 '미리 ~해 두자'라는 의지 표현입니다.",
+          "as": 450.506,
+          "ae": 457.639,
+          "blocks": [
+            {
+              "as": 450.516,
+              "ae": 451.481,
+              "en": "忘れないうちに、"
+            },
+            {
+              "as": 451.851,
+              "ae": 454.169,
+              "en": "明日築地の市場を歩き回る前に、"
+            },
+            {
+              "as": 454.564,
+              "ae": 456.531,
+              "en": "スマホに大事なアレルギー表現を"
+            },
+            {
+              "as": 456.531,
+              "ae": 457.599,
+              "en": "メモしておこう。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "ジヨン",
+          "gender": "f",
+          "ko": "세심한 여행 파트너가 어떤 가이드북보다 든든하네. 오늘 밤은 벌써 몇 년이 지나도 웃으며 이야기할 추억이 될 것 같아.",
+          "text": "気の利く旅の相棒がいればどんなガイドブックより心強いわ。今夜はもう何年経っても笑い合える思い出になりそうね。",
+          "ipa": "きの きく たびの あいぼうが いれば どんな がいどぶっくより こころづよいわ。 こんやは もう なんねん たっても わらいあえる おもいでに なりそうね。",
+          "pr": "키노 키쿠 타비노 아이보가 이레바 돈나 가이드북쿠요리 코코로즈요이와. 콘야와 모 난넨 탓테모 와라이아에루 오모이데니 나리소네.",
+          "tip": "「気が利く(きがきく)」는 '센스 있고 눈치가 빠르다', 「心強い」는 '든든하다'라는 뜻입니다.",
+          "as": 458.393,
+          "ae": 467.463,
+          "blocks": [
+            {
+              "as": 458.403,
+              "ae": 460.761,
+              "en": "気の利く旅の相棒がいればどんな"
+            },
+            {
+              "as": 460.762,
+              "ae": 462.843,
+              "en": "ガイドブックより心強いわ。"
+            },
+            {
+              "as": 463.688,
+              "ae": 465.423,
+              "en": "今夜はもう何年経っても"
+            },
+            {
+              "as": 465.424,
+              "ae": 467.423,
+              "en": "笑い合える思い出になりそうね。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "ミンジュン",
+          "gender": "m",
+          "ko": "동감이야! 도쿄 스카이트리의 야경을 바라보며, 안심되는 식사와 최고의 동행, 그리고 잊지 못할 도쿄 여행을 위해 건배하자!",
+          "text": "同感だよ！東京スカイツリーの夜景を眺めながら、安心な食事と最高の仲間、そして忘れられない東京の旅に乾杯しよう！",
+          "ipa": "どうかんだよ！ とうきょう すかいつりーの やけいを ながめながら、 あんしんな しょくじと さいこうの なかま、 そして わすれられない とうきょうの たびに かんぱい しよう！",
+          "pr": "도칸다요! 도쿄 스카이츠리노 야케이오 나가메나가라, 안신나 쇼쿠지토 사이코노 나카마, 소시테 와스레라레나이 도쿄노 타비니 칸파이시요!",
+          "tip": "「〜に乾杯(かんぱい)」는 '~를 위하여 건배!'라는 뜻으로 기분 좋은 마무리에 딱 맞습니다.",
+          "as": 468.266,
+          "ae": 478.024,
+          "blocks": [
+            {
+              "as": 468.276,
+              "ae": 469.166,
+              "en": "同感だよ！"
+            },
+            {
+              "as": 469.886,
+              "ae": 471.454,
+              "en": "東京スカイツリーの夜景を"
+            },
+            {
+              "as": 471.454,
+              "ae": 472.279,
+              "en": "眺めながら、"
+            },
+            {
+              "as": 472.524,
+              "ae": 474.666,
+              "en": "安心な食事と最高の仲間、"
+            },
+            {
+              "as": 474.986,
+              "ae": 476.929,
+              "en": "そして忘れられない東京の旅に"
+            },
+            {
+              "as": 476.929,
+              "ae": 477.984,
+              "en": "乾杯しよう！"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/traveler_03_zh.mp3",
-      "audioDuration": 249.14,
+      "audioDuration": 421.94,
       "lines": [
         {
           "ep": "#01",
@@ -3196,8 +4666,699 @@
               "en": "夜色愉快！"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "服务员",
+          "gender": "f",
+          "ko": "천만에요, 산책 즐겁게 하세요! 이따가 따뜻한 게 마시고 싶어지면 저 앞 다리 건너 모퉁이에 심야 베이커리 찻집이 있어요.",
+          "text": "别客气，祝你们散步愉快！要是待会儿想喝点热的，过了前面那座桥拐角就有一家深夜营业的烘焙茶馆。",
+          "ipa": "Bié kèqi, zhù nǐmen sànbù yúkuài! Yàoshi dāihuìr xiǎng hē diǎn rè de, guòle qiánmiàn nà zuò qiáo guǎijiǎo jiù yǒu yī jiā shēnyè yíngyè de hōngbèi cháguǎn.",
+          "pr": "비에 커치, 주 니먼 싼부 위콰이! 야오스 따이훠얼 샹 허 디앤 러 더, 궈러 치앤미앤 나 쭤 차오 과이자오 지우 여우 이 지아 선예 잉예 더 홍베이 차관.",
+          "tip": "待会儿(dāihuìr)는 '이따가'라는 뜻의 권설음 표현으로 r을 굴려 발음합니다.",
+          "as": 249.194,
+          "ae": 258.689,
+          "blocks": [
+            {
+              "as": 249.204,
+              "ae": 251.394,
+              "en": "别客气，祝你们散步愉快！"
+            },
+            {
+              "as": 251.889,
+              "ae": 253.694,
+              "en": "要是待会儿想喝点热的，"
+            },
+            {
+              "as": 253.977,
+              "ae": 256.4,
+              "en": "过了前面那座桥拐角就有"
+            },
+            {
+              "as": 256.401,
+              "ae": 258.649,
+              "en": "一家深夜营业的烘焙茶馆。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "휴, 아까 식당에서 네가 소스를 다시 한번 꼼꼼히 확인해 줘서 천만다행이야. 안 그랬으면 오늘 밤 내내 속이 뒤집어져서 고생할 뻔했잖아.",
+          "text": "呼，幸亏你刚才在店里又仔细核对了一遍酱料，要不然我今晚这胃肯定得折腾一整宿不可。",
+          "ipa": "Hū, xìngkuī nǐ gāngcái zài diàn lǐ yòu zǐxì héduìle yī biàn jiàngliào, yàoburán wǒ jīnwǎn zhè wèi kěndìng děi zhēteng yī zhěng xiǔ bù kě.",
+          "pr": "후, 싱쿠이 니 깡차이 짜이 띠앤 리 여우 쯔시 허뛔일러 이 비앤 지앙랴오, 야오부란 워 진완 저 웨이 컨딩 데이 저텅 이 정 시우 부 커.",
+          "tip": "幸亏(xìngkuī)는 '다행히도'를 뜻하며, 整宿(zhěng xiǔ)는 '꼬박 하룻밤'입니다.",
+          "as": 259.202,
+          "ae": 267.247,
+          "blocks": [
+            {
+              "as": 259.212,
+              "ae": 261.633,
+              "en": "呼，幸亏你刚才在店里又"
+            },
+            {
+              "as": 261.634,
+              "ae": 263.365,
+              "en": "仔细核对了一遍酱料，"
+            },
+            {
+              "as": 263.51,
+              "ae": 265.272,
+              "en": "要不然我今晚这胃"
+            },
+            {
+              "as": 265.297,
+              "ae": 267.207,
+              "en": "肯定得折腾一整宿不可。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "미리 입을 열어 확실히 묻는 게 막연히 추측하는 것보다 훨씬 낫지. 솔직히 나도 몇 년 전 정신없던 환승 여행 때 크게 당해보고 깨달았거든.",
+          "text": "提前开口问清楚永远比瞎猜强，老实说，我也是几年前在一次手忙脚乱的转机旅行中吃过亏才长记性的。",
+          "ipa": "Tíqián kāikǒu wèn qīngchu yǒngyuǎn bǐ xiā cāi qiáng, lǎoshi shuō, wǒ yě shì jǐ nián qián zài yī cì shǒumáng-jiǎoluàn de zhuǎnjī lǚxíng zhōng chīguò kuī cái zhǎng jìxing de.",
+          "pr": "티치앤 카이커우 원 칭추 용위앤 비 샤 차이 치앙, 라오스 슈어, 워 예 스 지 니앤 치앤 짜이 이 츠 서우망-지아오루안 더 주안지 뤼싱 종 츠궈 쿠이 차이 장 지싱 더.",
+          "tip": "吃亏(chīkuī)는 '손해를 보다/당하다', 长记性(zhǎng jìxing)는 '교훈을 얻다'입니다.",
+          "as": 267.77,
+          "ae": 276.852,
+          "blocks": [
+            {
+              "as": 267.78,
+              "ae": 270.607,
+              "en": "提前开口问清楚永远比瞎猜强，"
+            },
+            {
+              "as": 270.915,
+              "ae": 271.607,
+              "en": "老实说，"
+            },
+            {
+              "as": 271.952,
+              "ae": 274.269,
+              "en": "我也是几年前在一次手忙脚乱的"
+            },
+            {
+              "as": 274.271,
+              "ae": 276.812,
+              "en": "转机旅行中吃过亏才长记性的。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "다리 불빛을 받아 쑤저우허가 반짝이는 것 좀 봐. 푸둥공항에서 오래 날아온 뒤에 이렇게 선선한 밤바람을 쐬니까 정말 상쾌하다.",
+          "text": "你看桥上的灯光照得苏州河波光粼粼的，从浦东机场飞了这么久，现在吹吹这凉爽的晚风真是太惬意了。",
+          "ipa": "Nǐ kàn qiáo shàng de dēngguāng zhào de Sūzhōuhé bōguāng-línlín de, cóng Pǔdōng Jīchǎng fēile zhème jiǔ, xiànzài chuīchui zhè liángshuǎng de wǎnfēng zhēnshi tài qièyì le.",
+          "pr": "니 칸 차오 샹 더 덩광 자오 더 쑤저우허 보광-린린 더, 총 푸둥 지창 페이러 저머 지우, 시앤짜이 추이추이 저 량슈앙 더 완펑 전스 타이 치에이 러.",
+          "tip": "波光粼粼(bōguāng-línlín)는 '물결이 반짝이는 모습', 惬意(qièyì)는 '흡족하고 상쾌함'입니다.",
+          "as": 277.658,
+          "ae": 286.853,
+          "blocks": [
+            {
+              "as": 277.668,
+              "ae": 279.419,
+              "en": "你看桥上的灯光照得"
+            },
+            {
+              "as": 279.422,
+              "ae": 281.12,
+              "en": "苏州河波光粼粼的，"
+            },
+            {
+              "as": 281.353,
+              "ae": 283.345,
+              "en": "从浦东机场飞了这么久，"
+            },
+            {
+              "as": 283.515,
+              "ae": 284.901,
+              "en": "现在吹吹这凉爽的"
+            },
+            {
+              "as": 284.902,
+              "ae": 286.813,
+              "en": "晚风真是太惬意了。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "다리 건너 저 가게 가서 차 한잔 마시자. 대신 이번엔 지연이 네가 직접 재료를 물어볼 차례야.",
+          "text": "咱们过桥去那家店喝杯茶吧，不过这次轮到智妍你自己亲自开口问清楚配料了哦。",
+          "ipa": "Zánmen guò qiáo qù nà jiā diàn hē bēi chá ba, bùguò zhè cì lúndào Zhìyán nǐ zìjǐ qīnzì kāikǒu wèn qīngchu pèiliào le o.",
+          "pr": "잔먼 궈 차오 취 나 지아 띠앤 허 베이 차 바, 부궈 저 츠 룬따오 즈이앤 니 쯔지 친쯔 카이커우 원 칭추 페이랴오 러 오.",
+          "tip": "轮到(lúndào)는 '~할 차례가 되다'이며, 咱们(zánmen)은 듣는 이를 포함한 '우리'입니다.",
+          "as": 287.354,
+          "ae": 293.311,
+          "blocks": [
+            {
+              "as": 287.364,
+              "ae": 289.179,
+              "en": "咱们过桥去那家店喝杯茶吧，"
+            },
+            {
+              "as": 289.462,
+              "ae": 291.39,
+              "en": "不过这次轮到智妍你自己"
+            },
+            {
+              "as": 291.393,
+              "ae": 293.271,
+              "en": "亲自开口问清楚配料了哦。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "좋아, 도전 받아들이지! 지금 유제품 안 들어간 디저트가 엄청 먹고 싶은데, 안에 젤라틴이나 견과류 오일이 숨어 있지 않은지 꼭 확인해 볼게.",
+          "text": "没问题，我接招！我现在特别想吃不含奶制品的点心，一定会确认清楚里面有没有藏着明胶或坚果油。",
+          "ipa": "Méi wèntí, wǒ jiēzhāo! Wǒ xiànzài tèbié xiǎng chī bù hán nǎizhìpǐn de diǎnxin, yīdìng huì quèrèn qīngchu lǐmiàn yǒu méiyǒu cángzhe míngjiāo huò jiānguǒ yóu.",
+          "pr": "메이 원티, 워 지에자오! 워 시앤짜이 터비에 샹 츠 부 한 나이즈핀 더 띠앤신, 이딩 훼이 취에런 칭추 리미앤 여우 메이여우 창저 밍지아오 훠 지앤궈 여우.",
+          "tip": "接招(jiēzhāo)는 '도전/수를 받아넘기다'라는 뜻이며, 不含(bù hán)은 '미포함'을 뜻합니다.",
+          "as": 294.122,
+          "ae": 303.404,
+          "blocks": [
+            {
+              "as": 294.132,
+              "ae": 295.747,
+              "en": "没问题，我接招！"
+            },
+            {
+              "as": 296.217,
+              "ae": 297.672,
+              "en": "我现在特别想吃不"
+            },
+            {
+              "as": 297.672,
+              "ae": 299.034,
+              "en": "含奶制品的点心，"
+            },
+            {
+              "as": 299.279,
+              "ae": 301.078,
+              "en": "一定会确认清楚里面"
+            },
+            {
+              "as": 301.079,
+              "ae": 303.364,
+              "en": "有没有藏着明胶或坚果油。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "안녕하세요! 혹시 이 다크 초콜릿 타르트가 비건 제품인가요, 아니면 버터랑 생크림이 들어가나요?",
+          "text": "你好！请问你们家的黑巧克力挞是纯素的吗，还是里面加了黄油和淡奶油呢？",
+          "ipa": "Nǐ hǎo! Qǐngwèn nǐmen jiā de hēi qiǎokèlì tǎ shì chúnsù de ma, háishi lǐmiàn jiāle huángyóu hé dànnǎiyóu ne?",
+          "pr": "니 하오! 칭원 니먼 지아 더 헤이 치아오커리 타 스 춘쑤 더 마, 하이스 리미앤 지아러 황여우 허 딴나이여우 너?",
+          "tip": "纯素(chúnsù)는 유제품과 계란까지 뺀 비건을 뜻하며, 蛋奶素는 계란·유제품 허용 채식입니다.",
+          "as": 303.89,
+          "ae": 310.935,
+          "blocks": [
+            {
+              "as": 303.9,
+              "ae": 306.34,
+              "en": "你好！请问你们家的黑"
+            },
+            {
+              "as": 306.34,
+              "ae": 308.215,
+              "en": "巧克力挞是纯素的吗，"
+            },
+            {
+              "as": 308.472,
+              "ae": 310.895,
+              "en": "还是里面加了黄油和淡奶油呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "店员",
+          "gender": "m",
+          "ko": "물어보시길 잘했네요. 그 타르트는 아몬드 가루랑 크림이 들어가서, 대신 저희 가게 레몬 파운드케이크를 드셔보시는 걸 추천해요.",
+          "text": "幸好您问了一句，这款挞用了杏仁粉和奶油，我更建议您改选我们家的柠檬磅蛋糕。",
+          "ipa": "Xìnghǎo nín wènle yī jù, zhè kuǎn tǎ yòngle xìngrénfěn hé nǎiyóu, wǒ gèng jiànyì nín gǎixuǎn wǒmen jiā de níngméng bàngdàngāo.",
+          "pr": "싱하오 닌 원러 이 쥐, 저 콴 타 용러 싱런펀 허 나이여우, 워 껑 지앤이 닌 가이쉬앤 워먼 지아 더 닝멍 빵딴가오.",
+          "tip": "款(kuǎn)은 디저트나 상품의 종류를 세는 양사이며, 改选(gǎixuǎn)은 '바꾸어 선택하다'입니다.",
+          "as": 311.426,
+          "ae": 318.221,
+          "blocks": [
+            {
+              "as": 311.436,
+              "ae": 312.651,
+              "en": "幸好您问了一句，"
+            },
+            {
+              "as": 312.871,
+              "ae": 315.163,
+              "en": "这款挞用了杏仁粉和奶油，"
+            },
+            {
+              "as": 315.508,
+              "ae": 317.026,
+              "en": "我更建议您改选我们"
+            },
+            {
+              "as": 317.026,
+              "ae": 318.181,
+              "en": "家的柠檬磅蛋糕。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "아몬드 가루를 짚어주셔서 감사해요! 그럼 이 레몬 케이크는 땅콩이나 참깨가 들어간 제품과 같은 베이킹 팬에서 굽나요?",
+          "text": "谢谢您提醒我有杏仁粉！那这款柠檬蛋糕会跟含花生或芝麻的点心放在同一个烤盘里烘焙吗？",
+          "ipa": "Xièxie nín tíxǐng wǒ yǒu xìngrénfěn! Nà zhè kuǎn níngméng dàngāo huì gēn hán huāshēng huò zhīma de diǎnxin fàng zài tóng yī gè kǎopán lǐ hōngbèi ma?",
+          "pr": "시에시에 닌 티싱 워 여우 싱런펀! 나 저 콴 닝멍 딴가오 훼이 건 한 화성 훠 즈마 더 띠앤신 팡 짜이 통 이 거 카오판 리 홍베이 마?",
+          "tip": "烤盘(kǎopán)은 오븐용 베이킹 트레이, 烘焙(hōngbèi)는 '굽다/베이킹하다'라는 표현입니다.",
+          "as": 319.034,
+          "ae": 327.266,
+          "blocks": [
+            {
+              "as": 319.044,
+              "ae": 321.009,
+              "en": "谢谢您提醒我有杏仁粉！"
+            },
+            {
+              "as": 321.491,
+              "ae": 324.652,
+              "en": "那这款柠檬蛋糕会跟含花生或芝麻的"
+            },
+            {
+              "as": 324.653,
+              "ae": 327.226,
+              "en": "点心放在同一个烤盘里烘焙吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "店员",
+          "gender": "m",
+          "ko": "전혀 그렇지 않아요. 시트러스 계열 케이크는 견과류 없는 독립 구역에서 굽고, 따로 밀봉 포장도 해드릴 수 있어요.",
+          "text": "完全不会，我们的柑橘类蛋糕都在不含坚果的独立区域烤制，我也可以帮您单独密封打包好。",
+          "ipa": "Wánquán bù huì, wǒmen de gānjúlèi dàngāo dōu zài bù hán jiānguǒ de dúlì qūyù kǎozhì, wǒ yě kěyǐ bāng nín dāndú mìfēng dǎbāo hǎo.",
+          "pr": "완취앤 부 훼이, 워먼 더 간쥐레이 딴가오 떠우 짜이 부 한 지앤궈 더 두리 취위 카오즈, 워 예 커이 방 닌 딴두 미펑 따바오 하오.",
+          "tip": "密封打包(mìfēng dǎbāo)는 '밀봉 포장'을 뜻하며, 烤制(kǎozhì)는 '구워 만들다'입니다.",
+          "as": 327.77,
+          "ae": 334.99,
+          "blocks": [
+            {
+              "as": 327.78,
+              "ae": 328.657,
+              "en": "完全不会，"
+            },
+            {
+              "as": 329.015,
+              "ae": 330.832,
+              "en": "我们的柑橘类蛋糕都在不"
+            },
+            {
+              "as": 330.832,
+              "ae": 332.62,
+              "en": "含坚果的独立区域烤制，"
+            },
+            {
+              "as": 332.877,
+              "ae": 334.95,
+              "en": "我也可以帮您单独密封打包好。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "정말 안심이네요! 레몬 케이크 한 조각이랑 캐모마일 티 두 잔 주시고, 전부 얼마인가요?",
+          "text": "那太让人放心了！我要一块柠檬蛋糕和两杯洋甘菊茶，请问一共多少钱？",
+          "ipa": "Nà tài ràng rén fàngxīn le! Wǒ yào yī kuài níngméng dàngāo hé liǎng bēi yánggānjú chá, qǐngwèn yīgòng duōshao qián?",
+          "pr": "나 타이 랑 런 팡신 러! 워 야오 이 콰이 닝멍 딴가오 허 량 베이 양간쥐 차, 칭원 이공 뚜어샤오 치앤?",
+          "tip": "块(kuài)는 케이크 조각을 세는 양사로도 쓰이고, 화폐 단위(위안)의 구어체로도 쓰입니다.",
+          "as": 335.786,
+          "ae": 342.581,
+          "blocks": [
+            {
+              "as": 335.796,
+              "ae": 337.173,
+              "en": "那太让人放心了！"
+            },
+            {
+              "as": 337.643,
+              "ae": 339.193,
+              "en": "我要一块柠檬蛋糕"
+            },
+            {
+              "as": 339.218,
+              "ae": 340.648,
+              "en": "和两杯洋甘菊茶，"
+            },
+            {
+              "as": 340.868,
+              "ae": 342.541,
+              "en": "请问一共多少钱？"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "店员",
+          "gender": "m",
+          "ko": "전부 딱 68위안입니다. 2층 발코니 전망이 아주 좋아서 강 야경이 한눈에 내려다보이니 편하게 올라가서 드세요.",
+          "text": "一共正好六十八块钱。二楼阳台视野特别好，能俯瞰整条河的夜景，欢迎你们上去坐。",
+          "ipa": "Yīgòng zhènghǎo liùshíbā kuài qián. Èr lóu yángtái shìyě tèbié hǎo, néng fǔkàn zhěng tiáo hé de yèjǐng, huānyíng nǐmen shàngqù zuò.",
+          "pr": "이공 정하오 리우쓰바 콰이 치앤. 얼 러우 양타이 스예 터비에 하오, 넝 푸칸 정 티아오 허 더 예정, 환잉 니먼 샹취 쭤.",
+          "tip": "俯瞰(fǔkàn)은 '높은 곳에서 내려다보다'라는 뜻이며, 강을 세는 양사는 条(tiáo)입니다.",
+          "as": 343.082,
+          "ae": 350.577,
+          "blocks": [
+            {
+              "as": 343.092,
+              "ae": 344.832,
+              "en": "一共正好六十八块钱。"
+            },
+            {
+              "as": 345.314,
+              "ae": 347.194,
+              "en": "二楼阳台视野特别好，"
+            },
+            {
+              "as": 347.514,
+              "ae": 349.269,
+              "en": "能俯瞰整条河的夜景，"
+            },
+            {
+              "as": 349.402,
+              "ae": 350.537,
+              "en": "欢迎你们上去坐。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "방금 카드 결제 끝냈어. 어색한 정적이나 조마조마한 추측 하나 없이 이렇게 매끄럽게 소통되다니 진짜 믿기지가 않네.",
+          "text": "我刚刷完卡——真不敢相信刚才沟通得这么顺畅，完全没有一丝尴尬的冷场或者提心吊胆的猜测。",
+          "ipa": "Wǒ gāng shuā wán kǎ——zhēn bù gǎn xiāngxìn gāngcái gōutōng de zhème shùnchàng, wánquán méiyǒu yī sī gāngà de lěngchǎng huòzhě tíxīn-diàodǎn de cāicè.",
+          "pr": "워 깡 슈아 완 카——전 부 간 샹신 깡차이 거우통 더 저머 슌창, 완취앤 메이여우 이 쓰 간가 더 렁창 훠저 티신-띠아오딴 더 차이처.",
+          "tip": "冷场(lěngchǎng)은 '분위기가 싸해지거나 침묵이 흐름'을, 一丝는 '조금/한 점'을 뜻합니다.",
+          "as": 351.362,
+          "ae": 359.632,
+          "blocks": [
+            {
+              "as": 351.372,
+              "ae": 353.18,
+              "en": "我刚刷完卡——真不敢"
+            },
+            {
+              "as": 353.181,
+              "ae": 355.462,
+              "en": "相信刚才沟通得这么顺畅，"
+            },
+            {
+              "as": 355.607,
+              "ae": 357.719,
+              "en": "完全没有一丝尴尬的冷场"
+            },
+            {
+              "as": 357.744,
+              "ae": 359.592,
+              "en": "或者提心吊胆的猜测。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "너 아까 말투를 기가 막히게 잘 잡더라. 예의 바르면서도 딱 구체적으로 물으니까 직원 입장에서도 열 배는 수월하지.",
+          "text": "你刚才的语气拿捏得太准了，既礼貌又直接具体，这样店员帮起忙来也省心十倍呢。",
+          "ipa": "Nǐ gāngcái de yǔqì nániē de tài zhǔn le, jì lǐmào yòu zhíjiē jùtǐ, zhèyàng diànyuán bāng qǐ máng lái yě shěngxīn shí bèi ne.",
+          "pr": "니 깡차이 더 위치 나니에 더 타이 준 러, 지 리마오 여우 즈지에 쥐티, 저양 띠앤위앤 방 치 망 라이 예 성신 스 베이 너.",
+          "tip": "拿捏得准(nániē de zhǔn)은 '수위나 어감을 정확히 조절하다'라는 세련된 구어 표현입니다.",
+          "as": 360.146,
+          "ae": 366.778,
+          "blocks": [
+            {
+              "as": 360.156,
+              "ae": 361.971,
+              "en": "你刚才的语气拿捏得太准了，"
+            },
+            {
+              "as": 362.228,
+              "ae": 363.921,
+              "en": "既礼貌又直接具体，"
+            },
+            {
+              "as": 364.253,
+              "ae": 365.321,
+              "en": "这样店员帮起忙"
+            },
+            {
+              "as": 365.321,
+              "ae": 366.738,
+              "en": "来也省心十倍呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "솔직히 예전에는 내 식단 제한을 꺼낼 때마다 왠지 미안한 기분이 들었어. 마치 내가 유별나고 까다로운 손님이라도 된 것처럼.",
+          "text": "说真的，以前每次提起自己的饮食禁忌，我心里总有点愧疚，好像自己成了那种特别挑剔难伺候的客人。",
+          "ipa": "Shuō zhēn de, yǐqián měi cì tíqǐ zìjǐ de yǐnshí jìnjì, wǒ xīnlǐ zǒng yǒudiǎn kuìjiù, hǎoxiàng zìjǐ chéngle nà zhǒng tèbié tiāoti nán cìhou de kèrén.",
+          "pr": "슈어 전 더, 이치앤 메이 츠 티치 쯔지 더 인스 진지, 워 신리 종 여우띠앤 퀘이지우, 하오샹 쯔지 청러 나 종 터비에 티아오티 난 츠허우 더 커런.",
+          "tip": "挑剔(tiāoti)는 '까다롭다', 难伺候(nán cìhou)는 '비위 맞추기 어렵다'라는 구어체입니다.",
+          "as": 367.586,
+          "ae": 376.243,
+          "blocks": [
+            {
+              "as": 367.596,
+              "ae": 371.073,
+              "en": "说真的，以前每次提起自己的饮食禁忌，"
+            },
+            {
+              "as": 371.218,
+              "ae": 372.798,
+              "en": "我心里总有点愧疚，"
+            },
+            {
+              "as": 372.943,
+              "ae": 374.704,
+              "en": "好像自己成了那种特别"
+            },
+            {
+              "as": 374.705,
+              "ae": 376.203,
+              "en": "挑剔难伺候的客人。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "자기 건강 챙기는 게 무슨 까다로운 거야. 제대로 된 식당이라면 나중에 허둥지둥 수습하는 것보다 처음부터 정확히 아는 걸 훨씬 반기지.",
+          "text": "照顾好自己的身体根本不算挑剔，真正靠谱的餐厅宁可一开始就了解清楚，也不愿事后手忙脚乱地补救。",
+          "ipa": "Zhàogù hǎo zìjǐ de shēntǐ gēnběn bù suàn tiāoti, zhēnzhèng kàopǔ de cāntīng nìngkě yī kāishǐ jiù liǎojiě qīngchu, yě bù yuàn shìhòu shǒumáng-jiǎoluàn de bǔjiù.",
+          "pr": "자오구 하오 쯔지 더 선티 건번 부 쏸 티아오티, 전정 카오푸 더 찬팅 닝커 이 카이스 지우 랴오지에 칭추, 예 부 위앤 스허우 서우망-지아오루안 더 부지우.",
+          "tip": "宁可A也不愿B는 '차라리 A할지언정 B하고 싶지 않다'는 구문이며, 靠谱는 '믿음직한'입니다.",
+          "as": 376.754,
+          "ae": 385.274,
+          "blocks": [
+            {
+              "as": 376.764,
+              "ae": 378.216,
+              "en": "照顾好自己的身体"
+            },
+            {
+              "as": 378.249,
+              "ae": 379.404,
+              "en": "根本不算挑剔，"
+            },
+            {
+              "as": 379.661,
+              "ae": 381.522,
+              "en": "真正靠谱的餐厅宁可"
+            },
+            {
+              "as": 381.523,
+              "ae": 382.904,
+              "en": "一开始就了解清楚，"
+            },
+            {
+              "as": 383.099,
+              "ae": 385.234,
+              "en": "也不愿事后手忙脚乱地补救。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "네 말 듣고 보니 정말 그렇네! 이제 내일 테라스 점심이랑 거기 알레르기 안내표 살펴보는 게 막 기대되기 시작했어.",
+          "text": "你这么一说确实很有道理！现在我倒开始期待明天的露台午餐，还有好好研究一下他们那份过敏原清单了。",
+          "ipa": "Nǐ zhème yī shuō quèshí hěn yǒu dàolǐ! Xiànzài wǒ dào kāishǐ qīdài míngtiān de lùtái wǔcān, háiyǒu hǎohāo yánjiū yīxià tāmen nà fèn guòmǐnyuán qīngdān le.",
+          "pr": "니 저머 이 슈어 취에스 헌 여우 따오리! 시앤짜이 워 따오 카이스 치따이 밍티앤 더 루타이 우찬, 하이여우 하오하오 얀지우 이샤 타먼 나 펀 궈민위앤 칭단 러.",
+          "tip": "倒(dào)는 '오히려/도리어'라는 뜻의 어기 부사이며, 份(fèn)은 서류나 목록을 세는 양사입니다.",
+          "as": 386.09,
+          "ae": 395.172,
+          "blocks": [
+            {
+              "as": 386.1,
+              "ae": 388.24,
+              "en": "你这么一说确实很有道理！"
+            },
+            {
+              "as": 388.722,
+              "ae": 390.004,
+              "en": "现在我倒开始"
+            },
+            {
+              "as": 390.022,
+              "ae": 391.677,
+              "en": "期待明天的露台午餐，"
+            },
+            {
+              "as": 391.922,
+              "ae": 393.483,
+              "en": "还有好好研究一下他们"
+            },
+            {
+              "as": 393.484,
+              "ae": 395.132,
+              "en": "那份过敏原清单了。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "잊어버리기 전에 내일 청황먀오 시장을 둘러보기 전에 휴대폰 메모장에 핵심 알레르기 표현 몇 개를 저장해 둘게.",
+          "text": "趁我还记得，明天去逛城隍庙市集之前，我先把几个关键的忌口短语存在手机备忘录里。",
+          "ipa": "Chèn wǒ hái jìde, míngtiān qù guàng Chénghuángmiào shìjí zhīqián, wǒ xiān bǎ jǐ gè guānjiàn de jìkǒu duǎnyǔ cún zài shǒujī bèiwànglù lǐ.",
+          "pr": "천 워 하이 지더, 밍티앤 취 꽝 청황먀오 스지 즈치앤, 워 시앤 바 지 거 관지앤 더 지커우 두안위 춘 짜이 서우지 베이왕루 리.",
+          "tip": "趁(chèn)은 '~인 틈을 타서', 备忘录(bèiwànglù)는 휴대폰의 '메모장'을 뜻합니다.",
+          "as": 395.666,
+          "ae": 402.823,
+          "blocks": [
+            {
+              "as": 395.676,
+              "ae": 396.766,
+              "en": "趁我还记得，"
+            },
+            {
+              "as": 397.048,
+              "ae": 399.053,
+              "en": "明天去逛城隍庙市集之前，"
+            },
+            {
+              "as": 399.336,
+              "ae": 400.797,
+              "en": "我先把几个关键的忌口"
+            },
+            {
+              "as": 400.798,
+              "ae": 402.783,
+              "en": "短语存在手机备忘录里。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "智妍",
+          "gender": "f",
+          "ko": "이렇게 세심한 여행 파트너가 어떤 가이드북보다 낫네. 오늘 밤은 벌써 몇 년 동안이나 웃으며 꺼내 볼 추억이 된 것 같아.",
+          "text": "有个这么周到的旅伴可比任何旅游攻略都管用，感觉今晚已经成了咱们往后能笑着聊好几年的回忆了。",
+          "ipa": "Yǒu gè zhème zhōudào de lǚbàn kě bǐ rènhé lǚyóu gōnglüè dōu guǎnyòng, gǎnjué jīnwǎn yǐjīng chéngle zánmen wǎnghòu néng xiàozhe liáo hǎo jǐ nián de huíyì le.",
+          "pr": "여우 거 저머 저우따오 더 뤼반 커 비 런허 뤼여우 공뤠 떠우 관용, 간쥐에 진완 이징 청러 잔먼 왕허우 넝 샤오저 랴오 하오 지 니앤 더 훼이이 러.",
+          "tip": "周到(zhōudào)는 '세심하고 빈틈없다', 管用(guǎnyòng)은 '효과가 있고 쓸모 있다'입니다.",
+          "as": 403.634,
+          "ae": 411.791,
+          "blocks": [
+            {
+              "as": 403.644,
+              "ae": 405.421,
+              "en": "有个这么周到的旅伴可"
+            },
+            {
+              "as": 405.421,
+              "ae": 407.334,
+              "en": "比任何旅游攻略都管用，"
+            },
+            {
+              "as": 407.466,
+              "ae": 409.745,
+              "en": "感觉今晚已经成了咱们往后"
+            },
+            {
+              "as": 409.748,
+              "ae": 411.751,
+              "en": "能笑着聊好几年的回忆了。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "民俊",
+          "gender": "m",
+          "ko": "완전 동의해! 눈앞의 루자쭈이 화려한 스카이라인을 바라보며, 안심되는 음식과 최고의 동행, 그리고 잊지 못할 상하이 여행을 위하여!",
+          "text": "完全赞同！看着眼前陆家嘴的璀璨天际线，敬安心的美食、绝佳的旅伴，还有这场难忘的上海之旅！",
+          "ipa": "Wánquán zàntóng! Kànzhe yǎnqián Lùjiāzuǐ de cuǐcàn tiānjìxiàn, jìng ānxīn de měishí, juéjiā de lǚbàn, háiyǒu zhè chǎng nánwàng de Shànghǎi zhī lǚ!",
+          "pr": "완취앤 잔통! 칸저 얀치앤 루자쭈이 더 췌이찬 티앤지시앤, 징 안신 더 메이스, 쥐에지아 더 뤼반, 하이 여우 저 창 난왕 더 상하이 즈 뤼!",
+          "tip": "敬(jìng)은 '~를 위하여 건배를 올리다'라는 동사로 건배사 맨 앞에 붙여 씁니다.",
+          "as": 412.298,
+          "ae": 421.205,
+          "blocks": [
+            {
+              "as": 412.308,
+              "ae": 413.423,
+              "en": "完全赞同！"
+            },
+            {
+              "as": 413.918,
+              "ae": 416.31,
+              "en": "看着眼前陆家嘴的璀璨天际线，"
+            },
+            {
+              "as": 416.568,
+              "ae": 417.81,
+              "en": "敬安心的美食、"
+            },
+            {
+              "as": 418.043,
+              "ae": 418.985,
+              "en": "绝佳的旅伴，"
+            },
+            {
+              "as": 419.293,
+              "ae": 421.165,
+              "en": "还有这场难忘的上海之旅！"
+            }
+          ]
         }
       ]
     }
-  }
+  },
+  "localized_cjk": true
 }

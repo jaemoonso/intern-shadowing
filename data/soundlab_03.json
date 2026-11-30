@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/soundlab_03_en.mp3",
-      "audioDuration": 158.83,
+      "audioDuration": 283.94,
       "lines": [
         {
           "ep": "#01",
@@ -1034,16 +1034,791 @@
               "en": "surprise, Maya!"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "축포가 쏟아질 때 마야가 입이 떡 벌어진 거 봤어? 하마터면 아이스커피를 사방에 쏟을 뻔했잖아!",
+          "text": "Did you see Maya's jaw drop when that confetti rained down? She nearly spilled her iced coffee everywhere!",
+          "ipa": "/ˈdɪdʒə siː ˈmaɪəz dʒɔː drɑːp wɛn ðæt kənˈfɛti reɪnd daʊn | ʃi ˈnɪrli spɪld ɚ aɪst ˈkɔːfi ˈɛvriwɛr/",
+          "pr": "디저 씨 마야즈 조 드랍 웬 댓 컨페리 레인드 다운? 쉬 니얼리 스필더 아이스트 코피 에브리웨어!",
+          "tip": "'Did you'는 '디저'로 뭉쳐 발음하고, 'jaw drop'은 '깜짝 놀라 입이 떡 벌어지다'라는 관용구예요.",
+          "as": 158.882,
+          "ae": 164.177,
+          "blocks": [
+            {
+              "as": 158.892,
+              "ae": 159.988,
+              "en": "Did you see Maya's jaw"
+            },
+            {
+              "as": 159.989,
+              "ae": 161.57,
+              "en": "drop when that confetti rained down?"
+            },
+            {
+              "as": 161.852,
+              "ae": 163.113,
+              "en": "She nearly spilled her iced"
+            },
+            {
+              "as": 163.114,
+              "ae": 164.137,
+              "en": "coffee everywhere!"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "하하, 완전! 눈물 닦는다고 화장실로 바로 달려갔는데, 우리 케이크부터 준비해 두는 거 어때?",
+          "text": "Haha, totally! She bolted straight to the bathroom to wipe her tears, so what do you say we prep the cake?",
+          "ipa": "/ˈhɑːhɑː ˈtoʊt̬əli | ʃi ˈboʊltɪd streɪt tə ðə ˈbæθruːm tə waɪp ɚ tɪrz | soʊ ˈwʌtʃə seɪ wi prɛp ðə keɪk/",
+          "pr": "하하, 토럴리! 쉬 볼티드 스트레이 터 더 배쓰룸 터 와이퍼 티어즈, 소 왓처 세이 위 프렙 더 케이크?",
+          "tip": "'what do you say~'는 빠르게 '왓처 세이'로 줄어들며 '~하는 게 어때?'라고 제안할 때 자주 써요.",
+          "as": 164.474,
+          "ae": 170.794,
+          "blocks": [
+            {
+              "as": 164.484,
+              "ae": 165.649,
+              "en": "Haha, totally!"
+            },
+            {
+              "as": 165.931,
+              "ae": 166.942,
+              "en": "She bolted straight"
+            },
+            {
+              "as": 166.943,
+              "ae": 167.642,
+              "en": "to the bathroom"
+            },
+            {
+              "as": 167.643,
+              "ae": 168.712,
+              "en": "to wipe her tears,"
+            },
+            {
+              "as": 168.906,
+              "ae": 169.73,
+              "en": "so what do you say"
+            },
+            {
+              "as": 169.731,
+              "ae": 170.754,
+              "en": "we prep the cake?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "좋은 생각이야. 내가 이 빈 피자 박스들 치우는 동안 냉장고에서 딸기 생크림 케이크 좀 꺼내 줄래?",
+          "text": "Sounds smart—would you grab the strawberry shortcake from the fridge while I toss all these empty pizza boxes?",
+          "ipa": "/saʊndz smɑːrt | ˈwʊdʒə ɡræb ðə ˈstrɔːbɛri ˈʃɔːrtkeɪk frəm ðə frɪdʒ waɪl aɪ tɔːs ɔːl ðiz ˈɛmpti ˈpiːtsə ˈbɑːksɪz/",
+          "pr": "사운즈 스마트—우저 그랩 더 스트로베리 쇼트케이크 프럼 더 프릿지 와일 아이 토스 올 디즈 엠티 피자 박시즈?",
+          "tip": "'would you'가 빠르면 '우저(/ˈwʊdʒə/)'로 발음되며, 'grab'은 가볍게 '집어 오다, 꺼내다'라는 뜻이에요.",
+          "as": 171.098,
+          "ae": 176.668,
+          "blocks": [
+            {
+              "as": 171.108,
+              "ae": 171.948,
+              "en": "Sounds smart"
+            },
+            {
+              "as": 172.193,
+              "ae": 173.329,
+              "en": "would you grab the strawberry"
+            },
+            {
+              "as": 173.33,
+              "ae": 174.491,
+              "en": "shortcake from the fridge"
+            },
+            {
+              "as": 174.492,
+              "ae": 175.691,
+              "en": "while I toss all these empty"
+            },
+            {
+              "as": 175.692,
+              "ae": 176.628,
+              "en": "pizza boxes?"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "바로 할게! 잠깐, 브루클린에 있는 그 작은 베이커리에서 생일 초 챙겨 오는 건 기억했지?",
+          "text": "Already on it! Wait, did you remember to pick up birthday candles at that little bakery in Brooklyn?",
+          "ipa": "/ɔːlˈrɛdi ˈɑːn ɪt | weɪt ˈdɪdʒə rɪˈmɛmbɚ tə pɪk ʌp ˈbɜːrθdeɪ ˈkændəlz ət ðæt ˈlɪt̬əl ˈbeɪkəri ɪn ˈbrʊklɪn/",
+          "pr": "올레디 아닛! 웨이트, 디저 리멤버 터 피컵 버스데이 캔들즈 앳 댓 리를 베이커리 인 브루클린?",
+          "tip": "'Already on it!'은 '이미 하고 있어!'라는 즉각 리액션이고, 'did you'는 '디저'로 뭉쳐 말해요.",
+          "as": 176.978,
+          "ae": 182.948,
+          "blocks": [
+            {
+              "as": 176.988,
+              "ae": 177.953,
+              "en": "Already on it!"
+            },
+            {
+              "as": 178.236,
+              "ae": 178.778,
+              "en": "Wait,"
+            },
+            {
+              "as": 179.148,
+              "ae": 179.859,
+              "en": "did you remember"
+            },
+            {
+              "as": 179.86,
+              "ae": 181.196,
+              "en": "to pick up birthday candles"
+            },
+            {
+              "as": 181.197,
+              "ae": 182.908,
+              "en": "at that little bakery in Brooklyn?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "당연히 샀지, 금색 스파클러 초로 골랐어! 잠깐, 그런데 그 잡동사니 서랍은 왜 뒤지고 있는 거야?",
+          "text": "Of course I did, I grabbed gold sparklers! Wait, what are you rummaging through that junk drawer for?",
+          "ipa": "/əv ˈkɔːrs aɪ dɪd aɪ ɡræbd ɡoʊld ˈspɑːrklɚz | weɪt ˈwʌtʃə ˈrʌmɪdʒɪŋ θruː ðæt dʒʌŋk drɔːr fɔːr/",
+          "pr": "업 콜스 아이 디드, 아이 그랩드 골드 스파클러즈! 웨이트, 왓처 러미징 쓰루 댓 정크 드로어 포?",
+          "tip": "'what are you'는 구어에서 '왓처(/ˈwʌtʃə/)'로 줄고, 'rummage through'는 '뒤지다'라는 뜻이에요.",
+          "as": 183.242,
+          "ae": 188.975,
+          "blocks": [
+            {
+              "as": 183.252,
+              "ae": 183.76,
+              "en": "Of course I did,"
+            },
+            {
+              "as": 183.761,
+              "ae": 185.967,
+              "en": "I grabbed gold sparklers!"
+            },
+            {
+              "as": 186.25,
+              "ae": 186.73,
+              "en": "Wait,"
+            },
+            {
+              "as": 187.037,
+              "ae": 187.785,
+              "en": "what are you rummaging"
+            },
+            {
+              "as": 187.786,
+              "ae": 188.935,
+              "en": "through that junk drawer for?"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "여기에 성냥이나 라이터가 하나도 없네. 내가 부엌 찬장을 죄다 뒤졌는데도 없는 거 믿겨?",
+          "text": "We don't have a single match or lighter in here—would you believe I tore apart every kitchen cabinet?",
+          "ipa": "/wi doʊnt hæv ə ˈsɪŋɡəl mætʃ ɔːr ˈlaɪt̬ɚ ɪn hɪr | ˈwʊdʒə bɪˈliːv aɪ tɔːr əˈpɑːrt ˈɛvri ˈkɪtʃən ˈkæbɪnət/",
+          "pr": "위 돈 해버 싱글 매치 오어 라이러 인 히어—우저 빌리브 아이 토어 어파트 에브리 키친 캐비닛?",
+          "tip": "'would you believe~'는 '우저 빌리브'로 줄어 놀라움을 강조하고, 'tear apart'는 '죄다 뒤지다'예요.",
+          "as": 189.266,
+          "ae": 194.861,
+          "blocks": [
+            {
+              "as": 189.276,
+              "ae": 190.234,
+              "en": "We don't have a single"
+            },
+            {
+              "as": 190.235,
+              "ae": 191.779,
+              "en": "match or lighter in here"
+            },
+            {
+              "as": 191.986,
+              "ae": 193.084,
+              "en": "would you believe I tore"
+            },
+            {
+              "as": 193.085,
+              "ae": 194.821,
+              "en": "apart every kitchen cabinet?"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "잠깐만, 나 어제 백팩에 여분 라이터 하나 넣어 뒀는데, 내가 가방 어디다 내려놨는지 혹시 봤어?",
+          "text": "Hold on, I tossed a spare lighter in my backpack yesterday—did you happen to notice where I dropped it?",
+          "ipa": "/hoʊld ɑːn aɪ tɔːst ə spɛr ˈlaɪt̬ɚ ɪn maɪ ˈbækpæk ˈjɛstɚdeɪ | ˈdɪdʒə ˈhæpən tə ˈnoʊt̬ɪs wɛr aɪ drɑːpt ɪt/",
+          "pr": "홀 돈, 아이 토스트 어 스페어 라이러 인 마이 백팩 예스터데이—디저 해픈 터 노리스 웨어 아이 드랍팃?",
+          "tip": "'did you happen to~'는 '디저 해픈 터'로 이어져 '혹시 우연히 ~했니?'라고 공손히 묻는 표현이에요.",
+          "as": 195.17,
+          "ae": 200.74,
+          "blocks": [
+            {
+              "as": 195.18,
+              "ae": 195.995,
+              "en": "Hold on,"
+            },
+            {
+              "as": 196.34,
+              "ae": 197.413,
+              "en": "I tossed a spare lighter"
+            },
+            {
+              "as": 197.414,
+              "ae": 198.82,
+              "en": "in my backpack yesterday"
+            },
+            {
+              "as": 198.965,
+              "ae": 199.501,
+              "en": "did you happen"
+            },
+            {
+              "as": 199.502,
+              "ae": 200.7,
+              "en": "to notice where I dropped it?"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "코트 걸이 바로 아래 있잖아! 어서 움직여, 뭐 하고 있어—화장실 수도꼭지 잠그는 소리가 벌써 들린다고!",
+          "text": "It's right under the coat rack! Hurry up, what are you waiting for—I hear the bathroom faucet shutting off!",
+          "ipa": "/ɪts raɪt ˈʌndɚ ðə koʊt ræk | ˈhɜːri ʌp ˈwʌtʃə ˈweɪt̬ɪŋ fɔːr | aɪ hɪr ðə ˈbæθruːm ˈfɔːsət ˈʃʌt̬ɪŋ ɔːf/",
+          "pr": "잇츠 라잇 언더 더 코트 랙! 허리 업, 왓처 웨이링 포—아이 히어 더 배쓰룸 포싯 셔링 오프!",
+          "tip": "'what are you waiting for'는 '왓처 웨이링 포'로 줄어들고, 'faucet'의 t와 'shutting'의 t가 플랩 T로 발음돼요.",
+          "as": 201.05,
+          "ae": 207.395,
+          "blocks": [
+            {
+              "as": 201.06,
+              "ae": 202.7,
+              "en": "It's right under the coat rack!"
+            },
+            {
+              "as": 202.982,
+              "ae": 203.725,
+              "en": "Hurry up,"
+            },
+            {
+              "as": 203.995,
+              "ae": 205.05,
+              "en": "what are you waiting for"
+            },
+            {
+              "as": 205.083,
+              "ae": 206.506,
+              "en": "I hear the bathroom faucet"
+            },
+            {
+              "as": 206.507,
+              "ae": 207.355,
+              "en": "shutting off!"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "찾았다, 다행이다! 내가 음악 틀어 놓는 동안 얼른 초에 불 붙여 줘. 조명도 좀 어둡게 줄여 줄래?",
+          "text": "Found it, thank goodness! Light the candles quick while I queue the music—would you dim the lights too?",
+          "ipa": "/faʊnd ɪt θæŋk ˈɡʊdnəs | laɪt ðə ˈkændəlz kwɪk waɪl aɪ kjuː ðə ˈmjuːzɪk | ˈwʊdʒə dɪm ðə laɪts tuː/",
+          "pr": "파운딧, 땡 굿니스! 라잇 더 캔들즈 퀵 와일 아이 큐 더 뮤직—우저 딤 더 라이츠 투?",
+          "tip": "'thank goodness'에서 k는 거의 안 들리게 약화되고, 'would you'는 '우저'로 축약해 가볍게 요청해요.",
+          "as": 207.698,
+          "ae": 213.081,
+          "blocks": [
+            {
+              "as": 207.708,
+              "ae": 209.311,
+              "en": "Found it, thank goodness!"
+            },
+            {
+              "as": 209.593,
+              "ae": 210.716,
+              "en": "Light the candles quick"
+            },
+            {
+              "as": 210.717,
+              "ae": 211.748,
+              "en": "while I queue the music"
+            },
+            {
+              "as": 211.943,
+              "ae": 213.041,
+              "en": "would you dim the lights too?"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "완벽하게 끝났어, 분위기 진짜 끝내준다! 잠깐, 문고리 소리 들었지? 들어오기 전에 아무렇지 않은 척해!",
+          "text": "Done and done, the vibe is immaculate! Wait, did you hear that latch—act natural before she walks in!",
+          "ipa": "/dʌn ən dʌn ðə vaɪb ɪz ɪˈmækjələt | weɪt ˈdɪdʒə hɪr ðæt lætʃ | ækt ˈnætʃrəl bɪˈfɔːr ʃi wɔːks ɪn/",
+          "pr": "더낸 던, 더 바이비즈 이매큘럿! 웨이트, 디저 히어 댓 래치—액 내추럴 비포 쉬 웍스 인!",
+          "tip": "'Done and done'은 '완전 완료!'라는 관용구고, 'and'가 약화되어 '더낸 던'처럼 자연스럽게 이어져요.",
+          "as": 213.386,
+          "ae": 220.618,
+          "blocks": [
+            {
+              "as": 213.396,
+              "ae": 214.374,
+              "en": "Done and done,"
+            },
+            {
+              "as": 214.481,
+              "ae": 215.923,
+              "en": "the vibe is immaculate!"
+            },
+            {
+              "as": 216.206,
+              "ae": 216.711,
+              "en": "Wait,"
+            },
+            {
+              "as": 217.006,
+              "ae": 218.249,
+              "en": "did you hear that latch"
+            },
+            {
+              "as": 218.443,
+              "ae": 220.578,
+              "en": "act natural before she walks in!"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "저렇게 환하게 웃는 걸 보니까 몰래 준비한 보람이 있네. 어때, 마야가 눈치챘을 것 같아?",
+          "text": "Seeing her beam like that made all the sneaking around worth it—what do you think, did she suspect anything?",
+          "ipa": "/ˈsiːɪŋ ɚ biːm laɪk ðæt meɪd ɔːl ðə ˈsniːkɪŋ əˈraʊnd wɜːrθ ɪt | ˈwʌtʃə θɪŋk ˈdɪdʒi səˈspɛkt ˈɛniθɪŋ/",
+          "pr": "씨잉어 빔 라잇 댓 메이드 올 더 스니킹 어라운드 워쓰 잇—왓처 띵크, 디지 서스펙트 애니띵?",
+          "tip": "'what do you think'은 '왓처 띵크'로 줄어 질문하고, 'beam'은 '해맑고 환하게 웃다'라는 동사예요.",
+          "as": 220.922,
+          "ae": 226.329,
+          "blocks": [
+            {
+              "as": 220.932,
+              "ae": 221.715,
+              "en": "Seeing her beam"
+            },
+            {
+              "as": 221.716,
+              "ae": 222.99,
+              "en": "like that made all the sneaking"
+            },
+            {
+              "as": 222.991,
+              "ae": 223.785,
+              "en": "around worth it"
+            },
+            {
+              "as": 224.042,
+              "ae": 224.747,
+              "en": "what do you think,"
+            },
+            {
+              "as": 225.054,
+              "ae": 226.29,
+              "en": "did she suspect anything?"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "전혀 몰랐을걸! 저기서 엄마한테 전화하는 거 봐. 이번 주에 그렇게 힘들어했다는 게 믿기기나 해?",
+          "text": "Not a clue! Look at her calling her mom out there—would you guess she'd had such a rough week?",
+          "ipa": "/nɑːt̬ ə kluː | lʊk æt̬ ɚ ˈkɔːlɪŋ ɚ mɑːm aʊt ðɛr | ˈwʊdʒə ɡɛs ʃid hæd sʌtʃ ə rʌf wiːk/",
+          "pr": "나러 클루! 루캐러 콜링어 맘 아웃 데어—우저 게스 쉬드 해드 서치 어 러프 위크?",
+          "tip": "'Not a'는 플랩 T로 '나러'처럼 발음되고, 'would you guess'는 '우저 게스'로 매끄럽게 이어져요.",
+          "as": 226.634,
+          "ae": 231.766,
+          "blocks": [
+            {
+              "as": 226.644,
+              "ae": 227.546,
+              "en": "Not a clue!"
+            },
+            {
+              "as": 227.829,
+              "ae": 229.065,
+              "en": "Look at her calling her mom"
+            },
+            {
+              "as": 229.066,
+              "ae": 229.559,
+              "en": "out there"
+            },
+            {
+              "as": 229.804,
+              "ae": 230.902,
+              "en": "would you guess she'd had such"
+            },
+            {
+              "as": 230.903,
+              "ae": 231.726,
+              "en": "a rough week?"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "마감 걱정 없이 하루쯤 푹 쉴 밤이 정말 필요했지. 참, 너 선물은 테이블 위에 벌써 올려놨어?",
+          "text": "She really needed a night off from worrying about deadlines. Wait, did you put your present on the table yet?",
+          "ipa": "/ʃi ˈrɪli ˈniːdɪd ə naɪt ɔːf frəm ˈwɜːriɪŋ əˈbaʊt ˈdɛdlaɪnz | weɪt ˈdɪdʒə pʊt jʊr ˈprɛzənt ɑːn ðə ˈteɪbəl jɛt/",
+          "pr": "쉬 릴리 니디더 나잇 오프 프럼 워링 어바웃 데드라인즈. 웨이트, 디저 풋 유어 프레전트 온 더 테이블 옛?",
+          "tip": "'needed a'는 '니디더'로 연음되고, 'present'는 명사로 쓰일 때 앞음절에 강세를 둬 '프레전트'로 발음해요.",
+          "as": 232.058,
+          "ae": 237.815,
+          "blocks": [
+            {
+              "as": 232.068,
+              "ae": 233.339,
+              "en": "She really needed a night"
+            },
+            {
+              "as": 233.34,
+              "ae": 234.983,
+              "en": "off from worrying about deadlines."
+            },
+            {
+              "as": 235.265,
+              "ae": 235.708,
+              "en": "Wait,"
+            },
+            {
+              "as": 236.015,
+              "ae": 236.926,
+              "en": "did you put your present"
+            },
+            {
+              "as": 236.927,
+              "ae": 237.775,
+              "en": "on the table yet?"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "응, 선물 가방 안에 손편지 카드도 슬쩍 넣어 뒀어! 말 나온 김에, 너는 결국 뭐 사 주기로 했어?",
+          "text": "Yeah, I slipped a handwritten card inside the gift bag! Speaking of which, what did you end up getting her?",
+          "ipa": "/jæ aɪ slɪpt ə ˈhændrɪtən kɑːrd ɪnˈsaɪd ðə ɡɪft bæɡ | ˈspiːkɪŋ əv wɪtʃ ˈwʌtʃə ɛnd ʌp ˈɡɛt̬ɪŋ ɚ/",
+          "pr": "야, 아이 슬립터 핸드리튼 카드 인사이드 더 기프트 백! 스피킹 업 위치, 왓처 엔덥 게링어?",
+          "tip": "'what did you'도 회화에서 '왓처(/ˈwʌtʃə/)'로 줄어들며, 'end up -ing'는 '결국 ~하게 되다'예요.",
+          "as": 238.106,
+          "ae": 244.726,
+          "blocks": [
+            {
+              "as": 238.116,
+              "ae": 240.399,
+              "en": "Yeah, I slipped a handwritten card"
+            },
+            {
+              "as": 240.4,
+              "ae": 241.631,
+              "en": "inside the gift bag!"
+            },
+            {
+              "as": 241.913,
+              "ae": 243.069,
+              "en": "Speaking of which,"
+            },
+            {
+              "as": 243.338,
+              "ae": 244.087,
+              "en": "what did you end up"
+            },
+            {
+              "as": 244.088,
+              "ae": 244.686,
+              "en": "getting her?"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "계속 눈독 들이던 노이즈 캔슬링 헤드폰을 샀어. 퇴근하기 직전에 마침 반값 세일을 시작한 거 믿기니?",
+          "text": "I grabbed those noise-canceling headphones she kept eyeing—would you believe they went half off right before I left work?",
+          "ipa": "/aɪ ɡræbd ðoʊz ˈnɔɪz ˈkænsəlɪŋ ˈhɛdfoʊnz ʃi kɛpt ˈaɪɪŋ | ˈwʊdʒə bɪˈliːv ðeɪ wɛnt hæf ɔːf raɪt bɪˈfɔːr aɪ lɛft wɜːrk/",
+          "pr": "아이 그랩드 도즈 노이즈 캔슬링 헤드폰즈 쉬 켑트 아이잉—우저 빌리브 데이 웬트 해프 오프 라잇 비포 아이 레프트 워크?",
+          "tip": "'keep eyeing'은 '계속 눈여겨보다'라는 뜻이고, 'go half off'는 '반값 할인이 되다'라는 일상 표현이에요.",
+          "as": 245.018,
+          "ae": 250.763,
+          "blocks": [
+            {
+              "as": 245.028,
+              "ae": 247.036,
+              "en": "I grabbed those noise-canceling headphones"
+            },
+            {
+              "as": 247.037,
+              "ae": 247.818,
+              "en": "she kept eyeing"
+            },
+            {
+              "as": 248.113,
+              "ae": 248.961,
+              "en": "would you believe they went"
+            },
+            {
+              "as": 248.962,
+              "ae": 249.661,
+              "en": "half off right"
+            },
+            {
+              "as": 249.662,
+              "ae": 250.723,
+              "en": "before I left work?"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "말도 안 돼, 포장 뜯으면 진짜 뒤집어지겠다! 그나저나 우리 일요일에 소호에서 브런치 먹기로 한 건 얘기했어?",
+          "text": "No way, she's gonna flip when she unwraps those! By the way, did you mention our Sunday brunch in SoHo?",
+          "ipa": "/noʊ weɪ ʃiz ˈɡʌnə flɪp wɛn ʃi ʌnˈræps ðoʊz | baɪ ðə weɪ ˈdɪdʒə ˈmɛnʃən ˈaʊɚ ˈsʌndeɪ brʌntʃ ɪn ˈsoʊhoʊ/",
+          "pr": "노 웨이, 쉬즈 거너 플립 웬 쉬 언랩스 도즈! 바이 더 웨이, 디저 멘션 아워 선데이 브런치 인 소호?",
+          "tip": "'flip'은 놀라거나 기뻐서 '난리 나다/뒤집어지다'라는 구어고, 'did you'는 '디저'로 가볍게 넘겨요.",
+          "as": 251.066,
+          "ae": 257.524,
+          "blocks": [
+            {
+              "as": 251.076,
+              "ae": 251.841,
+              "en": "No way,"
+            },
+            {
+              "as": 252.073,
+              "ae": 252.834,
+              "en": "she's gonna flip"
+            },
+            {
+              "as": 252.835,
+              "ae": 254.116,
+              "en": "when she unwraps those!"
+            },
+            {
+              "as": 254.398,
+              "ae": 255.179,
+              "en": "By the way,"
+            },
+            {
+              "as": 255.248,
+              "ae": 256.409,
+              "en": "did you mention our Sunday"
+            },
+            {
+              "as": 256.41,
+              "ae": 257.483,
+              "en": "brunch in SoHo?"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "아직, 그건 케이크 먹으면서 말해 주려고 아껴 뒀어! 저기, 내일 뭐 해—같이 사진첩 정리 좀 해 볼래?",
+          "text": "Not yet, I'm saving that for dessert! Hey, what are you up to tomorrow—wanna put together a photo album?",
+          "ipa": "/nɑːt jɛt aɪm ˈseɪvɪŋ ðæt fɚ dɪˈzɜːrt | heɪ ˈwʌtʃə ʌp tuː təˈmɑːroʊ | ˈwɑːnə pʊt təˈɡɛðɚ ə ˈfoʊt̬oʊ ˈælbəm/",
+          "pr": "낫 옛, 아임 세이빙 댓 포 디저트! 헤이, 왓처 업 투 투모로우—워너 풋 투게더 어 포로우 앨범?",
+          "tip": "'what are you up to'는 '왓처 업 투'로 연결되어 '뭐 하고 지내/무슨 계획 있어?'를 뜻하는 인사예요.",
+          "as": 257.834,
+          "ae": 263.779,
+          "blocks": [
+            {
+              "as": 257.844,
+              "ae": 258.459,
+              "en": "Not yet,"
+            },
+            {
+              "as": 258.742,
+              "ae": 259.921,
+              "en": "I'm saving that for dessert!"
+            },
+            {
+              "as": 260.204,
+              "ae": 260.659,
+              "en": "Hey,"
+            },
+            {
+              "as": 260.942,
+              "ae": 261.921,
+              "en": "what are you up to tomorrow"
+            },
+            {
+              "as": 262.179,
+              "ae": 263.739,
+              "en": "wanna put together a photo album?"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "당연히 끼지, 오늘 밤에 웃긴 셀카들 다 문자로 보내 줄게! 두 시쯤 노트북 들고 우리 집 들를 수 있어?",
+          "text": "Count me in, I'll text you all my goofy selfies tonight! Would you mind bringing your laptop over around two?",
+          "ipa": "/kaʊnt mi ɪn aɪl tɛkstʃu ɔːl maɪ ˈɡuːfi ˈsɛlfiz təˈnaɪt | ˈwʊdʒə maɪnd ˈbrɪŋɪŋ jʊr ˈlæptɑːp ˈoʊvɚ əˈraʊnd tuː/",
+          "pr": "카운트 미 인, 아일 텍스추 올 마이 구피 셀피즈 투나잇! 우저 마인드 브링잉 유어 랩탑 오버 어라운드 투?",
+          "tip": "'Would you mind -ing'은 '우저 마인드'로 부드럽게 부탁하며, 'text you'는 구개음화로 '텍스추'가 돼요.",
+          "as": 264.074,
+          "ae": 269.757,
+          "blocks": [
+            {
+              "as": 264.084,
+              "ae": 264.824,
+              "en": "Count me in,"
+            },
+            {
+              "as": 264.944,
+              "ae": 266.28,
+              "en": "I'll text you all my goofy"
+            },
+            {
+              "as": 266.281,
+              "ae": 267.187,
+              "en": "selfies tonight!"
+            },
+            {
+              "as": 267.469,
+              "ae": 268.817,
+              "en": "Would you mind bringing your laptop"
+            },
+            {
+              "as": 268.818,
+              "ae": 269.716,
+              "en": "over around two?"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "좋아, 가는 길에 아이스 라떼 사 들고 들를게! 잠깐, 저기 마야가 우리한테 잘라 주는 케이크 크기 좀 봤어?",
+          "text": "Deal, I'll swing by with iced lattes on my way! Wait, did you see the massive slice she's cutting us?",
+          "ipa": "/diːl aɪl swɪŋ baɪ wɪð aɪst ˈlɑːteɪz ɑːn maɪ weɪ | weɪt ˈdɪdʒə siː ðə ˈmæsɪv slaɪs ʃiz ˈkʌt̬ɪŋ ʌs/",
+          "pr": "딜, 아일 스윙 바이 위드 아이스트 라테이즈 온 마이 웨이! 웨이트, 디저 씨 더 매시브 슬라이스 쉬즈 커링어스?",
+          "tip": "'swing by'는 '잠깐 들르다'라는 구동사이고, 'cutting us'는 플랩 T와 연음이 겹쳐 '커링어스'로 발음돼요.",
+          "as": 270.05,
+          "ae": 276.02,
+          "blocks": [
+            {
+              "as": 270.06,
+              "ae": 271.856,
+              "en": "Deal, I'll swing by with iced"
+            },
+            {
+              "as": 271.857,
+              "ae": 272.8,
+              "en": "lattes on my way!"
+            },
+            {
+              "as": 273.083,
+              "ae": 273.525,
+              "en": "Wait,"
+            },
+            {
+              "as": 273.82,
+              "ae": 274.781,
+              "en": "did you see the massive"
+            },
+            {
+              "as": 274.782,
+              "ae": 275.98,
+              "en": "slice she's cutting us?"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "하하, 다 없어지기 전에 얼른 접시 챙겨! 그나저나 우리 뭘 망설이고 있어—가장 소중한 친구 축하하러 가자!",
+          "text": "Haha, grab a plate before it's gone! Seriously though, what are we waiting for—let's go celebrate our favorite person!",
+          "ipa": "/ˈhɑːhɑː ɡræb ə pleɪt bɪˈfɔːr ɪts ɡɔːn | ˈsɪriəsli ðoʊ ˈwʌtɚ wi ˈweɪt̬ɪŋ fɔːr | lɛts ɡoʊ ˈsɛləbreɪt ˈaʊɚ ˈfeɪvərət ˈpɜːrsən/",
+          "pr": "하하, 그래버 플레이트 비포 잇츠 곤! 시리어슬리 도우, 와러 위 웨이링 포—렛츠 고 셀러브레이트 아워 페이버릿 퍼슨!",
+          "tip": "'what are we'는 '와러 위'로 약화되고, 'Seriously though'는 '그나저나 진짜로'라며 분위기를 환기해요.",
+          "as": 276.314,
+          "ae": 283.684,
+          "blocks": [
+            {
+              "as": 276.324,
+              "ae": 277.632,
+              "en": "Haha, grab a plate"
+            },
+            {
+              "as": 277.633,
+              "ae": 278.539,
+              "en": "before it's gone!"
+            },
+            {
+              "as": 278.822,
+              "ae": 279.877,
+              "en": "Seriously though,"
+            },
+            {
+              "as": 280.234,
+              "ae": 281.289,
+              "en": "what are we waiting for"
+            },
+            {
+              "as": 281.422,
+              "ae": 283.644,
+              "en": "let's go celebrate our favorite person!"
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/soundlab_03_ja.mp3",
-      "audioDuration": 230.21,
+      "audioDuration": 408.38,
       "lines": [
         {
           "ep": "#01",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "야, 너 거기서 지금 뭐 하고 있어? 애들 한 십 분 뒤면 다 온단 말이야.",
           "text": "ねえ、そこで何やってんの？みんなあと十分くらいで着いちゃうじゃん。",
@@ -1072,15 +1847,15 @@
         },
         {
           "ep": "#02",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
-          "ko": "풍선 숨기고 있었지! 그나저나 마야 생일 케이크는 제대로 찾아온 거 맞지?",
-          "text": "風船隠してたの！それより、マヤのケーキってちゃんと取りに行ったんだっけ？",
-          "ipa": "ふうせん かくしてたの！ それより、 マヤの ケーキって ちゃんと とりに いったんだっけ？",
-          "pr": "후우센 카쿠시테타노! 소레요리, 마야노 케에킷테 챤토 토리니 잇탄닷케?",
+          "ko": "풍선 숨기고 있었지! 그나저나 유이 생일 케이크는 제대로 찾아온 거 맞지?",
+          "text": "風船隠してたの！それより、結衣のケーキってちゃんと取りに行ったんだっけ？",
+          "ipa": "ふうせん かくしてた の！ それより、 ゆい の けーき って ちゃんと とり に いった ん だっけ？",
+          "pr": "후우센 카쿠시테타 노! 소레요리, 유이 노 케에킷테 찬토 토리 니 잇탄 닷케?",
           "tip": "기억을 되짚어 확인할 때 어미에 '〜だっけ'를 붙이면 자연스러운 반말 확인 질문이 돼요.",
           "as": 6.075,
-          "ae": 12.32,
+          "ae": 12.37,
           "blocks": [
             {
               "as": 6.085,
@@ -1089,213 +1864,213 @@
             },
             {
               "as": 8.42,
-              "ae": 9.113,
+              "ae": 9.1,
               "en": "それより、"
             },
             {
-              "as": 9.383,
-              "ae": 11.231,
-              "en": "マヤのケーキってちゃんと取りに"
+              "as": 9.37,
+              "ae": 11.256,
+              "en": "結衣のケーキってちゃんと取りに"
             },
             {
-              "as": 11.232,
-              "ae": 12.28,
+              "as": 11.257,
+              "ae": 12.33,
               "en": "行ったんだっけ？"
             }
           ]
         },
         {
           "ep": "#03",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "잠깐, 네가 잊어버린 건 아니지? 어제 네가 직접 케이크 챙긴다고 했잖아.",
           "text": "え、忘れちゃったの？昨日自分でケーキ取りに行くって言ってたはずだよ。",
           "ipa": "え、 わすれちゃったの？ きのう じぶんで ケーキ とりに いくって いってた はずだよ。",
           "pr": "에, 와스레챳타노? 키노오 지분데 케에키 토리니 이쿳테 잇테타 하즈다요.",
           "tip": "'忘れちゃった(깜빡 잊어버렸다)'처럼 '〜てしまう'를 '〜ちゃう'로 줄여 회화감을 살려요.",
-          "as": 13.13,
-          "ae": 18.337,
+          "as": 13.178,
+          "ae": 18.386,
           "blocks": [
             {
-              "as": 13.14,
-              "ae": 14.743,
+              "as": 13.188,
+              "ae": 14.791,
               "en": "え、忘れちゃったの？"
             },
             {
-              "as": 15.463,
-              "ae": 16.861,
+              "as": 15.511,
+              "ae": 16.909,
               "en": "昨日自分でケーキ取りに"
             },
             {
-              "as": 16.862,
-              "ae": 18.297,
+              "as": 16.91,
+              "ae": 18.345,
               "en": "行くって言ってたはずだよ。"
             }
           ]
         },
         {
           "ep": "#04",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "잠깐, 지금 그게 무슨 소리야? 설마 아무도 케이크를 안 사 왔다는 뜻이야?",
           "text": "ちょっと、それどういう意味？つまり誰もケーキを買ってきてないってこと？",
           "ipa": "ちょっと、 それ どういう いみ？ つまり だれも ケーキを かってきてないって こと？",
           "pr": "춋토, 소레 도오이우 이미? 츠마리 다레모 케에키오 캇테키테나잇테 코토?",
           "tip": "상대 말을 확인하거나 되물을 때 문장 끝에 '〜ってこと？(~라는 뜻이야?)'를 즐겨 써요.",
-          "as": 19.12,
-          "ae": 24.941,
+          "as": 19.169,
+          "ae": 24.989,
           "blocks": [
             {
-              "as": 19.131,
-              "ae": 19.683,
+              "as": 19.179,
+              "ae": 19.731,
               "en": "ちょっと、"
             },
             {
-              "as": 19.828,
-              "ae": 21.133,
+              "as": 19.876,
+              "ae": 21.181,
               "en": "それどういう意味？"
             },
             {
-              "as": 21.94,
-              "ae": 23.351,
+              "as": 21.988,
+              "ae": 23.399,
               "en": "つまり誰もケーキを"
             },
             {
-              "as": 23.352,
-              "ae": 24.9,
+              "as": 23.4,
+              "ae": 24.948,
               "en": "買ってきてないってこと？"
             }
           ]
         },
         {
           "ep": "#05",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "하하, 제대로 속았지! 그냥 장난친 거야, 케이크는 벌써 냉장고 안에 넣어놨어.",
           "text": "はは、引っかかったな！ただの冗談だって、ケーキはもう冷蔵庫に入れてあるよ。",
           "ipa": "はは、 ひっかかったな！ ただの じょうだんだって、 ケーキは もう れいぞうこに いれてあるよ。",
           "pr": "하하, 힛카캇타나! 타다노 죠오단닷테, 케에키와 모오 레에조오코니 이레테아루요.",
           "tip": "의도적으로 미리 준비해 둔 상태를 말할 때는 '入れてある(~해 놓아져 있다)'를 써요.",
-          "as": 25.754,
-          "ae": 32.024,
+          "as": 25.802,
+          "ae": 32.072,
           "blocks": [
             {
-              "as": 25.764,
-              "ae": 27.454,
+              "as": 25.812,
+              "ae": 27.502,
               "en": "はは、引っかかったな！"
             },
             {
-              "as": 28.186,
-              "ae": 29.454,
+              "as": 28.235,
+              "ae": 29.502,
               "en": "ただの冗談だって、"
             },
             {
-              "as": 29.761,
-              "ae": 31.984,
+              "as": 29.809,
+              "ae": 32.032,
               "en": "ケーキはもう冷蔵庫に入れてあるよ。"
             }
           ]
         },
         {
           "ep": "#06",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "아, 진짜 깜짝 놀랐잖아! 그나저나 이 생일 현수막 거는 것 좀 도와줄래?",
           "text": "もう、マジでびっくりしたじゃん！それより、この垂れ幕かけるの手伝ってくれない？",
           "ipa": "もう、 マジで びっくりしたじゃん！ それより、 この たれまく かけるの てつだって くれない？",
           "pr": "모오, 마지데 빗쿠리시타쟌! 소레요리, 코노 타레마쿠 카케루노 테츠닷테 쿠레나이?",
           "tip": "'びっくりしたじゃん'은 '깜짝 놀랐잖아'라는 뜻으로, 어조를 올려 가볍게 타박할 때 써요.",
-          "as": 32.763,
-          "ae": 39.146,
+          "as": 32.811,
+          "ae": 39.194,
           "blocks": [
             {
-              "as": 32.773,
-              "ae": 34.8,
+              "as": 32.821,
+              "ae": 34.849,
               "en": "もう、マジでびっくりしたじゃん！"
             },
             {
-              "as": 35.608,
-              "ae": 36.363,
+              "as": 35.656,
+              "ae": 36.411,
               "en": "それより、"
             },
             {
-              "as": 36.596,
-              "ae": 37.894,
+              "as": 36.644,
+              "ae": 37.942,
               "en": "この垂れ幕かけるの"
             },
             {
-              "as": 37.895,
-              "ae": 39.105,
+              "as": 37.943,
+              "ae": 39.154,
               "en": "手伝ってくれない？"
             }
           ]
         },
         {
           "ep": "#07",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "응, 내가 금방 달아 줄게. 근데 배경 음악이랑 과자는 어떻게 세팅할 생각이야?",
           "text": "いいよ、すぐ貼っちゃうね。ねえ、音楽とお菓子の方はどうするつもりなの？",
           "ipa": "いいよ、 すぐ はっちゃうね。 ねえ、 おんがくと おかしの ほうは どうする つもりなの？",
           "pr": "이이요, 스구 핫챠우네. 네에, 온가쿠토 오카시노 호오와 도오스루 츠모리나노?",
           "tip": "'〜ちゃうね'는 행동의 빠른 완료를 나타내며, '〜つもりなの？'로 상대 계획을 물어요.",
-          "as": 39.938,
-          "ae": 45.808,
+          "as": 39.986,
+          "ae": 45.856,
           "blocks": [
             {
-              "as": 39.948,
-              "ae": 43.001,
+              "as": 39.996,
+              "ae": 43.049,
               "en": "いいよ、すぐ貼っちゃうね。ねえ、"
             },
             {
-              "as": 43.233,
-              "ae": 44.594,
+              "as": 43.281,
+              "ae": 44.642,
               "en": "音楽とお菓子の方は"
             },
             {
-              "as": 44.595,
-              "ae": 45.768,
+              "as": 44.643,
+              "ae": 45.816,
               "en": "どうするつもりなの？"
             }
           ]
         },
         {
           "ep": "#08",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
-          "ko": "이미 다 준비해 뒀지! 마야가 문 열고 들어오면 백 프로 울 거라고 장담해.",
-          "text": "もうバッチリ準備してあるよ！マヤ、ドア開けた瞬間絶対泣いちゃうと思うな。",
-          "ipa": "もう バッチリ じゅんびしてあるよ！ マヤ、 ドア あけた しゅんかん ぜったい ないちゃうと おもうな。",
-          "pr": "모오 밧치리 쥰비시테아루요! 마야, 도아 아케타 슌칸 젯타이 나이챠우토 오모우나.",
+          "ko": "이미 다 준비해 뒀지! 유이가 문 열고 들어오면 백 프로 울 거라고 장담해.",
+          "text": "もうバッチリ準備してあるよ！結衣、ドア開けた瞬間絶対泣いちゃうと思うな。",
+          "ipa": "もう ばっちり じゅんび して ある よ！ ゆい、 どあ あけた しゅんかん ぜったい ないちゃう と おもう な。",
+          "pr": "모오 밧치리 준비 시테 아루 요! 유이, 도아 아케타 슌칸 젯타이 나이차우 토 오모우 나.",
           "tip": "'バッチリ(완벽하게)'와 '泣いちゃう(울어버리고 말다)'를 조합하면 생생한 기대감이 살아요.",
-          "as": 46.601,
-          "ae": 52.996,
+          "as": 46.649,
+          "ae": 52.981,
           "blocks": [
             {
-              "as": 46.611,
-              "ae": 49.801,
-              "en": "もうバッチリ準備してあるよ！マヤ、"
+              "as": 46.659,
+              "ae": 49.811,
+              "en": "もうバッチリ準備してあるよ！結衣、"
             },
             {
-              "as": 50.071,
-              "ae": 51.769,
+              "as": 50.056,
+              "ae": 51.742,
               "en": "ドア開けた瞬間絶対"
             },
             {
-              "as": 51.77,
-              "ae": 52.956,
+              "as": 51.743,
+              "ae": 52.941,
               "en": "泣いちゃうと思うな。"
             }
           ]
         },
         {
           "ep": "#09",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
-          "ko": "어, 방금 벨 소리 못 들었어? 간식은 됐다 쳐, 마야가 건물 앞에 도착했대!",
-          "text": "あれ、今のインターホン聞こえなかった？もうお菓子はいいから、マヤが下に着いたって！",
-          "ipa": "あれ、 いまの インターホン きこえなかった？ もう おかしは いいから、 マヤが したに ついたって！",
-          "pr": "아레, 이마노 인타아혼 키코에나캇타? 모오 오카시와 이이카라, 마야가 시타니 츠이탓테!",
+          "ko": "어, 방금 벨 소리 못 들었어? 간식은 됐다 쳐, 유이가 건물 앞에 도착했대!",
+          "text": "あれ、今のインターホン聞こえなかった？もうお菓子はいいから、結衣が下に着いたって！",
+          "ipa": "あれ、 いま の いんたーほん きこえなかった？ もう おかし は いい から、 ゆい が した に ついた って！",
+          "pr": "아레, 이마 노 인타아혼 키코에나캇타? 모오 오카시 와 이이 카라, 유이 가 시타 니 츠이탓테!",
           "tip": "'〜って'는 인용과 종결 어미를 겸해 '도착했대/그만해도 돼'처럼 긴박한 전달에 쓰여요.",
           "as": 53.786,
           "ae": 60.169,
@@ -1307,19 +2082,19 @@
             },
             {
               "as": 57.156,
-              "ae": 58.398,
+              "ae": 58.386,
               "en": "もうお菓子はいいから、"
             },
             {
               "as": 58.681,
               "ae": 60.129,
-              "en": "マヤが下に着いたって！"
+              "en": "結衣が下に着いたって！"
             }
           ]
         },
         {
           "ep": "#10",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "진짜야? 그럼 당장 불 좀 꺼 줄래? 우리 다 같이 숨어 있다가 놀라게 하자!",
           "text": "マジで？じゃあ今すぐ電気消してくれない？みんなで隠れてて驚かせようよ！",
@@ -1343,7 +2118,7 @@
         },
         {
           "ep": "#11",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "어, 불은 껐는데 방 한가운데에 대체 뭘 이렇게 놔둔 거야?",
           "text": "うわ、電気消したけど真っ暗じゃん！ねえ、床のど真ん中に何置きっぱなしにしてんの？",
@@ -1372,7 +2147,7 @@
         },
         {
           "ep": "#12",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "쉿, 목소리 좀 낮춰! 너 방금 내가 세워 둔 컵 더미 다 발로 찬 거 아니지?",
           "text": "しーっ、声抑えてってば！まさか今、私が並べておいたコップの山、蹴っ飛ばしたんじゃないよね？",
@@ -1406,7 +2181,7 @@
         },
         {
           "ep": "#13",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "진정해, 굴러가기 전에 내가 다 잡았어. 그나저나 생일 초 붙일 라이터는 어디다 뒀어?",
           "text": "セーフ、転がる前にちゃんとキャッチしたから安心して。それより、ろうそくつけるライターどこやったの？",
@@ -1414,7 +2189,7 @@
           "pr": "세-후, 코로가루 마에니 찬토 캿치 시타카라 안신 시테. 소레요리, 로-소쿠 츠케루 라이타- 도코 얏타노?",
           "tip": "どこやったの？는 ‘어디다 뒀어?’의 구어체로, 물건 행방을 물을 때 置いた 대신 자주 써요.",
           "as": 84.938,
-          "ae": 92.27,
+          "ae": 92.271,
           "blocks": [
             {
               "as": 84.948,
@@ -1432,7 +2207,7 @@
               "en": "それより、"
             },
             {
-              "as": 90.27,
+              "as": 90.271,
               "ae": 91.026,
               "en": "ろうそくつける"
             },
@@ -1445,18 +2220,18 @@
         },
         {
           "ep": "#14",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "아, 내 재킷 주머니에 쏙 넣어 뒀지! 나 대신 케이크 위에 초 좀 꽂아 줄래?",
           "text": "あっ、ジャケットのポケットに入れっぱなしだった！ねえ、私の代わりにケーキにろうそく立ててくれない？",
           "ipa": "あっ、 じゃけっと の ぽけっと に いれっぱなし だった！ ねえ、 わたし の かわり に けーき に ろうそく たてて くれない？",
           "pr": "앗, 자켓토노 포켓토니 이렛파나시 닷타! 네-, 와타시노 카와리니 케-키니 로-소쿠 타테테 쿠레나이?",
           "tip": "〜てくれない？는 친한 사이에서 부담 없이 부탁할 때 쓰는 부드러운 의뢰 표현이에요.",
-          "as": 93.064,
+          "as": 93.065,
           "ae": 100.747,
           "blocks": [
             {
-              "as": 93.074,
+              "as": 93.075,
               "ae": 94.92,
               "en": "あっ、ジャケットのポケットに"
             },
@@ -1466,7 +2241,7 @@
               "en": "入れっぱなしだった！ねえ、"
             },
             {
-              "as": 97.584,
+              "as": 97.585,
               "ae": 99.258,
               "en": "私の代わりにケーキに"
             },
@@ -1479,7 +2254,7 @@
         },
         {
           "ep": "#15",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "응, 이리 줘 봐. 잠깐, 저 현수막 한쪽 모서리가 벌써 떨어지려는 거 안 보여?",
           "text": "いいよ、こっち貸して。あれ、向こうの垂れ幕、端っこがもう剥がれかけてるの気づかない？",
@@ -1487,44 +2262,44 @@
           "pr": "이-요, 콧치 카시테. 아레, 무코-노 타레마쿠, 하싯코가 모- 하가레카케테루노 키즈카나이?",
           "tip": "〜かける는 동작이 막 시작되려 함을 뜻해, はがれかけてる는 ‘떨어지기 직전’이라는 뜻이에요.",
           "as": 101.546,
-          "ae": 108.428,
+          "ae": 108.429,
           "blocks": [
             {
               "as": 101.556,
-              "ae": 104.283,
+              "ae": 104.284,
               "en": "いいよ、こっち貸して。あれ、"
             },
             {
               "as": 104.591,
-              "ae": 105.733,
+              "ae": 105.734,
               "en": "向こうの垂れ幕、"
             },
             {
-              "as": 105.978,
+              "as": 105.979,
               "ae": 107.146,
               "en": "端っこがもう剥がれ"
             },
             {
               "as": 107.146,
-              "ae": 108.388,
+              "ae": 108.389,
               "en": "かけてるの気づかない？"
             }
           ]
         },
         {
           "ep": "#16",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "으악, 아까 더 꾹 눌러 붙일 걸! 혹시 주머니에 남은 테이프 좀 더 있지 않아?",
           "text": "うそ、もっとぎゅっと押さえておけばよかった！ねえ、ポケットにセロテープの余りとか入ってない？",
           "ipa": "うそ、 もっと ぎゅっと おさえて おけば よかった！ ねえ、 ぽけっと に せろてーぷ の あまり とか はいって ない？",
           "pr": "우소, 못토 귯토 오사에테 오케바 요캇타! 네-, 포켓토니 세로테-푸노 아마리토카 하잇테 나이?",
           "tip": "〜ておけばよかった는 과거에 그러지 못한 아쉬움(‘~해 둘 걸’)을 나타낼 때 자주 써요.",
-          "as": 109.24,
+          "as": 109.241,
           "ae": 116.798,
           "blocks": [
             {
-              "as": 109.25,
+              "as": 109.251,
               "ae": 111.196,
               "en": "うそ、もっとぎゅっと押さえて"
             },
@@ -1534,7 +2309,7 @@
               "en": "おけばよかった！ねえ、"
             },
             {
-              "as": 113.66,
+              "as": 113.661,
               "ae": 115.109,
               "en": "ポケットにセロテープの"
             },
@@ -1547,7 +2322,7 @@
         },
         {
           "ep": "#17",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "다행히 아까 한 통 챙겨 왔지! 내가 테이프 붙이는 동안 반대쪽 끝 좀 잡아 줄래?",
           "text": "ラッキー、さっき予備のやつ入れといたんだ！テープ貼るから、反対側ちょっと押さえててくれる？",
@@ -1555,7 +2330,7 @@
           "pr": "락키-, 삭키 요비노 야츠 이레토이탄다! 테-푸 하루카라, 한타이가와 촛토 오사에테테 쿠레루?",
           "tip": "入れといた(入れておいた)는 ‘미리 넣어 두었다’의 축약형이고, 押さえてて는 상태 유지를 부탁해요.",
           "as": 117.602,
-          "ae": 124.459,
+          "ae": 124.46,
           "blocks": [
             {
               "as": 117.612,
@@ -1563,41 +2338,41 @@
               "en": "ラッキー、"
             },
             {
-              "as": 118.609,
-              "ae": 120.414,
+              "as": 118.61,
+              "ae": 120.415,
               "en": "さっき予備のやつ入れといたんだ！"
             },
             {
               "as": 121.122,
-              "ae": 122.014,
+              "ae": 122.015,
               "en": "テープ貼るから、"
             },
             {
-              "as": 122.334,
-              "ae": 124.419,
+              "as": 122.335,
+              "ae": 124.42,
               "en": "反対側ちょっと押さえててくれる？"
             }
           ]
         },
         {
           "ep": "#18",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "잠깐, 방금 복도에서 발소리 들린 것 같아! 너 현관문 잠금장치 풀어 두는 거 안 까먹었지?",
           "text": "待って、今廊下で足音聞こえた気がする！ねえ、玄関の鍵ちゃんと開けといたの忘れてないよね？",
           "ipa": "まって、 いま ろうか で あしおと きこえた き が する！ ねえ、 げんかん の かぎ ちゃんと あけといた の わすれて ない よね？",
           "pr": "맛테, 이마 로-카데 아시오토 키코에타 키가 스루! 네-, 겐칸노 카기 찬토 아케토이타노 와스레테 나이 요네?",
           "tip": "〜気がする는 불확실하지만 그런 느낌이 든다는 표현이고, 開けとく는 開けておく의 회화체 축약이에요.",
-          "as": 125.248,
+          "as": 125.249,
           "ae": 133.344,
           "blocks": [
             {
-              "as": 125.258,
+              "as": 125.259,
               "ae": 129.749,
               "en": "待って、今廊下で足音聞こえた気がする！ねえ、"
             },
             {
-              "as": 129.993,
+              "as": 129.994,
               "ae": 131.654,
               "en": "玄関の鍵ちゃんと開けと"
             },
@@ -1610,7 +2385,7 @@
         },
         {
           "ep": "#19",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "응, 십 분 전에 벌써 열어 뒀지. 휴, 괜히 혼자 놀랐네, 그냥 택배 기사님인가 봐.",
           "text": "うん、十分前にちゃんと開けといたよ。ふう、一瞬ビビったけど、ただの配達員さんだったわ！",
@@ -1626,12 +2401,12 @@
               "en": "うん、十分前にちゃんと開けといたよ。ふう、"
             },
             {
-              "as": 138.22,
+              "as": 138.221,
               "ae": 139.488,
               "en": "一瞬ビビったけど、"
             },
             {
-              "as": 139.745,
+              "as": 139.746,
               "ae": 141.618,
               "en": "ただの配達員さんだったわ！"
             }
@@ -1639,7 +2414,7 @@
         },
         {
           "ep": "#20",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "심장 떨어질 뻔했네! 이제 우리 진짜 어디든 숨어야 하는데, 넌 어디 뒤에 웅크릴 거야?",
           "text": "心臓止まるかと思った！そろそろ本気で隠れないとマズいよね、どこに隠れるつもり？",
@@ -1647,7 +2422,7 @@
           "pr": "신조- 토마루카토 오못타! 소로소로 혼키데 카쿠레나이토 마즈이 요네, 도코니 카쿠레루 츠모리?",
           "tip": "〜かと思った는 깜짝 놀랐을 때의 단골 표현이며, 〜ないとマズい는 ‘~하지 않으면 큰일 난다’예요.",
           "as": 142.419,
-          "ae": 149.576,
+          "ae": 149.577,
           "blocks": [
             {
               "as": 142.429,
@@ -1655,7 +2430,7 @@
               "en": "心臓止まるかと思った！"
             },
             {
-              "as": 145.101,
+              "as": 145.102,
               "ae": 146.25,
               "en": "そろそろ本気で"
             },
@@ -1673,7 +2448,7 @@
         },
         {
           "ep": "#21",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "난 큰 소파 뒤에 몸 낮추고 있을 테니까, 넌 바로 불 스위치 옆에서 기다려 줘.",
           "text": "俺は大きいソファの後ろにしゃがんでるから、そっちは電気のスイッチの横でスタンバイしてて。",
@@ -1681,33 +2456,33 @@
           "pr": "오레와 오-키- 소파노 우시로니 샤간데루카라, 솟치와 뎅키노 스잇치노 요코데 스탄바이 시테테.",
           "tip": "しゃがむ는 ‘쪼그려 앉다’라는 뜻이고, スタンバイしてて는 ‘대기하고 있어’의 자연스러운 구어예요.",
           "as": 150.386,
-          "ae": 156.018,
+          "ae": 156.019,
           "blocks": [
             {
               "as": 150.396,
-              "ae": 151.973,
+              "ae": 151.974,
               "en": "俺は大きいソファの後ろに"
             },
             {
-              "as": 151.973,
+              "as": 151.974,
               "ae": 152.874,
               "en": "しゃがんでるから、"
             },
             {
               "as": 153.181,
-              "ae": 154.998,
+              "ae": 154.999,
               "en": "そっちは電気のスイッチの横で"
             },
             {
-              "as": 154.998,
-              "ae": 155.978,
+              "as": 154.999,
+              "ae": 155.979,
               "en": "スタンバイしてて。"
             }
           ]
         },
         {
           "ep": "#22",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "완벽한 작전이네. 근데 아까 주방 조리대 위에 있던 폭죽 두 개는 어떻게 한 거야?",
           "text": "いい作戦だね。あ、キッチンカウンターに置いてあったクラッカー二個、どうしたんだっけ？",
@@ -1718,7 +2493,7 @@
           "ae": 163.717,
           "blocks": [
             {
-              "as": 156.794,
+              "as": 156.795,
               "ae": 159.097,
               "en": "いい作戦だね。あ、"
             },
@@ -1733,7 +2508,7 @@
               "en": "あったクラッカー二個、"
             },
             {
-              "as": 162.454,
+              "as": 162.455,
               "ae": 163.677,
               "en": "どうしたんだっけ？"
             }
@@ -1741,7 +2516,7 @@
         },
         {
           "ep": "#23",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "당연히 챙겼지, 네 몫까지 손에 딱 쥐고 있어—조심해, 지금 조용히 건네줄게.",
           "text": "もちろん、そっちの分もちゃんと手に持ってるよ。ほら、落とさないようにそっと受け取って！",
@@ -1775,15 +2550,15 @@
         },
         {
           "ep": "#24",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
-          "ko": "고마워! 마야가 요즘 회사 일로 엄청 힘들어했는데, 이 파티 보면 기분 확 풀리겠지?",
-          "text": "ありがとう！最近マヤって仕事でずっと疲れてたから、これ見たらきっと元気出るよね？",
-          "ipa": "ありがとう！ さいきん まや って しごと で ずっと つかれてた から、 これ みたら きっと げんき でる よ ね？",
-          "pr": "아리가토-! 사이킨 마얏테 시고토데 즛토 츠카레테타카라, 코레 미타라 킷토 겡키 데루 요네?",
+          "ko": "고마워! 유이가 요즘 회사 일로 엄청 힘들어했는데, 이 파티 보면 기분 확 풀리겠지?",
+          "text": "ありがとう！最近結衣って仕事でずっと疲れてたから、これ見たらきっと元気出るよね？",
+          "ipa": "ありがとう！ さいきん ゆい って しごと で ずっと つかれてた から、 これ みたら きっと げんき でる よ ね？",
+          "pr": "아리가토오! 사이킨 유잇테 시고토 데 즛토 츠카레테타 카라, 코레 미타라 킷토 겐키 데루 요 네?",
           "tip": "〜って는 화제를 꺼낼 때 ‘~말이야’처럼 쓰이며, 元気が出る는 ‘기운이 나다’라는 숙어예요.",
           "as": 171.725,
-          "ae": 178.77,
+          "ae": 178.67,
           "blocks": [
             {
               "as": 171.735,
@@ -1792,217 +2567,937 @@
             },
             {
               "as": 173.32,
-              "ae": 174.956,
-              "en": "最近マヤって仕事で"
+              "ae": 174.868,
+              "en": "最近結衣って仕事で"
             },
             {
-              "as": 174.957,
-              "ae": 176.313,
+              "as": 174.869,
+              "ae": 176.225,
               "en": "ずっと疲れてたから、"
             },
             {
-              "as": 176.508,
-              "ae": 178.73,
+              "as": 176.433,
+              "ae": 178.63,
               "en": "これ見たらきっと元気出るよね？"
             }
           ]
         },
         {
           "ep": "#25",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "당연하지! 지난주부터 내가 애들 말실수 안 하게 막느라 얼마나 고생했는지 너 모를걸.",
           "text": "もちろんだよ！先週からみんながうっかりバラさないように、俺がどれだけ気使ってたか知らないでしょ。",
           "ipa": "もちろん だ よ！ せんしゅう から みんな が うっかり ばらさない ように、 おれ が どれだけ き つかってた か しらない でしょ。",
           "pr": "모치론다요! 센슈-카라 민나가 웃카리 바라사나이 요-니, 오레가 도레다케 키 츠캇테타카 시라나이 데쇼.",
           "tip": "バラす는 ‘비밀을 폭로하다/까발리다’, 気を使う는 ‘신경을 쓰다’라는 필수 회화 표현이에요.",
-          "as": 179.57,
-          "ae": 186.465,
+          "as": 179.474,
+          "ae": 186.369,
           "blocks": [
             {
-              "as": 179.58,
-              "ae": 180.508,
+              "as": 179.484,
+              "ae": 180.412,
               "en": "もちろんだよ！"
             },
             {
-              "as": 181.228,
-              "ae": 182.37,
+              "as": 181.132,
+              "ae": 182.274,
               "en": "先週からみんなが"
             },
             {
-              "as": 182.37,
-              "ae": 183.67,
+              "as": 182.274,
+              "ae": 183.574,
               "en": "うっかりバラさないように、"
             },
             {
-              "as": 184.015,
-              "ae": 185.407,
+              "as": 183.919,
+              "ae": 185.312,
               "en": "俺がどれだけ気使ってた"
             },
             {
-              "as": 185.407,
-              "ae": 186.425,
+              "as": 185.312,
+              "ae": 186.329,
               "en": "か知らないでしょ。"
             }
           ]
         },
         {
           "ep": "#26",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "하하, 제일 말하고 싶어서 근질거렸던 게 누군데! 어, 잠깐, 방금 엘리베이터 소리 안 들렸어?",
           "text": "はは、一番言いたくてうずうずしてたくせに！あ、ちょっと待って、今エレベーターの音鳴らなかった？",
           "ipa": "はは、 いちばん いいたくて うずうず してた くせに！ あ、 ちょっと まって、 いま えれべーたー の おと ならなかった？",
           "pr": "하하, 이치방 이-타쿠테 우즈우즈 시테타 쿠세니! 아, 촛토 맛테, 이마 에레베-타-노 오토 나라나캇타?",
           "tip": "うずうずする는 ‘몸이 근질근질하다’라는 의태어고, 〜くせに는 ‘~주제에/~하면서’라는 반박 어미예요.",
-          "as": 187.203,
-          "ae": 195.036,
+          "as": 187.107,
+          "ae": 194.94,
           "blocks": [
             {
-              "as": 187.213,
-              "ae": 188.884,
+              "as": 187.117,
+              "ae": 188.788,
               "en": "はは、一番言いたくて"
             },
             {
-              "as": 188.885,
-              "ae": 191.441,
+              "as": 188.789,
+              "ae": 191.345,
               "en": "うずうずしてたくせに！あ、"
             },
             {
-              "as": 191.623,
-              "ae": 192.553,
+              "as": 191.527,
+              "ae": 192.457,
               "en": "ちょっと待って、"
             },
             {
-              "as": 192.798,
-              "ae": 194.996,
+              "as": 192.702,
+              "ae": 194.9,
               "en": "今エレベーターの音鳴らなかった？"
             }
           ]
         },
         {
           "ep": "#27",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
-          "ko": "응, 이번엔 진짜로 마야가 계단 올라오는 소리야! 네 폰 무음 모드 맞는지 한 번만 더 확인해 줄래?",
-          "text": "うん、今度こそ間違いなくマヤが階段上がってきてる！スマホ、ちゃんとマナーモードにしてあるよね？",
-          "ipa": "うん、 こんど こそ まちがいなく まや が かいだん あがって きてる！ すまほ、 ちゃんと まなーもーど に して ある よね？",
-          "pr": "응, 콘도코소 마치가이나쿠 마야가 카이단 아갓테 키테루! 스마호, 찬토 마나-모-도니 시테 아루 요네?",
+          "ko": "응, 이번엔 진짜로 유이가 계단 올라오는 소리야! 네 폰 무음 모드 맞는지 한 번만 더 확인해 줄래?",
+          "text": "うん、今度こそ間違いなく結衣が階段上がってきてる！スマホ、ちゃんとマナーモードにしてあるよね？",
+          "ipa": "うん、 こんど こそ まちがいなく ゆい が かいだん あがって きてる！ すまほ、 ちゃんと まなーもーど に して ある よ ね？",
+          "pr": "운, 콘도 코소 마치가이나쿠 유이 가 카이단 아갓테 키테루! 스마호, 찬토 마나아모오도 니 시테 아루 요 네?",
           "tip": "今度こそ는 ‘이번에야말로’라는 강조 표현이고, 間違いなく는 ‘틀림없이/확실히’라는 부사예요.",
-          "as": 195.842,
-          "ae": 203.0,
+          "as": 195.746,
+          "ae": 202.866,
           "blocks": [
             {
-              "as": 195.852,
-              "ae": 198.155,
-              "en": "うん、今度こそ間違いなくマヤが"
+              "as": 195.756,
+              "ae": 198.009,
+              "en": "うん、今度こそ間違いなく結衣が"
             },
             {
-              "as": 198.155,
-              "ae": 200.705,
+              "as": 198.009,
+              "ae": 200.571,
               "en": "階段上がってきてる！スマホ、"
             },
             {
-              "as": 201.075,
-              "ae": 202.13,
+              "as": 200.941,
+              "ae": 201.996,
               "en": "ちゃんとマナーモードに"
             },
             {
-              "as": 202.13,
-              "ae": 202.96,
+              "as": 201.996,
+              "ae": 202.826,
               "en": "してあるよね？"
             }
           ]
         },
         {
           "ep": "#28",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "벌써 했지, 진동까지 아예 다 꺼 놨어! 이제 문고리 돌아가는 소리 날 때까지 숨 참고 기다려.",
           "text": "もうとっくにオフにしてあるよ！あとは息をひそめて、ドアノブが回るのを待つだけだね。",
           "ipa": "もう とっくに おふ に して ある よ！ あと は いき を ひそめて、 どあのぶ が まわる の を まつ だけ だ ね。",
           "pr": "모- 톳쿠니 오후니 시테 아루요! 아토와 이키오 히소메테, 도아노부가 마와루노오 마츠 다케다네.",
           "tip": "とっくに는 ‘진작에/이미 오래전에’, 息をひそめる는 ‘숨을 죽이다’라는 생생한 관용구예요.",
-          "as": 203.787,
-          "ae": 210.582,
+          "as": 203.643,
+          "ae": 210.438,
           "blocks": [
             {
-              "as": 203.797,
-              "ae": 205.712,
+              "as": 203.653,
+              "ae": 205.568,
               "en": "もうとっくにオフにしてあるよ！"
             },
             {
-              "as": 206.557,
-              "ae": 208.037,
+              "as": 206.413,
+              "ae": 207.893,
               "en": "あとは息をひそめて、"
             },
             {
-              "as": 208.294,
-              "ae": 210.542,
+              "as": 208.151,
+              "ae": 210.398,
               "en": "ドアノブが回るのを待つだけだね。"
             }
           ]
         },
         {
           "ep": "#29",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "쉿, 바로 문 밖에서 열쇠 소리 들린다! 철컥 소리 나자마자 바로 불 켜고 외치는 거야!",
           "text": "しーっ、ドアの前で鍵出す音が聞こえる！ガチャって鳴ったら合図だから、一気に電気つけて叫ぶよ。",
           "ipa": "しーっ、 どあ の まえ で かぎ だす おと が きこえる！ がちゃ って なったら あいず だから、 いっき に でんき つけて さけぶ よ。",
           "pr": "시-ㅅ, 도아노 마에데 카기 다스 오토가 키코에루! 가챳테 낫타라 아이즈다카라, 잇키니 뎅키 츠케테 사케부요.",
           "tip": "ガチャっ는 열쇠나 문고리가 찰칵거리는 의성어고, 一気に는 ‘단숨에/한꺼번에’라는 뜻이에요.",
-          "as": 211.394,
-          "ae": 218.889,
+          "as": 211.25,
+          "ae": 218.745,
           "blocks": [
             {
-              "as": 211.404,
-              "ae": 214.281,
+              "as": 211.26,
+              "ae": 214.138,
               "en": "しーっ、ドアの前で鍵出す音が聞こえる！"
             },
             {
-              "as": 214.989,
-              "ae": 216.656,
+              "as": 214.845,
+              "ae": 216.513,
               "en": "ガチャって鳴ったら合図だから、"
             },
             {
-              "as": 216.989,
-              "ae": 218.849,
+              "as": 216.845,
+              "ae": 218.705,
               "en": "一気に電気つけて叫ぶよ。"
             }
           ]
         },
         {
           "ep": "#30",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
-          "ko": "알겠어, 손이 다 떨릴 정도로 두근거리네—자, 문 열린다! 준비됐지? 셋, 둘, 하나… 서프라이즈, 마야!",
-          "text": "了解、手汗やばいくらい緊張してきた——あ、開いた！みんな準備いい？せーの、マヤお誕生日おめでとう！",
-          "ipa": "りょうかい、 てあせ やばい くらい きんちょう して きた —— あ、 あいた！ みんな じゅんび いい？ せーの、 まや おたんじょうび おめでとう！",
-          "pr": "료-카이, 테아세 야바이 쿠라이 킨초- 시테 키타 —— 아, 아이타! 민나 준비 이-? 세-노, 마야 오탄조-비 오메데토-!",
+          "ko": "알겠어, 손이 다 떨릴 정도로 두근거리네—자, 문 열린다! 준비됐지? 셋, 둘, 하나… 서프라이즈, 유이!",
+          "text": "了解、手汗やばいくらい緊張してきた——あ、開いた！みんな準備いい？せーの、結衣お誕生日おめでとう！",
+          "ipa": "りょうかい、 てあせ やばい くらい きんちょう してきた—— あ、 あいた！ みんな じゅんび いい？ せーの、 ゆい おたんじょうび おめでとう！",
+          "pr": "료오카이, 테아세 야바이 쿠라이 킨초오 시테키타—— 아, 아이타! 민나 준비 이이? 세에노, 유이 오탄조오비 오메데토오!",
           "tip": "せーの는 여럿이 호흡을 맞출 때 외치는 ‘하나, 둘, 셋(자!)’ 구호이며, ヤバい는 긴장감 강조예요.",
-          "as": 219.627,
-          "ae": 229.459,
+          "as": 219.483,
+          "ae": 229.278,
           "blocks": [
             {
-              "as": 219.637,
-              "ae": 222.308,
+              "as": 219.493,
+              "ae": 222.164,
               "en": "了解、手汗やばいくらい緊張して"
             },
             {
-              "as": 222.309,
-              "ae": 223.815,
+              "as": 222.165,
+              "ae": 223.671,
               "en": "きた——あ、開いた！"
             },
             {
-              "as": 224.622,
-              "ae": 227.264,
+              "as": 224.478,
+              "ae": 227.108,
               "en": "みんな準備いい？せーの、"
             },
             {
-              "as": 227.484,
-              "ae": 229.419,
-              "en": "マヤお誕生日おめでとう！"
+              "as": 227.291,
+              "ae": 229.238,
+              "en": "結衣お誕生日おめでとう！"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "있잖아, 폭죽 터뜨린 순간 유이 표정 봤어? 너무 놀라서 들고 있던 아이스커피 쏟을 뻔했잖아!",
+          "text": "ねえ、クラッカー鳴らした瞬間の結衣の顔見た？びっくりしすぎて、持ってたアイスコーヒーこぼしそうになってたよ！",
+          "ipa": "ねえ、 くらっかー ならした しゅんかん の ゆい の かお みた？ びっくり しすぎて、 もってた あいすこーひー こぼしそう に なってた よ！",
+          "pr": "네에, 쿠랏카아 나라시타 슌칸 노 유이 노 카오 미타? 빗쿠리 시스기테, 못테타 아이스코오히이 코보시소오 니 낫테타 요!",
+          "tip": "'~そうになる'는 '하마터면 ~할 뻔하다'라는 뜻이고, '持ってた'는 '持っていた'의 구어체 축약형이에요.",
+          "as": 230.09,
+          "ae": 238.073,
+          "blocks": [
+            {
+              "as": 230.1,
+              "ae": 231.865,
+              "en": "ねえ、クラッカー鳴らした"
+            },
+            {
+              "as": 231.865,
+              "ae": 233.34,
+              "en": "瞬間の結衣の顔見た？"
+            },
+            {
+              "as": 234.073,
+              "ae": 235.153,
+              "en": "びっくりしすぎて、"
+            },
+            {
+              "as": 235.548,
+              "ae": 236.665,
+              "en": "持ってたアイスコーヒー"
+            },
+            {
+              "as": 236.665,
+              "ae": 238.033,
+              "en": "こぼしそうになってたよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "아하하, 완전 맞아! 감동해서 울면서 세면실로 달려갔으니, 돌아오기 전에 케이크 준비해 버릴까?",
+          "text": "あはは、ほんとそれ！嬉し泣きして洗面所に駆け込んじゃったから、戻ってくる前にケーキの準備しちゃおっか？",
+          "ipa": "あはは、 ほんと それ！ うれしなき して せんめんじょ に かけこんじゃった から、 もどってくる まえ に けーき の じゅんび しちゃおっか？",
+          "pr": "아하하, 혼토 소레! 우레시나키 시테 센멘조니 카케콘쟛타카라, 모돗테쿠루 마에니 케에키노 준비 시차옷카?",
+          "tip": "'ほんとそれ'는 '완전 공감해'라는 일상 감탄사이고, '~ちゃおっか'는 친근하게 행동을 제안하는 말투예요.",
+          "as": 238.827,
+          "ae": 247.635,
+          "blocks": [
+            {
+              "as": 238.837,
+              "ae": 240.527,
+              "en": "あはは、ほんとそれ！"
+            },
+            {
+              "as": 241.372,
+              "ae": 243.094,
+              "en": "嬉し泣きして洗面所に"
+            },
+            {
+              "as": 243.098,
+              "ae": 244.315,
+              "en": "駆け込んじゃったから、"
+            },
+            {
+              "as": 244.547,
+              "ae": 245.765,
+              "en": "戻ってくる前に"
+            },
+            {
+              "as": 245.81,
+              "ae": 247.595,
+              "en": "ケーキの準備しちゃおっか？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "좋아, 그럼 내가 이 빈 피자 상자들 치울 테니까 냉장고에서 딸기 쇼트케이크 좀 꺼내다 줄래?",
+          "text": "いいね、じゃあ俺がこの空のピザの箱片付けるから、冷蔵庫からいちごのショートケーキ出してきてくれる？",
+          "ipa": "いいね、 じゃあ おれ が この から の ぴざ の はこ かたづける から、 れいぞうこ から いちご の しょーとけーき だして きて くれる？",
+          "pr": "이이네, 쟈아 오레가 코노 카라노 피자노 하코 카타즈케루카라, 레이조오코카라 이치고노 쇼오토케에키 다시테 키테 쿠레루?",
+          "tip": "'出してきてくれる？'는 '꺼내다 줄래?'라는 부탁 표현이고, '空(から)'는 상자가 비어 있음을 뜻해요.",
+          "as": 248.426,
+          "ae": 255.134,
+          "blocks": [
+            {
+              "as": 248.436,
+              "ae": 250.439,
+              "en": "いいね、じゃあ俺がこの空の"
+            },
+            {
+              "as": 250.439,
+              "ae": 251.926,
+              "en": "ピザの箱片付けるから、"
+            },
+            {
+              "as": 252.221,
+              "ae": 253.764,
+              "en": "冷蔵庫からいちごのショート"
+            },
+            {
+              "as": 253.764,
+              "ae": 255.094,
+              "en": "ケーキ出してきてくれる？"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "알겠어, 바로 꺼낼게! 아, 잠깐만, 시모키타자와 그 작은 케이크 가게에서 초 사 오는 거 안 까먹었지?",
+          "text": "了解、すぐ出すね！あ、ちょっと待って、下北沢の小さいケーキ屋さんでろうそく買ってくるの忘れてないよね？",
+          "ipa": "りょうかい、 すぐ だす ね！ あ、 ちょっと まって、 しもきたざわ の ちいさい けーきやさん で ろうそく かってくる の わすれてない よね？",
+          "pr": "료오카이, 스구 다스네! 아, 촛토 맛테, 시모키타자와노 치이사이 케에키야산데 로오소쿠 캇테쿠루노 와스레테나이요네?",
+          "tip": "'~てくる'는 '사 가지고 오다'처럼 동작 후 돌아옴을 나타내고, '~てないよね？'로 부드럽게 확인해요.",
+          "as": 255.905,
+          "ae": 264.775,
+          "blocks": [
+            {
+              "as": 255.915,
+              "ae": 258.555,
+              "en": "了解、すぐ出すね！あ、"
+            },
+            {
+              "as": 258.7,
+              "ae": 259.692,
+              "en": "ちょっと待って、"
+            },
+            {
+              "as": 259.95,
+              "ae": 262.335,
+              "en": "下北沢の小さいケーキ屋さんで"
+            },
+            {
+              "as": 262.336,
+              "ae": 264.735,
+              "en": "ろうそく買ってくるの忘れてないよね？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "당연히 사 왔지, 반짝이는 걸로! 그나저나 그런 잡동사니 서랍 안을 부스럭거리며 뒤져서 뭐 하는 거야?",
+          "text": "もちろん買ってきたよ、キラキラのやつ！ってか、そんな雑多な引き出しの中をガサゴソ探して何してるの？",
+          "ipa": "もちろん かってきた よ、 きらきら の やつ！ ってか、 そんな ざった な ひきだし の なか を がさごそ さがして なに してる の？",
+          "pr": "모치론 캇테키타요, 키라키라노 야츠! 앗테카, 손나 잣타나 히키다시노 나카오 가사고소 사가시테 나니 시테루노?",
+          "tip": "'ってか'는 화제를 바꿀 때 쓰는 회화체고, 'ガサゴソ'는 서랍이나 봉지를 부스럭거리며 뒤지는 의성어예요.",
+          "as": 265.586,
+          "ae": 273.181,
+          "blocks": [
+            {
+              "as": 265.596,
+              "ae": 266.874,
+              "en": "もちろん買ってきたよ、"
+            },
+            {
+              "as": 267.119,
+              "ae": 269.274,
+              "en": "キラキラのやつ！ってか、"
+            },
+            {
+              "as": 269.706,
+              "ae": 271.361,
+              "en": "そんな雑多な引き出しの中を"
+            },
+            {
+              "as": 271.361,
+              "ae": 273.141,
+              "en": "ガサゴソ探して何してるの？"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "성냥도 라이터도 하나도 안 보여. 부엌 찬장이란 찬장은 다 뒤집어엎고 찾았는데도 없다니 믿겨?",
+          "text": "マッチもライターも一本も見当たらないの。キッチンの棚という棚をひっくり返して探したのに、信じられる？",
+          "ipa": "まっち も らいたー も いっぽん も みあたらない の。 きっちん の たな と いう たな を ひっくりかえして さがした のに、 しんじられる？",
+          "pr": "맛치모 라이타아모 잇폰모 미아타라나이노. 킷친노 타나토 유우 타나오 힛쿠리카에시테 사가시타노니, 신지라레루?",
+          "tip": "'見当たらない'는 '찾아봐도 눈에 띄지 않는다'는 뜻이고, '棚という棚'는 '온갖 선반'을 강조하는 말이에요.",
+          "as": 273.939,
+          "ae": 282.122,
+          "blocks": [
+            {
+              "as": 273.949,
+              "ae": 275.07,
+              "en": "マッチもライターも"
+            },
+            {
+              "as": 275.071,
+              "ae": 276.652,
+              "en": "一本も見当たらないの。"
+            },
+            {
+              "as": 277.459,
+              "ae": 279.07,
+              "en": "キッチンの棚という棚を"
+            },
+            {
+              "as": 279.071,
+              "ae": 280.889,
+              "en": "ひっくり返して探したのに、"
+            },
+            {
+              "as": 281.097,
+              "ae": 282.082,
+              "en": "信じられる？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "잠깐, 어제 백팩에 예비 라이터 하나 던져 넣은 것 같아! 있잖아, 내가 가방 어디다 뒀는지 못 봤어?",
+          "text": "待って、昨日リュックに予備のライター放り込んだ気がする！ねえ、俺がカバンどこに置いたか見なかった？",
+          "ipa": "まって、 きのう りゅっく に よび の らいたー ほうりこんだ き が する！ ねえ、 おれ が かばん どこ に おいた か みなかった？",
+          "pr": "맛테, 키노오 륙쿠니 요비노 라이타아 호오리콘다 키가 스루! 네에, 오레가 카방 도코니 오이타카 미나캇타?",
+          "tip": "'放り込む'는 '아무렇게나 휙 던져 넣다'라는 뉘앙스고, '~気がする'는 '~한 것 같은 느낌이 든다'예요.",
+          "as": 282.914,
+          "ae": 290.259,
+          "blocks": [
+            {
+              "as": 282.924,
+              "ae": 284.589,
+              "en": "待って、昨日リュックに"
+            },
+            {
+              "as": 284.589,
+              "ae": 287.752,
+              "en": "予備のライター放り込んだ気がする！ねえ、"
+            },
+            {
+              "as": 287.997,
+              "ae": 289.039,
+              "en": "俺がカバンどこに"
+            },
+            {
+              "as": 289.039,
+              "ae": 290.219,
+              "en": "置いたか見なかった？"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "코트 걸이 바로 아래 있잖아! 자, 뭐 꾸물거리고 있어, 세면실 물 잠그는 소리 벌써 들린다고!",
+          "text": "コート掛けのすぐ下にあるじゃん！ほら、何ぐずぐずしてるの、洗面所の水止まる音もう聞こえてるよ！",
+          "ipa": "こーとかけ の すぐ した に ある じゃん！ ほら、 なに ぐずぐず してる の、 せんめんじょ の みず とまる おと もう きこえてる よ！",
+          "pr": "코오토카케노 스구 시타니 아루쟌! 호라, 나니 구즈구즈 시테루노, 센멘조노 미즈 토마루 오토 모오 키코에테루요!",
+          "tip": "'~じゃん'은 '그렇잖아'라는 반말 확인 어미이고, 'ぐずぐずする'는 '꾸물거리며 늑장을 부리다'라는 표현이에요.",
+          "as": 291.077,
+          "ae": 298.96,
+          "blocks": [
+            {
+              "as": 291.087,
+              "ae": 294.277,
+              "en": "コート掛けのすぐ下にあるじゃん！ほら、"
+            },
+            {
+              "as": 294.51,
+              "ae": 295.89,
+              "en": "何ぐずぐずしてるの、"
+            },
+            {
+              "as": 296.072,
+              "ae": 297.758,
+              "en": "洗面所の水止まる音"
+            },
+            {
+              "as": 297.759,
+              "ae": 298.92,
+              "en": "もう聞こえてるよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "찾았다, 살았다! 내가 음악 틀 테니까 얼른 불 붙여 줘. 김에 그쪽 조명도 살짝 낮춰 줄래?",
+          "text": "あった、助かった！俺が音楽かけるから急いで火つけて。ついでにそっちの照明もちょっと落としてくれる？",
+          "ipa": "あった、 たすかった！ おれ が おんがく かける から いそいで ひ つけて。 ついで に そっち の しょうめい も ちょっと おとして くれる？",
+          "pr": "앗타, 타스캇타! 오레가 온가쿠 카케루카라 이소이데 히 츠케테. 츠이데니 솟치노 쇼오메이모 촛토 오토시테 쿠레루?",
+          "tip": "'助かった'는 한숨 돌렸을 때 '살았다/다행이다'로 자주 쓰고, '照明を落とす'는 조명을 어둡게 낮추다는 뜻이에요.",
+          "as": 299.762,
+          "ae": 307.832,
+          "blocks": [
+            {
+              "as": 299.772,
+              "ae": 301.262,
+              "en": "あった、助かった！"
+            },
+            {
+              "as": 301.982,
+              "ae": 304.237,
+              "en": "俺が音楽かけるから急いで火つけて。"
+            },
+            {
+              "as": 304.957,
+              "ae": 306.497,
+              "en": "ついでにそっちの照明も"
+            },
+            {
+              "as": 306.502,
+              "ae": 307.792,
+              "en": "ちょっと落としてくれる？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "완벽해, 분위기 완전 좋아졌네! 아, 문 열리는 소리 들렸지? 들어오기 전에 자연스러운 표정 짓고 기다리자!",
+          "text": "ばっちり、いい雰囲気になったね！あ、ドア開く音聞こえたでしょ、入ってくる前に自然な顔して待ってよ！",
+          "ipa": "ばっちり、 いい ふんいき に なった ね！ あ、 どあ あく おと きこえた でしょ、 はいってくる まえ に しぜん な かお して まってよ！",
+          "pr": "밧치리, 이이 훈이키니 낫타네! 아, 도아 아쿠 오토 키코에타데쇼, 하잇테쿠루 마에니 시젠나 카오 시테 맛테요!",
+          "tip": "'雰囲気'는 'ふんいき(훈이키)'로 발음하는 데 주의하고, 'ばっちり'는 '빈틈없이 완벽하게'라는 뜻이에요.",
+          "as": 308.595,
+          "ae": 317.253,
+          "blocks": [
+            {
+              "as": 308.605,
+              "ae": 309.27,
+              "en": "ばっちり、"
+            },
+            {
+              "as": 309.503,
+              "ae": 312.083,
+              "en": "いい雰囲気になったね！あ、"
+            },
+            {
+              "as": 312.328,
+              "ae": 314.233,
+              "en": "ドア開く音聞こえたでしょ、"
+            },
+            {
+              "as": 314.44,
+              "ae": 315.554,
+              "en": "入ってくる前に"
+            },
+            {
+              "as": 315.565,
+              "ae": 317.213,
+              "en": "自然な顔して待ってよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "저렇게 기뻐하며 웃어 주니 몰래 준비한 보람이 있네. 어떻게 생각해, 유이가 처음부터 눈치챘을까?",
+          "text": "あんなに嬉しそうに笑ってくれて準備した甲斐あったね。どう思う、結衣って最初から気づいてたかな？",
+          "ipa": "あんなに うれしそう に わらって くれて じゅんび した かい あった ね。 どう おもう、 ゆい って さいしょ から きづいてた かな？",
+          "pr": "안나니 우레시소오 니 와랏테 쿠레테 준비 시타 카이 앗타 네. 도오 오모우, 유잇테 사이쇼 카라 키즈이테타 카나?",
+          "tip": "'~した甲斐(かい)がある'는 '~한 보람이 있다'라는 핵심 관용구이고, '~かな'는 혼잣말처럼 묻는 말투예요.",
+          "as": 318.05,
+          "ae": 325.083,
+          "blocks": [
+            {
+              "as": 318.06,
+              "ae": 319.55,
+              "en": "あんなに嬉しそうに笑って"
+            },
+            {
+              "as": 319.55,
+              "ae": 321.213,
+              "en": "くれて準備した甲斐あったね。"
+            },
+            {
+              "as": 321.933,
+              "ae": 322.675,
+              "en": "どう思う、"
+            },
+            {
+              "as": 322.995,
+              "ae": 325.043,
+              "en": "結衣って最初から気づいてたかな？"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "전혀 눈치 못 챘을걸! 베란다에서 엄마한테 전화하는 모습 봐 봐, 이번 주에 그렇게 지쳐 있었다니 믿기지 않지?",
+          "text": "ぜんっぜん気づいてないよ！ベランダでお母さんに電話してる姿見てよ、今週そんなに疲れてたなんて思えないよね？",
+          "ipa": "ぜんっぜん きづいてない よ！ べらんだ で おかあさん に でんわ してる すがた みて よ、 こんしゅう そんなに つかれてた なんて おもえない よね？",
+          "pr": "젠젠 키즈이테나이요! 베란다데 오카아산니 덴와 시테루 스가타 미테요, 콘슈우 손나니 츠카레테타난테 오모에나이요네?",
+          "tip": "'ぜんっぜん'처럼 촉음을 세게 넣어 말하면 부정의 감정이 강해지고, '~なんて思えない'은 '~라고는 안 믿겨'예요.",
+          "as": 325.851,
+          "ae": 334.609,
+          "blocks": [
+            {
+              "as": 325.861,
+              "ae": 327.614,
+              "en": "ぜんっぜん気づいてないよ！"
+            },
+            {
+              "as": 328.421,
+              "ae": 329.769,
+              "en": "ベランダでお母さんに"
+            },
+            {
+              "as": 329.77,
+              "ae": 331.339,
+              "en": "電話してる姿見てよ、"
+            },
+            {
+              "as": 331.559,
+              "ae": 333.469,
+              "en": "今週そんなに疲れてたなんて"
+            },
+            {
+              "as": 333.47,
+              "ae": 334.569,
+              "en": "思えないよね？"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "일 마감 걱정은 잊고 마음껏 즐길 밤이 꼭 필요했거든. 아, 선물은 벌써 테이블 위에 올려놨어?",
+          "text": "仕事の締め切りを忘れて思いっきり楽しめる夜が絶対必要だったんだよ。あ、プレゼントもうテーブルに置いた？",
+          "ipa": "しごと の しめきり を わすれて おもいっきり たのしめる よる が ぜったい ひつよう だった ん だ よ。 あ、 ぷれぜんと もう てーぶる に おいた？",
+          "pr": "시고토노 시메키리오 와스레테 오모잇키리 타노시메루 요루가 젯타이 히츠요오 닷탄다요. 아, 푸레젠토 모오 테에부루니 오이타?",
+          "tip": "'思いっきり'는 '마음껏/실컷'이라는 강조 부사고, '締め切り(しめきり)'는 업무나 과제 마감 기한을 말해요.",
+          "as": 335.402,
+          "ae": 343.21,
+          "blocks": [
+            {
+              "as": 335.412,
+              "ae": 337.633,
+              "en": "仕事の締め切りを忘れて思いっきり"
+            },
+            {
+              "as": 337.634,
+              "ae": 341.165,
+              "en": "楽しめる夜が絶対必要だったんだよ。あ、"
+            },
+            {
+              "as": 341.335,
+              "ae": 343.17,
+              "en": "プレゼントもうテーブルに置いた？"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "응, 손글씨 카드도 곁들여서 선물 가방에 넣어 뒀어! 그러고 보니, 렌은 결국 뭐 사 줬어?",
+          "text": "うん、手書きのカードも添えてギフトバッグに入れといたよ！そういえば、蓮は結局なに買ってあげたの？",
+          "ipa": "うん、 てがき の かーど も そえて ぎふとばっぐ に いれといた よ！ そういえば、 れん は けっきょく なに かってあげた の？",
+          "pr": "운, 테가키노 카아도모 소에테 기푸토박구니 이레토이타요! 소오이에바, 렌와 켓쿄쿠 나니 캇테아게타노?",
+          "tip": "'~を添える(そえる)'는 카드나 장식을 곁들이다라는 뜻이고, '~ておく'의 축약형 '~とく'로 미리 해 둠을 나타내요.",
+          "as": 344.009,
+          "ae": 352.179,
+          "blocks": [
+            {
+              "as": 344.019,
+              "ae": 346.169,
+              "en": "うん、手書きのカードも添えて"
+            },
+            {
+              "as": 346.174,
+              "ae": 347.884,
+              "en": "ギフトバッグに入れといたよ！"
+            },
+            {
+              "as": 348.691,
+              "ae": 349.609,
+              "en": "そういえば、"
+            },
+            {
+              "as": 349.829,
+              "ae": 352.139,
+              "en": "蓮は結局なに買ってあげたの？"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "계속 갖고 싶어 하던 노이즈 캔슬링 헤드폰으로 골랐어. 퇴근하기 직전에 반값 세일하고 있었다니 믿기니?",
+          "text": "ずっと欲しがってたノイズキャンセリングのヘッドホンにしたんだ。仕事終わる直前に半額セールになってて信じられる？",
+          "ipa": "ずっと ほしがってた のいずきゃんせりんぐ の へっどほん に した ん だ。 しごと おわる ちょくぜん に はんがく せーる に なってて しんじられる？",
+          "pr": "즛토 호시갓테타 노이즈캰세린구노 헷도혼니 시탄다. 시고토 오와루 초쿠젠니 한가쿠 세에루니 낫테테 신지라레루?",
+          "tip": "'~にする'는 여러 선택지 중 하나로 결정할 때 쓰고, '直前に(ちょくぜんに)'는 '바로 직전에'라는 뜻이에요.",
+          "as": 352.97,
+          "ae": 360.453,
+          "blocks": [
+            {
+              "as": 352.98,
+              "ae": 354.383,
+              "en": "ずっと欲しがってたノイズ"
+            },
+            {
+              "as": 354.383,
+              "ae": 356.395,
+              "en": "キャンセリングのヘッドホンにしたんだ。"
+            },
+            {
+              "as": 357.078,
+              "ae": 359.183,
+              "en": "仕事終わる直前に半額セールに"
+            },
+            {
+              "as": 359.183,
+              "ae": 360.413,
+              "en": "なってて信じられる？"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "거짓말, 뜯어보면 무조건 텐션 폭발하겠다! 그런데 일요일에 신주쿠에 예약해 둔 브런치 얘기는 벌써 했어?",
+          "text": "うそ、開けたら絶対テンション爆上がりするよ！ところで、日曜日に新宿で予約したブランチのことはもう話した？",
+          "ipa": "うそ、 あけたら ぜったい てんしょん ばくあがり する よ！ ところで、 にちようび に しんじゅく で よやく した ぶらんち の こと は もう はなした？",
+          "pr": "우소, 아케타라 젯타이 텐숀 바쿠아가리 스루요! 토코로데, 니치요오비니 신주쿠데 요야쿠 시타 부란치노 코토와 모오 하나시타?",
+          "tip": "'爆上がり(ばくあがり)'는 기분이나 수치가 급상승할 때 쓰는 유행어이고, 'ところで'로 화제를 자연스레 전환해요.",
+          "as": 361.241,
+          "ae": 370.323,
+          "blocks": [
+            {
+              "as": 361.251,
+              "ae": 363.184,
+              "en": "うそ、開けたら絶対テンション"
+            },
+            {
+              "as": 363.185,
+              "ae": 364.341,
+              "en": "爆上がりするよ！"
+            },
+            {
+              "as": 365.186,
+              "ae": 365.803,
+              "en": "ところで、"
+            },
+            {
+              "as": 366.048,
+              "ae": 368.084,
+              "en": "日曜日に新宿で予約した"
+            },
+            {
+              "as": 368.085,
+              "ae": 370.283,
+              "en": "ブランチのことはもう話した？"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "아직이야, 케이크 먹을 때 깜짝 발표하려고 아껴 뒀어! 있잖아, 내일 뭐 해? 오늘 찍은 사진 앨범 만들지 않을래?",
+          "text": "まだだよ、ケーキ食べるときのサプライズにとってあるんだ！ねえ、明日なにしてる？今日の写真アルバム作らない？",
+          "ipa": "まだ だ よ、 けーき たべる とき の さぷらいず に とってある ん だ！ ねえ、 あした なに してる？ きょう の しゃしん あるばむ つくらない？",
+          "pr": "마다다요, 케에키 타베루 토키노 사푸라이즈니 톳테아룬다! 네에, 아시타 나니 시테루? 쿄오노 샤신 아루바무 츠쿠라나이?",
+          "tip": "'とってある'는 '나중을 위해 미리 남겨 두었다'라는 뜻이고, '~ない？'는 가볍게 권유할 때 자주 써요.",
+          "as": 371.114,
+          "ae": 379.759,
+          "blocks": [
+            {
+              "as": 371.124,
+              "ae": 371.777,
+              "en": "まだだよ、"
+            },
+            {
+              "as": 372.084,
+              "ae": 373.764,
+              "en": "ケーキ食べるときのサプライズに"
+            },
+            {
+              "as": 373.764,
+              "ae": 375.814,
+              "en": "とってあるんだ！ねえ、"
+            },
+            {
+              "as": 376.022,
+              "ae": 377.127,
+              "en": "明日なにしてる？"
+            },
+            {
+              "as": 377.847,
+              "ae": 379.719,
+              "en": "今日の写真アルバム作らない？"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "당연히 참여하지, 오늘 밤 안으로 엽기 셀카까지 다 보내 줄게! 두 시쯤 노트북 챙겨서 우리 집 와 줄 수 있어?",
+          "text": "もちろん参加する、今夜のうちに変顔セルフィーも全部送るね！二時ごろにノートパソコン持ってうち来てくれる？",
+          "ipa": "もちろん さんか する、 こんや の うち に へんがお せるふぃー も ぜんぶ おくる ね！ にじ ごろ に のーとぱそこん もって うち きて くれる？",
+          "pr": "모치론 산카 스루, 콘야노 우치니 헨가오 세루피이모 젠부 오쿠루네! 니지 고로니 노오토파소콘 못테 우치 키테 쿠레루?",
+          "tip": "'~のうちに'는 '기한이 지나기 전에/오늘 밤 안으로'를 뜻하고, '変顔(へんがお)'는 우스꽝스러운 표정이에요.",
+          "as": 380.561,
+          "ae": 389.106,
+          "blocks": [
+            {
+              "as": 380.571,
+              "ae": 381.861,
+              "en": "もちろん参加する、"
+            },
+            {
+              "as": 382.056,
+              "ae": 382.984,
+              "en": "今夜のうちに"
+            },
+            {
+              "as": 382.987,
+              "ae": 385.136,
+              "en": "変顔セルフィーも全部送るね！"
+            },
+            {
+              "as": 385.981,
+              "ae": 387.954,
+              "en": "二時ごろにノートパソコン持って"
+            },
+            {
+              "as": 387.955,
+              "ae": 389.066,
+              "en": "うち来てくれる？"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "오케이, 가는 길에 아이스 라떼 사서 들를게! 어, 잠깐만, 유이가 잘라 주는 케이크 크기 좀 봤어?",
+          "text": "オッケー、途中でアイスラテ買って寄るよ！あ、ちょっと待って、結衣が切り分けてるケーキの大きさ見た？",
+          "ipa": "おっけー、 とちゅう で あいすらて かって よる よ！ あ、 ちょっと まって、 ゆい が きりわけてる けーき の おおきさ みた？",
+          "pr": "옷케에, 토추우 데 아이스라테 캇테 요루 요! 아, 촛토 맛테, 유이 가 키리와케테루 케에키 노 오오키사 미타?",
+          "tip": "'切り分ける(きりわける)'는 케이크나 음식을 여러 조각으로 나누어 자른다는 뜻이고, '寄る'는 '들르다'예요.",
+          "as": 389.906,
+          "ae": 397.576,
+          "blocks": [
+            {
+              "as": 389.916,
+              "ae": 390.606,
+              "en": "オッケー、"
+            },
+            {
+              "as": 390.851,
+              "ae": 393.831,
+              "en": "途中でアイスラテ買って寄るよ！あ、"
+            },
+            {
+              "as": 394.014,
+              "ae": 394.831,
+              "en": "ちょっと待って、"
+            },
+            {
+              "as": 395.214,
+              "ae": 396.244,
+              "en": "結衣が切り分けてる"
+            },
+            {
+              "as": 396.244,
+              "ae": 397.536,
+              "en": "ケーキの大きさ見た？"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "아하하, 없어지기 전에 얼른 접시 챙겨 와야지! 자, 뭐 멍하니 서 있어, 세상에서 제일 소중한 절친 축하하러 가자!",
+          "text": "あはは、なくなる前にお皿持ってこなきゃ！さあ、何突っ立ってるの、世界で一番大事な親友をお祝いしに行こう！",
+          "ipa": "あはは、 なくなる まえ に おさら もってこなきゃ！ さあ、 なに つったってる の、 せかい で いちばん だいじ な しんゆう を おいわい し に いこう！",
+          "pr": "아하하, 나쿠나루 마에니 오사라 못테코나캬! 사아, 나니 츳탓테루노, 세카이데 이치반 다이지나 신유우오 오이와이 시니 이코오!",
+          "tip": "'突っ立つ(つったつ)'는 '우두커니 서 있다'라는 구어 동사고, '~なきゃ'는 '~해야지'라는 일상 축약 표현이에요.",
+          "as": 398.405,
+          "ae": 407.638,
+          "blocks": [
+            {
+              "as": 398.415,
+              "ae": 402.643,
+              "en": "あはは、なくなる前にお皿持ってこなきゃ！さあ、"
+            },
+            {
+              "as": 402.85,
+              "ae": 404.055,
+              "en": "何突っ立ってるの、"
+            },
+            {
+              "as": 404.188,
+              "ae": 406.236,
+              "en": "世界で一番大事な親友を"
+            },
+            {
+              "as": 406.237,
+              "ae": 407.598,
+              "en": "お祝いしに行こう！"
             }
           ]
         }
@@ -2010,11 +3505,11 @@
     },
     "zh": {
       "audio": "audio/soundlab_03_zh.mp3",
-      "audioDuration": 200.78,
+      "audioDuration": 369.62,
       "lines": [
         {
           "ep": "#01",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "야, 너 거기서 지금 뭐 하고 있어? 애들 한 십 분 뒤면 다 온단 말이야.",
           "text": "喂，你在那儿干嘛呢？大伙儿再过十分钟左右可就全到了。",
@@ -2043,15 +3538,15 @@
         },
         {
           "ep": "#02",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
-          "ko": "풍선 숨기고 있었지! 그나저나 마야 생일 케이크는 제대로 찾아온 거 맞지?",
-          "text": "我在藏气球呢！对了，玛雅的生日蛋糕你取回来没有？",
-          "ipa": "Wǒ zài cáng qìqiú ne! Duìle, Mǎyǎ de shēngrì dàngāo nǐ qǔ huílái méiyǒu?",
-          "pr": "워 짜이 창 치쵸우 너! 뛔이러, 마야 더 셩르 딴가오 니 취 훼이라이 메이여우?",
+          "ko": "풍선 숨기고 있었지! 그나저나 린린 생일 케이크는 제대로 찾아온 거 맞지?",
+          "text": "我在藏气球呢！对了，琳琳的生日蛋糕你取回来没有？",
+          "ipa": "Wǒ zài cáng qìqiú ne! Duìle, Línlín de shēngrì dàngāo nǐ qǔ huílái méiyǒu?",
+          "pr": "워 짜이 창 치추 너! 뛔이러, 린린 더 성르 단가오 니 취 후이라이 메이여우?",
           "tip": "'取回来没有'처럼 동사+결과보어 뒤에 '没有'를 붙이면 '~했어, 안 했어?'가 돼요.",
           "as": 6.002,
-          "ae": 10.985,
+          "ae": 10.997,
           "blocks": [
             {
               "as": 6.012,
@@ -2059,15 +3554,15 @@
               "en": "我在藏气球呢！对了，"
             },
             {
-              "as": 8.585,
-              "ae": 10.944,
-              "en": "玛雅的生日蛋糕你取回来没有？"
+              "as": 8.597,
+              "ae": 10.957,
+              "en": "琳琳的生日蛋糕你取回来没有？"
             }
           ]
         },
         {
           "ep": "#03",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "잠깐, 네가 잊어버린 건 아니지? 어제 네가 직접 케이크 챙긴다고 했잖아.",
           "text": "哎，你不会忘了吧？你昨天明明说过自己去拿蛋糕的啊。",
@@ -2096,7 +3591,7 @@
         },
         {
           "ep": "#04",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "잠깐, 지금 그게 무슨 소리야? 설마 아무도 케이크를 안 사 왔다는 뜻이야?",
           "text": "等会儿，你这话啥意思？难道说咱们谁都还没去买蛋糕吗？",
@@ -2125,7 +3620,7 @@
         },
         {
           "ep": "#05",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "하하, 제대로 속았지! 그냥 장난친 거야, 케이크는 벌써 냉장고 안에 넣어놨어.",
           "text": "哈哈，逗你的！跟你开个玩笑而已，蛋糕早就在冰箱里放着了。",
@@ -2154,7 +3649,7 @@
         },
         {
           "ep": "#06",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "아, 진짜 깜짝 놀랐잖아! 그나저나 이 생일 현수막 거는 것 좀 도와줄래?",
           "text": "吓我一跳，真是的！对了，你能不能搭把手帮我把这横幅挂上？",
@@ -2183,7 +3678,7 @@
         },
         {
           "ep": "#07",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "응, 내가 금방 달아 줄게. 근데 배경 음악이랑 과자는 어떻게 세팅할 생각이야?",
           "text": "行，我这就挂上。哎，那背景音乐和小零食咱们打算怎么着啊？",
@@ -2212,12 +3707,12 @@
         },
         {
           "ep": "#08",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
-          "ko": "이미 다 준비해 뒀지! 마야가 문 열고 들어오면 백 프로 울 거라고 장담해.",
-          "text": "我都已经安排妥当了！我敢打赌，玛雅一推门进来肯定得感动哭了。",
-          "ipa": "Wǒ dōu yǐjīng ānpái tuǒdàng le! Wǒ gǎn dǎdǔ, Mǎyǎ yì tuīmén jìnlái kěndìng děi gǎndòng kū le.",
-          "pr": "워 떠우 이징 안파이 퉈당 러! 워 간 따두, 마야 이 퉤이먼 진라이 컨딩 데이 간동 쿠 러.",
+          "ko": "이미 다 준비해 뒀지! 린린이가 문 열고 들어오면 백 프로 울 거라고 장담해.",
+          "text": "我都已经安排妥当了！我敢打赌，琳琳一推门进来肯定得感动哭了。",
+          "ipa": "Wǒ dōu yǐjīng ānpái tuǒdàng le! Wǒ gǎn dǎdǔ, Línlín yī tuīmén jìnlái kěndìng děi gǎndòng kū le.",
+          "pr": "워 떠우 이징 안파이 투어당 러! 워 간 다두, 린린 이 투이먼 진라이 컨딩 데이 간동 쿠 러.",
           "tip": "'敢打赌(장담하다)'와 '肯定得(분명 ~할 것이다)'의 성조 리듬을 살려 단호하게 말하세요.",
           "as": 41.882,
           "ae": 48.052,
@@ -2229,13 +3724,13 @@
             },
             {
               "as": 44.052,
-              "ae": 44.969,
+              "ae": 44.982,
               "en": "我敢打赌，"
             },
             {
-              "as": 45.202,
+              "as": 45.239,
               "ae": 46.54,
-              "en": "玛雅一推门进来"
+              "en": "琳琳一推门进来"
             },
             {
               "as": 46.565,
@@ -2246,36 +3741,36 @@
         },
         {
           "ep": "#09",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
-          "ko": "어, 방금 벨 소리 못 들었어? 간식은 됐다 쳐, 마야가 건물 앞에 도착했대!",
-          "text": "哎，刚才没听见门铃响吗？得了，零食先别管了，玛雅已经到楼下了！",
-          "ipa": "Āi, gāngcái méi tīngjiàn ménlíng xiǎng ma? Déle, língshí xiān bié guǎn le, Mǎyǎ yǐjīng dào lóuxià le!",
-          "pr": "아이, 강차이 메이 팅지앤 먼링 샹 마? 더러, 링스 시앤 비에 꽌 러, 마야 이징 따오 로우샤 러!",
+          "ko": "어, 방금 벨 소리 못 들었어? 간식은 됐다 쳐, 린린이가 건물 앞에 도착했대!",
+          "text": "哎，刚才没听见门铃响吗？得了，零食先别管了，琳琳已经到楼下了！",
+          "ipa": "Āi, gāngcái méi tīngjiàn ménlíng xiǎng ma? Déle, língshí xiān bié guǎn le, Línlín yǐjīng dào lóuxià le!",
+          "pr": "아이, 강차이 메이 팅젠 먼링 샹 마? 더러, 링스 센 비에 관 러, 린린 이징 따오 러우샤 러!",
           "tip": "'得了(그만해/됐어)'는 상대 행동을 멈추고 화제를 급히 전환할 때 딱 떨어지는 표현이에요.",
           "as": 48.554,
-          "ae": 54.636,
+          "ae": 54.649,
           "blocks": [
             {
               "as": 48.564,
-              "ae": 51.854,
+              "ae": 51.866,
               "en": "哎，刚才没听见门铃响吗？得了，"
             },
             {
-              "as": 52.136,
-              "ae": 53.191,
+              "as": 52.149,
+              "ae": 53.254,
               "en": "零食先别管了，"
             },
             {
-              "as": 53.449,
-              "ae": 54.596,
-              "en": "玛雅已经到楼下了！"
+              "as": 53.436,
+              "ae": 54.609,
+              "en": "琳琳已经到楼下了！"
             }
           ]
         },
         {
           "ep": "#10",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "진짜야? 그럼 당장 불 좀 꺼 줄래? 우리 다 같이 숨어 있다가 놀라게 하자!",
           "text": "真的假的？那你快把灯关了吧，咱们一块儿藏起来吓她一跳！",
@@ -2304,7 +3799,7 @@
         },
         {
           "ep": "#11",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "어, 불은 껐는데 방 한가운데에 대체 뭘 이렇게 놔둔 거야?",
           "text": "哎哟，灯是关了，可这也太黑了吧！你把什么东西顺手扔路中间了？",
@@ -2333,7 +3828,7 @@
         },
         {
           "ep": "#12",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "쉿, 목소리 좀 낮춰! 너 방금 내가 세워 둔 컵 더미 다 발로 찬 거 아니지?",
           "text": "嘘，小点儿声！你刚才该不会把我刚摆好的一摞杯子全踢翻了吧？",
@@ -2362,7 +3857,7 @@
         },
         {
           "ep": "#13",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "진정해, 굴러가기 전에 내가 다 잡았어. 그나저나 생일 초 붙일 라이터는 어디다 뒀어?",
           "text": "放心，滚走前让我一把捞住了。对了，点生日蜡烛的打火机你塞哪儿了？",
@@ -2391,7 +3886,7 @@
         },
         {
           "ep": "#14",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "아, 내 재킷 주머니에 쏙 넣어 뒀지! 나 대신 케이크 위에 초 좀 꽂아 줄래?",
           "text": "哎呀，一直揣在我外套兜里呢！那什么，你替我把蜡烛插到蛋糕上呗？",
@@ -2415,7 +3910,7 @@
         },
         {
           "ep": "#15",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "응, 이리 줘 봐. 잠깐, 저 현수막 한쪽 모서리가 벌써 떨어지려는 거 안 보여?",
           "text": "行，递给我吧。哎，你没瞅见吗，那边墙上的横幅有一头儿快翘边儿了？",
@@ -2449,7 +3944,7 @@
         },
         {
           "ep": "#16",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "으악, 아까 더 꾹 눌러 붙일 걸! 혹시 주머니에 남은 테이프 좀 더 있지 않아?",
           "text": "烦死了，早知道刚才多按两下了！你兜里还有没有剩下的透明胶带啊？",
@@ -2478,7 +3973,7 @@
         },
         {
           "ep": "#17",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "다행히 아까 한 통 챙겨 왔지! 내가 테이프 붙이는 동안 반대쪽 끝 좀 잡아 줄래?",
           "text": "幸亏我刚才顺手揣了一卷儿！你帮我把另一头按稳了，我这就重新粘上。",
@@ -2507,7 +4002,7 @@
         },
         {
           "ep": "#18",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "잠깐, 방금 복도에서 발소리 들린 것 같아! 너 현관문 잠금장치 풀어 두는 거 안 까먹었지?",
           "text": "等会儿，我刚才好像听见走廊里有脚步声了！大门的锁你没忘开吧？",
@@ -2536,7 +4031,7 @@
         },
         {
           "ep": "#19",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "응, 십 분 전에 벌써 열어 뒀지. 휴, 괜히 혼자 놀랐네, 그냥 택배 기사님인가 봐.",
           "text": "开了开了，十分钟前就拧开了。虚惊一场，我还真紧张了，原来是送快递的！",
@@ -2575,7 +4070,7 @@
         },
         {
           "ep": "#20",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "심장 떨어질 뻔했네! 이제 우리 진짜 어디든 숨어야 하는데, 넌 어디 뒤에 웅크릴 거야?",
           "text": "差点儿把我心脏都吓停了！咱们现在真得赶紧找地儿猫起来，你打算躲哪儿？",
@@ -2609,7 +4104,7 @@
         },
         {
           "ep": "#21",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "난 큰 소파 뒤에 몸 낮추고 있을 테니까, 넌 바로 불 스위치 옆에서 기다려 줘.",
           "text": "我猫到大沙发后头去，你就守在电灯开关旁边候着，这样最稳妥。",
@@ -2638,7 +4133,7 @@
         },
         {
           "ep": "#22",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "완벽한 작전이네. 근데 아까 주방 조리대 위에 있던 폭죽 두 개는 어떻게 한 거야?",
           "text": "这计划绝了。对了，刚才搁台面上的那俩礼花筒，你给收哪儿去了？",
@@ -2667,7 +4162,7 @@
         },
         {
           "ep": "#23",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "당연히 챙겼지, 네 몫까지 손에 딱 쥐고 있어—조심해, 지금 조용히 건네줄게.",
           "text": "那可不，我手里专门给你留了一个呢——拿稳喽，我这就轻轻递给你！",
@@ -2696,233 +4191,944 @@
         },
         {
           "ep": "#24",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
-          "ko": "고마워! 마야가 요즘 회사 일로 엄청 힘들어했는데, 이 파티 보면 기분 확 풀리겠지?",
-          "text": "谢啦！玛雅最近工作上累得够呛，你说咱们这么一弄，她肯定特别开心吧？",
-          "ipa": "xiè la! Mǎyǎ zuìjìn gōngzuò shàng lèi de gòuqiàng, nǐ shuō zánmen zhème yínòng, tā kěndìng tèbié kāixīn ba?",
-          "pr": "셰 라! 마야 주이진 꿍줘 상 레이 더 거우창, 니 숴 잔먼 저머 이눙, 타 컨딩 터베 카이신 바?",
+          "ko": "고마워! 린린이가 요즘 회사 일로 엄청 힘들어했는데, 이 파티 보면 기분 확 풀리겠지?",
+          "text": "谢啦！琳琳最近工作上累得够呛，你说咱们这么一弄，她肯定特别开心吧？",
+          "ipa": "Xiè la! Línlín zuìjìn gōngzuò shàng lèi de gòuqiàng, nǐ shuō zánmen zhème yī nòng, tā kěndìng tèbié kāixīn ba?",
+          "pr": "시에 라! 린린 쭈이진 공쭈어 상 레이 더 거우창, 니 슈어 잔먼 저머 이 농, 타 컨딩 터비에 카이신 바?",
           "tip": "“累得够呛”은 ‘엄청나게 힘들다/지쳤다’라는 북방 구어 관용구로, 정도가 심함을 강조해요.",
           "as": 147.41,
-          "ae": 154.242,
+          "ae": 154.292,
           "blocks": [
             {
               "as": 147.42,
-              "ae": 150.597,
-              "en": "谢啦！玛雅最近工作上累得够呛，"
+              "ae": 150.623,
+              "en": "谢啦！琳琳最近工作上累得够呛，"
             },
             {
-              "as": 150.88,
-              "ae": 152.485,
+              "as": 150.905,
+              "ae": 152.51,
               "en": "你说咱们这么一弄，"
             },
             {
-              "as": 152.63,
-              "ae": 154.202,
+              "as": 152.655,
+              "ae": 154.252,
               "en": "她肯定特别开心吧？"
             }
           ]
         },
         {
           "ep": "#25",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "당연하지! 지난주부터 내가 애들 말실수 안 하게 막느라 얼마나 고생했는지 너 모를걸.",
           "text": "那必须的！你都不知道，打上礼拜起我生怕你们谁露馅儿，天天提心吊胆的。",
           "ipa": "nà bìxū de! nǐ dōu bù zhīdào, dǎ shàng lǐbài qǐ wǒ shēngpà nǐmen shéi lòuxiànr, tiāntiān tíxīndiàodǎn de.",
           "pr": "나 비쉬 더! 니 더우 부 즈다오, 다 상 리바이 치 워 성파 니먼 세이 러우셜, 톈톈 티신댜오단 더.",
           "tip": "“露馅儿”는 만두 소가 터지듯 비밀이 탄로 나다란 뜻이고, “提心吊胆”은 조마조마한 심정이에요.",
-          "as": 154.754,
-          "ae": 161.611,
+          "as": 154.802,
+          "ae": 161.659,
           "blocks": [
             {
-              "as": 154.764,
-              "ae": 155.679,
+              "as": 154.812,
+              "ae": 155.727,
               "en": "那必须的！"
             },
             {
-              "as": 156.161,
-              "ae": 157.066,
+              "as": 156.209,
+              "ae": 157.114,
               "en": "你都不知道，"
             },
             {
-              "as": 157.411,
-              "ae": 159.022,
+              "as": 157.459,
+              "ae": 159.07,
               "en": "打上礼拜起我生怕"
             },
             {
-              "as": 159.023,
-              "ae": 159.941,
+              "as": 159.071,
+              "ae": 159.989,
               "en": "你们谁露馅儿，"
             },
             {
-              "as": 160.186,
-              "ae": 161.571,
+              "as": 160.234,
+              "ae": 161.619,
               "en": "天天提心吊胆的。"
             }
           ]
         },
         {
           "ep": "#26",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "하하, 제일 말하고 싶어서 근질거렸던 게 누군데! 어, 잠깐, 방금 엘리베이터 소리 안 들렸어?",
           "text": "哈哈，数你最憋不住话了！哎，先别出声，刚才是不是电梯“叮”地响了一声？",
           "ipa": "hāhā, shǔ nǐ zuì biē bu zhù huà le! āi, xiān bié chūshēng, gāngcái shì búshì diàntī “dīng” de xiǎng le yìshēng?",
           "pr": "하하, 수 니 주이 볘 부 주 화 러! 아이, 셴 볘 추성, 강차이 스 부스 뎬티 “딩” 더 샹 러 이성?",
           "tip": "“数你最…”는 ‘너만한 사람이 없다’는 강조이고, “憋不住”는 말을 참지 못하고 새어 나옴을 뜻해요.",
-          "as": 162.41,
-          "ae": 169.292,
+          "as": 162.458,
+          "ae": 169.34,
           "blocks": [
             {
-              "as": 162.42,
-              "ae": 165.535,
+              "as": 162.468,
+              "ae": 165.583,
               "en": "哈哈，数你最憋不住话了！哎，"
             },
             {
-              "as": 165.705,
-              "ae": 166.623,
+              "as": 165.753,
+              "ae": 166.671,
               "en": "先别出声，"
             },
             {
-              "as": 166.88,
-              "ae": 168.171,
+              "as": 166.928,
+              "ae": 168.219,
               "en": "刚才是不是电梯“"
             },
             {
-              "as": 168.174,
-              "ae": 169.252,
+              "as": 168.222,
+              "ae": 169.3,
               "en": "叮”地响了一声？"
             }
           ]
         },
         {
           "ep": "#27",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
-          "ko": "응, 이번엔 진짜로 마야가 계단 올라오는 소리야! 네 폰 무음 모드 맞는지 한 번만 더 확인해 줄래?",
-          "text": "对，这回绝对是玛雅上楼梯了！你快再确认一遍，手机调成静音了没有？",
-          "ipa": "duì, zhèhuí juéduì shì Mǎyǎ shàng lóutī le! nǐ kuài zài quèrèn yíbiàn, shǒujī tiáo chéng jìngyīn le méiyǒu?",
-          "pr": "두이, 저후이 쥐에두이 스 마야 상 러우티 러! 니 콰이 자이 취에런 이볜, 서우지 탸오 청 징인 러 메이여우?",
+          "ko": "응, 이번엔 진짜로 린린이가 계단 올라오는 소리야! 네 폰 무음 모드 맞는지 한 번만 더 확인해 줄래?",
+          "text": "对，这回绝对是琳琳上楼梯了！你快再确认一遍，手机调成静音了没有？",
+          "ipa": "Duì, zhè huí juéduì shì Línlín shàng lóutī le! Nǐ kuài zài quèrèn yī biàn, shǒujī tiáochéng jìngyīn le méiyǒu?",
+          "pr": "뛔이, 저 후이 쥐에뛔이 스 린린 상 러우티 러! 니 콰이 짜이 취에런 이 비엔, 서우지 탸오청 징인 러 메이여우?",
           "tip": "“调成静音”은 ‘무음으로 설정하다’라는 뜻이고, 문장 끝 “了没有”는 완료 여부를 묻는 의문형이에요.",
-          "as": 169.802,
-          "ae": 176.522,
+          "as": 169.85,
+          "ae": 176.582,
           "blocks": [
             {
-              "as": 169.812,
-              "ae": 172.864,
-              "en": "对，这回绝对是玛雅上楼梯了！"
+              "as": 169.86,
+              "ae": 172.925,
+              "en": "对，这回绝对是琳琳上楼梯了！"
             },
             {
-              "as": 173.347,
-              "ae": 174.702,
+              "as": 173.407,
+              "ae": 174.762,
               "en": "你快再确认一遍，"
             },
             {
-              "as": 174.959,
-              "ae": 176.482,
+              "as": 175.02,
+              "ae": 176.542,
               "en": "手机调成静音了没有？"
             }
           ]
         },
         {
           "ep": "#28",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "벌써 했지, 진동까지 아예 다 꺼 놨어! 이제 문고리 돌아가는 소리 날 때까지 숨 참고 기다려.",
           "text": "早关了，连震动我都给关死了！现在就屏住呼吸，等着门锁响吧。",
           "ipa": "zǎo guān le, lián zhèndòng wǒ dōu gěi guānsǐ le! xiànzài jiù bǐngzhù hūxī, děngzhe ménsuǒ xiǎng ba.",
           "pr": "자오 관 러, 롄 전둥 워 더우 게이 관쓰 러! 센자이 지우 빙주 후시, 덩저 먼숴 샹 바.",
           "tip": "“连…都…”는 극단적 예시(‘~까지도’)를 강조하고, “屏住呼吸”에서 屏는 bǐng(참다)으로 읽어요.",
-          "as": 177.338,
-          "ae": 183.258,
+          "as": 177.386,
+          "ae": 183.306,
           "blocks": [
             {
-              "as": 177.348,
-              "ae": 179.913,
+              "as": 177.396,
+              "ae": 179.961,
               "en": "早关了，连震动我都给关死了！"
             },
             {
-              "as": 180.383,
-              "ae": 181.838,
+              "as": 180.431,
+              "ae": 181.886,
               "en": "现在就屏住呼吸，"
             },
             {
-              "as": 181.97,
-              "ae": 183.218,
+              "as": 182.018,
+              "ae": 183.266,
               "en": "等着门锁响吧。"
             }
           ]
         },
         {
           "ep": "#29",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "쉿, 바로 문 밖에서 열쇠 소리 들린다! 철컥 소리 나자마자 바로 불 켜고 외치는 거야!",
           "text": "嘘，门外头有掏钥匙的动静了！听见锁“咔哒”一响，你就立马开灯大伙儿喊！",
           "ipa": "xū, mén wàitou yǒu tāo yàoshi de dòngjing le! tīngjiàn suǒ “kādā” yìxiǎng, nǐ jiù lìmǎ kāidēng dàhuǒr hǎn!",
           "pr": "쉬, 먼 와이터우 여우 타오 야오스 더 둥징 러! 팅젠 숴 “카다” 이샹, 니 지우 리마 카이덩 다훨 한!",
           "tip": "“动静”은 인기척이나 소리를 뜻하고, “咔哒”는 자물쇠가 딸깍 열리는 소리를 나타내는 의성어예요.",
-          "as": 183.77,
-          "ae": 189.94,
+          "as": 183.818,
+          "ae": 189.988,
           "blocks": [
             {
-              "as": 183.78,
-              "ae": 186.182,
+              "as": 183.828,
+              "ae": 186.23,
               "en": "嘘，门外头有掏钥匙的动静了！"
             },
             {
-              "as": 186.665,
-              "ae": 188.032,
+              "as": 186.713,
+              "ae": 188.08,
               "en": "听见锁“咔哒”一响，"
             },
             {
-              "as": 188.277,
-              "ae": 189.9,
+              "as": 188.325,
+              "ae": 189.948,
               "en": "你就立马开灯大伙儿喊！"
             }
           ]
         },
         {
           "ep": "#30",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
-          "ko": "알겠어, 손이 다 떨릴 정도로 두근거리네—자, 문 열린다! 준비됐지? 셋, 둘, 하나… 서프라이즈, 마야!",
-          "text": "收到，紧张得我手心直冒汗——门开啦！准备好了吗？三、二、一……惊喜！玛雅生日快乐！",
-          "ipa": "shōudào, jǐnzhāng de wǒ shǒuxīn zhí màohàn — mén kāi la! zhǔnbèihǎo le ma? sān, èr, yī…… jīngxǐ! Mǎyǎ shēngrì kuàilè!",
-          "pr": "서우다오, 진장 더 워 서우신 즈 마오한 — 먼 카이 라! 준베이하오 러 마? 산, 얼, 이…… 징시! 마야 성르 콰이러!",
+          "ko": "알겠어, 손이 다 떨릴 정도로 두근거리네—자, 문 열린다! 준비됐지? 셋, 둘, 하나… 서프라이즈, 린린!",
+          "text": "收到，紧张得我手心直冒汗——门开啦！准备好了吗？三、二、一……惊喜！琳琳生日快乐！",
+          "ipa": "Shōudào, jǐnzhāng de wǒ shǒuxīn zhí màohàn——mén kāi la! Zhǔnbèi hǎo le ma? Sān, èr, yī…… jīngxǐ! Línlín shēngrì kuàilè!",
+          "pr": "서우따오, 진장 더 워 서우신 즈 마오한——먼 카이 라! 준베이 하오 러 마? 싼, 얼, 이…… 징시! 린린 성르 콰일러!",
           "tip": "“直冒汗”에서 “直”는 ‘줄곧/계속해서’라는 부사이며, 정도보어 “紧张得…”로 극도의 긴장을 표현해요.",
-          "as": 190.754,
-          "ae": 200.311,
+          "as": 190.802,
+          "ae": 200.359,
           "blocks": [
             {
-              "as": 190.764,
-              "ae": 192.741,
+              "as": 190.812,
+              "ae": 192.789,
               "en": "收到，紧张得我手心直"
             },
             {
-              "as": 192.741,
-              "ae": 194.166,
+              "as": 192.789,
+              "ae": 194.214,
               "en": "冒汗——门开啦！"
             },
             {
-              "as": 194.636,
-              "ae": 197.066,
+              "as": 194.684,
+              "ae": 197.114,
               "en": "准备好了吗？三、二、"
             },
             {
-              "as": 197.261,
-              "ae": 198.391,
+              "as": 197.309,
+              "ae": 198.439,
               "en": "一……惊喜！"
             },
             {
-              "as": 198.874,
-              "ae": 200.272,
-              "en": "玛雅生日快乐！"
+              "as": 198.922,
+              "ae": 200.32,
+              "en": "琳琳生日快乐！"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "방금 폭죽 터져 나왔을 때 린린 표정 봤어? 놀라서 손에 든 아이스 아메리카노를 바닥에 다 쏟을 뻔했잖아!",
+          "text": "你看见刚才礼花喷出来那一下琳琳的表情了吗？她吓得差点儿把手里那杯冰美式全洒一地！",
+          "ipa": "Nǐ kànjiàn gāngcái lǐhuā pēn chūlái nà yīxià Línlín de biǎoqíng le ma? Tā xià de chàdiǎnr bǎ shǒulǐ nà bēi bīngměishì quán sǎ yīdì!",
+          "pr": "니 칸젠 강차이 리화 펀 추라이 나 이샤 린린 더 비아오칭 러 마? 타 샤 더 차디알 바 서우리 나 베이 빙메이스 취안 사 이띠!",
+          "tip": "'吓得差点儿…'는 '놀라서 하마터면 ~할 뻔했다'는 표현이며, '冰美式'는 아이스 아메리카노의 줄임말이에요.",
+          "as": 200.882,
+          "ae": 208.252,
+          "blocks": [
+            {
+              "as": 200.892,
+              "ae": 202.677,
+              "en": "你看见刚才礼花喷出来"
+            },
+            {
+              "as": 202.702,
+              "ae": 204.332,
+              "en": "那一下琳琳的表情了吗？"
+            },
+            {
+              "as": 204.814,
+              "ae": 206.063,
+              "en": "她吓得差点儿把手里"
+            },
+            {
+              "as": 206.064,
+              "ae": 208.212,
+              "en": "那杯冰美式全洒一地！"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "하하, 그러게 말이야! 감동해서 눈물 닦으며 바로 화장실로 뛰어들어갔는데, 나오기 전에 케이크부터 세팅해 둘까?",
+          "text": "哈哈，可不是嘛！她感动得抹着眼泪直接冲进洗手间了，要不趁她出来前咱们先把蛋糕摆好？",
+          "ipa": "Hāhā, kě bù shì ma! Tā gǎndòng de mǒ zhe yǎnlèi zhíjiē chōng jìn xǐshǒujiān le, yàobù chèn tā chūlái qián zánmen xiān bǎ dàngāo bǎi hǎo?",
+          "pr": "하하, 커 부 스 마! 타 간둥 더 모 저 옌레이 즈제 총 진 시쇼우젠 러, 야오부 천 타 추라이 첸 잔먼 센 바 단가오 바이 하오?",
+          "tip": "'可不是嘛'는 '그러게 말이야'라는 강한 맞장구이고, '趁…前'은 '~하기 전 틈을 타서'라는 뜻이에요.",
+          "as": 209.066,
+          "ae": 217.636,
+          "blocks": [
+            {
+              "as": 209.076,
+              "ae": 210.578,
+              "en": "哈哈，可不是嘛！"
+            },
+            {
+              "as": 211.061,
+              "ae": 212.661,
+              "en": "她感动得抹着眼泪"
+            },
+            {
+              "as": 212.686,
+              "ae": 214.291,
+              "en": "直接冲进洗手间了，"
+            },
+            {
+              "as": 214.586,
+              "ae": 215.986,
+              "en": "要不趁她出来前"
+            },
+            {
+              "as": 216.011,
+              "ae": 217.596,
+              "en": "咱们先把蛋糕摆好？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "좋지, 그럼 내가 식탁 위 빈 피자 상자들 치울 테니까 냉장고에서 그 딸기 생크림 케이크 좀 꺼내 줄래?",
+          "text": "行啊，那我把桌上的空披萨盒收拾一下，你帮我从冰箱里把那个草莓奶油蛋糕拿出来好不好？",
+          "ipa": "Xíng a, nà wǒ bǎ zhuō shàng de kōng pīsà hé shōushi yīxià, nǐ bāng wǒ cóng bīngxiāng lǐ bǎ nàge cǎoméi nǎiyóu dàngāo ná chūlái hǎo bù hǎo?",
+          "pr": "싱 아, 나 워 바 줘 상 더 콩 피사 허 쇼우스 이샤, 니 방 워 총 빙샹 리 바 나거 차오메이 나이요우 단가오 나 추라이 하오 부 하오?",
+          "tip": "'收拾一下'는 '좀 치우다/정리하다'라는 뜻이고, 문장 끝 '好不好'는 부드럽게 부탁이나 동의를 구해요.",
+          "as": 218.114,
+          "ae": 224.971,
+          "blocks": [
+            {
+              "as": 218.124,
+              "ae": 220.189,
+              "en": "行啊，那我把桌上的空披"
+            },
+            {
+              "as": 220.189,
+              "ae": 221.214,
+              "en": "萨盒收拾一下，"
+            },
+            {
+              "as": 221.459,
+              "ae": 223.595,
+              "en": "你帮我从冰箱里把那个草莓"
+            },
+            {
+              "as": 223.596,
+              "ae": 224.931,
+              "en": "奶油蛋糕拿出来好不好？"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "알겠어, 바로 꺼낼게! 어 잠깐, 오후에 톈허 그 작은 디저트 가게 지나갈 때 생일 초 사는 거 안 까먹었지?",
+          "text": "没问题，这就拿！哎等等，你下午路过天河那家小甜品店时，没忘顺便买一盒生日蜡烛吧？",
+          "ipa": "Méi wèntí, zhè jiù ná! Āi děngděng, nǐ xiàwǔ lùguò Tiānhé nà jiā xiǎo tiánpǐndiàn shí, méi wàng shùnbiàn mǎi yī hé shēngrì làzhú ba?",
+          "pr": "메이 원티, 저 지우 나! 아이 덩덩, 니 샤우 루궈 톈허 나 자 샤오 톈핀뎬 스, 메이 왕 슌볜 마이 이 허 성르 라주 바?",
+          "tip": "'这就…'은 '지금 바로 ~하다'라는 뜻이고, '顺便'은 '가는 길에 겸사겸사/들른 김에'라는 유용한 부사예요.",
+          "as": 225.77,
+          "ae": 234.04,
+          "blocks": [
+            {
+              "as": 225.78,
+              "ae": 228.483,
+              "en": "没问题，这就拿！哎等等，"
+            },
+            {
+              "as": 228.778,
+              "ae": 230.013,
+              "en": "你下午路过天河"
+            },
+            {
+              "as": 230.014,
+              "ae": 231.433,
+              "en": "那家小甜品店时，"
+            },
+            {
+              "as": 231.577,
+              "ae": 234.0,
+              "en": "没忘顺便买一盒生日蜡烛吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "당연히 샀지, 금색 스파클러 초로 골랐어! 어, 그런데 쪼그려 앉아서 그 잡동사니 서랍 뒤지며 뭐 찾는 거야?",
+          "text": "那当然买了，我还挑了金色仙女棒呢！哎，你蹲在那儿翻那个杂物抽屉找什么呢？",
+          "ipa": "Nà dāngrán mǎi le, wǒ hái tiāo le jīnsè xiānnǚbàng ne! Āi, nǐ dūn zài nàr fān nàge záwù chōuti zhǎo shénme ne?",
+          "pr": "나 당란 마이 러, 워 하이 탸오 러 진써 셴뉘방 너! 아이, 니 둔 자이 날 판 나거 자우 초우티 자오 선머 너?",
+          "tip": "'仙女棒'은 불꽃이 튀는 스파클러 초를 말하고, '翻抽屉'는 '서랍을 뒤지다'라는 생생한 동작 표현이에요.",
+          "as": 234.554,
+          "ae": 241.536,
+          "blocks": [
+            {
+              "as": 234.564,
+              "ae": 235.604,
+              "en": "那当然买了，"
+            },
+            {
+              "as": 235.874,
+              "ae": 238.279,
+              "en": "我还挑了金色仙女棒呢！哎，"
+            },
+            {
+              "as": 238.549,
+              "ae": 240.31,
+              "en": "你蹲在那儿翻那个"
+            },
+            {
+              "as": 240.311,
+              "ae": 241.496,
+              "en": "杂物抽屉找什么呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "이 집 안에 성냥도 라이터도 하나도 안 보이네, 부엌 찬장을 죄다 뒤집어엎다시피 했는데도 없다니 어이없지?",
+          "text": "这屋里居然连根火柴和打火机都找不着，我都快把厨房所有柜子翻个底朝天了，你说神不神？",
+          "ipa": "Zhè wūlǐ jūrán lián gēn huǒchái hé dǎhuǒjī dōu zhǎobuzháo, wǒ dōu kuài bǎ chúfáng suǒyǒu guìzi fān gè dǐ cháotiān le, nǐ shuō shén bù shén?",
+          "pr": "저 우리 쥐란 롄 건 훠차이 허 다훠지 도우 자오부자오, 워 도우 콰이 바 추팡 숴요우 구이즈 판 거 디 차오톈 러, 니 숴 선 부 선?",
+          "tip": "'翻个底朝天'은 '속속들이 다 뒤집어엎다'라는 관용구이고, '找不着(zháo)'는 '찾을 수 없다'는 뜻이에요.",
+          "as": 242.33,
+          "ae": 250.512,
+          "blocks": [
+            {
+              "as": 242.34,
+              "ae": 244.204,
+              "en": "这屋里居然连根火柴"
+            },
+            {
+              "as": 244.206,
+              "ae": 245.855,
+              "en": "和打火机都找不着，"
+            },
+            {
+              "as": 246.1,
+              "ae": 247.373,
+              "en": "我都快把厨房所有"
+            },
+            {
+              "as": 247.374,
+              "ae": 249.143,
+              "en": "柜子翻个底朝天了，"
+            },
+            {
+              "as": 249.275,
+              "ae": 250.473,
+              "en": "你说神不神？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "잠깐, 나 어제 백팩에 여분 라이터 하나 쑤셔 넣은 것 같아! 너 아까 내가 가방 어디 뒀는지 혹시 봤어?",
+          "text": "别急，我昨天好像往双肩包里塞了个备用打火机！你刚才有没有留意我把包放哪儿了？",
+          "ipa": "Bié jí, wǒ zuótiān hǎoxiàng wǎng shuāngjiānbāo lǐ sāi le gè bèiyòng dǎhuǒjī! Nǐ gāngcái yǒu méiyǒu liúyì wǒ bǎ bāo fàng nǎr le?",
+          "pr": "볘 지, 워 줘톈 하오샹 왕 솽젠바오 리 싸이 러 거 베이융 다훠지! 니 강차이 요우 메이요우 리우이 워 바 바오 팡 날 러?",
+          "tip": "'塞(sāi)'는 가방에 물건을 쑤셔 넣는다는 뜻이고, '留意'는 '주의 깊게 살펴보다/눈여겨보다'라는 동사예요.",
+          "as": 251.018,
+          "ae": 258.0,
+          "blocks": [
+            {
+              "as": 251.028,
+              "ae": 253.28,
+              "en": "别急，我昨天好像往双肩包"
+            },
+            {
+              "as": 253.28,
+              "ae": 254.893,
+              "en": "里塞了个备用打火机！"
+            },
+            {
+              "as": 255.388,
+              "ae": 256.768,
+              "en": "你刚才有没有留意"
+            },
+            {
+              "as": 256.8,
+              "ae": 257.96,
+              "en": "我把包放哪儿了？"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "옷걸이 바로 밑에 있잖아! 얼른 해, 뭐 꾸물거리고 있어—화장실 수도꼭지 잠그는 소리 들린다고!",
+          "text": "不就在衣帽架底下嘛！快点儿的，还磨蹭什么呢，我听见洗手间关水龙头的动静了！",
+          "ipa": "Bù jiù zài yīmàojià dǐxia ma! Kuài diǎnr de, hái móceng shénme ne, wǒ tīngjiàn xǐshǒujiān guān shuǐlóngtóu de dòngjing le!",
+          "pr": "부 지우 자이 이마오자 디샤 마! 콰이 뎔 더, 하이 모청 선머 너, 워 팅젠 시쇼우젠 관 쉐이룽토우 더 둥징 러!",
+          "tip": "'不就在…嘛'는 '바로 ~에 있잖아'라는 강조 표현이고, '磨蹭(móceng)'은 '꾸물거리다'라는 구어체예요.",
+          "as": 258.794,
+          "ae": 265.814,
+          "blocks": [
+            {
+              "as": 258.804,
+              "ae": 260.506,
+              "en": "不就在衣帽架底下嘛！"
+            },
+            {
+              "as": 260.989,
+              "ae": 261.719,
+              "en": "快点儿的，"
+            },
+            {
+              "as": 261.877,
+              "ae": 262.931,
+              "en": "还磨蹭什么呢，"
+            },
+            {
+              "as": 263.164,
+              "ae": 264.675,
+              "en": "我听见洗手间关水"
+            },
+            {
+              "as": 264.676,
+              "ae": 265.774,
+              "en": "龙头的动静了！"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "찾았다, 천만다행이네! 내가 생일 노래 틀 테니까 얼른 초에 불 붙이고, 겸사겸사 거실 큰 등도 좀 어둡게 줄여 줄래?",
+          "text": "找着了，谢天谢地！我来放生日歌，你赶紧把蜡烛点上，顺便把客厅那盏大灯也调暗点儿吧？",
+          "ipa": "Zhǎozháo le, xiètiān-xièdì! Wǒ lái fàng shēngrìgē, nǐ gǎnjǐn bǎ làzhú diǎn shàng, shùnbiàn bǎ kètīng nà zhǎn dàdēng yě tiáo àn diǎnr ba?",
+          "pr": "자오자오 러, 셰톈셰디! 워 라이 팡 성르거, 니 간진 바 라주 뎬 상, 슌볜 바 커팅 나 잔 다덩 예 탸오 안 뎔 바?",
+          "tip": "'谢天谢地'는 '하늘이 도왔다/천만다행이다'라는 뜻이고, 양사 '盏(zhǎn)'은 등이나 램프를 셀 때 써요.",
+          "as": 266.306,
+          "ae": 273.976,
+          "blocks": [
+            {
+              "as": 266.316,
+              "ae": 267.956,
+              "en": "找着了，谢天谢地！"
+            },
+            {
+              "as": 268.451,
+              "ae": 269.456,
+              "en": "我来放生日歌，"
+            },
+            {
+              "as": 269.726,
+              "ae": 271.043,
+              "en": "你赶紧把蜡烛点上，"
+            },
+            {
+              "as": 271.363,
+              "ae": 272.593,
+              "en": "顺便把客厅那盏大"
+            },
+            {
+              "as": 272.593,
+              "ae": 273.936,
+              "en": "灯也调暗点儿吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "완벽해, 분위기 진짜 끝내준다! 쉿, 문 열리는 소리 들렸지? 금방 나오니까 얼른 아무 일 없는 척하자!",
+          "text": "妥妥的，这氛围绝了！嘘，听见开门声了吧，她马上出来了，咱们赶紧装作若无其事的样子！",
+          "ipa": "Tuǒtuǒ de, zhè fēnwéi jué le! Xū, tīngjiàn kāimén shēng le ba, tā mǎshàng chūlái le, zánmen gǎnjǐn zhuāngzuò ruòwúqíshì de yàngzi!",
+          "pr": "퉈퉈 더, 저 펀웨이 줴 러! 쉬, 팅젠 카이먼 성 러 바, 타 마상 추라이 러, 잔먼 간진 좡줘 뤄우치스 더 양즈!",
+          "tip": "'妥妥的'는 '틀림없이 완벽하다'는 유행어고, '若无其事'는 '아무 일도 없었던 것처럼 태연한 척하다'예요.",
+          "as": 274.778,
+          "ae": 283.073,
+          "blocks": [
+            {
+              "as": 274.788,
+              "ae": 277.703,
+              "en": "妥妥的，这氛围绝了！嘘，"
+            },
+            {
+              "as": 277.885,
+              "ae": 279.153,
+              "en": "听见开门声了吧，"
+            },
+            {
+              "as": 279.31,
+              "ae": 280.515,
+              "en": "她马上出来了，"
+            },
+            {
+              "as": 280.748,
+              "ae": 283.033,
+              "en": "咱们赶紧装作若无其事的样子！"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "저렇게 환하게 웃는 걸 보니 우리가 요 며칠 몰래몰래 준비한 보람이 있네! 너 생각엔 린린이가 미리 눈치챘을까?",
+          "text": "看她笑得那么开心，咱们这阵子偷偷摸摸准备也值了！你说，琳琳事先有没有猜到一点儿？",
+          "ipa": "Kàn tā xiào de nàme kāixīn, zánmen zhè zhènzi tōutōumōmō zhǔnbèi yě zhí le! Nǐ shuō, Línlín shìxiān yǒu méiyǒu cāidào yīdiǎnr?",
+          "pr": "칸 타 샤오 더 나머 카이신, 잔먼 저 전쯔 터우터우모모 준베이 예 즈 러! 니 슈어, 린린 스셴 여우 메이여우 차이따오 이디알?",
+          "tip": "'这阵子'는 '요 며칠/요즘 한동안'을 뜻하고, '偷偷摸摸'은 '남몰래 슬그머니'라는 재미있는 사자성어예요.",
+          "as": 283.586,
+          "ae": 290.831,
+          "blocks": [
+            {
+              "as": 283.596,
+              "ae": 284.873,
+              "en": "看她笑得那么开心，"
+            },
+            {
+              "as": 285.206,
+              "ae": 286.835,
+              "en": "咱们这阵子偷偷摸摸"
+            },
+            {
+              "as": 286.837,
+              "ae": 288.861,
+              "en": "准备也值了！你说，"
+            },
+            {
+              "as": 289.143,
+              "ae": 290.791,
+              "en": "琳琳事先有没有猜到一点儿？"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "전혀 눈치 못 챘어! 발코니에서 엄마랑 통화하며 저렇게 신난 거 봐, 이번 주에 야근하느라 그렇게 지쳤을 줄 누가 알았겠어?",
+          "text": "一点儿没猜到！你看她在阳台那儿跟妈妈打电话乐成那样，谁能想到她这周加班累成那样啊？",
+          "ipa": "Yīdiǎnr méi cāidào! Nǐ kàn tā zài yángtái nàr gēn māma dǎ diànhuà lè chéng nàyàng, shéi néng xiǎngdào tā zhè zhōu jiābān lèi chéng nàyàng a?",
+          "pr": "이뎔 메이 차이따오! 니 칸 타 자이 양타이 날 건 마마 다 뎬화 러 청 나양, 셰이 넝 샹따오 타 저 저우 자반 레이 청 나양 아?",
+          "tip": "'乐成那样'은 '저 정도로 즐거워하다'라는 뜻이고, '谁能想到…'는 '누가 ~라고 상상이나 했겠어'라는 반어예요.",
+          "as": 291.65,
+          "ae": 299.582,
+          "blocks": [
+            {
+              "as": 291.66,
+              "ae": 292.787,
+              "en": "一点儿没猜到！"
+            },
+            {
+              "as": 293.27,
+              "ae": 294.856,
+              "en": "你看她在阳台那儿跟"
+            },
+            {
+              "as": 294.857,
+              "ae": 296.425,
+              "en": "妈妈打电话乐成那样，"
+            },
+            {
+              "as": 296.707,
+              "ae": 298.056,
+              "en": "谁能想到她这"
+            },
+            {
+              "as": 298.057,
+              "ae": 299.542,
+              "en": "周加班累成那样啊？"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "맞아, 일 마감 걱정 완전히 잊어버릴 밤이 정말 필요했지. 참, 네가 준비한 선물은 탁자 위에 올려놨어?",
+          "text": "她确实太需要这么一个彻底抛开工作截止日期的夜晚了。对了，你准备的礼物放到茶几上了吗？",
+          "ipa": "Tā quèshí tài xūyào zhème yī gè chèdǐ pāokāi gōngzuò jiézhǐ rìqī de yèwǎn le. Duìle, nǐ zhǔnbèi de lǐwù fàngdào chájī shàng le ma?",
+          "pr": "타 취에스 타이 쉬야오 저머 이 거 처디 파오카이 공줘 제즈 르치 더 예완 러. 뛔이러, 니 준베이 더 리우 팡따오 차지 상 러 마?",
+          "tip": "'抛开'는 '걱정 따위를 던져 버리다'라는 뜻이고, '茶几(chájī)'는 거실 소파 앞에 놓는 낮은 탁자를 가리켜요.",
+          "as": 300.074,
+          "ae": 307.869,
+          "blocks": [
+            {
+              "as": 300.084,
+              "ae": 302.192,
+              "en": "她确实太需要这么一个彻底"
+            },
+            {
+              "as": 302.193,
+              "ae": 305.149,
+              "en": "抛开工作截止日期的夜晚了。对了，"
+            },
+            {
+              "as": 305.356,
+              "ae": 307.829,
+              "en": "你准备的礼物放到茶几上了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "올려놨지, 선물 가방 안에 손편지 카드도 하나 끼워 넣었어! 말 나온 김에, 너는 결국 무슨 생일 선물 골랐어?",
+          "text": "放好啦，我还在礼袋里塞了张手写卡片呢！说起来，你最后到底给她挑了什么生日礼物啊？",
+          "ipa": "Fànghǎo la, wǒ hái zài lǐdài lǐ sāi le zhāng shǒuxiě kǎpiàn ne! Shuō qǐlái, nǐ zuìhòu dàodǐ gěi tā tiāo le shénme shēngrì lǐwù a?",
+          "pr": "팡하오 라, 워 하이 자이 리다이 리 싸이 러 장 쇼우셰 카퍤 너! 숴 치라이, 니 쮀이허우 따오디 게이 타 탸오 러 선머 성르 리우 아?",
+          "tip": "'说起来'는 자연스럽게 화제를 이어갈 때 쓰고, '到底'는 '도대체/결국'이라는 뜻으로 궁금증을 강조해요.",
+          "as": 308.666,
+          "ae": 316.536,
+          "blocks": [
+            {
+              "as": 308.676,
+              "ae": 311.134,
+              "en": "放好啦，我还在礼袋里塞了"
+            },
+            {
+              "as": 311.135,
+              "ae": 313.578,
+              "en": "张手写卡片呢！说起来，"
+            },
+            {
+              "as": 313.836,
+              "ae": 315.297,
+              "en": "你最后到底给她挑了"
+            },
+            {
+              "as": 315.298,
+              "ae": 316.496,
+              "en": "什么生日礼物啊？"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "마야가 한참 눈독 들였던 그 노이즈 캔슬링 헤드폰 샀어, 퇴근 직전에 마침 반값 할인이 떴다니까 믿기니?",
+          "text": "我买了她惦记好久的那款降噪耳机，临下班前正好赶上打五折，你说巧不巧？",
+          "ipa": "Wǒ mǎi le tā diànjì hǎojiǔ de nà kuǎn jiàngzào ěrjī, lín xiàbān qián zhènghǎo gǎnshàng dǎ wǔ zhé, nǐ shuō qiǎo bù qiǎo?",
+          "pr": "워 마이 러 타 뎬지 하오지우 더 나 콴 장자오 얼지, 린 샤반 첸 정하오 간상 다 우 저, 니 숴 챠오 부 챠오?",
+          "tip": "'惦记(diànjì)'는 '마음에 두고 그리워하다/눈독 들이다'이고, 중국어에서 '打五折'는 50% 반값 할인을 뜻해요.",
+          "as": 317.042,
+          "ae": 323.587,
+          "blocks": [
+            {
+              "as": 317.052,
+              "ae": 318.341,
+              "en": "我买了她惦记好久的"
+            },
+            {
+              "as": 318.343,
+              "ae": 319.429,
+              "en": "那款降噪耳机，"
+            },
+            {
+              "as": 319.787,
+              "ae": 322.229,
+              "en": "临下班前正好赶上打五折，"
+            },
+            {
+              "as": 322.562,
+              "ae": 323.547,
+              "en": "你说巧不巧？"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "진짜야? 선물 풀어보면 완전 기절하겠네! 참, 일요일 아침에 주장신청에 잡아 둔 브런치 약속은 얘기했어?",
+          "text": "真的假的，她拆开礼物肯定得乐疯了！对了，咱们周日早上在珠江新城约的那顿早午餐你跟她说了吗？",
+          "ipa": "Zhēn de jiǎ de, tā chāikāi lǐwù kěndìng děi lè fēng le! Duìle, zánmen zhōurì zǎoshang zài Zhūjiāng Xīnchéng yuē de nà dùn zǎowǔcān nǐ gēn tā shuō le ma?",
+          "pr": "전 더 쟈 더, 타 차이카이 리우 컨딩 데이 러 펑 러! 뛔이러, 잔먼 저우르 자오상 자이 주장신청 위에 더 나 둔 자오우찬 니 건 타 숴 러 마?",
+          "tip": "'乐疯了'는 '기뻐서 미칠 지경이다'라는 과장 표현이고, 식사 한 끼를 셀 때는 양사 '顿(dùn)'을 사용해요.",
+          "as": 324.386,
+          "ae": 333.718,
+          "blocks": [
+            {
+              "as": 324.396,
+              "ae": 325.223,
+              "en": "真的假的，"
+            },
+            {
+              "as": 325.481,
+              "ae": 328.761,
+              "en": "她拆开礼物肯定得乐疯了！对了，"
+            },
+            {
+              "as": 329.068,
+              "ae": 331.392,
+              "en": "咱们周日早上在珠江新城约的"
+            },
+            {
+              "as": 331.393,
+              "ae": 333.678,
+              "en": "那顿早午餐你跟她说了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "아직, 케이크 먹을 때 한 번 더 서프라이즈로 말하려고 아껴 뒀어! 참, 내일 오후에 시간 있어? 오늘 밤 사진들로 앨범 만들래?",
+          "text": "还没呢，打算留着吃蛋糕时再给她一个惊喜！哎，你明天下午有空吗，要不要一块儿把今晚的照片做成相册？",
+          "ipa": "Hái méi ne, dǎsuàn liúzhe chī dàngāo shí zài gěi tā yī gè jīngxǐ! Āi, nǐ míngtiān xiàwǔ yǒukòng ma, yào bù yào yīkuàir bǎ jīnwǎn de zhàopiàn zuòchéng xiàngcè?",
+          "pr": "하이 메이 너, 다솬 리우저 치 단가오 스 자이 게이 타 이 거 징시! 아이, 니 밍톈 샤우 요우콩 마, 야오 부 야오 이콰얼 바 진완 더 자오퍤 줘청 샹처?",
+          "tip": "'留着…'은 '나중을 위해 아껴 두다'라는 뜻이고, '做成相册'는 사진을 모아 '앨범으로 만들다'라는 표현이에요.",
+          "as": 334.226,
+          "ae": 343.496,
+          "blocks": [
+            {
+              "as": 334.236,
+              "ae": 336.838,
+              "en": "还没呢，打算留着吃蛋糕时"
+            },
+            {
+              "as": 336.871,
+              "ae": 338.863,
+              "en": "再给她一个惊喜！哎，"
+            },
+            {
+              "as": 339.183,
+              "ae": 340.613,
+              "en": "你明天下午有空吗，"
+            },
+            {
+              "as": 340.958,
+              "ae": 342.057,
+              "en": "要不要一块儿把"
+            },
+            {
+              "as": 342.058,
+              "ae": 343.456,
+              "en": "今晚的照片做成相册？"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "나도 껴 줘, 오늘 밤에 찍은 웃긴 셀카까지 다 보내 줄게! 내일 두 시쯤 노트북 챙겨서 우리 집으로 올래?",
+          "text": "算我一个，今晚我就把拍的搞笑自拍全发给你！明天两点左右你能带台笔记本电脑过来找我吗？",
+          "ipa": "Suàn wǒ yī gè, jīnwǎn wǒ jiù bǎ pāi de gǎoxiào zìpāi quán fā gěi nǐ! Míngtiān liǎng diǎn zuǒyòu nǐ néng dài tái bǐjìběn diànnǎo guòlái zhǎo wǒ ma?",
+          "pr": "솬 워 이 거, 진완 워 지우 바 파이 더 가오샤오 즈파이 취안 파 게이 니! 밍톈 량 뎬 줘요우 니 넝 따이 타이 비지번 뎬나오 궈라이 자오 워 마?",
+          "tip": "'算我一个'는 '나도 껴 줘/포함시켜 줘'라는 필수 회화이고, 노트북 컴퓨터는 양사 '台(tái)'로 세어요.",
+          "as": 344.306,
+          "ae": 352.638,
+          "blocks": [
+            {
+              "as": 344.316,
+              "ae": 345.206,
+              "en": "算我一个，"
+            },
+            {
+              "as": 345.438,
+              "ae": 346.524,
+              "en": "今晚我就把拍的"
+            },
+            {
+              "as": 346.525,
+              "ae": 348.368,
+              "en": "搞笑自拍全发给你！"
+            },
+            {
+              "as": 348.851,
+              "ae": 350.817,
+              "en": "明天两点左右你能带台"
+            },
+            {
+              "as": 350.82,
+              "ae": 352.598,
+              "en": "笔记本电脑过来找我吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "약속했어, 오는 길에 아이스 라떼 두 잔 사 갈게! 어, 린린이가 우리 주려고 자르는 저 케이크 크기 좀 봐!",
+          "text": "一言为定，我顺路买两杯冰拿铁带过去！哎，你快看琳琳给咱们切的那块蛋糕有多大块儿！",
+          "ipa": "Yīyánwéidìng, wǒ shùnlù mǎi liǎng bēi bīngnátiě dài guòqù! Āi, nǐ kuài kàn Línlín gěi zánmen qiē de nà kuài dàngāo yǒu duō dà kuàir!",
+          "pr": "이옌웨이딩, 워 슌루 마이 량 베이 빙나티에 따이 궈취! 아이, 니 콰이 칸 린린 게이 잔먼 치에 더 나 콰이 단가오 여우 뚜어 따 콰얼!",
+          "tip": "'一言为定'은 '그렇게 정했어/약속이야'라는 사자성어고, '有多大块儿'는 '얼마나 큰지' 감탄을 나타내는 구문이에요.",
+          "as": 353.138,
+          "ae": 360.82,
+          "blocks": [
+            {
+              "as": 353.148,
+              "ae": 354.013,
+              "en": "一言为定，"
+            },
+            {
+              "as": 354.283,
+              "ae": 357.438,
+              "en": "我顺路买两杯冰拿铁带过去！哎，"
+            },
+            {
+              "as": 357.833,
+              "ae": 359.081,
+              "en": "你快看琳琳给咱们切的"
+            },
+            {
+              "as": 359.082,
+              "ae": 360.78,
+              "en": "那块蛋糕有多大块儿！"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "하하, 빨리 안 가면 다 떨어지겠다! 우리 둘이 뭘 멍하니 서 있어, 제일 아끼는 단짝 친구랑 건배하러 가자!",
+          "text": "哈哈，再不去抢就分完啦！咱俩还愣着干嘛呢，快过去跟咱们最铁的好闺蜜碰个杯吧！",
+          "ipa": "Hāhā, zài bù qù qiǎng jiù fēn wán la! Zánliǎ hái lèngzhe gànmá ne, kuài guòqù gēn zánmen zuì tiě de hǎo guīmì pèng gè bēi ba!",
+          "pr": "하하, 자이 부 취 챵 지우 펀 완 라! 잔랴 하이 렁저 간마 너, 콰이 궈취 건 잔먼 쮀이 톄 더 하오 구이미 펑 거 베이 바!",
+          "tip": "'最铁的'는 '의리가 아주 두터운/찐친인'이라는 뜻이고, '碰个杯'는 잔을 부딪치며 가볍게 건배하는 표현이에요.",
+          "as": 361.634,
+          "ae": 369.166,
+          "blocks": [
+            {
+              "as": 361.644,
+              "ae": 363.871,
+              "en": "哈哈，再不去抢就分完啦！"
+            },
+            {
+              "as": 364.354,
+              "ae": 365.859,
+              "en": "咱俩还愣着干嘛呢，"
+            },
+            {
+              "as": 366.104,
+              "ae": 367.69,
+              "en": "快过去跟咱们最铁的"
+            },
+            {
+              "as": 367.691,
+              "ae": 369.126,
+              "en": "好闺蜜碰个杯吧！"
             }
           ]
         }
       ]
     }
-  }
+  },
+  "localized_cjk": true
 }

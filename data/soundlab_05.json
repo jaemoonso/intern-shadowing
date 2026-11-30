@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/soundlab_05_en.mp3",
-      "audioDuration": 147.5,
+      "audioDuration": 275.35,
       "lines": [
         {
           "ep": "#01",
@@ -994,16 +994,786 @@
               "en": "to make the most of tonight."
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "우와, 밖에 나오니까 기분 진짜 끝내준다—잠깐, 문 닫기 전에 열쇠는 확실히 챙긴 거지?",
+          "text": "Whoa, stepping outside feels kind of amazing—wait, did you make sure to grab your keys before shutting the door?",
+          "ipa": "/woʊ, ˈstɛpɪŋ ˌaʊtˈsaɪd fiːlz ˈkaɪndəv əˈmeɪzɪŋ—weɪt, dɪdʒə meɪk ʃʊr tə ɡræb jər kiːz bɪˈfɔːr ˈʃʌtɪŋ ðə dɔːr/",
+          "pr": "워우, 스떼삥 아웃싸이드 필즈 카인다브 어메이징—웨잇, 디져 메익 슈어 러 그랩 여 키즈 비포어 셔링 더 도어?",
+          "tip": "kind of amazing이 '카인다브 어메이징'처럼 부드럽게 연음되고, did you는 '디져'로 축약됩니다.",
+          "as": 147.554,
+          "ae": 154.136,
+          "blocks": [
+            {
+              "as": 147.564,
+              "ae": 150.506,
+              "en": "Whoa, stepping outside feels kind of amazing"
+            },
+            {
+              "as": 150.524,
+              "ae": 150.917,
+              "en": "wait,"
+            },
+            {
+              "as": 151.286,
+              "ae": 151.985,
+              "en": "did you make sure"
+            },
+            {
+              "as": 151.986,
+              "ae": 152.885,
+              "en": "to grab your keys"
+            },
+            {
+              "as": 152.886,
+              "ae": 154.096,
+              "en": "before shutting the door?"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "잠깐만, 주머니 좀 확인해 볼게—오케이, 위기 모면, 첫날부터 문 밖으로 쫓겨날 뻔했네.",
+          "text": "Hold on, let me check my pocket—okay, crisis averted, I nearly locked myself out on night one.",
+          "ipa": "/hoʊld ɑːn, ˈlɛmi tʃɛk maɪ ˈpɑːkɪt—oʊˈkeɪ, ˈkraɪsɪs əˈvɜːrtɪd, aɪ ˈnɪrli lɑːkt maɪˈsɛlf aʊt ɑːn naɪt wʌn/",
+          "pr": "홀 돈, 레미 체크 마이 파킷—오케이, 크라이시스 어버티드, 아이 니얼리 락트 마이셀프 아웃 온 나잇 원.",
+          "tip": "let me는 구어에서 '레미'로 줄어 발음되며, locked myself out은 강세를 살려 끊어 읽습니다.",
+          "as": 154.442,
+          "ae": 160.562,
+          "blocks": [
+            {
+              "as": 154.452,
+              "ae": 155.217,
+              "en": "Hold on,"
+            },
+            {
+              "as": 155.424,
+              "ae": 157.217,
+              "en": "let me check my pocket okay,"
+            },
+            {
+              "as": 157.312,
+              "ae": 158.255,
+              "en": "crisis averted,"
+            },
+            {
+              "as": 158.587,
+              "ae": 159.885,
+              "en": "I nearly locked myself out"
+            },
+            {
+              "as": 159.886,
+              "ae": 160.522,
+              "en": "on night one."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "하하, 그랬으면 진짜 레전드였을 텐데, 그래도 가로등이랑 카페 조명이 하나둘 켜지니까 브루클린이 얼마나 활기차지는지 봐.",
+          "text": "Haha, that would've been classic, though look how lively Brooklyn gets once the streetlamps and café lights flicker on.",
+          "ipa": "/ˈhɑːhɑː, ðæt ˈwʊdəv bɪn ˈklæsɪk, ðoʊ lʊk haʊ ˈlaɪvli ˈbrʊklɪn ɡɛts wʌns ðə ˈstriːtlæmps ən kæˈfeɪ laɪts ˈflɪkər ɑːn/",
+          "pr": "하하, 댓 우더브 빈 클래식, 도우 룩 하우 라이블리 브루클린 게츠 원스 더 스트릿램프슨 카페 라이츠 플리커 론.",
+          "tip": "would've는 '우더브'로 약화되고, flicker on은 r 연음으로 '플리커 론'처럼 자연스럽게 이어집니다.",
+          "as": 160.874,
+          "ae": 167.431,
+          "blocks": [
+            {
+              "as": 160.884,
+              "ae": 162.799,
+              "en": "Haha, that would've been classic,"
+            },
+            {
+              "as": 163.031,
+              "ae": 164.392,
+              "en": "though look how lively Brooklyn"
+            },
+            {
+              "as": 164.393,
+              "ae": 165.655,
+              "en": "gets once the streetlamps"
+            },
+            {
+              "as": 165.656,
+              "ae": 167.392,
+              "en": "and café lights flicker on."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "맞지? 아까 저 모퉁이 빵집 앞을 지나갔는데, 딱 내가 찾던 그런 여유로운 분위기가 느껴지더라.",
+          "text": "Right? I walked past that corner bakery earlier, and it has this sort of laid-back vibe I've been looking for.",
+          "ipa": "/raɪt? aɪ wɔːkt pæst ðæt ˈkɔːrnər ˈbeɪkəri ˈɜːrliər, ən ɪt hæz ðɪs ˈsɔːrtəv ˈleɪdbæk vaɪb aɪv bɪn ˈlʊkɪŋ fɔːr/",
+          "pr": "라잇? 아이 웍트 패스트 댓 코너 베이커리 얼리어, 앤 잇 해즈 디스 소르타브 레이드백 바이브 아이브 빈 루킹 포.",
+          "tip": "sort of를 '소르타브' 또는 '소르타'로 약화해 말하면 뒤 명사구와 한 덩어리처럼 매끄럽게 붙습니다.",
+          "as": 167.738,
+          "ae": 173.758,
+          "blocks": [
+            {
+              "as": 167.748,
+              "ae": 168.238,
+              "en": "Right?"
+            },
+            {
+              "as": 168.52,
+              "ae": 169.319,
+              "en": "I walked past"
+            },
+            {
+              "as": 169.32,
+              "ae": 170.788,
+              "en": "that corner bakery earlier,"
+            },
+            {
+              "as": 170.945,
+              "ae": 171.744,
+              "en": "and it has this sort"
+            },
+            {
+              "as": 171.745,
+              "ae": 173.718,
+              "en": "of laid-back vibe I've been looking for."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "아, 거기 아몬드 크루아상이 이 동네에선 완전 전설급이야. 그리고 우리가 저녁 먹을 곳도 바로 이 코너 돌면 나와.",
+          "text": "Oh, their almond croissants are kind of legendary around here, and our dinner spot is actually right around this corner.",
+          "ipa": "/oʊ, ðɛr ˈɑːmənd krəˈsɑːnts ər ˈkaɪndə ˈlɛdʒəndɛri əˈraʊnd hɪr, ən ˈaʊər ˈdɪnər spɑːt ɪz ˈæktʃuəli raɪt əˈraʊnd ðɪs ˈkɔːrnər/",
+          "pr": "오우, 데어 라몬드 크라싼츠 어 카인다 레전더리 어라운드 히어, 앤 아워 디너 스팟 이즈 액츄얼리 라잇 어라운드 디스 코너.",
+          "tip": "kind of legendary에서 f가 탈락해 '카인다'로 들리며, right around는 '라이라라운드'로 플랩 T가 납니다.",
+          "as": 174.05,
+          "ae": 180.933,
+          "blocks": [
+            {
+              "as": 174.06,
+              "ae": 176.468,
+              "en": "Oh, their almond croissants are kind"
+            },
+            {
+              "as": 176.469,
+              "ae": 177.713,
+              "en": "of legendary around here,"
+            },
+            {
+              "as": 177.958,
+              "ae": 179.668,
+              "en": "and our dinner spot is actually"
+            },
+            {
+              "as": 179.669,
+              "ae": 180.893,
+              "en": "right around this corner."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "어라, 가게 앞 저 작은 줄 좀 봐—예약 없이 와서 오늘 완전 헛걸음한 건 아니겠지?",
+          "text": "Uh-oh, look at that little crowd out front—do you think we're totally out of luck without a reservation?",
+          "ipa": "/ˈʌʔoʊ, lʊk ət ðæt ˈlɪtəl kraʊd aʊt frʌnt—duː jə θɪŋk wɪr ˈtoʊtəli ˈaʊtə lʌk wɪˈðaʊt ə ˌrɛzərˈveɪʃən/",
+          "pr": "어오, 룩 앳 댓 리를 크라우드 아웃 프런트—두 여 씽크 위어 토럴리 아우라 럭 위다우러 레저베이션?",
+          "tip": "out of luck은 '아우라 럭'처럼 t가 플랩되고 f가 탈락해 아주 짧고 탄력 있게 이어집니다.",
+          "as": 181.226,
+          "ae": 186.408,
+          "blocks": [
+            {
+              "as": 181.236,
+              "ae": 181.726,
+              "en": "Uh-oh,"
+            },
+            {
+              "as": 181.996,
+              "ae": 182.969,
+              "en": "look at that little crowd"
+            },
+            {
+              "as": 182.97,
+              "ae": 183.526,
+              "en": "out front"
+            },
+            {
+              "as": 183.783,
+              "ae": 184.819,
+              "en": "do you think we're totally"
+            },
+            {
+              "as": 184.82,
+              "ae": 186.369,
+              "en": "out of luck without a reservation?"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "잠깐, 방금 야외 테라스 쪽에서 한 팀이 나왔어. 다른 사람이 채 가기 전에 얼른 가서 자리 잡자.",
+          "text": "Wait, a group just stepped out of the patio area, so let's hustle over before someone else snags it.",
+          "ipa": "/weɪt, ə ɡruːp dʒʌst stɛpt ˈaʊtə ðə ˈpæɾioʊ ˈɛriə, soʊ lɛts ˈhʌsəl ˈoʊvər bɪˈfɔːr ˈsʌmwʌn ɛls snæɡz ɪt/",
+          "pr": "웨잇, 어 그룹 저스트 스텝트 아우라 더 패리오 에리아, 소우 레츠 허슬 오버 비포어 썸원 엘스 스낵짓.",
+          "tip": "stepped out of는 '스텝타우라'처럼 한 호흡에 붙고, snags it은 자음+모음 연음으로 '스낵짓'이 됩니다.",
+          "as": 186.722,
+          "ae": 192.98,
+          "blocks": [
+            {
+              "as": 186.732,
+              "ae": 188.69,
+              "en": "Wait, a group just stepped out"
+            },
+            {
+              "as": 188.691,
+              "ae": 189.772,
+              "en": "of the patio area,"
+            },
+            {
+              "as": 190.105,
+              "ae": 191.315,
+              "en": "so let's hustle over"
+            },
+            {
+              "as": 191.316,
+              "ae": 192.94,
+              "en": "before someone else snags it."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "잘 봤다—테라스 자리가 갑자기 짠 하고 났네, 게다가 이 바람이 실내보다 훨씬 쾌적하고 좋다.",
+          "text": "Nice catch—that patio table opened up kind of out of nowhere, and this breeze feels way better than indoors.",
+          "ipa": "/naɪs kætʃ—ðæt ˈpæɾioʊ ˈteɪbəl ˈoʊpənd ʌp ˈkaɪndə ˈaʊtə ˈnoʊwɛr, ən ðɪs briːz fiːlz weɪ ˈbɛɾər ðən ˌɪnˈdɔːrz/",
+          "pr": "나이스 캐치—댓 패리오 테이블 오픈덥 카인다 아우라 노웨어, 앤 디스 브리즈 필즈 웨이 베러 댄 인도어즈.",
+          "tip": "kind of out of nowhere는 '카인다 아우라 노웨어'처럼 f가 연속 탈락해 리드미컬하게 발음됩니다.",
+          "as": 193.274,
+          "ae": 199.331,
+          "blocks": [
+            {
+              "as": 193.284,
+              "ae": 194.212,
+              "en": "Nice catch"
+            },
+            {
+              "as": 194.256,
+              "ae": 195.78,
+              "en": "that patio table opened up"
+            },
+            {
+              "as": 195.781,
+              "ae": 196.899,
+              "en": "kind of out of nowhere,"
+            },
+            {
+              "as": 197.144,
+              "ae": 198.192,
+              "en": "and this breeze feels way"
+            },
+            {
+              "as": 198.193,
+              "ae": 199.292,
+              "en": "better than indoors."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "완전 그렇지. 우리 작은 접시 요리 몇 개 나눠 먹고, 주방 재료 떨어지기 전에 시그니처 로스트도 시킬까?",
+          "text": "Totally. How about we split a couple of small plates and order their signature roast before the kitchen runs low?",
+          "ipa": "/ˈtoʊɾəli. ˈhaʊ əˈbaʊt wiː splɪt ə ˈkʌpəl əv smɔːl pleɪts ən ˈɔːrdər ðɛr ˈsɪɡnətʃər roʊst bɪˈfɔːr ðə ˈkɪtʃən rʌnz loʊ/",
+          "pr": "토럴리. 하우 어바웃 위 스플릿 어 커플 오브 스몰 플레이츠 앤 오더 데어 시그니처 로스트 비포어 더 키친 런즈 로우?",
+          "tip": "Totally는 플랩 T로 '토럴리'처럼 들리고, a couple of는 '어 커플러브'로 약화되어 빠르게 지나갑니다.",
+          "as": 199.634,
+          "ae": 206.117,
+          "blocks": [
+            {
+              "as": 199.644,
+              "ae": 200.384,
+              "en": "Totally."
+            },
+            {
+              "as": 200.667,
+              "ae": 201.965,
+              "en": "How about we split a couple"
+            },
+            {
+              "as": 201.966,
+              "ae": 202.901,
+              "en": "of small plates"
+            },
+            {
+              "as": 202.905,
+              "ae": 204.602,
+              "en": "and order their signature roast"
+            },
+            {
+              "as": 204.603,
+              "ae": 206.077,
+              "en": "before the kitchen runs low?"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "나도 대찬성이야—오늘 밤 넌 공식적으로 내 동네 가이드니까, 그거랑 제일 잘 어울리는 술이나 음료가 뭐야?",
+          "text": "Count me in—what sort of drink pairs best with that, since you're officially my local tour guide tonight?",
+          "ipa": "/kaʊnt miː ɪn—wʌt ˈsɔːrtə drɪŋk pɛrz bɛst wɪð ðæt, sɪns jʊr əˈfɪʃəli maɪ ˈloʊkəl tʊr ɡaɪd təˈnaɪt/",
+          "pr": "카운트 미 인—왓 소르타 드링크 페어즈 베스트 윗 댓, 신스 유어 어피셜리 마이 로컬 투어 가이드 투나잇?",
+          "tip": "what sort of는 '왓 소르타'로 뭉쳐 발음되며, since 뒤의 you're는 '유어/여'처럼 가볍게 약화합니다.",
+          "as": 206.426,
+          "ae": 211.796,
+          "blocks": [
+            {
+              "as": 206.436,
+              "ae": 207.164,
+              "en": "Count me in"
+            },
+            {
+              "as": 207.434,
+              "ae": 208.469,
+              "en": "what sort of drink pairs"
+            },
+            {
+              "as": 208.47,
+              "ae": 209.189,
+              "en": "best with that,"
+            },
+            {
+              "as": 209.471,
+              "ae": 210.807,
+              "en": "since you're officially my local"
+            },
+            {
+              "as": 210.808,
+              "ae": 211.756,
+              "en": "tour guide tonight?"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "시원한 유자 소다 두 잔으로 가자—그나저나 이렇게 앉아서 숨 좀 돌리니까 묻는데, 시애틀을 떠나올 때 기분이 어땠어?",
+          "text": "Let's go with two chilled yuzu sodas—actually, now that we're sitting down, how did moving away from Seattle feel?",
+          "ipa": "/lɛts ɡoʊ wɪð tuː tʃɪld ˈjuːzuː ˈsoʊdəz—ˈæktʃuəli, naʊ ðət wɪr ˈsɪɾɪŋ daʊn, haʊ dɪd ˈmuːvɪŋ əˈweɪ frəm siˈæɾəl fiːl/",
+          "pr": "레츠 고우 윗 투 칠드 유주 소다즈—액츄얼리, 나우 댓 위어 시링 다운, 하우 디드 무빙 어웨이 프럼 시애를 필?",
+          "tip": "sitting과 Seattle 모두 t가 플랩되어 각각 '시링', '시애를'처럼 부드럽게 혀를 튕겨 발음합니다.",
+          "as": 212.09,
+          "ae": 218.847,
+          "blocks": [
+            {
+              "as": 212.1,
+              "ae": 213.308,
+              "en": "Let's go with two chilled"
+            },
+            {
+              "as": 213.309,
+              "ae": 214.977,
+              "en": "yuzu sodas actually,"
+            },
+            {
+              "as": 215.147,
+              "ae": 216.453,
+              "en": "now that we're sitting down,"
+            },
+            {
+              "as": 216.748,
+              "ae": 217.558,
+              "en": "how did moving away"
+            },
+            {
+              "as": 217.559,
+              "ae": 218.808,
+              "en": "from Seattle feel?"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "솔직히 말하면, 변화가 필요한 건 알았지만 익숙했던 일상을 벗어나는 게 어쩐지 아쉽고 묘하긴 하더라.",
+          "text": "Honestly, it was kind of bittersweet stepping out of my old routine, even though I knew I needed a change.",
+          "ipa": "/ˈɑːnɪstli, ɪt wəz ˈkaɪndə ˌbɪɾərˈswiːt ˈstɛpɪŋ ˈaʊtə maɪ oʊld ruːˈtiːn, ˈiːvən ðoʊ aɪ nuː aɪ ˈniːdɪd ə tʃeɪndʒ/",
+          "pr": "아니스틀리, 잇 워즈 카인다 비러스윗 스텝핑 아우라 마이 올드 루틴, 이븐 도우 아이 뉴 아이 니디드 어 체인지.",
+          "tip": "kind of bittersweet stepping out of에서 완곡어와 구동사가 연달아 약화되며 리듬을 만듭니다.",
+          "as": 219.146,
+          "ae": 224.916,
+          "blocks": [
+            {
+              "as": 219.156,
+              "ae": 219.859,
+              "en": "Honestly,"
+            },
+            {
+              "as": 219.891,
+              "ae": 220.977,
+              "en": "it was kind of bittersweet"
+            },
+            {
+              "as": 220.978,
+              "ae": 222.709,
+              "en": "stepping out of my old routine,"
+            },
+            {
+              "as": 222.991,
+              "ae": 224.164,
+              "en": "even though I knew I needed"
+            },
+            {
+              "as": 224.165,
+              "ae": 224.876,
+              "en": "a change."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "그 마음 백 번 이해해—나도 처음 뉴욕에 왔을 땐, 몇 주 동안은 영 내 자리가 아닌 것처럼 겉도는 기분이었거든.",
+          "text": "I get that completely—when I first landed in New York, I felt sort of out of my element for weeks.",
+          "ipa": "/aɪ ɡɛt ðæt kəmˈpliːtli—wɛn aɪ fɜːrst ˈlændɪd ɪn nuː jɔːrk, aɪ fɛlt ˈsɔːrtəv ˈaʊtə maɪ ˈɛləmənt fər wiːks/",
+          "pr": "아이 겟 댓 컴플리틀리—웬 아이 퍼스트 랜디드 인 뉴욕, 아이 펠트 소르타브 아우라 마이 엘리먼트 포 윅스.",
+          "tip": "sort of out of my element는 '소르타바우라 마이 엘리먼트'처럼 전치사들이 뭉쳐 빠르게 넘어갑니다.",
+          "as": 225.218,
+          "ae": 230.963,
+          "blocks": [
+            {
+              "as": 225.228,
+              "ae": 226.531,
+              "en": "I get that completely"
+            },
+            {
+              "as": 226.65,
+              "ae": 227.711,
+              "en": "when I first landed"
+            },
+            {
+              "as": 227.712,
+              "ae": 228.381,
+              "en": "in New York,"
+            },
+            {
+              "as": 228.763,
+              "ae": 229.386,
+              "en": "I felt sort of out"
+            },
+            {
+              "as": 229.387,
+              "ae": 230.923,
+              "en": "of my element for weeks."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "정말? 지금 넌 여기 완전 뿌리내린 것처럼 보이는데—도대체 어떤 순간에 이 도시가 딱 네 공간처럼 느껴졌어?",
+          "text": "Really? You seem so grounded here now—what sort of moment finally made the whole city click for you?",
+          "ipa": "/ˈrɪli? juː siːm soʊ ˈɡraʊndɪd hɪr naʊ—wʌt ˈsɔːrtə ˈmoʊmənt ˈfaɪnəli meɪd ðə hoʊl ˈsɪɾi klɪk fər juː/",
+          "pr": "릴리? 유 심 소우 그라운디드 히어 나우—왓 소르타 모먼트 파이널리 메이드 더 홀 시리 클릭 포 유?",
+          "tip": "what sort of moment는 '왓 소르타 모먼트'로 이어지며, city는 플랩 T를 살려 '시리'로 발음합니다.",
+          "as": 231.266,
+          "ae": 236.986,
+          "blocks": [
+            {
+              "as": 231.276,
+              "ae": 231.891,
+              "en": "Really?"
+            },
+            {
+              "as": 232.174,
+              "ae": 233.829,
+              "en": "You seem so grounded here now"
+            },
+            {
+              "as": 234.099,
+              "ae": 235.384,
+              "en": "what sort of moment finally"
+            },
+            {
+              "as": 235.385,
+              "ae": 236.484,
+              "en": "made the whole city click"
+            },
+            {
+              "as": 236.485,
+              "ae": 236.946,
+              "en": "for you?"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "솔직히 거창한 건 아니야—단골 카페 바리스타랑 인사하고 나만의 아지트가 생기는 그런 소소한 루틴들이 모인 거지.",
+          "text": "Nothing dramatic, honestly—it's kind of a mix of little rituals, like knowing your barista and having a go-to spot.",
+          "ipa": "/ˈnʌθɪŋ drəˈmæɾɪk, ˈɑːnɪstli—ɪts ˈkaɪndəv ə mɪks əv ˈlɪɾəl ˈrɪtʃuəlz, laɪk ˈnoʊɪŋ jər bəˈriːstə ən ˈhævɪŋ ə ˈɡoʊtuː spɑːt/",
+          "pr": "나씽 드라마릭, 아니스틀리—잇츠 카인다브 어 믹스 오브 리를 리츄얼즈, 라이크 노잉 여 바리스타 앤 해빙 어 고우투 스팟.",
+          "tip": "kind of a mix of는 '카인다브 어 믹서브'처럼 연음이 연쇄적으로 일어나며 한 호흡으로 흘러갑니다.",
+          "as": 237.29,
+          "ae": 244.472,
+          "blocks": [
+            {
+              "as": 237.3,
+              "ae": 239.078,
+              "en": "Nothing dramatic, honestly"
+            },
+            {
+              "as": 239.273,
+              "ae": 240.196,
+              "en": "it's kind of a mix"
+            },
+            {
+              "as": 240.197,
+              "ae": 241.203,
+              "en": "of little rituals,"
+            },
+            {
+              "as": 241.385,
+              "ae": 242.921,
+              "en": "like knowing your barista"
+            },
+            {
+              "as": 242.922,
+              "ae": 244.433,
+              "en": "and having a go-to spot."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "어, 봐봐, 우리 음식 나왔다—그리고 네가 곁에 있는 것만으로도 난 이미 적응 속도가 남들보다 훨씬 빠른 셈이야.",
+          "text": "Oh look, our food's here—and having you around already puts me way ahead of the curve on that.",
+          "ipa": "/oʊ lʊk, ˈaʊər fuːdz hɪr—ən ˈhævɪŋ juː əˈraʊnd ɔːlˈrɛdi pʊts miː weɪ əˈhɛd əv ðə kɜːrv ɑːn ðæt/",
+          "pr": "오우 룩, 아워 푸즈 히어—앤 해빙 유 어라운드 올레디 푸츠 미 웨이 어헤드 오브 더 커브 온 댓.",
+          "tip": "ahead of the curve는 '어헤더브 더 커브'로 d와 of가 매끄럽게 연음되며 관용구 전체를 한 번에 읽습니다.",
+          "as": 244.778,
+          "ae": 249.798,
+          "blocks": [
+            {
+              "as": 244.788,
+              "ae": 245.428,
+              "en": "Oh look,"
+            },
+            {
+              "as": 245.71,
+              "ae": 246.478,
+              "en": "our food's here"
+            },
+            {
+              "as": 246.686,
+              "ae": 247.921,
+              "en": "and having you around already"
+            },
+            {
+              "as": 247.922,
+              "ae": 249.259,
+              "en": "puts me way ahead of the curve"
+            },
+            {
+              "as": 249.26,
+              "ae": 249.758,
+              "en": "on that."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "그 말에 건배! 오늘 밤은 네 새로운 시작을 위해 잔을 들고, 남은 박스들은 내일 같이 해치우자.",
+          "text": "Cheers to that! Let's toast to your fresh start tonight, and we'll tackle the rest of those boxes tomorrow.",
+          "ipa": "/tʃɪrz tə ðæt! lɛts toʊst tə jər frɛʃ stɑːrt təˈnaɪt, ən wiːl ˈtækəl ðə rɛst əv ðoʊz ˈbɑːksɪz təˈmɑːroʊ/",
+          "pr": "치어즈 투 댓! 레츠 토우스트 투 여 프레시 스타트 투나잇, 앤 윌 태클 더 레스트 오브 도우즈 박시즈 투마로우.",
+          "tip": "toast to에서는 앞의 t가 탈락해 '토우스 투'처럼 겹쳐 발음되며, rest of는 '레스터브'로 약화됩니다.",
+          "as": 250.106,
+          "ae": 256.076,
+          "blocks": [
+            {
+              "as": 250.116,
+              "ae": 251.131,
+              "en": "Cheers to that!"
+            },
+            {
+              "as": 251.413,
+              "ae": 252.424,
+              "en": "Let's toast to your fresh"
+            },
+            {
+              "as": 252.425,
+              "ae": 253.169,
+              "en": "start tonight,"
+            },
+            {
+              "as": 253.301,
+              "ae": 254.624,
+              "en": "and we'll tackle the rest"
+            },
+            {
+              "as": 254.625,
+              "ae": 256.036,
+              "en": "of those boxes tomorrow."
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "건배! 음, 이 로스트 진짜 환상적이다—오후 내내 박스 나르고 나서 먹으니까 속이 확 풀리네.",
+          "text": "Cheers! Mm, this roast is out of this world—it really hits the spot after hauling boxes all afternoon.",
+          "ipa": "/tʃɪrz! m, ðɪs roʊst ɪz ˈaʊtə ðɪs wɜːrld—ɪt ˈrɪli hɪts ðə spɑːt ˈæftər ˈhɔːlɪŋ ˈbɑːksɪz ɔːl ˌæftərˈnuːn/",
+          "pr": "치어즈! 음, 디스 로우스트 이즈 아우라 디스 월드—잇 릴리 히츠 더 스팟 애프터 홀링 박시즈 올 애프터눈.",
+          "tip": "out of this world(환상적인)에서 out of는 '아우라'로 축약되고, world의 L과 d 받침을 끝까지 살립니다.",
+          "as": 256.37,
+          "ae": 262.803,
+          "blocks": [
+            {
+              "as": 256.38,
+              "ae": 257.02,
+              "en": "Cheers!"
+            },
+            {
+              "as": 257.303,
+              "ae": 257.82,
+              "en": "Mm,"
+            },
+            {
+              "as": 258.015,
+              "ae": 259.495,
+              "en": "this roast is out of this world"
+            },
+            {
+              "as": 259.728,
+              "ae": 260.844,
+              "en": "it really hits the spot"
+            },
+            {
+              "as": 260.846,
+              "ae": 262.762,
+              "en": "after hauling boxes all afternoon."
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "Sophie",
+          "gender": "f",
+          "ko": "그치? 그래도 조금 천천히 먹어, 안 그럼 내일 브런치 장 보러 갈 때 아예 뻗어서 못 나갈걸.",
+          "text": "Right? Pace yourself a little though, or you'll be way too out of commission for our brunch run tomorrow.",
+          "ipa": "/raɪt? peɪs jərˈsɛlf ə ˈlɪɾəl ðoʊ, ɔːr juːl biː weɪ tuː ˈaʊtə kəˈmɪʃən fər ˈaʊər brʌntʃ rʌn təˈmɑːroʊ/",
+          "pr": "라잇? 페이스 여셀프 어 리를 도우, 오어 율 비 웨이 투 아우라 커미션 포 아워 브런치 런 투마로우.",
+          "tip": "out of commission(기진맥진해 움직일 수 없는)에서도 out of를 '아우라'로 줄여 부드럽게 넘깁니다.",
+          "as": 263.114,
+          "ae": 268.696,
+          "blocks": [
+            {
+              "as": 263.124,
+              "ae": 263.589,
+              "en": "Right?"
+            },
+            {
+              "as": 263.871,
+              "ae": 265.264,
+              "en": "Pace yourself a little though,"
+            },
+            {
+              "as": 265.471,
+              "ae": 266.445,
+              "en": "or you'll be way too"
+            },
+            {
+              "as": 266.446,
+              "ae": 267.22,
+              "en": "out of commission"
+            },
+            {
+              "as": 267.221,
+              "ae": 268.656,
+              "en": "for our brunch run tomorrow."
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "Daniel",
+          "gender": "m",
+          "ko": "좋아—솔직히 맛있는 음식에 좋은 친구랑 이렇게 밖에 앉아 있으니까, 앞으로 펼쳐질 일들이 은근히 기대되네.",
+          "text": "Deal—honestly, sitting out here with good food and great company, I'm kind of excited for whatever comes next.",
+          "ipa": "/diːl—ˈɑːnɪstli, ˈsɪɾɪŋ aʊt hɪr wɪð ɡʊd fuːd ən ɡreɪt ˈkʌmpəni, aɪm ˈkaɪndə ɪkˈsaɪɾɪd fər wʌˈtɛvər kʌmz nɛkst/",
+          "pr": "딜—아니스틀리, 시링 아웃 히어 윗 굿 푸드 앤 그레잇 컴퍼니, 아임 카인다 익사이리드 포 와레버 컴즈 넥스트.",
+          "tip": "kind of excited는 '카인다 익사이리드'로 완곡하게 설렘을 전하며, whatever는 플랩 T로 '와레버'가 됩니다.",
+          "as": 268.994,
+          "ae": 275.089,
+          "blocks": [
+            {
+              "as": 269.004,
+              "ae": 270.294,
+              "en": "Deal honestly,"
+            },
+            {
+              "as": 270.414,
+              "ae": 271.05,
+              "en": "sitting out here"
+            },
+            {
+              "as": 271.051,
+              "ae": 271.725,
+              "en": "with good food"
+            },
+            {
+              "as": 271.726,
+              "ae": 272.644,
+              "en": "and great company,"
+            },
+            {
+              "as": 272.864,
+              "ae": 273.787,
+              "en": "I'm kind of excited"
+            },
+            {
+              "as": 273.788,
+              "ae": 275.049,
+              "en": "for whatever comes next."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/soundlab_05_ja.mp3",
-      "audioDuration": 215.04,
+      "audioDuration": 390.05,
       "lines": [
         {
           "ep": "#01",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "와, 새집이 생각보다 꽤 아늑한데 아직 박스가 엄청 많네.",
           "text": "うわ、新居って思ったよりわりと居心地いいのに、まだ段ボールだらけだね。",
@@ -1032,7 +1802,7 @@
         },
         {
           "ep": "#02",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "응, 어젯밤에 시간이 좀 모자라서 반쯤은 그냥 안 풀고 놔뒀어.",
           "text": "うん、昨日の夜ちょっと時間がなくなっちゃって、半分くらいは開けずに置いたままなんだ。",
@@ -1066,7 +1836,7 @@
         },
         {
           "ep": "#03",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "거실에 햇빛 들어오는 게 진짜 예쁘다, 뭔가 작은 카페 같은 느낌이야.",
           "text": "リビングに日差しが入る感じすごくいいね、なんか小さなカフェみたいな雰囲気だよ。",
@@ -1100,7 +1870,7 @@
         },
         {
           "ep": "#04",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "짐 더 풀기 전에 잠깐만 기다려, 내가 커피 한 잔 타 줄게.",
           "text": "荷物を片付ける前にちょっと待ってて、今すぐコーヒーを一杯いれてあげるから。",
@@ -1134,7 +1904,7 @@
         },
         {
           "ep": "#05",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "좋지, 근데 집에 우유 다 떨어지진 않았어? 두 잔 마실 만큼은 있어?",
           "text": "やった、でも牛乳って切らしちゃってない？二人分くらいはちゃんと残ってるかな？",
@@ -1163,7 +1933,7 @@
         },
         {
           "ep": "#06",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "어, 사실 우유가 좀 간당간당해, 어제 장 본 게 거의 다 떨어졌거든.",
           "text": "あ、実は牛乳ちょっと足りなくなりそうで、昨日買い出しした分がもう切れそうなんだ。",
@@ -1197,7 +1967,7 @@
         },
         {
           "ep": "#07",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "괜찮아, 나 그냥 블랙으로 마실게. 어차피 우유 넣으나 마나 별 차이 없어.",
           "text": "平気だよ、私はブラックで飲むから。どうせミルクがあってもなくてもわりと平気なんだ。",
@@ -1231,7 +2001,7 @@
         },
         {
           "ep": "#08",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "자, 여기 커피. 근데 이 동네 분위기 솔직히 어떤 것 같아?",
           "text": "はい、コーヒーどうぞ。ところで、この辺りの雰囲気って正直どう思うか教えてよ。",
@@ -1265,7 +2035,7 @@
         },
         {
           "ep": "#09",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "밤에는 좀 조용한 편인데 난 그게 오히려 좋고, 주변에 맛집도 꽤 많네.",
           "text": "夜はわりと静かだし、なんか私はそういうの好きだな、それに美味しいお店もたくさんあるし。",
@@ -1299,7 +2069,7 @@
         },
         {
           "ep": "#10",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "완전 좋지! 한 시간만 더 정리하고 나서 근처에서 맛있는 거 먹으러 가자.",
           "text": "最高だね！あと一時間くらいで箱を片付けちゃうから、近所で何か美味しいもの食べに行こう。",
@@ -1338,7 +2108,7 @@
         },
         {
           "ep": "#11",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "그럼 나도 거들게. 근데 저 구석에 쌓인 상자들은 대체 뭐가 든 거야?",
           "text": "じゃあ私も手伝うよ、ところで隅に積んである段ボールには何が入ってるの？",
@@ -1367,7 +2137,7 @@
         },
         {
           "ep": "#12",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "아, 대부분 부엌 살림이랑 옛날 책들인데, 라벨 붙이는 걸 깜빡해서 나도 헷갈려.",
           "text": "ほとんどキッチン用品と古い本なんだけど、ラベルを貼るの忘れてて自分でも迷ってるんだ。",
@@ -1401,7 +2171,7 @@
         },
         {
           "ep": "#13",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "어머, 여기 찌그러진 냄비랑 국자뿐이네? 이삿짐센터 직원이 대충 쑤셔 넣었나 봐.",
           "text": "うわ、これ凹んだ鍋とお玉ばっかりだね、引っ越し業者が適当に放り込んだのかな。",
@@ -1430,7 +2200,7 @@
         },
         {
           "ep": "#14",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "맙소사, 나 깨지기 쉬운 머그컵들도 그 박스 안에 같이 넣어 뒀는데 말이지.",
           "text": "うそ、割れやすいマグカップもいくつかその箱に一緒に入れちゃった気がするんだけど。",
@@ -1454,7 +2224,7 @@
         },
         {
           "ep": "#15",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "다행히 뽁뽁이로 잘 싸 놔서 멀쩡하네. 근데 거실 스피커 선들은 어디 있는지 봤어?",
           "text": "よかった、プチプチで包んであるから無事みたい、でもスピーカーのコードはどこか見かけた？",
@@ -1493,7 +2263,7 @@
         },
         {
           "ep": "#16",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "아까 서랍장 뒤쪽에 떨어져 있던데, 선이 다 엉켜 있어서 풀려면 한세월 걸릴걸.",
           "text": "さっきタンスの裏に落ちてたけど、絡まりまくってて解くのに何時間もかかりそうだよ。",
@@ -1522,7 +2292,7 @@
         },
         {
           "ep": "#17",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "잠깐만, 나 원래 이런 엉킨 매듭 푸는 데 일가견 있거든. 이리 넘겨 봐.",
           "text": "ちょっと待って、私こういう絡まったひもを解くのわりと得意なんだよね、こっち貸して。",
@@ -1556,7 +2326,7 @@
         },
         {
           "ep": "#18",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "오, 진짜? 네가 그거 푸는 동안 난 냉장고 자리 잡고 와이파이 공유기부터 연결할게.",
           "text": "マジで？じゃあ君がそれやってる間に、俺は冷蔵庫の位置を決めてWi-Fi繋いじゃうね。",
@@ -1585,7 +2355,7 @@
         },
         {
           "ep": "#19",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "근데 이 집 콘센트 위치가 좀 애매하네. 혹시 여분 멀티탭 챙겨 온 거 있어?",
           "text": "ていうかこの部屋、コンセントの位置がちょっと微妙だね、延長コードの予備とか持ってきてる？",
@@ -1619,7 +2389,7 @@
         },
         {
           "ep": "#20",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "어, 마침 아까 현관문 바로 앞에 둔 가방에 두 개쯤 넣어 놨지. 잠깐만.",
           "text": "ああ、ちょうどさっき玄関のすぐ前に置いたバッグに二個くらい入れておいたよ、待ってて。",
@@ -1648,7 +2418,7 @@
         },
         {
           "ep": "#21",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "자, 스피커 연결 끝! 네가 아까 말한 대로 음악 트니까 집이 확 살아나네.",
           "text": "はい、スピーカー接続完了！やっぱり音楽をかけると部屋全体が一気に生き生きしてくるね。",
@@ -1677,7 +2447,7 @@
         },
         {
           "ep": "#22",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "와, 순식간에 해냈네! 역시 너 부르길 잘했다, 혼자였으면 벌써 멘붕 왔을 거야.",
           "text": "うわ、あっという間に終わらせたね！やっぱ呼んでよかったよ、一人だったらパニックになってた。",
@@ -1706,7 +2476,7 @@
         },
         {
           "ep": "#23",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "뭘 이 정도 가지고 그래. 근데 이 집으로 이사 오고 나니까 기분이 좀 어때?",
           "text": "これくらい大したことないよ。それより、新居に引っ越してきて正直いまどんな気分なの？",
@@ -1740,7 +2510,7 @@
         },
         {
           "ep": "#24",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "처음엔 낯설고 어수선해서 좀 막막했는데, 이렇게 자리 잡으니까 이제야 내 집 같아.",
           "text": "最初は慣れなくてちょっと圧倒されてたんだけど、こうやって整ってくると自分の家って感じだね。",
@@ -1774,7 +2544,7 @@
         },
         {
           "ep": "#25",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "맞아, 처음엔 다들 그렇지. 그래도 창밖 뷰가 탁 트여서 금방 정들 것 같아.",
           "text": "そうだよ、最初はみんなそんなもんだよ。でも窓からの眺めも開けてるし、すぐ馴染めそうだね。",
@@ -1808,7 +2578,7 @@
         },
         {
           "ep": "#26",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "고마워. 아, 아까 얘기한 그 맛집 말이야, 재료 소진되기 전에 슬슬 가 보는 게 어때?",
           "text": "ありがとう。あ、さっき話してた近所の美味しいお店、売り切れちゃう前にそろそろ行ってみない？",
@@ -1842,7 +2612,7 @@
         },
         {
           "ep": "#27",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "좋지! 그럼 나머지 박스들은 내일로 미루고, 우리 땀 좀 식히고 천천히 나가자.",
           "text": "賛成！じゃあ残りの段ボールは明日に回して、ちょっと汗を引かせてから出かけようか。",
@@ -1876,7 +2646,7 @@
         },
         {
           "ep": "#28",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "대찬성. 근데 내일 장 볼 때 우유랑 생필품 리스트 같이 적어 줄 수 있어?",
           "text": "いいね。あ、明日買い物に行くとき、牛乳とか日用品のリストを一緒に書き出してくれない？",
@@ -1910,7 +2680,7 @@
         },
         {
           "ep": "#29",
-          "sp": "소피",
+          "sp": "아오이",
           "gender": "f",
           "ko": "당연하지, 집들이 선물 겸해서 내가 맛있는 브런치 재료까지 싹 골라 줄게.",
           "text": "もちろん、新築祝いも兼ねて私が美味しいブランチの材料までぜんぶ選んであげるよ。",
@@ -1939,7 +2709,7 @@
         },
         {
           "ep": "#30",
-          "sp": "다니엘",
+          "sp": "렌",
           "gender": "m",
           "ko": "진짜 든든하다! 그럼 겉옷 챙겨서 나가자, 이 동네에서의 첫날 밤 제대로 즐겨 보자고.",
           "text": "本当に頼りになるよ！じゃあ上着を持って出かけよう、この街での初日を思いっきり楽しもう。",
@@ -1970,16 +2740,706 @@
               "en": "思いっきり楽しもう。"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "우와, 밖에 나오자마자 밤바람이 꽤 선선해서 기분 좋다! 아, 문 닫기 전에 열쇠 제대로 챙겼어?",
+          "text": "うわっ、外に出た瞬間、夜風がかなり涼しくて気持ちいいね！あ、ドア閉める前にちゃんと鍵持った？",
+          "ipa": "うわっ、 そとに でた しゅんかん、 よかぜが かなり すずしくて きもちいいね！ あ、 どあ しめる まえに ちゃんと かぎ もった？",
+          "pr": "우왓, 소토니 데타 슌칸, 요카제가 카나리 스즈시쿠테 키모치이이네! 아, 도아 시메루 마에니 챤토 카기 못타?",
+          "tip": "「外に出た瞬間」은 동작 직후의 생생한 감각을 전하며, 「涼しくて」의 く는 약하고 짧게 발음합니다.",
+          "as": 215.153,
+          "ae": 223.472,
+          "blocks": [
+            {
+              "as": 215.162,
+              "ae": 217.04,
+              "en": "うわっ、外に出た瞬間、"
+            },
+            {
+              "as": 217.21,
+              "ae": 220.865,
+              "en": "夜風がかなり涼しくて気持ちいいね！あ、"
+            },
+            {
+              "as": 221.147,
+              "ae": 223.433,
+              "en": "ドア閉める前にちゃんと鍵持った？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "잠깐만, 주머니 확인해 볼게…… 휴, 세이프! 첫날부터 문밖에 쫓겨날 뻔했잖아.",
+          "text": "ちょっと待って、ポケット確認する……よし、セーフ！初日から締め出されるところだったよ。",
+          "ipa": "ちょっと まって、 ぽけっと かくにん する…… よし、 せーふ！ しょにちから しめだされる ところ だったよ。",
+          "pr": "춋토 맛테, 포켓토 카쿠닌 스루…… 요시, 세후! 쇼니치카라 시메다사레루 토코로 닷타요.",
+          "tip": "「〜するところだった」는 '하마터면 ~할 뻔했다'라는 뜻의 회화 필수 패턴이며 ところ를 낮춰 읽습니다.",
+          "as": 224.282,
+          "ae": 230.915,
+          "blocks": [
+            {
+              "as": 224.292,
+              "ae": 225.095,
+              "en": "ちょっと待って、"
+            },
+            {
+              "as": 225.402,
+              "ae": 227.907,
+              "en": "ポケット確認する……よし、セーフ！"
+            },
+            {
+              "as": 228.627,
+              "ae": 229.744,
+              "en": "初日から締め出さ"
+            },
+            {
+              "as": 229.744,
+              "ae": 230.875,
+              "en": "れるところだったよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "하하, 은근히들 많이 하는 실수지. 그래도 시모키타자와는 가로등이나 카페 불빛이 켜지기 시작하면 단숨에 활기가 도네.",
+          "text": "はは、それやりがちだよね。でも下北沢って、街灯やカフェの明かりがつき始めると一気に賑やかになるね。",
+          "ipa": "はは、 それ やりがち だよね。 でも しもきたざわって、 がいとうや かふぇの あかりが つきはじめると いっきに にぎやかに なるね。",
+          "pr": "하하, 소레 야리가치 다요네. 데모 시모키타자와테, 가이토야 카페노 아카리가 츠키하지메루토 잇키니 니기야카니 나루네.",
+          "tip": "「〜がちだ」는 '~하기 쉽다'는 표현이며, 「一気に(잇키니)」의 촉음을 또렷이 끊어 주면 생동감이 납니다.",
+          "as": 231.675,
+          "ae": 240.795,
+          "blocks": [
+            {
+              "as": 231.685,
+              "ae": 233.75,
+              "en": "はは、それやりがちだよね。"
+            },
+            {
+              "as": 234.558,
+              "ae": 236.062,
+              "en": "でも下北沢って、"
+            },
+            {
+              "as": 236.32,
+              "ae": 237.918,
+              "en": "街灯やカフェの明かりが"
+            },
+            {
+              "as": 237.919,
+              "ae": 240.755,
+              "en": "つき始めると一気に賑やかになるね。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "그치? 아까 모퉁이 베이커리 앞을 지나갔는데, 딱 내가 찾고 있던 그런 차분한 분위기더라구.",
+          "text": "ね。さっき角のベーカリーの前を通ったんだけど、まさに俺が探してた感じの落ち着いた雰囲気だったんだ。",
+          "ipa": "ね。 さっき かどの べーかりーの まえを とおったんだ けど、 まさに おれが さがしてた かんじの おちついた ふんいき だったんだ。",
+          "pr": "네. 삿키 카도노 베카리노 마에오 토옷탄다 케도, 마사니 오레가 사가시테타 칸지노 오치츠이타 훈이키 닷탄다.",
+          "tip": "「通ったんだけど」의 촉음과 장음 오(おお)를 정확히 유지하고, 雰囲気(훈이키)의 발음을 주의하세요.",
+          "as": 241.586,
+          "ae": 248.969,
+          "blocks": [
+            {
+              "as": 241.596,
+              "ae": 244.311,
+              "en": "ね。さっき角のベーカリーの前を"
+            },
+            {
+              "as": 244.311,
+              "ae": 245.299,
+              "en": "通ったんだけど、"
+            },
+            {
+              "as": 245.556,
+              "ae": 247.298,
+              "en": "まさに俺が探してた感じの"
+            },
+            {
+              "as": 247.298,
+              "ae": 248.929,
+              "en": "落ち着いた雰囲気だったんだ。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "거기 아몬드 크루아상이 이 동네에선 꽤 유명하대. 우리가 가려던 식당도 마침 이 모퉁이만 돌면 바로 나와.",
+          "text": "あそこ、アーモンドクロワッサンが地元じゃけっこう有名なんだよ。お目当てのご飯屋さんも、ちょうどこの角を曲がった先。",
+          "ipa": "あそこ、 あーもんど くろわっさんが じもとじゃ けっこう ゆうめい なんだよ。 おめあての ごはんやさんも、 ちょうど この かどを まがった さき。",
+          "pr": "아소코, 아몬도 크로왓산가 지모토자 켓코 유메이 난다요. 오메아테노 고한야산모, 쵸도 코노 카도오 마갓타 사키.",
+          "tip": "「地元じゃ」는 「地元では」의 구어 축약형이며, お目当て(노리던 곳·목표)는 맛집 탐방 대화에 딱 좋습니다.",
+          "as": 249.713,
+          "ae": 258.995,
+          "blocks": [
+            {
+              "as": 249.722,
+              "ae": 252.099,
+              "en": "あそこ、アーモンドクロワッサンが"
+            },
+            {
+              "as": 252.101,
+              "ae": 254.113,
+              "en": "地元じゃけっこう有名なんだよ。"
+            },
+            {
+              "as": 254.957,
+              "ae": 256.725,
+              "en": "お目当てのご飯屋さんも、"
+            },
+            {
+              "as": 256.883,
+              "ae": 258.955,
+              "en": "ちょうどこの角を曲がった先。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "어라, 가게 앞에 사람이 꽤 몰려 있네. 예약 없이는 역시 오늘 밤은 좀 힘들려나?",
+          "text": "うわ、店の前にけっこう人だかりができてるよ。予約なしじゃ、さすがに今夜はもう厳しいかな？",
+          "ipa": "うわ、 みせの まえに けっこう ひとだかりが できてるよ。 よやく なしじゃ、 さすがに こんやは もう きびしい かな？",
+          "pr": "우와, 미세노 마에니 켓코 히토다카리가 데키테루요. 요야쿠 나시자, 사스가니 콘야와 모 키비시이 카나?",
+          "tip": "「厳しいかな(힘들까?)」는 거절이나 난감한 상황을 완곡하게 추측할 때 쓰는 자연스러운 표현입니다.",
+          "as": 259.802,
+          "ae": 267.084,
+          "blocks": [
+            {
+              "as": 259.812,
+              "ae": 262.339,
+              "en": "うわ、店の前にけっこう人だかりが"
+            },
+            {
+              "as": 262.339,
+              "ae": 263.065,
+              "en": "できてるよ。"
+            },
+            {
+              "as": 263.76,
+              "ae": 264.715,
+              "en": "予約なしじゃ、"
+            },
+            {
+              "as": 264.96,
+              "ae": 267.044,
+              "en": "さすがに今夜はもう厳しいかな？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "어, 잠깐! 마침 테라스 석에서 한 팀 나왔으니까 다른 사람한테 뺏기기 전에 얼른 가서 자리 맡자!",
+          "text": "あ、待って！ちょうどテラス席から一組出てきたから、他の人に取られる前に急いで押さえに行こう！",
+          "ipa": "あ、 まって！ ちょうど てらすせきから ひとくみ でてきた から、 ほかの ひとに とられる まえに いそいで おさえに いこう！",
+          "pr": "아, 맛테! 쵸도 테라스세키카라 히토쿠미 데테키타 카라, 호카노 히토니 토라레루 마에니 이소이데 오사에니 이코!",
+          "tip": "「押さえに行く(자리를 확보하러 가다)」는 식당·공연 등에서 자리를 선점할 때 쓰는 실전 표현입니다.",
+          "as": 267.893,
+          "ae": 275.726,
+          "blocks": [
+            {
+              "as": 267.903,
+              "ae": 268.856,
+              "en": "あ、待って！"
+            },
+            {
+              "as": 269.663,
+              "ae": 270.911,
+              "en": "ちょうどテラス席から"
+            },
+            {
+              "as": 270.912,
+              "ae": 272.256,
+              "en": "一組出てきたから、"
+            },
+            {
+              "as": 272.488,
+              "ae": 274.149,
+              "en": "他の人に取られる前に"
+            },
+            {
+              "as": 274.15,
+              "ae": 275.685,
+              "en": "急いで押さえに行こう！"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "나이스 타이밍! 뜻밖에도 야외 자리가 비어서 운이 좋았네, 안쪽보다 바람도 잘 통하고 최고다.",
+          "text": "ナイスタイミング！思いがけず外の席が空いてラッキーだったな、中より風通しも良くて最高だよ。",
+          "ipa": "ないすたいみんぐ！ おもいがけず そとの せきが あいて らっきー だったな、 なかより かざとおしも よくて さいこう だよ。",
+          "pr": "나이스 타이밍구! 오모이가케즈 소토노 세키가 아이테 랏키 닷타나, 나카요리 카자토오시모 요쿠테 사이코 다요.",
+          "tip": "「思いがけず(뜻밖에)」와 「風通し(통풍)」를 한 번에 쭉 이어 말하며 시원한 기분을 담아 보세요.",
+          "as": 276.53,
+          "ae": 283.725,
+          "blocks": [
+            {
+              "as": 276.54,
+              "ae": 277.643,
+              "en": "ナイスタイミング！"
+            },
+            {
+              "as": 278.375,
+              "ae": 279.78,
+              "en": "思いがけず外の席が"
+            },
+            {
+              "as": 279.78,
+              "ae": 280.993,
+              "en": "空いてラッキーだったな、"
+            },
+            {
+              "as": 281.338,
+              "ae": 283.685,
+              "en": "中より風通しも良くて最高だよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "그렇지. 저기, 소접시 요리 몇 가지 나눠 먹고, 대표 메뉴인 로스트도 품절되기 전에 주문해 버릴까?",
+          "text": "だよね。ねえ、小皿料理をいくつかシェアして、名物のローストも品切れになる前に頼んじゃわない？",
+          "ipa": "だよね。 ねえ、 こざらりょうりを いくつか しぇあして、 めいぶつの ろーすとも しなぎれに なる まえに たのんじゃわない？",
+          "pr": "다요네. 네, 코자라료리오 이쿠츠카 셰아시테, 메이부츠노 로스토모 시나기레니 나루 마에니 타논쟈와나이?",
+          "tip": "「頼んじゃわない？(~시켜 버리지 않을래?)」의 ~ちゃう는 구어에서 ~じゃう로 부드럽게 변합니다.",
+          "as": 284.451,
+          "ae": 292.671,
+          "blocks": [
+            {
+              "as": 284.461,
+              "ae": 286.439,
+              "en": "だよね。ねえ、"
+            },
+            {
+              "as": 286.659,
+              "ae": 288.789,
+              "en": "小皿料理をいくつかシェアして、"
+            },
+            {
+              "as": 289.009,
+              "ae": 290.907,
+              "en": "名物のローストも品切れに"
+            },
+            {
+              "as": 290.908,
+              "ae": 292.631,
+              "en": "なる前に頼んじゃわない？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "좋아, 콜! 오늘 밤은 공식적으로 내 동네 가이드니까, 거기에 어울리는 추천 음료도 골라 줘.",
+          "text": "いいね、乗った！今夜は正式に俺の地元ガイドなんだから、それに合うおすすめのドリンクも選んでよ。",
+          "ipa": "いいね、 のった！ こんやは せいしきに おれの じもと がいど なんだから、 それに あう おすすめの どりんくも えらんでよ。",
+          "pr": "이이네, 놋타! 콘야와 세이시키니 오레노 지모토 가이도 난다카라, 소레니 아우 오스스메노 도린쿠모 에란데요.",
+          "tip": "「乗った!(콜! 나도 끼지!)」는 제안에 흔쾌히 동의할 때 쓰는 찰진 표현이며 촉음을 꽉 끊어 발음합니다.",
+          "as": 293.474,
+          "ae": 300.769,
+          "blocks": [
+            {
+              "as": 293.484,
+              "ae": 294.712,
+              "en": "いいね、乗った！"
+            },
+            {
+              "as": 295.419,
+              "ae": 296.399,
+              "en": "今夜は正式に"
+            },
+            {
+              "as": 296.399,
+              "ae": 298.024,
+              "en": "俺の地元ガイドなんだから、"
+            },
+            {
+              "as": 298.319,
+              "ae": 299.424,
+              "en": "それに合うおすすめの"
+            },
+            {
+              "as": 299.424,
+              "ae": 300.729,
+              "en": "ドリンクも選んでよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "그럼 시원한 유자 소다 두 잔으로 하자. 그나저나 이제야 차분히 얘기 나눌 수 있네. 오사카를 떠날 때 기분이 어땠어?",
+          "text": "じゃあ冷たい柚子ソーダを二つにしよう。それにしても、やっと落ち着いて話せるね。大阪を離れるのってどうだった？",
+          "ipa": "じゃあ つめたい ゆずそーだを ふたつに しよう。 それにしても、 やっと おちついて はなせるね。 おおさかを はなれるのって どうだった？",
+          "pr": "쟈아 츠메타이 유즈소다오 후타츠니 시요. 소레니시테모, 얏토 오치츠이테 하나세루네. 오오사카오 하나레루놋테 도닷타?",
+          "tip": "「それにしても(그나저나)」로 자연스럽게 화제를 전환하며, 大阪(오오사카)의 장음을 빼먹지 않도록 주의합니다.",
+          "as": 301.491,
+          "ae": 311.374,
+          "blocks": [
+            {
+              "as": 301.501,
+              "ae": 303.184,
+              "en": "じゃあ冷たい柚子ソーダを"
+            },
+            {
+              "as": 303.185,
+              "ae": 304.291,
+              "en": "二つにしよう。"
+            },
+            {
+              "as": 305.099,
+              "ae": 306.079,
+              "en": "それにしても、"
+            },
+            {
+              "as": 306.261,
+              "ae": 308.191,
+              "en": "やっと落ち着いて話せるね。"
+            },
+            {
+              "as": 309.049,
+              "ae": 311.334,
+              "en": "大阪を離れるのってどうだった？"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "솔직히 변화가 필요하다는 건 알고 있었지만, 익숙했던 일상을 떠나는 건 조금 애틋하고 아쉬운 마음도 들었어.",
+          "text": "正直、変化が必要だとはわかってたんだけど、慣れた日常を離れるのはちょっと切ない気持ちもあったかな。",
+          "ipa": "しょうじき、 へんかが ひつようだとは わかってたんだ けど、 なれた にちじょうを はなれるのは ちょっと せつない きもちも あったかな。",
+          "pr": "쇼지키, 헨카가 히츠요다토와 와캇테탄다 케도, 나레타 니치죠오 하나레루노와 춋토 세츠나이 키모치모 앗타카나.",
+          "tip": "「わかってたんだけど」로 양보를 깔고, 「切ない(애틋하고 뭉클한)」로 감정을 절제 있게 전하는 어투입니다.",
+          "as": 312.17,
+          "ae": 319.515,
+          "blocks": [
+            {
+              "as": 312.18,
+              "ae": 314.445,
+              "en": "正直、変化が必要だとは"
+            },
+            {
+              "as": 314.445,
+              "ae": 315.545,
+              "en": "わかってたんだけど、"
+            },
+            {
+              "as": 315.815,
+              "ae": 317.403,
+              "en": "慣れた日常を離れるのは"
+            },
+            {
+              "as": 317.428,
+              "ae": 319.475,
+              "en": "ちょっと切ない気持ちもあったかな。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "완전 공감해. 나도 처음 도쿄에 올라왔을 무렵엔 몇 주 동안이나 왠지 겉도는 기분이 들어서 마음이 안 놓였거든.",
+          "text": "すごくわかるよ。私も東京に出てきたばかりの頃は、何週間もなんだか場違いな気がして落ち着かなかったもん。",
+          "ipa": "すごく わかるよ。 わたしも とうきょうに でてきた ばかりの ころは、 なんしゅうかんも なんだか ばちがいな きが して おちつかなかった もん。",
+          "pr": "스고쿠 와카루요. 와타시모 토쿄니 데테키타 바카리노 코로와, 난슈칸모 난다카 바치가이나 키가 시테 오치츠카나캇타 몬.",
+          "tip": "「〜たばかり(막 ~했을 때)」와 「場違い(자리에 어울리지 않음)」를 묶어 과거 회상 톤으로 부드럽게 읽습니다.",
+          "as": 320.259,
+          "ae": 329.254,
+          "blocks": [
+            {
+              "as": 320.269,
+              "ae": 321.484,
+              "en": "すごくわかるよ。"
+            },
+            {
+              "as": 322.292,
+              "ae": 325.097,
+              "en": "私も東京に出てきたばかりの頃は、"
+            },
+            {
+              "as": 325.204,
+              "ae": 327.49,
+              "en": "何週間もなんだか場違いな気が"
+            },
+            {
+              "as": 327.491,
+              "ae": 329.214,
+              "en": "して落ち着かなかったもん。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "진짜? 지금은 완전 잘 녹아든 것처럼 보이는데, 대체 무슨 계기로 이 도시에 마음이 딱 놓이게 된 거야?",
+          "text": "マジで？今はすごく馴染んで見えるけど、何がきっかけでこの街にしっくりくるようになったの？",
+          "ipa": "まじで？ いまは すごく なじんで みえる けど、 なにが きっかけで この まちに しっくり くる ように なったの？",
+          "pr": "마지데? 이마와 스고쿠 나진데 미에루 케도, 나니가 킷카케데 코노 마치니 식쿠리 쿠루 요니 낫타노?",
+          "tip": "「しっくりくる(딱 들어맞고 정이 들다)」는 감각적인 표현으로, 앞의 きっかけ(계기)와 함께 외우면 좋습니다.",
+          "as": 330.05,
+          "ae": 336.733,
+          "blocks": [
+            {
+              "as": 330.06,
+              "ae": 333.238,
+              "en": "マジで？今はすごく馴染んで見えるけど、"
+            },
+            {
+              "as": 333.583,
+              "ae": 335.125,
+              "en": "何がきっかけでこの街に"
+            },
+            {
+              "as": 335.125,
+              "ae": 336.693,
+              "en": "しっくりくるようになったの？"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "거창한 건 아니고, 단골 가게 직원분하고 얼굴을 익히거나 하는 그런 소소한 일상 습관들이 쌓인 결과랄까.",
+          "text": "大げさなことじゃなくてね、行きつけの店の店員さんと顔見知りになったり、小さな習慣の積み重ねみたいなものかな。",
+          "ipa": "おおげさな ことじゃなくてね、 いきつけの みせの てんいんさんと かおみしりに なったり、 ちいさな しゅうかんの つみかさね みたいな もの かな。",
+          "pr": "오오게사나 코토쟈 나쿠테네, 이키츠케노 미세노 텐인산토 카오미시리니 낫타리, 치이사나 슈칸노 츠미카사네 미타이나 모노 카나.",
+          "tip": "「行きつけの店(단골집)」과 「顔見知り(안면이 있는 사이)」는 일상 회화에서 빈도가 매우 높은 어휘입니다.",
+          "as": 337.529,
+          "ae": 345.961,
+          "blocks": [
+            {
+              "as": 337.539,
+              "ae": 339.191,
+              "en": "大げさなことじゃなくてね、"
+            },
+            {
+              "as": 339.399,
+              "ae": 341.32,
+              "en": "行きつけの店の店員さんと"
+            },
+            {
+              "as": 341.324,
+              "ae": 342.729,
+              "en": "顔見知りになったり、"
+            },
+            {
+              "as": 342.836,
+              "ae": 344.747,
+              "en": "小さな習慣の積み重ね"
+            },
+            {
+              "as": 344.748,
+              "ae": 345.921,
+              "en": "みたいなものかな。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "앗, 요리 나왔다! 게다가 아오이가 곁에 있어 주는 시점에서 이미 꽤 순조로운 출발을 끊은 기분이 들어.",
+          "text": "おっ、料理が来たよ！それに葵がいてくれる時点で、もうだいぶ順調なスタートが切れてる気がする。",
+          "ipa": "おっ、 りょうりが きたよ！ それに あおいが いてくれる じてんで、 もう だいぶ じゅんちょうな すたーとが きれてる きが する。",
+          "pr": "옷, 료리가 키타요! 소레니 아오이가 이테쿠레루 지텐데, 모 다이부 쥰쵸나 스타토가 키레테루 키가 스루.",
+          "tip": "「スタートを切る(출발을 끊다)」에서 切る의 가능형 「切れてる」를 써서 순조로움을 자연스럽게 표현했습니다.",
+          "as": 346.754,
+          "ae": 354.149,
+          "blocks": [
+            {
+              "as": 346.764,
+              "ae": 348.392,
+              "en": "おっ、料理が来たよ！"
+            },
+            {
+              "as": 349.112,
+              "ae": 350.929,
+              "en": "それに葵がいてくれる時点で、"
+            },
+            {
+              "as": 351.337,
+              "ae": 352.979,
+              "en": "もうだいぶ順調なスタートが"
+            },
+            {
+              "as": 352.979,
+              "ae": 354.109,
+              "en": "切れてる気がする。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "그럼 건배! 오늘 밤은 네 새 출발을 축하하고, 남은 택배 상자들은 내일 또 같이 정리해 버리자.",
+          "text": "それじゃあ乾杯！今夜は新生活の門出を祝って、残りの段ボールは明日また一緒に片付けちゃおうね。",
+          "ipa": "それじゃあ かんぱい！ こんやは しんせいかつの かどでを いわって、 のこりの だんぼーるは あした また いっしょに かたづけちゃおうね。",
+          "pr": "소레쟈아 칸파이! 콘야와 신세이카츠노 카도데오 이와앗테, 노코리노 단보루와 아시타 마타 잇쇼니 카타즈케챠오네.",
+          "tip": "「門出を祝う(새로운 출발을 축하하다)」는 뜻깊은 자리에서 쓰기 좋은 격식 있으면서도 따뜻한 표현입니다.",
+          "as": 354.867,
+          "ae": 363.65,
+          "blocks": [
+            {
+              "as": 354.877,
+              "ae": 356.155,
+              "en": "それじゃあ乾杯！"
+            },
+            {
+              "as": 357.0,
+              "ae": 359.592,
+              "en": "今夜は新生活の門出を祝って、"
+            },
+            {
+              "as": 359.85,
+              "ae": 362.385,
+              "en": "残りの段ボールは明日また一緒に"
+            },
+            {
+              "as": 362.386,
+              "ae": 363.61,
+              "en": "片付けちゃおうね。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "건배! 와, 이 로스트 진짜 일품이네. 오후 내내 짐을 옮겨 다닌 뒤에 먹으니 온몸에 쫙 스며든다.",
+          "text": "乾杯！うまっ、このロースト絶品だね。午後ずっと荷物を運び回ったあとに染みわたるなあ。",
+          "ipa": "かんぱい！ うまっ、 この ろーすと ぜっぴんだね。 ごご ずっと にもつを はこびまわった あとに しみわたるなあ。",
+          "pr": "칸파이! 우맛, 코노 로스토 젯핀다네. 고고 즛토 니모츠오 하코비마왓타 아토니 시미와타루나아.",
+          "tip": "「染みわたる(온몸에 스며들다)」는 고생 뒤 맛있는 음식이나 술이 주는 깊은 만족감을 생생히 살립니다.",
+          "as": 364.442,
+          "ae": 372.0,
+          "blocks": [
+            {
+              "as": 364.452,
+              "ae": 366.317,
+              "en": "乾杯！うまっ、"
+            },
+            {
+              "as": 366.6,
+              "ae": 368.055,
+              "en": "このロースト絶品だね。"
+            },
+            {
+              "as": 368.787,
+              "ae": 369.93,
+              "en": "午後ずっと荷物を"
+            },
+            {
+              "as": 369.93,
+              "ae": 371.96,
+              "en": "運び回ったあとに染みわたるなあ。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "葵",
+          "gender": "f",
+          "ko": "그치? 그래도 너무 급하게 먹으면 내일 브런치 장 보러 갈 때 못 움직이게 되니까 적당히 조절해.",
+          "text": "でしょ？でもあんまり急いで食べると、明日のブランチの買い出しに動けなくなっちゃうからほどほどにね。",
+          "ipa": "でしょ？ でも あんまり いそいで たべると、 あしたの ぶらんちの かいだしに うごけなく なっちゃう から ほどほどにね。",
+          "pr": "데쇼? 데모 안마리 이소이데 타베루토, 아시타노 브란치노 카이다시니 우고케나쿠 낫챠우 카라 호도호도니네.",
+          "tip": "「ほどほどにね(적당히 해)」는 과식·과음을 웃으며 말릴 때 쓰며, 앞의 「なっちゃう」와 리듬을 맞춥니다.",
+          "as": 372.747,
+          "ae": 380.505,
+          "blocks": [
+            {
+              "as": 372.757,
+              "ae": 376.097,
+              "en": "でしょ？でもあんまり急いで食べると、"
+            },
+            {
+              "as": 376.38,
+              "ae": 378.24,
+              "en": "明日のブランチの買い出しに"
+            },
+            {
+              "as": 378.241,
+              "ae": 380.465,
+              "en": "動けなくなっちゃうからほどほどにね。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "蓮",
+          "gender": "m",
+          "ko": "알겠어. 그래도 이렇게 맛있는 밥이랑 든든한 친구가 함께 있으니 앞으로의 매일이 왠지 기대되기 시작하네.",
+          "text": "わかった。でもこうして美味しいご飯と頼れる友達に囲まれて、これからの毎日がなんだか楽しみになってきたよ。",
+          "ipa": "わかった。 でも こうして おいしい ごはんと たよれる ともだちに かこまれて、 これからの まいにちが なんだか たのしみに なってきたよ。",
+          "pr": "와캇타. 데모 코오시테 오이시이 고한토 타요레루 토모다치니 카코마레테, 코레카라노 마이니치가 난다카 타노시미니 낫테키타요.",
+          "tip": "「〜になってきた(~해지기 시작했다)」로 여운을 남기며, なんだか(어쩐지)에 따뜻한 기대감을 실어 줍니다.",
+          "as": 381.314,
+          "ae": 389.384,
+          "blocks": [
+            {
+              "as": 381.324,
+              "ae": 382.014,
+              "en": "わかった。"
+            },
+            {
+              "as": 382.709,
+              "ae": 384.039,
+              "en": "でもこうして美味しいご"
+            },
+            {
+              "as": 384.039,
+              "ae": 386.064,
+              "en": "飯と頼れる友達に囲まれて、"
+            },
+            {
+              "as": 386.397,
+              "ae": 387.539,
+              "en": "これからの毎日が"
+            },
+            {
+              "as": 387.539,
+              "ae": 389.344,
+              "en": "なんだか楽しみになってきたよ。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/soundlab_05_zh.mp3",
-      "audioDuration": 202.99,
+      "audioDuration": 361.15,
       "lines": [
         {
           "ep": "#01",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "와, 새집이 생각보다 꽤 아늑한데 아직 박스가 엄청 많네.",
           "text": "哇，你的新家比我想象中挺温馨的，就是箱子还有点儿多。",
@@ -2003,7 +3463,7 @@
         },
         {
           "ep": "#02",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "응, 어젯밤에 시간이 좀 모자라서 반쯤은 그냥 안 풀고 놔뒀어.",
           "text": "是啊，昨晚时间有点儿不够用，所以差不多一半都还没拆封呢。",
@@ -2027,7 +3487,7 @@
         },
         {
           "ep": "#03",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "거실에 햇빛 들어오는 게 진짜 예쁘다, 뭔가 작은 카페 같은 느낌이야.",
           "text": "客厅采光真的挺不错的，阳光照进来让人感觉有点儿像小咖啡馆。",
@@ -2056,7 +3516,7 @@
         },
         {
           "ep": "#04",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "짐 더 풀기 전에 잠깐만 기다려, 내가 커피 한 잔 타 줄게.",
           "text": "拆箱子之前你稍等我一下，反正东西不多，我先去给我们冲杯咖啡。",
@@ -2085,7 +3545,7 @@
         },
         {
           "ep": "#05",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "좋지, 근데 집에 우유 다 떨어지진 않았어? 두 잔 마실 만큼은 있어?",
           "text": "好呀，不过你家牛奶是不是快喝完了？剩下的够不够冲两杯的？",
@@ -2109,7 +3569,7 @@
         },
         {
           "ep": "#06",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "어, 사실 우유가 좀 간당간당해, 어제 장 본 게 거의 다 떨어졌거든.",
           "text": "啊，其实牛奶有点儿不太够了，昨天买的东西反正也差不多吃光了。",
@@ -2138,7 +3598,7 @@
         },
         {
           "ep": "#07",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "괜찮아, 나 그냥 블랙으로 마실게. 어차피 우유 넣으나 마나 별 차이 없어.",
           "text": "没关系，我喝黑咖啡就行，反正加不加奶对我来说都差不多。",
@@ -2167,7 +3627,7 @@
         },
         {
           "ep": "#08",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "자, 여기 커피. 근데 이 동네 분위기 솔직히 어떤 것 같아?",
           "text": "来，你的咖啡。对了，你老实跟我说说，觉得这附近的环境怎么样？",
@@ -2196,7 +3656,7 @@
         },
         {
           "ep": "#09",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "밤에는 좀 조용한 편인데 난 그게 오히려 좋고, 주변에 맛집도 꽤 많네.",
           "text": "晚上这边挺安静的，我个人还蛮喜欢这种感觉，而且周围好吃的小店也不少。",
@@ -2225,7 +3685,7 @@
         },
         {
           "ep": "#10",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "완전 좋지! 한 시간만 더 정리하고 나서 근처에서 맛있는 거 먹으러 가자.",
           "text": "太棒了！再给我一个小时把箱子差不多收拾完，咱们就去附近吃点儿好吃的。",
@@ -2254,7 +3714,7 @@
         },
         {
           "ep": "#11",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "그럼 나도 거들게. 근데 저 구석에 쌓인 상자들은 대체 뭐가 든 거야?",
           "text": "那我也搭把手吧，对了，墙角堆着的那几个箱子里到底装的啥呀？",
@@ -2283,7 +3743,7 @@
         },
         {
           "ep": "#12",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "아, 대부분 부엌 살림이랑 옛날 책들인데, 라벨 붙이는 걸 깜빡해서 나도 헷갈려.",
           "text": "大部分都是厨房用具和旧书，不过我忘了贴标签，现在自己也搞不清哪箱是哪箱了。",
@@ -2317,7 +3777,7 @@
         },
         {
           "ep": "#13",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "어머, 여기 찌그러진 냄비랑 국자뿐이네? 이삿짐센터 직원이 대충 쑤셔 넣었나 봐.",
           "text": "哎呀，这箱里全是压扁的锅和汤勺，估计是搬家师傅随手全塞进来的吧。",
@@ -2346,7 +3806,7 @@
         },
         {
           "ep": "#14",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "맙소사, 나 깨지기 쉬운 머그컵들도 그 박스 안에 같이 넣어 뒀는데 말이지.",
           "text": "糟了，我好像不小心把几个易碎的马克杯也一块儿装进那个箱子里了。",
@@ -2370,7 +3830,7 @@
         },
         {
           "ep": "#15",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "다행히 뽁뽁이로 잘 싸 놔서 멀쩡하네. 근데 거실 스피커 선들은 어디 있는지 봤어?",
           "text": "还好用泡泡纸包得好好的，一点儿没坏，不过客厅音响的线你看到放哪儿了吗？",
@@ -2404,7 +3864,7 @@
         },
         {
           "ep": "#16",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "아까 서랍장 뒤쪽에 떨어져 있던데, 선이 다 엉켜 있어서 풀려면 한세월 걸릴걸.",
           "text": "刚才在柜子后面掉着呢，不过全缠一块儿去了，想解开估计得费好大一番工夫。",
@@ -2433,7 +3893,7 @@
         },
         {
           "ep": "#17",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "잠깐만, 나 원래 이런 엉킨 매듭 푸는 데 일가견 있거든. 이리 넘겨 봐.",
           "text": "等一下，我其实还挺擅长解这种乱七八糟的死结的，快递给我来弄吧。",
@@ -2462,7 +3922,7 @@
         },
         {
           "ep": "#18",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "오, 진짜? 네가 그거 푸는 동안 난 냉장고 자리 잡고 와이파이 공유기부터 연결할게.",
           "text": "真的吗？那你弄那个的时候，我先腾出放冰箱的地儿，顺便把无线网也连上。",
@@ -2491,7 +3951,7 @@
         },
         {
           "ep": "#19",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "근데 이 집 콘센트 위치가 좀 애매하네. 혹시 여분 멀티탭 챙겨 온 거 있어?",
           "text": "不过你这屋子插座位置有点儿尴尬啊，手头有多余的插线板带过来吗？",
@@ -2520,7 +3980,7 @@
         },
         {
           "ep": "#20",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "어, 마침 아까 현관문 바로 앞에 둔 가방에 두 개쯤 넣어 놨지. 잠깐만.",
           "text": "嗯，我正好在门口放着的那个包里塞了俩，你等我一下我去拿过来。",
@@ -2549,7 +4009,7 @@
         },
         {
           "ep": "#21",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "자, 스피커 연결 끝! 네가 아까 말한 대로 음악 트니까 집이 확 살아나네.",
           "text": "搞定，音响接好了！果然放点儿音乐，整个屋子一下子就显得特别有生气了。",
@@ -2583,7 +4043,7 @@
         },
         {
           "ep": "#22",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "와, 순식간에 해냈네! 역시 너 부르길 잘했다, 혼자였으면 벌써 멘붕 왔을 거야.",
           "text": "哇，你三下五除二就弄好了！幸亏叫你过来了，要是我自己一个人估计早崩溃了。",
@@ -2617,7 +4077,7 @@
         },
         {
           "ep": "#23",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "뭘 이 정도 가지고 그래. 근데 이 집으로 이사 오고 나니까 기분이 좀 어때?",
           "text": "这点儿小事儿算啥呀。不过话又说回来，搬进新家以后你心里到底是什么感觉呀？",
@@ -2651,7 +4111,7 @@
         },
         {
           "ep": "#24",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "처음엔 낯설고 어수선해서 좀 막막했는데, 이렇게 자리 잡으니까 이제야 내 집 같아.",
           "text": "刚开始觉得又陌生又乱，心里有点儿发怵，但这么一收拾妥当，才总算有家的感觉了。",
@@ -2685,7 +4145,7 @@
         },
         {
           "ep": "#25",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "맞아, 처음엔 다들 그렇지. 그래도 창밖 뷰가 탁 트여서 금방 정들 것 같아.",
           "text": "没错，谁刚开始都这样。不过这窗外视野挺开阔的，住不了多久你就能习惯了。",
@@ -2714,7 +4174,7 @@
         },
         {
           "ep": "#26",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "고마워. 아, 아까 얘기한 그 맛집 말이야, 재료 소진되기 전에 슬슬 가 보는 게 어때?",
           "text": "谢啦。对了，刚才说的附近那家好吃的馆子，趁着招牌菜还没卖完咱们过去尝尝吧？",
@@ -2748,7 +4208,7 @@
         },
         {
           "ep": "#27",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "좋지! 그럼 나머지 박스들은 내일로 미루고, 우리 땀 좀 식히고 천천히 나가자.",
           "text": "好主意！那就把剩下的箱子留到明天再理，咱们先歇口气降降温再出门。",
@@ -2777,7 +4237,7 @@
         },
         {
           "ep": "#28",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "대찬성. 근데 내일 장 볼 때 우유랑 생필품 리스트 같이 적어 줄 수 있어?",
           "text": "举双手赞成。对了，明天去买东西的时候，能不能帮我一块儿列个牛奶和日用品清单？",
@@ -2811,7 +4271,7 @@
         },
         {
           "ep": "#29",
-          "sp": "소피",
+          "sp": "샤오위에",
           "gender": "f",
           "ko": "당연하지, 집들이 선물 겸해서 내가 맛있는 브런치 재료까지 싹 골라 줄게.",
           "text": "没问题呀，就当是乔迁礼物，明天我连美味早午餐的食材也一块儿帮你挑齐了。",
@@ -2845,7 +4305,7 @@
         },
         {
           "ep": "#30",
-          "sp": "다니엘",
+          "sp": "아저",
           "gender": "m",
           "ko": "진짜 든든하다! 그럼 겉옷 챙겨서 나가자, 이 동네에서의 첫날 밤 제대로 즐겨 보자고.",
           "text": "有你真踏实！那咱们拿上外套出门吧，今晚一定要好好享受一下这儿的夜生活。",
@@ -2876,8 +4336,654 @@
               "en": "一下这儿的夜生活。"
             }
           ]
+        },
+        {
+          "ep": "#31",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "와, 문 나서자마자 밤바람 쐬니까 기분 너무 좋다! 야, 문 닫기 전에 열쇠 몸에 꼭 챙긴 거 맞지?",
+          "text": "哇，一出门吹到晚风感觉好舒服啊！哎，关门之前你确定把钥匙带上身了吗？",
+          "ipa": "Wā, yì chūmén chuīdào wǎnfēng gǎnjué hǎo shūfu a! Āi, guānmén zhīqián nǐ quèdìng bǎ yàoshi dàishàng shēn le ma?",
+          "pr": "와, 이 추먼 춰이따오 완펑 간줴 하오 슈푸 아! 아이, 관먼 즈치엔 니 취에띵 바 야오스 따이상 션 러 마?",
+          "tip": "一(yī)가 1성 chū 앞에서 4성 yì로 변조되며, 钥匙의 shi는 경성으로 가볍게 발음합니다.",
+          "as": 203.042,
+          "ae": 210.262,
+          "blocks": [
+            {
+              "as": 203.052,
+              "ae": 207.13,
+              "en": "哇，一出门吹到晚风感觉好舒服啊！哎，"
+            },
+            {
+              "as": 207.412,
+              "ae": 209.01,
+              "en": "关门之前你确定把"
+            },
+            {
+              "as": 209.011,
+              "ae": 210.222,
+              "en": "钥匙带上身了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "잠깐, 주머니 좀 만져서 확인해 볼게…… 휴, 괜히 놀랐네, 첫날부터 내 손으로 날 문밖에 가둘 뻔했잖아.",
+          "text": "等等，我摸下兜确认一下……好，虚惊一场，差点儿第一天就把自己锁门外了。",
+          "ipa": "Děngdeng, wǒ mō xià dōu quèrèn yíxià…… hǎo, xūjīng yìchǎng, chàdiǎnr dì-yītiān jiù bǎ zìjǐ suǒ ménwài le.",
+          "pr": "덩덩, 워 모 샤 떠우 취에런 이샤…… 하오, 쉬징 이창, 차디알 띠이티엔 지우 바 즈지 수오 먼와이 러.",
+          "tip": "差点儿의 권설음(-r)과 一场의 一 변조(yìchǎng)를 살려 주면 자연스러운 중국어 리듬이 살아납니다.",
+          "as": 210.77,
+          "ae": 216.865,
+          "blocks": [
+            {
+              "as": 210.78,
+              "ae": 213.333,
+              "en": "等等，我摸下兜确认一下……好，"
+            },
+            {
+              "as": 213.465,
+              "ae": 214.383,
+              "en": "虚惊一场，"
+            },
+            {
+              "as": 214.665,
+              "ae": 215.857,
+              "en": "差点儿第一天就"
+            },
+            {
+              "as": 215.857,
+              "ae": 216.825,
+              "en": "把自己锁门外了。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "하하, 그거 너무 전형적인 실수잖아. 그래도 톈허 이쪽 좀 봐, 가로등이랑 카페 불이 딱 켜지니까 거리 전체에 금세 사람 냄새가 나네.",
+          "text": "哈哈，那也太经典了。不过你看天河这边，路灯和咖啡馆的灯一亮起来，整条街立马就有烟火气了。",
+          "ipa": "Hāhā, nà yě tài jīngdiǎn le. Búguò nǐ kàn Tiānhé zhèbiān, lùdēng hé kāfēiguǎn de dēng yí liàng qǐlái, zhěng tiáo jiē lìmǎ jiù yǒu yānhuǒqì le.",
+          "pr": "하하, 나 예 타이 징디엔 러. 부궈 니 칸 티엔허 저비엔, 루덩 허 카페이관 더 덩 이 량 치라이, 정 탸오 지에 리마 지우 여우 옌후오치 러.",
+          "tip": "烟火气(yānhuǒqì)는 사람 사는 정겨운 활기를 뜻하며, 不(bú)와 一(yí)의 2성 변조를 주의하세요.",
+          "as": 217.658,
+          "ae": 226.853,
+          "blocks": [
+            {
+              "as": 217.668,
+              "ae": 219.571,
+              "en": "哈哈，那也太经典了。"
+            },
+            {
+              "as": 220.041,
+              "ae": 221.858,
+              "en": "不过你看天河这边，"
+            },
+            {
+              "as": 222.115,
+              "ae": 224.296,
+              "en": "路灯和咖啡馆的灯一亮起来，"
+            },
+            {
+              "as": 224.516,
+              "ae": 226.813,
+              "en": "整条街立马就有烟火气了。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "그렇지? 나 아까 길모퉁이 저 베이커리 앞을 지나갔는데, 안쪽에 흐르는 그 여유로운 느낌이 딱 내가 찾던 감성이더라.",
+          "text": "是吧？我刚才路过街角那家烘焙店，里头那种松弛感简直就是我一直在找的调调。",
+          "ipa": "Shì ba? Wǒ gāngcái lùguò jiējiǎo nà jiā hōngbèidiàn, lǐtou nà zhǒng sōngchígǎn jiǎnzhí jiùshì wǒ yìzhí zài zhǎo de diàodiào.",
+          "pr": "스 바? 워 강차이 루궈 지에쟈오 나 지아 홍베이디엔, 리터우 나 종 송츠간 지엔즈 지우쓰 워 이즈 자이 자오 더 땨오땨오.",
+          "tip": "松弛感(편안하고 여유로운 느낌)과 调调(분위기·취향)는 최신 구어에서 자주 쓰는 감각적인 표현입니다.",
+          "as": 227.354,
+          "ae": 233.874,
+          "blocks": [
+            {
+              "as": 227.364,
+              "ae": 230.567,
+              "en": "是吧？我刚才路过街角那家烘焙店，"
+            },
+            {
+              "as": 230.837,
+              "ae": 232.604,
+              "en": "里头那种松弛感简直就"
+            },
+            {
+              "as": 232.604,
+              "ae": 233.834,
+              "en": "是我一直在找的调调。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "저 집 아몬드 크루아상이 이 근처에서 엄청 유명해. 게다가 우리가 저녁 먹으러 가는 그 가게도 마침 바로 앞 모퉁이에 있어.",
+          "text": "那家的杏仁可颂在这附近可出名了，而且咱们要去吃晚饭的那家店，刚好就在前面拐角。",
+          "ipa": "Nà jiā de xìngrén kěsòng zài zhè fùjìn kě chūmíng le, érqiě zánmen yào qù chī wǎnfàn de nà jiā diàn, gānghǎo jiù zài qiánmiàn guǎijiǎo.",
+          "pr": "나 지아 더 싱런 커송 자이 저 푸진 커 추밍 러, 얼치에 잔먼 야오 취 츠 완판 더 나 지아 디엔, 강하오 지우 자이 치엔미엔 과이쟈오.",
+          "tip": "可出名了의 可는 강조 부사로 '정말 유명해'라는 어감을 주며, 앞뒤 성조 대비를 살려 억양을 줍니다.",
+          "as": 234.698,
+          "ae": 242.43,
+          "blocks": [
+            {
+              "as": 234.708,
+              "ae": 236.31,
+              "en": "那家的杏仁可颂在"
+            },
+            {
+              "as": 236.31,
+              "ae": 237.686,
+              "en": "这附近可出名了，"
+            },
+            {
+              "as": 238.005,
+              "ae": 240.511,
+              "en": "而且咱们要去吃晚饭的那家店，"
+            },
+            {
+              "as": 240.731,
+              "ae": 242.391,
+              "en": "刚好就在前面拐角。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "아이쿠, 입구 앞에 몇 명 서 있네——우리 미리 예약 안 했는데, 오늘 밤 바로 허탕 치는 건 아니겠지?",
+          "text": "哎呀，门口站着好几个人呢——咱们没提前订位，今晚不会直接扑空吧？",
+          "ipa": "Āiyā, ménkǒu zhànzhe hǎo jǐ gè rén ne——zánmen méi tíqián dìngwèi, jīnwǎn búhuì zhíjiē pūkōng ba?",
+          "pr": "아이야, 먼커우 잔저 하오 지 거 런 너——잔먼 메이 티치엔 띵웨이, 진완 부후이 즈지에 푸콩 바?",
+          "tip": "好几(hǎo jǐ)는 3성 연달아 앞이 2성(háo jǐ)으로 변조되고, 扑空(허탕 치다)은 일상 구어 필수어입니다.",
+          "as": 242.954,
+          "ae": 248.261,
+          "blocks": [
+            {
+              "as": 242.964,
+              "ae": 245.192,
+              "en": "哎呀，门口站着好几个人呢——"
+            },
+            {
+              "as": 245.449,
+              "ae": 246.591,
+              "en": "咱们没提前订位，"
+            },
+            {
+              "as": 246.849,
+              "ae": 248.222,
+              "en": "今晚不会直接扑空吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "어, 저기 봐! 테라스 쪽에 마침 한 테이블 손님이 일어나서 나갔어, 남들이 낚아채기 전에 얼른 가서 자리 잡자!",
+          "text": "哎，快看！露台那边刚好有一桌客人起身走了，趁别人还没抢走咱们赶紧过去占座！",
+          "ipa": "Āi, kuài kàn! Lùtái nàbiān gānghǎo yǒu yì zhuō kèrén qǐshēn zǒu le, chèn biérén hái méi qiǎngzǒu zánmen gǎnjǐn guòqù zhànzuò!",
+          "pr": "아이, 콰이 칸! 루타이 나비엔 강하오 여우 이 주오 커런 치션 저우 러, 천 비에런 하이 메이 치앙저우 잔먼 간진 궈취 잔주오!",
+          "tip": "趁~(틈을 타서)와 占座(자리를 잡다)의 4성 대조를 살려 긴박하고 들뜬 어조로 쉐도잉하세요.",
+          "as": 249.074,
+          "ae": 256.719,
+          "blocks": [
+            {
+              "as": 249.084,
+              "ae": 252.362,
+              "en": "哎，快看！露台那边刚好有一"
+            },
+            {
+              "as": 252.362,
+              "ae": 253.637,
+              "en": "桌客人起身走了，"
+            },
+            {
+              "as": 253.919,
+              "ae": 255.256,
+              "en": "趁别人还没抢走"
+            },
+            {
+              "as": 255.281,
+              "ae": 256.679,
+              "en": "咱们赶紧过去占座！"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "눈썰미 진짜 좋다! 이 테라스 자리가 하늘에서 뚝 떨어진 선물처럼 딱 비었네, 밖에서 바람 쐬니까 실내보다 훨씬 쾌적하다.",
+          "text": "眼力真好！这露台位子空得简直跟天降惊喜似的，外面吹着风比屋里舒服多了。",
+          "ipa": "Yǎnlì zhēn hǎo! Zhè lùtái wèizi kōng de jiǎnzhí gēn tiānjiàng jīngxǐ shìde, wàimiàn chuīzhe fēng bǐ wūli shūfu duō le.",
+          "pr": "옌리 전 하오! 저 루타이 웨이즈 콩 더 지엔즈 건 티엔지앙 징시 스더, 와이미엔 춰이저 펑 비 우리 슈푸 두오 러.",
+          "tip": "跟~似的(마치 ~한 것처럼) 구문에서 似的는 반드시 'shìde(스더)'로 읽는 점에 유의하세요.",
+          "as": 257.234,
+          "ae": 264.579,
+          "blocks": [
+            {
+              "as": 257.244,
+              "ae": 258.284,
+              "en": "眼力真好！"
+            },
+            {
+              "as": 258.767,
+              "ae": 260.552,
+              "en": "这露台位子空得简直"
+            },
+            {
+              "as": 260.553,
+              "ae": 261.909,
+              "en": "跟天降惊喜似的，"
+            },
+            {
+              "as": 262.217,
+              "ae": 264.539,
+              "en": "外面吹着风比屋里舒服多了。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "그러게 말이야. 우리 작은 요리 몇 가지 시켜서 나눠 먹고, 주방에서 다 떨어지기 전에 대표 구이 메뉴도 같이 주문할까?",
+          "text": "可不是嘛。要不咱们点几道小菜分着吃，再趁后厨还没卖断货把招牌烤肉也点上？",
+          "ipa": "Kě búshì ma. Yàobù zánmen diǎn jǐ dào xiǎocài fēnzhe chī, zài chèn hòuchú hái méi mài duànhuò bǎ zhāopái kǎoròu yě diǎnshàng?",
+          "pr": "커 부스 마. 야오부 잔먼 디엔 지 따오 샤오차이 펀저 츠, 자이 천 허우추 하이 메이 마이 돤후오 바 자오파이 카오러우 예 디엔상?",
+          "tip": "可不是嘛(정말 그렇지)로 맞장구치고, 把 구문 뒤의 烤肉(kǎoròu)는 3·4성 낙차를 뚜렷이 내세요.",
+          "as": 265.37,
+          "ae": 273.19,
+          "blocks": [
+            {
+              "as": 265.38,
+              "ae": 266.345,
+              "en": "可不是嘛。"
+            },
+            {
+              "as": 266.828,
+              "ae": 269.033,
+              "en": "要不咱们点几道小菜分着吃，"
+            },
+            {
+              "as": 269.315,
+              "ae": 271.303,
+              "en": "再趁后厨还没卖断货"
+            },
+            {
+              "as": 271.328,
+              "ae": 273.15,
+              "en": "把招牌烤肉也点上？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "무조건 나도 끼워야지! 오늘 밤 네가 공식적으로 내 현지 가이드를 맡았으니, 그 요리에 뭘 마셔야 제일 잘 어울려?",
+          "text": "必须算我一个！既然今晚你正式担任我的本地向导，配那道菜喝点儿什么最合适？",
+          "ipa": "Bìxū suàn wǒ yí gè! Jìrán jīnwǎn nǐ zhèngshì dānrèn wǒ de běndì xiàngdǎo, pèi nà dào cài hē diǎnr shénme zuì héshì?",
+          "pr": "비쉬 쏸 워 이 거! 지란 진완 니 정스 단런 워 더 번띠 시앙다오, 페이 나 따오 차이 허 디알 션머 쭈이 허스?",
+          "tip": "必须算我一个(무조건 나도 끼워 줘)에서 一个의 一(yí)를 2성으로 올려 발음하면 경쾌함이 삽니다.",
+          "as": 273.698,
+          "ae": 279.631,
+          "blocks": [
+            {
+              "as": 273.708,
+              "ae": 274.748,
+              "en": "必须算我一个！"
+            },
+            {
+              "as": 275.243,
+              "ae": 276.279,
+              "en": "既然今晚你正式"
+            },
+            {
+              "as": 276.28,
+              "ae": 277.523,
+              "en": "担任我的本地向导，"
+            },
+            {
+              "as": 277.856,
+              "ae": 279.591,
+              "en": "配那道菜喝点儿什么最合适？"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "그럼 시원한 유자 스파클링 두 잔으로 하자. 그건 그렇고 이제야 앉아서 한숨 돌리네, 쑤저우를 떠나 여기로 이사 온 기분이 어때?",
+          "text": "那就来两杯冰镇柚子气泡水吧。话说回来，总算能坐下来喘口气了，离开苏州搬过来感觉怎么样？",
+          "ipa": "Nà jiù lái liǎng bēi bīngzhèn yòuzi qìpàoshuǐ ba. Huà shuō huílái, zǒngsuàn néng zuò xiàlái chuǎn kǒu qì le, líkāi Sūzhōu bān guòlái gǎnjué zěnmeyàng?",
+          "pr": "나 지우 라이 량 베이 빙전 여우즈 치파오슈이 바. 화 슈오 후이라이, 종쏸 넝 주오 샤라이 추안 커우 치 러, 리카이 쑤저우 반 궈라이 간줴 전머양?",
+          "tip": "话说回来(그건 그렇고·화제를 돌려)로 자연스럽게 속마음을 묻고, 苏州(Sūzhōu)의 1성 높이를 유지합니다.",
+          "as": 280.442,
+          "ae": 289.212,
+          "blocks": [
+            {
+              "as": 280.452,
+              "ae": 283.092,
+              "en": "那就来两杯冰镇柚子气泡水吧。"
+            },
+            {
+              "as": 283.575,
+              "ae": 284.492,
+              "en": "话说回来，"
+            },
+            {
+              "as": 284.675,
+              "ae": 286.58,
+              "en": "总算能坐下来喘口气了，"
+            },
+            {
+              "as": 286.887,
+              "ae": 289.172,
+              "en": "离开苏州搬过来感觉怎么样？"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "솔직히 말하면, 환경을 바꿀 필요가 있다는 건 알았지만 막상 익숙하던 생활권을 벗어나려니 그래도 조금 아쉽긴 하더라.",
+          "text": "说实话，虽然心里清楚需要换个环境，但真要跳出原来习惯的生活圈，多少还是有点儿舍不得。",
+          "ipa": "Shuō shíhuà, suīrán xīnlǐ qīngchu xūyào huàn gè huánjìng, dàn zhēn yào tiàochū yuánlái xíguàn de shēnghuóquān, duōshao háishì yǒudiǎnr shěbude.",
+          "pr": "슈오 스화, 쑤이란 신리 칭추 쉬야오 환 거 환징, 단 전 야오 탸오추 위엔라이 시관 더 셩후오취엔, 두오샤오 하이스 여우디알 셔부더.",
+          "tip": "有点儿舍不得(조금 아쉽고 미련이 남다)에서 舍(shě)는 반3성으로 낮게 깔아 주면 감정이 삽니다.",
+          "as": 289.73,
+          "ae": 297.275,
+          "blocks": [
+            {
+              "as": 289.74,
+              "ae": 293.168,
+              "en": "说实话，虽然心里清楚需要换个环境，"
+            },
+            {
+              "as": 293.4,
+              "ae": 295.568,
+              "en": "但真要跳出原来习惯的生活圈，"
+            },
+            {
+              "as": 295.763,
+              "ae": 297.235,
+              "en": "多少还是有点儿舍不得。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "나 그 기분 너무 잘 알아——나도 처음 광저우에 왔던 몇 주 동안은 나랑 이 도시가 왠지 따로 노는 것 같았거든.",
+          "text": "我太懂那种感受了——我刚来广州那几周，也总觉得自己跟这座城市有点儿格格不入。",
+          "ipa": "Wǒ tài dǒng nà zhǒng gǎnshòu le——wǒ gāng lái Guǎngzhōu nà jǐ zhōu, yě zǒng juéde zìjǐ gēn zhè zuò chéngshì yǒudiǎnr gégébúrù.",
+          "pr": "워 타이 동 나 종 간셔우 러——워 강 라이 광저우 나 지 저우, 예 종 줴더 즈지 건 저 주오 청스 여우디알 거거부루.",
+          "tip": "格格不入(어울리지 못하고 겉돌다)에서 不(bú)가 4성 入 앞에서 2성으로 변조되는 점에 유의하세요.",
+          "as": 298.082,
+          "ae": 305.227,
+          "blocks": [
+            {
+              "as": 298.092,
+              "ae": 299.632,
+              "en": "我太懂那种感受了——"
+            },
+            {
+              "as": 299.852,
+              "ae": 301.382,
+              "en": "我刚来广州那几周，"
+            },
+            {
+              "as": 301.615,
+              "ae": 303.94,
+              "en": "也总觉得自己跟这座城市"
+            },
+            {
+              "as": 303.965,
+              "ae": 305.187,
+              "en": "有点儿格格不入。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "진짜야? 지금 보면 엄청 편해 보이는데——나중에 어떤 계기 때문에 드디어 여기에 스며들었다고 느낀 거야?",
+          "text": "真的假的？你现在看着可自在了——后来是什么契机让你觉得终于融入这儿了？",
+          "ipa": "Zhēn de jiǎ de? Nǐ xiànzài kànzhe kě zìzài le——hòulái shì shénme qìjī ràng nǐ juéde zhōngyú róngrù zhèr le?",
+          "pr": "전 더 지아 더? 니 시엔자이 칸저 커 즈자이 러——허우라이 스 션머 치지 랑 니 줴더 종위 롱루 절 러?",
+          "tip": "真的假的(진짜야? 설마?)는 놀람을 나타내는 흔한 구어체이며, 融入(róngrù)의 권설음 r을 정확히 냅니다.",
+          "as": 305.738,
+          "ae": 312.258,
+          "blocks": [
+            {
+              "as": 305.748,
+              "ae": 306.626,
+              "en": "真的假的？"
+            },
+            {
+              "as": 307.121,
+              "ae": 309.351,
+              "en": "你现在看着可自在了——后来是"
+            },
+            {
+              "as": 309.351,
+              "ae": 312.218,
+              "en": "什么契机让你觉得终于融入这儿了？"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "사실 엄청 대단한 사건이 있었던 건 아니고, 자주 가는 가게 직원이랑 안면을 트는 것처럼 소소한 일상 습관들이 모인 거지.",
+          "text": "其实也没什么惊天动地的大事，就是些日常小习惯凑一块儿，比如跟常去那家店的店员混熟了什么的。",
+          "ipa": "Qíshí yě méi shénme jīngtiān-dòngdì de dàshì, jiùshì xiē rìcháng xiǎo xíguàn còu yíkuàir, bǐrú gēn cháng qù nà jiā diàn de diànyuán hùnshú le shénme de.",
+          "pr": "치스 예 메이 션머 징티엔똥띠 더 따스, 지우쓰 시에 르창 샤오 시관 처우 이쾰, 비루 건 창 취 나 지아 디엔 더 디엔위엔 훈슈 러 션머 더.",
+          "tip": "凑一块儿(한데 모이다)와 混熟了(안면을 트고 친해지다)는 현지 느낌이 물씬 나는 생생한 구어 표현입니다.",
+          "as": 313.058,
+          "ae": 321.203,
+          "blocks": [
+            {
+              "as": 313.068,
+              "ae": 315.396,
+              "en": "其实也没什么惊天动地的大事，"
+            },
+            {
+              "as": 315.591,
+              "ae": 317.758,
+              "en": "就是些日常小习惯凑一块儿，"
+            },
+            {
+              "as": 317.891,
+              "ae": 319.551,
+              "en": "比如跟常去那家店的"
+            },
+            {
+              "as": 319.552,
+              "ae": 321.163,
+              "en": "店员混熟了什么的。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "어, 요리 마침 나왔네! 게다가 네가 옆에서 챙겨 주니 내 적응 진도는 이미 남들보다 한참 앞서 나간 셈이야.",
+          "text": "哟，菜刚好端上来了！再说有你在旁边照应，我这融入进度条已经比别人快一大截了。",
+          "ipa": "Yō, cài gānghǎo duān shànglái le! Zàishuō yǒu nǐ zài pángbiān zhàoying, wǒ zhè róngrù jìndùtiáo yǐjīng bǐ biérén kuài yí dà jié le.",
+          "pr": "요, 차이 강하오 돤 상라이 러! 자이슈오 여우 니 자이 팡비엔 자오잉, 워 저 롱루 진뚜탸오 이징 비 비에런 콰이 이 따 지에 러.",
+          "tip": "照应(보살피고 챙겨 주다)과 一大截(큰 차이·한참)를 활용해 고마움을 유쾌하게 표현하는 문장입니다.",
+          "as": 321.722,
+          "ae": 329.467,
+          "blocks": [
+            {
+              "as": 321.732,
+              "ae": 323.66,
+              "en": "哟，菜刚好端上来了！"
+            },
+            {
+              "as": 324.142,
+              "ae": 326.197,
+              "en": "再说有你在旁边照应，"
+            },
+            {
+              "as": 326.442,
+              "ae": 328.328,
+              "en": "我这融入进度条已经"
+            },
+            {
+              "as": 328.329,
+              "ae": 329.427,
+              "en": "比别人快一大截了。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "그럼 무조건 원샷이지! 오늘 밤엔 먼저 네 새 출발을 축하하고, 남은 상자들은 내일 아침 일찍 같이 다 정리하자.",
+          "text": "那必须干一杯！今晚先庆祝你开启新篇章，剩下的箱子咱们明天一早再一起收拾完。",
+          "ipa": "Nà bìxū gān yì bēi! Jīnwǎn xiān qìngzhù nǐ kāiqǐ xīn piānzhāng, shèngxià de xiāngzi zánmen míngtiān yìzǎo zài yìqǐ shōushi wán.",
+          "pr": "나 비쉬 간 이 베이! 진완 시엔 칭주 니 카이치 신 피엔장, 셩샤 더 시앙즈 잔먼 밍티엔 이자오 자이 이치 셔우스 완.",
+          "tip": "干一杯의 一(yì)와 一早의 一(yì) 모두 뒤 성조에 따라 4성으로 변조되니 리듬감 있게 끊어 읽으세요.",
+          "as": 330.266,
+          "ae": 338.011,
+          "blocks": [
+            {
+              "as": 330.276,
+              "ae": 331.554,
+              "en": "那必须干一杯！"
+            },
+            {
+              "as": 332.036,
+              "ae": 334.491,
+              "en": "今晚先庆祝你开启新篇章，"
+            },
+            {
+              "as": 334.774,
+              "ae": 336.484,
+              "en": "剩下的箱子咱们明天"
+            },
+            {
+              "as": 336.485,
+              "ae": 337.971,
+              "en": "一早再一起收拾完。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "건배! 음, 이 구이 기가 막히다. 오후 내내 상자 나르다 한 입 먹으니 피로가 싹 가시네.",
+          "text": "干杯！嗯，这烤肉绝了，搬了一下午箱子，吃上一口简直太解乏了。",
+          "ipa": "Gānbēi! Ńg, zhè kǎoròu jué le, bān le yí xiàwǔ xiāngzi, chī shàng yì kǒu jiǎnzhí tài jiěfá le.",
+          "pr": "간베이! 응, 저 카오러우 줴 러, 반 러 이 샤우 시앙즈, 츠 상 이 커우 지엔즈 타이 지에파 러.",
+          "tip": "绝了(끝내준다)와 解乏(피로가 싹 풀리다)는 감탄할 때 원어민이 가장 즐겨 쓰는 찰진 구어 표현입니다.",
+          "as": 338.522,
+          "ae": 344.842,
+          "blocks": [
+            {
+              "as": 338.532,
+              "ae": 341.447,
+              "en": "干杯！嗯，这烤肉绝了，"
+            },
+            {
+              "as": 341.63,
+              "ae": 342.647,
+              "en": "搬了一下午箱子，"
+            },
+            {
+              "as": 342.904,
+              "ae": 344.802,
+              "en": "吃上一口简直太解乏了。"
+            }
+          ]
+        },
+        {
+          "ep": "#49",
+          "sp": "小悦",
+          "gender": "f",
+          "ko": "그렇지? 그래도 좀 천천히 먹어, 너무 배불러서 내일 아침에 나랑 브런치 장 보러 못 일어나면 안 되니까.",
+          "text": "是吧？不过你慢点儿吃啊，别撑得明天一早爬不起来跟我去采购早午餐。",
+          "ipa": "Shì ba? Búguò nǐ màn diǎnr chī a, bié chēng de míngtiān yìzǎo pá bu qǐlái gēn wǒ qù cǎigòu zǎowǔcān.",
+          "pr": "스 바? 부궈 니 만 디알 츠 아, 비에 청 더 밍티엔 이자오 파 부 치라이 건 워 취 차이거우 자오우찬.",
+          "tip": "别撑得~(너무 배불리 먹어 ~하지 마)의 撑(chēng)과 爬不起来(일어나지 못하다)를 이어 자연스럽게 읽으세요.",
+          "as": 345.65,
+          "ae": 351.82,
+          "blocks": [
+            {
+              "as": 345.66,
+              "ae": 348.0,
+              "en": "是吧？不过你慢点儿吃啊，"
+            },
+            {
+              "as": 348.22,
+              "ae": 349.718,
+              "en": "别撑得明天一早爬不"
+            },
+            {
+              "as": 349.719,
+              "ae": 351.78,
+              "en": "起来跟我去采购早午餐。"
+            }
+          ]
+        },
+        {
+          "ep": "#50",
+          "sp": "阿哲",
+          "gender": "m",
+          "ko": "약속이야. 솔직히 맛있는 음식에 좋은 친구까지 곁에 있으니, 앞으로 이곳에서 보낼 나날들이 왠지 무척 기대되네.",
+          "text": "一言为定。说真的，有美食又有好朋友陪在身边，我对接下来在这儿的日子莫名特别期待。",
+          "ipa": "Yìyán-wéidìng. Shuō zhēn de, yǒu měishí yòu yǒu hǎo péngyou péi zài shēnbiān, wǒ duì jiēxiàlái zài zhèr de rìzi mòmíng tèbié qīdài.",
+          "pr": "이옌웨이띵. 슈오 전 더, 여우 메이쓰 여우 여우 하오 펑여우 페이 자이 션비엔, 워 뚜이 지에샤라이 자이 절 더 르즈 모밍 터비에 치다이.",
+          "tip": "一言为定(약속했어)의 一(yì)는 2성 言 앞에서 4성으로 읽고, 莫名(왠지 모르게)으로 잔잔한 여운을 남깁니다.",
+          "as": 352.322,
+          "ae": 360.392,
+          "blocks": [
+            {
+              "as": 352.332,
+              "ae": 354.472,
+              "en": "一言为定。说真的，"
+            },
+            {
+              "as": 354.855,
+              "ae": 357.209,
+              "en": "有美食又有好朋友陪在身边，"
+            },
+            {
+              "as": 357.567,
+              "ae": 358.64,
+              "en": "我对接下来在这儿的"
+            },
+            {
+              "as": 358.641,
+              "ae": 360.352,
+              "en": "日子莫名特别期待。"
+            }
+          ]
         }
       ]
     }
-  }
+  },
+  "localized_cjk": true
 }
