@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/soho_02_en.mp3",
-      "audioDuration": 51.31,
+      "audioDuration": 176.47,
       "lines": [
         {
           "ep": "#01",
@@ -329,12 +329,747 @@
               "en": "grabs it."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "잠깐만요, 계산대 줄이 꽤 기네요. 가는 김에 저도 아까 봐둔 사진집 한 권 같이 챙길게요.",
+          "text": "Wait up, the checkout line looks pretty packed, so let me pick up that photo zine I spotted earlier too.",
+          "ipa": "/weɪt ʌp ðə ˈtʃɛkaʊt laɪn lʊks ˈprɪti pækt soʊ ˈlɛt mi pɪk ʌp ðæt ˈfoʊtoʊ ziːn aɪ ˈspɑtɪd ˈɜrliər tu/",
+          "pr": "웨잇 업 더 체카웃 라인 룩스 프리리 팩트 쏘 레미 피컵 댓 포로우 진 아이 스파리덜리어 투",
+          "tip": "spotted earlier는 '아까 눈여겨봐 둔'이란 뜻이며 let me는 레미, spotted earlier는 연음으로 발음해요.",
+          "as": 51.362,
+          "ae": 57.057,
+          "blocks": [
+            {
+              "as": 51.372,
+              "ae": 51.949,
+              "en": "Wait up,"
+            },
+            {
+              "as": 52.169,
+              "ae": 53.937,
+              "en": "the checkout line looks pretty packed,"
+            },
+            {
+              "as": 54.257,
+              "ae": 55.005,
+              "en": "so let me pick up"
+            },
+            {
+              "as": 55.006,
+              "ae": 56.205,
+              "en": "that photo zine I spotted"
+            },
+            {
+              "as": 56.206,
+              "ae": 57.017,
+              "en": "earlier too."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "아 참, 그 파스타 집이 주말 저녁엔 자리가 금방 차서 제가 계산 끝나자마자 바로 예약해 둘게요.",
+          "text": "Oh, by the way, that pasta spot fills up fast on weekends, so I'll book a table right after paying.",
+          "ipa": "/oʊ baɪ ðə weɪ ðæt ˈpɑstə spɑt fɪlz ʌp fæst ɑn ˈwikɛndz soʊ aɪl bʊk ə ˈteɪbəl raɪt ˈæftər ˈpeɪɪŋ/",
+          "pr": "오 바이 더 웨이 댓 파스타 스팟 필접 패스톤 위켄즈 쏘 아일 부커 테이벌 라이래프터 페이잉",
+          "tip": "fill up은 '자리가 꽉 차다', book a table은 '식당을 예약하다'이며 fills up은 필접으로 연음돼요.",
+          "as": 57.362,
+          "ae": 63.482,
+          "blocks": [
+            {
+              "as": 57.372,
+              "ae": 58.537,
+              "en": "Oh, by the way,"
+            },
+            {
+              "as": 58.719,
+              "ae": 60.155,
+              "en": "that pasta spot fills up"
+            },
+            {
+              "as": 60.156,
+              "ae": 61.212,
+              "en": "fast on weekends,"
+            },
+            {
+              "as": 61.432,
+              "ae": 62.493,
+              "en": "so I'll book a table"
+            },
+            {
+              "as": 62.494,
+              "ae": 63.442,
+              "en": "right after paying."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋죠, 혹시 못 먹는 음식 있냐고 물어보려 했는데, 그보다 우리 아직 서로 번호도 모르는 거 알아요?",
+          "text": "Oh, I meant to check for food allergies, though come to think of it, we haven't even swapped numbers yet.",
+          "ipa": "/oʊ aɪ mɛnt tə tʃɛk fər fud ˈælərdʒiz ðoʊ kʌm tə θɪŋk əv ɪt wi ˈhævənt ˈivən swɑpt ˈnʌmbərz jɛt/",
+          "pr": "오 아이 멘터 첵 퍼 푸댈러지즈 도우 컴 터 띵커빗 위 해븐티븐 스왑트 넘버즈 옛",
+          "tip": "come to think of it은 '생각해 보니', swap numbers는 '번호를 교환하다'이며 meant to는 멘터로 약화돼요.",
+          "as": 63.794,
+          "ae": 69.389,
+          "blocks": [
+            {
+              "as": 63.804,
+              "ae": 65.25,
+              "en": "Oh, I meant to check"
+            },
+            {
+              "as": 65.251,
+              "ae": 66.356,
+              "en": "for food allergies,"
+            },
+            {
+              "as": 66.451,
+              "ae": 67.369,
+              "en": "though come to think of it,"
+            },
+            {
+              "as": 67.614,
+              "ae": 69.349,
+              "en": "we haven't even swapped numbers yet."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 진짜 그렇네요! 두 번이나 우연히 마주쳐 놓고 정작 연락처도 없이 헤어질 뻔했잖아요.",
+          "text": "Oh my gosh, you're totally right! We bumped into each other twice and nearly left without trading numbers.",
+          "ipa": "/oʊ maɪ ɡɑʃ jʊr ˈtoʊtəli raɪt wi bʌmpt ˈɪntə itʃ ˈʌðər twaɪs ænd ˈnɪrli lɛft wɪˈðaʊt ˈtreɪdɪŋ ˈnʌmbərz/",
+          "pr": "오 마이 가쉬 유어 토러리 라잇 위 범프틴터 이처더 트와이샌 니얼리 레프트 위다웃 트레이딩 넘버즈",
+          "tip": "bump into는 '우연히 마주치다', trade numbers는 '번호를 주고받다'이며 totally의 t는 탄설음으로 발음해요.",
+          "as": 69.698,
+          "ae": 75.905,
+          "blocks": [
+            {
+              "as": 69.708,
+              "ae": 70.632,
+              "en": "Oh my gosh,"
+            },
+            {
+              "as": 70.643,
+              "ae": 71.623,
+              "en": "you're totally right!"
+            },
+            {
+              "as": 71.905,
+              "ae": 73.066,
+              "en": "We bumped into each other"
+            },
+            {
+              "as": 73.067,
+              "ae": 74.879,
+              "en": "twice and nearly left without"
+            },
+            {
+              "as": 74.88,
+              "ae": 75.865,
+              "en": "trading numbers."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "제 번호로 방금 문자 하나 보냈으니 저장해 두세요. 그나저나 앞사람이 선물 포장을 잔뜩 하느라 줄이 안 줄어드네요.",
+          "text": "I just shot you a quick text, though the line's barely moving with someone gift-wrapping a huge stack ahead.",
+          "ipa": "/aɪ dʒʌst ʃɑt ju ə kwɪk tɛkst ðoʊ ðə laɪnz ˈbɛrli ˈmuvɪŋ wɪð ˈsʌmwʌn ˈɡɪftˌræpɪŋ ə hjudʒ stæk əˈhɛd/",
+          "pr": "아이 저스 샤츄 어 퀵 텍스트 도우 더 라인즈 베얼리 무빙 윗 썸원 기프트래핑 어 휴지 스택 어헤드",
+          "tip": "shoot someone a text는 '가볍게 문자를 보내다'는 구어체며 shot you는 샤츄로 구개음화되어 발음돼요.",
+          "as": 76.202,
+          "ae": 81.66,
+          "blocks": [
+            {
+              "as": 76.212,
+              "ae": 77.752,
+              "en": "I just shot you a quick text,"
+            },
+            {
+              "as": 77.897,
+              "ae": 79.133,
+              "en": "though the line's barely moving"
+            },
+            {
+              "as": 79.134,
+              "ae": 80.845,
+              "en": "with someone gift-wrapping a huge"
+            },
+            {
+              "as": 80.846,
+              "ae": 81.62,
+              "en": "stack ahead."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그러게요, 괜히 멀뚱히 서 있기 심심하니까 기다리는 동안 바로 옆 엽서 코너나 구경할래요?",
+          "text": "Seriously, standing around doing nothing feels awkward, so want to browse that postcard rack right beside us while we wait?",
+          "ipa": "/ˈsɪriəsli ˈstændɪŋ əˈraʊnd ˈduɪŋ ˈnʌθɪŋ filz ˈɑkwərd soʊ ˈwɑnə braʊz ðæt ˈpoʊstkɑrd ræk raɪt bɪˈsaɪd ʌs waɪl wi weɪt/",
+          "pr": "시리어슬리 스탠딩 어라운드 두잉 나띵 필즈 오쿼드 쏘 워너 브라우즈 댓 포스트카드 랙 라잇 비사이더스 와일 위 웨잇",
+          "tip": "stand around는 '어슬렁거리며 서 있다', want to는 회화에서 주어 you를 생략하고 워너로 줄여 말해요.",
+          "as": 81.962,
+          "ae": 89.27,
+          "blocks": [
+            {
+              "as": 81.972,
+              "ae": 82.925,
+              "en": "Seriously,"
+            },
+            {
+              "as": 83.107,
+              "ae": 85.512,
+              "en": "standing around doing nothing feels awkward,"
+            },
+            {
+              "as": 85.757,
+              "ae": 86.53,
+              "en": "so want to browse"
+            },
+            {
+              "as": 86.531,
+              "ae": 88.23,
+              "en": "that postcard rack right beside"
+            },
+            {
+              "as": 88.231,
+              "ae": 89.23,
+              "en": "us while we wait?"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋아요, 아까부터 궁금했는데 클라라 씨는 평소에 어떤 일러스트나 그림을 직접 그리세요?",
+          "text": "I'd love to—actually, I've been meaning to ask what kind of illustrations you usually work on yourself.",
+          "ipa": "/aɪd lʌv tu ˈæktʃuəli aɪv bɪn ˈminɪŋ tə æsk wʌt kaɪnd əv ˌɪləˈstreɪʃənz ju ˈjuʒəli wɜrk ɑn jərˈsɛlf/",
+          "pr": "아잇 러브 투 액추얼리 아이브 빈 미닝 투 애스크 왓 카인더브 일러스트레이션즈 유 유주얼리 워컨 여셀프",
+          "tip": "have been meaning to는 '계속 ~하려던 참이었다', work on은 '작업하다'로 창작 이야기를 꺼낼 때 좋아요.",
+          "as": 89.57,
+          "ae": 94.803,
+          "blocks": [
+            {
+              "as": 89.58,
+              "ae": 90.895,
+              "en": "I'd love to actually,"
+            },
+            {
+              "as": 91.003,
+              "ae": 91.613,
+              "en": "I've been meaning"
+            },
+            {
+              "as": 91.614,
+              "ae": 93.151,
+              "en": "to ask what kind of illustrations"
+            },
+            {
+              "as": 93.152,
+              "ae": 94.763,
+              "en": "you usually work on yourself."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "요즘엔 비 오는 날의 소호 골목이나 동네 카페를 주로 스케치해요. 슬럼프가 와서 새 영감이 필요했거든요.",
+          "text": "Lately I've been sketching rainy Soho alleys and quiet cafés to break out of a stubborn creative rut.",
+          "ipa": "/ˈleɪtli aɪv bɪn ˈskɛtʃɪŋ ˈreɪni ˈsoʊhoʊ ˈæliz ænd ˈkwaɪət kæˈfeɪz tə breɪk aʊt əv ə ˈstʌbərn kriˈeɪtɪv rʌt/",
+          "pr": "레잇리 아이브 빈 스케칭 레이니 소호 앨리즈 앤 콰이엇 카페즈 터 브레이카우러버 스터번 크리에이티브 럿",
+          "tip": "break out of a rut은 '매너리즘이나 슬럼프에서 벗어나다'라는 관용구이며 break out of a는 브레이카우러버로 연음돼요.",
+          "as": 95.114,
+          "ae": 101.109,
+          "blocks": [
+            {
+              "as": 95.124,
+              "ae": 96.907,
+              "en": "Lately I've been sketching rainy"
+            },
+            {
+              "as": 96.908,
+              "ae": 99.02,
+              "en": "Soho alleys and quiet cafés"
+            },
+            {
+              "as": 99.021,
+              "ae": 100.182,
+              "en": "to break out of a stubborn"
+            },
+            {
+              "as": 100.183,
+              "ae": 101.069,
+              "en": "creative rut."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "멋지네요! 실례가 안 된다면 이번 토요일에 식사한 뒤에 노트에 그린 스케치 몇 장 구경할 수 있을까요?",
+          "text": "That sounds amazing—if you don't mind sharing, I'd really love to peek at your sketchbook after dinner on Saturday.",
+          "ipa": "/ðæt saʊndz əˈmeɪzɪŋ ɪf ju doʊnt maɪnd ˈʃɛrɪŋ aɪd ˈrɪli lʌv tə pik æt jər ˈskɛtʃbʊk ˈæftər ˈdɪnər ɑn ˈsætərdeɪ/",
+          "pr": "댓 사운저메이징 이퓨 돈 마인드 셰어링 아잇 릴리 러브 터 피캣 여 스케치북 애프터 디너론 새러데이",
+          "tip": "if you don't mind는 정중히 양해를 구하는 표현이고 peek at은 '살짝 구경하다'로 부담을 덜어주는 동사구예요.",
+          "as": 101.402,
+          "ae": 107.309,
+          "blocks": [
+            {
+              "as": 101.412,
+              "ae": 102.615,
+              "en": "That sounds amazing"
+            },
+            {
+              "as": 102.684,
+              "ae": 103.889,
+              "en": "if you don't mind sharing,"
+            },
+            {
+              "as": 104.122,
+              "ae": 104.845,
+              "en": "I'd really love"
+            },
+            {
+              "as": 104.846,
+              "ae": 105.945,
+              "en": "to peek at your sketchbook"
+            },
+            {
+              "as": 105.946,
+              "ae": 107.27,
+              "en": "after dinner on Saturday."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "갑자기 그렇게 말씀하시니 쑥스럽네요. 연습장 낙서 보고 웃지 않겠다고 약속하면 몇 장 가져갈게요—어, 우리 차례예요!",
+          "text": "You're putting me on the spot! I'll bring a few rough sketches if you don't laugh—oh, we're up!",
+          "ipa": "/jʊr ˈpʊtɪŋ mi ɑn ðə spɑt aɪl brɪŋ ə fju rʌf ˈskɛtʃɪz ɪf ju doʊnt læf oʊ wɪr ʌp/",
+          "pr": "유어 푸링미 온 더 스팟 아일 브링 어 퓨 러프 스케치즈 이퓨 돈 래프 오 위얼 업",
+          "tip": "put someone on the spot은 '갑자기 난처하거나 쑥스럽게 만들다', we're up은 '이제 우리 차례다'란 뜻이에요.",
+          "as": 107.618,
+          "ae": 112.563,
+          "blocks": [
+            {
+              "as": 107.628,
+              "ae": 108.274,
+              "en": "You're putting me"
+            },
+            {
+              "as": 108.275,
+              "ae": 109.005,
+              "en": "on the spot!"
+            },
+            {
+              "as": 109.288,
+              "ae": 110.211,
+              "en": "I'll bring a few rough"
+            },
+            {
+              "as": 110.212,
+              "ae": 111.967,
+              "en": "sketches if you don't laugh oh,"
+            },
+            {
+              "as": 111.969,
+              "ae": 112.523,
+              "en": "we're up!"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "먼저 가셔서 책 계산하세요, 저도 사진집 얼른 들고 바로 뒤따라갈 테니까요.",
+          "text": "Go right ahead and check out first while I hold onto this zine and hop in line right behind you.",
+          "ipa": "/ɡoʊ raɪt əˈhɛd ænd tʃɛk aʊt fɜrst waɪl aɪ hoʊld ˈɑntə ðɪs ziːn ænd hɑp ɪn laɪn raɪt bɪˈhaɪnd ju/",
+          "pr": "고 라잇 어헤든 체카웃 퍼스트 와일 아이 홀돈터 디스 진 앤 하핀 라인 라잇 비하인쥬",
+          "tip": "go right ahead는 '먼저 하세요', hop in line은 '줄에 쏙 서다'이며 behind you는 비하인쥬로 연음돼요.",
+          "as": 112.874,
+          "ae": 117.856,
+          "blocks": [
+            {
+              "as": 112.884,
+              "ae": 113.642,
+              "en": "Go right ahead"
+            },
+            {
+              "as": 113.643,
+              "ae": 114.655,
+              "en": "and check out first"
+            },
+            {
+              "as": 114.656,
+              "ae": 116.023,
+              "en": "while I hold onto this zine"
+            },
+            {
+              "as": 116.025,
+              "ae": 117.092,
+              "en": "and hop in line right"
+            },
+            {
+              "as": 117.093,
+              "ae": 117.816,
+              "en": "behind you."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "드디어 제 손에 넣었어요! 직원분이 세트 일러스트 책갈피까지 서비스로 끼워 주셨지 뭐예요.",
+          "text": "Officially mine at last! The cashier even tucked a matching illustrated bookmark inside the bag as a little bonus.",
+          "ipa": "/əˈfɪʃəli maɪn æt læst ðə kæˈʃɪr ˈivən tʌkt ə ˈmætʃɪŋ ˈɪləˌstreɪtɪd ˈbʊkmɑrk ɪnˈsaɪd ðə bæɡ æz ə ˈlɪtəl ˈboʊnəs/",
+          "pr": "어피셜리 마인 앳 래스트 더 캐시어리븐 턱터 매칭 일러스트레이티드 북마크 인사이드 더 백 애저 리틀 보너스",
+          "tip": "at last는 '마침내', tuck inside는 '안쪽에 쏙 넣어주다'라는 뜻으로 물건을 건넬 때 생생하게 쓰여요.",
+          "as": 118.154,
+          "ae": 125.487,
+          "blocks": [
+            {
+              "as": 118.164,
+              "ae": 119.754,
+              "en": "Officially mine at last!"
+            },
+            {
+              "as": 120.037,
+              "ae": 122.121,
+              "en": "The cashier even tucked a matching"
+            },
+            {
+              "as": 122.125,
+              "ae": 124.166,
+              "en": "illustrated bookmark inside the bag"
+            },
+            {
+              "as": 124.224,
+              "ae": 125.447,
+              "en": "as a little bonus."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "책갈피까지 챙기셨다니 완전 횡재했네요. 저도 빈손으로 나가기 아쉬워서 에코백이랑 사진집 하나 샀어요.",
+          "text": "Nice score with that bookmark! I couldn't walk out empty-handed either, so I picked up this tote along with my zine.",
+          "ipa": "/naɪs skɔr wɪð ðæt ˈbʊkmɑrk aɪ ˈkʊdənt wɑk aʊt ˈɛmpti ˈhændɪd ˈiðər soʊ aɪ pɪkt ʌp ðɪs toʊt əˈlɔŋ wɪð maɪ ziːn/",
+          "pr": "나이스 스코어 윗 댓 북마크 아이 쿠든 워카웃 엠프티 핸디디더 쏘 아이 픽텁 디스 토우트 얼롱 윗 마이 진",
+          "tip": "walk out empty-handed는 '빈손으로 나가다'라는 관용 표현이며 couldn't는 끝의 t를 약하게 막아 발음해요.",
+          "as": 125.786,
+          "ae": 131.906,
+          "blocks": [
+            {
+              "as": 125.796,
+              "ae": 127.211,
+              "en": "Nice score with that bookmark!"
+            },
+            {
+              "as": 127.493,
+              "ae": 129.374,
+              "en": "I couldn't walk out empty-handed either,"
+            },
+            {
+              "as": 129.656,
+              "ae": 130.767,
+              "en": "so I picked up this tote"
+            },
+            {
+              "as": 130.768,
+              "ae": 131.866,
+              "en": "along with my zine."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 밖에 어느새 부슬비가 내리네요! 하필 우산도 안 챙겨 나왔는데 지하철역까지 막 뛰어야 하나 봐요.",
+          "text": "Oh no, look outside—it started drizzling out of nowhere, and of course I didn't bring an umbrella with me today.",
+          "ipa": "/oʊ noʊ lʊk aʊtˈsaɪd ɪt ˈstɑrtɪd ˈdrɪzlɪŋ aʊt əv ˈnoʊwɛr ænd əv kɔrs aɪ ˈdɪdənt brɪŋ ən ʌmˈbrɛlə wɪð mi təˈdeɪ/",
+          "pr": "오 노 루카웃사이드 잇 스탈티드 드리즐링 아우러브 노웨어 앤더브 코스 아이 디든 브링 언 엄브렐라 윗 미 투데이",
+          "tip": "out of nowhere는 '갑자기 뜬금없이', drizzle은 '보슬비가 내리다'로 비 오는 날 원어민이 자주 써요.",
+          "as": 132.218,
+          "ae": 138.963,
+          "blocks": [
+            {
+              "as": 132.228,
+              "ae": 133.981,
+              "en": "Oh no, look outside"
+            },
+            {
+              "as": 134.263,
+              "ae": 136.106,
+              "en": "it started drizzling out of nowhere,"
+            },
+            {
+              "as": 136.3,
+              "ae": 137.561,
+              "en": "and of course I didn't bring"
+            },
+            {
+              "as": 137.562,
+              "ae": 138.923,
+              "en": "an umbrella with me today."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "마침 잘됐네요, 제가 가방에 여분 접이식 우산을 늘 넣어 다니거든요. 제가 역까지 같이 씌워 드릴게요.",
+          "text": "Lucky for you, I always keep a spare umbrella in my bag, so let me walk you to the subway.",
+          "ipa": "/ˈlʌki fər ju aɪ ˈɔlweɪz kip ə spɛr ʌmˈbrɛlə ɪn maɪ bæɡ soʊ ˈlɛt mi wɑk ju tə ðə ˈsʌbweɪ/",
+          "pr": "럭키 퍼 유 아이 올웨이즈 키퍼 스페어럼브렐라 인 마이 백 쏘 레미 워큐 터 더 서브웨이",
+          "tip": "walk someone to는 '~까지 데려다주다(바래다주다)'라는 뜻이며 walk you는 워큐로 부드럽게 이어 발음해요.",
+          "as": 139.274,
+          "ae": 144.244,
+          "blocks": [
+            {
+              "as": 139.284,
+              "ae": 140.149,
+              "en": "Lucky for you,"
+            },
+            {
+              "as": 140.369,
+              "ae": 141.38,
+              "en": "I always keep a spare"
+            },
+            {
+              "as": 141.381,
+              "ae": 142.524,
+              "en": "umbrella in my bag,"
+            },
+            {
+              "as": 142.782,
+              "ae": 144.204,
+              "en": "so let me walk you to the subway."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "세상에, 원래 그렇게 늘 준비성이 철저하신 거예요, 아니면 저한테 잘 보이려고 일부러 챙기신 거예요?",
+          "text": "Wait, are you always this prepared for everything, or are you just trying to score extra points before Saturday?",
+          "ipa": "/weɪt ɑr ju ˈɔlweɪz ðɪs prɪˈpɛrd fər ˈɛvriθɪŋ ɔr ɑr ju dʒʌst ˈtraɪɪŋ tə skɔr ˈɛkstrə pɔɪnts bɪˈfɔr ˈsætərdeɪ/",
+          "pr": "웨잇 아유 올웨이즈 디스 프리페어드 퍼레브리띵 오아유 저스 트라잉 터 스코어렉스트라 포인츠 비포 새러데이",
+          "tip": "score extra points는 '점수를 따다, 호감을 사다'라는 재치 있는 관용구로 썸 타는 대화에 잘 어울려요.",
+          "as": 144.554,
+          "ae": 150.387,
+          "blocks": [
+            {
+              "as": 144.564,
+              "ae": 146.41,
+              "en": "Wait, are you always this prepared"
+            },
+            {
+              "as": 146.411,
+              "ae": 147.204,
+              "en": "for everything,"
+            },
+            {
+              "as": 147.312,
+              "ae": 148.272,
+              "en": "or are you just trying"
+            },
+            {
+              "as": 148.273,
+              "ae": 150.347,
+              "en": "to score extra points before Saturday?"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "들켰네요! 사실 토요일 저녁 전에 미리 점수 좀 따두려는 작전이었죠. 아, 그 파스타 집 창가 자리 예약 잊지 마세요!",
+          "text": "Caught me red-handed—I'm definitely trying to make a good impression, and don't forget to request a window seat for us.",
+          "ipa": "/kɑt mi rɛd ˈhændɪd aɪm ˈdɛfənətli ˈtraɪɪŋ tə meɪk ə ɡʊd ɪmˈprɛʃən ænd doʊnt fərˈɡɛt tə rɪˈkwɛst ə ˈwɪndoʊ sit fər ʌs/",
+          "pr": "캇 미 레드 핸디드 아임 데퍼너틀리 트라잉 터 메이커 구딤프레션 앤 돈 퍼겟 터 리퀘스트 어 윈도우 싯 포러스",
+          "tip": "catch someone red-handed는 '현장에서 딱 들키다'라는 관용구이고 good impression은 연음으로 구딤프레션이 돼요.",
+          "as": 150.698,
+          "ae": 156.931,
+          "blocks": [
+            {
+              "as": 150.708,
+              "ae": 151.773,
+              "en": "Caught me red-handed"
+            },
+            {
+              "as": 152.043,
+              "ae": 152.941,
+              "en": "I'm definitely trying"
+            },
+            {
+              "as": 152.942,
+              "ae": 154.098,
+              "en": "to make a good impression,"
+            },
+            {
+              "as": 154.431,
+              "ae": 155.066,
+              "en": "and don't forget"
+            },
+            {
+              "as": 155.067,
+              "ae": 156.241,
+              "en": "to request a window seat"
+            },
+            {
+              "as": 156.242,
+              "ae": 156.891,
+              "en": "for us."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "지하철 타자마자 바로 아늑한 2인용 창가 자리로 예약 넣을게요. 참, 토요일 여섯 시면 퇴근하고 오시기에 여유 있겠죠?",
+          "text": "I'll reserve a cozy corner table once I'm on the train—does six still give you enough time to get ready?",
+          "ipa": "/aɪl rɪˈzɜrv ə ˈkoʊzi ˈkɔrnər ˈteɪbəl wʌns aɪm ɑn ðə treɪn dʌz sɪks stɪl ɡɪv ju ɪˈnʌf taɪm tə ɡɛt ˈrɛdi/",
+          "pr": "아일 리저브 어 코우지 코너 테이벌 원사임 온 더 트레인 더즈 식스 스틸 기뷰 이너프 타임 터 겟 레디",
+          "tip": "once I'm on the train은 '기차에 타자마자'란 뜻이고 give you는 연음되어 기뷰처럼 자연스럽게 이어져요.",
+          "as": 157.226,
+          "ae": 162.909,
+          "blocks": [
+            {
+              "as": 157.236,
+              "ae": 158.782,
+              "en": "I'll reserve a cozy corner"
+            },
+            {
+              "as": 158.783,
+              "ae": 160.151,
+              "en": "table once I'm on the train"
+            },
+            {
+              "as": 160.559,
+              "ae": 161.844,
+              "en": "does six still give you enough"
+            },
+            {
+              "as": 161.845,
+              "ae": 162.869,
+              "en": "time to get ready?"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "그럼요, 여섯 시 딱 좋죠. 어차피 제가 설레서 십 분쯤 먼저 도착해 있을지도 몰라요—자, 비 맞기 전에 우산 펴 드릴게요.",
+          "text": "Six sharp works like a charm, and I'll probably arrive early anyway—hold on, let me pop this umbrella open.",
+          "ipa": "/sɪks ʃɑrp wɜrks laɪk ə tʃɑrm ænd aɪl ˈprɑbəbli əˈraɪv ˈɜrli ˈɛniˌweɪ hoʊld ɑn ˈlɛt mi pɑp ðɪs ʌmˈbrɛlə ˈoʊpən/",
+          "pr": "식스 샤프 웍스 라이커 참 앤 아일 프라버블리 어라이브 얼리 애니웨이 홀돈 레미 팝 디스 엄브렐라 오우펀",
+          "tip": "work like a charm은 '기막히게 잘 들어맞다', pop open은 우산 등을 '탁 펴다'라는 생생한 동사구예요.",
+          "as": 163.202,
+          "ae": 169.772,
+          "blocks": [
+            {
+              "as": 163.212,
+              "ae": 164.108,
+              "en": "Six sharp works"
+            },
+            {
+              "as": 164.109,
+              "ae": 164.827,
+              "en": "like a charm,"
+            },
+            {
+              "as": 165.072,
+              "ae": 167.127,
+              "en": "and I'll probably arrive early anyway"
+            },
+            {
+              "as": 167.297,
+              "ae": 168.015,
+              "en": "hold on,"
+            },
+            {
+              "as": 168.247,
+              "ae": 169.732,
+              "en": "let me pop this umbrella open."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그 약속 꼭 지키셔야 해요! 그럼 토요일 여섯 시에 파스타 집 앞에서 봐요, 오늘 책 추천이랑 우산 정말 고마웠어요.",
+          "text": "I'll hold you to that! See you at six this Saturday, Noah—and thanks for saving me from getting soaked today.",
+          "ipa": "/aɪl hoʊld ju tə ðæt si ju æt sɪks ðɪs ˈsætərdeɪ ˈnoʊə ænd θæŋks fər ˈseɪvɪŋ mi frəm ˈɡɛtɪŋ soʊkt təˈdeɪ/",
+          "pr": "아일 홀쥬 터 댓 씨유 앳 식스 디스 새러데이 노아 앤 땡스 퍼 세이빙 미 프럼 게링 소우크트 투데이",
+          "tip": "hold someone to that는 '그 약속 꼭 기억하고 지키게 하다'라는 뜻이며 get soaked는 '비에 흠뻑 젖다'예요.",
+          "as": 170.066,
+          "ae": 176.224,
+          "blocks": [
+            {
+              "as": 170.076,
+              "ae": 171.254,
+              "en": "I'll hold you to that!"
+            },
+            {
+              "as": 171.536,
+              "ae": 172.99,
+              "en": "See you at six this Saturday,"
+            },
+            {
+              "as": 172.992,
+              "ae": 173.599,
+              "en": "Noah"
+            },
+            {
+              "as": 173.624,
+              "ae": 174.922,
+              "en": "and thanks for saving me"
+            },
+            {
+              "as": 174.923,
+              "ae": 176.184,
+              "en": "from getting soaked today."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/soho_02_ja.mp3",
-      "audioDuration": 66.24,
+      "audioDuration": 241.08,
       "lines": [
         {
           "ep": "#01",
@@ -625,12 +1360,697 @@
               "en": "さっさとレジ済ませてきちゃうね！"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "잠깐만요, 계산대 줄이 꽤 기네요. 가는 김에 저도 아까 봐둔 사진집 한 권 같이 챙길게요.",
+          "text": "あ、ちょっと待って、レジ結構並んでるね。ついでに僕もさっき見つけた写真集、一緒に取ってくるよ。",
+          "ipa": "あ、 ちょっと まって、 れじ けっこう ならんでるね。 ついでに ぼくも さっき みつけた しゃしんしゅう、 いっしょに とってくるよ。",
+          "pr": "아, 춋토 맛테, 레지 켓코 나란데루네. 츠이데니 보쿠모 삿키 미츠케타 샤신슈, 잇쇼니 톳테쿠루요.",
+          "tip": "ついでに는 '가는 김에, 겸사겸사'라는 회화 필수 부사이며, 並んでる는 並んでいる의 い 탈락 구어체입니다.",
+          "as": 66.29,
+          "ae": 74.297,
+          "blocks": [
+            {
+              "as": 66.3,
+              "ae": 67.677,
+              "en": "あ、ちょっと待って、"
+            },
+            {
+              "as": 68.01,
+              "ae": 69.54,
+              "en": "レジ結構並んでるね。"
+            },
+            {
+              "as": 70.26,
+              "ae": 72.652,
+              "en": "ついでに僕もさっき見つけた写真集、"
+            },
+            {
+              "as": 72.885,
+              "ae": 74.257,
+              "en": "一緒に取ってくるよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "아 참, 그 파스타 집이 주말 저녁엔 자리가 금방 차서 제가 계산 끝나자마자 바로 예약해 둘게요.",
+          "text": "あ、そういえばあのパスタ屋さん、週末はすぐ埋まっちゃうから、お会計が済んだらすぐ予約しとくね。",
+          "ipa": "あ、 そういえば あの ぱすたやさん、 しゅうまつは すぐ うまっちゃうから、 おかいけいが すんだら すぐ よやくしとくね。",
+          "pr": "아, 소이에바 아노 파스타야상, 슈마츠와 스구 우맛차우카라, 오카이케이가 슨다라 스구 요야쿠시토쿠네.",
+          "tip": "埋まっちゃう는 '예약이 꽉 차버리다'의 구어 축약형이고, 〜しとくね는 〜しておくね('미리 해둘게')의 축약입니다.",
+          "as": 75.064,
+          "ae": 82.222,
+          "blocks": [
+            {
+              "as": 75.074,
+              "ae": 77.364,
+              "en": "あ、そういえばあのパスタ屋さん、"
+            },
+            {
+              "as": 77.584,
+              "ae": 79.527,
+              "en": "週末はすぐ埋まっちゃうから、"
+            },
+            {
+              "as": 79.672,
+              "ae": 82.182,
+              "en": "お会計が済んだらすぐ予約しとくね。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋죠, 혹시 못 먹는 음식 있냐고 물어보려 했는데, 그보다 우리 아직 서로 번호도 모르는 거 알아요?",
+          "text": "助かるよ。アレルギーとかないか聞こうと思ってたんだけど、そういや僕たちまだ連絡先も交換してなかったよね？",
+          "ipa": "たすかるよ。 あれるぎーとか ないか きこうと おもってたんだ けど、 そういや 僕たち まだ れんらくさきも こうかんしてなかったよね？",
+          "pr": "타스카루요. 아레루기토카 나이카 키코토 오못테탄다 케도, 소이야 보쿠타치 마다 렌라쿠사키모 코칸시테나캇타요네?",
+          "tip": "そういや는 そういえば의 구어 축약형으로 '그러고 보니'란 뜻이며, 〜てなかった는 〜ていなかった의 회화체입니다.",
+          "as": 83.018,
+          "ae": 90.901,
+          "blocks": [
+            {
+              "as": 83.028,
+              "ae": 83.831,
+              "en": "助かるよ。"
+            },
+            {
+              "as": 84.526,
+              "ae": 85.668,
+              "en": "アレルギーとかないか"
+            },
+            {
+              "as": 85.668,
+              "ae": 87.193,
+              "en": "聞こうと思ってたんだけど、"
+            },
+            {
+              "as": 87.513,
+              "ae": 89.406,
+              "en": "そういや僕たちまだ連絡先も"
+            },
+            {
+              "as": 89.406,
+              "ae": 90.861,
+              "en": "交換してなかったよね？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 진짜 그렇네요! 두 번이나 우연히 마주쳐 놓고 정작 연락처도 없이 헤어질 뻔했잖아요.",
+          "text": "あっ、ほんとだ！二度も偶然会ってるのに、肝心の連絡先を知らないままバイバイするとこだったね。",
+          "ipa": "あっ、 ほんとだ！ にども ぐうぜん あってるのに、 かんじんの れんらくさきを しらない まま ばいばいするとこだったね。",
+          "pr": "앗, 혼토다! 니도모 구젠 앗테루노니, 칸진노 렌라쿠사키오 시라나이 마마 바이바이스루토코닷타네.",
+          "tip": "〜するとこだった는 〜するところだった('~할 뻔했다')의 구어 축약형으로 아쉬움이나 아찔함을 나타낼 때 자주 써요.",
+          "as": 91.709,
+          "ae": 99.529,
+          "blocks": [
+            {
+              "as": 91.719,
+              "ae": 92.809,
+              "en": "あっ、ほんとだ！"
+            },
+            {
+              "as": 93.617,
+              "ae": 95.421,
+              "en": "二度も偶然会ってるのに、"
+            },
+            {
+              "as": 95.629,
+              "ae": 97.84,
+              "en": "肝心の連絡先を知らないまま"
+            },
+            {
+              "as": 97.841,
+              "ae": 99.489,
+              "en": "バイバイするとこだったね。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "제 번호로 방금 문자 하나 보냈으니 저장해 두세요. 그나저나 앞사람이 선물 포장을 잔뜩 하느라 줄이 안 줄어드네요.",
+          "text": "ほら、今メッセージ送ったから登録しといて。それにしても前の人がギフト包装頼んでて、列ぜんぜん進まないね。",
+          "ipa": "ほら、 いま めっせーじ おくったから とうろくしといて。 それにしても まえの ひとが ぎふと ほうそう たのんでて、 れつ ぜんぜん すすまないね。",
+          "pr": "호라, 이마 멧세지 오쿳타카라 토로쿠시토이테. 소레니시테모 마에노 히토가 기푸토 호소 타논데테, 레츠 젠젠 스스마나이네.",
+          "tip": "登録しといて는 登録しておいて('저장해 둬')의 축약이며 それにしても는 '그건 그렇고, 그나저나'라는 전환 표현입니다.",
+          "as": 100.322,
+          "ae": 108.93,
+          "blocks": [
+            {
+              "as": 100.332,
+              "ae": 102.46,
+              "en": "ほら、今メッセージ送ったから"
+            },
+            {
+              "as": 102.46,
+              "ae": 103.46,
+              "en": "登録しといて。"
+            },
+            {
+              "as": 104.18,
+              "ae": 105.563,
+              "en": "それにしても前の人が"
+            },
+            {
+              "as": 105.569,
+              "ae": 106.984,
+              "en": "ギフト包装頼んでて、"
+            },
+            {
+              "as": 107.342,
+              "ae": 108.889,
+              "en": "列ぜんぜん進まないね。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그러게요, 괜히 멀뚱히 서 있기 심심하니까 기다리는 동안 바로 옆 엽서 코너나 구경할래요?",
+          "text": "ほんとだね、ただ突っ立ってるのも退屈だし、待ってるあいだすぐ横のポストカード売り場でも覗いてみない？",
+          "ipa": "ほんとだね、 ただ つったってるのも たいくつだし、 まってる あいだ すぐ よこの ぽすとかーど うりばでも のぞいてみない？",
+          "pr": "혼토다네, 타다 츳탓테루노모 타이쿠츠다시, 맛테루 아이다 스구 요코노 포스토카도 우리바데모 노조이테미나이?",
+          "tip": "突っ立つ(つったつ)는 '우두커니 서 있다'라는 생생한 구어 동사이고 〜てみない？는 가볍게 권유할 때 쓰입니다.",
+          "as": 109.659,
+          "ae": 117.091,
+          "blocks": [
+            {
+              "as": 109.669,
+              "ae": 110.496,
+              "en": "ほんとだね、"
+            },
+            {
+              "as": 110.704,
+              "ae": 112.959,
+              "en": "ただ突っ立ってるのも退屈だし、"
+            },
+            {
+              "as": 113.104,
+              "ae": 115.027,
+              "en": "待ってるあいだすぐ横のポスト"
+            },
+            {
+              "as": 115.028,
+              "ae": 117.052,
+              "en": "カード売り場でも覗いてみない？"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋아요, 아까부터 궁금했는데 클라라 씨는 평소에 어떤 일러스트나 그림을 직접 그리세요?",
+          "text": "いいね！さっきから気になってたんだけど、クララちゃんって普段はどんなイラストや絵を描いたりしてるの？",
+          "ipa": "いいね！ さっきから きになってたんだけど、 クララちゃんって ふだんは どんな いらすとや えを かいたりしてるの？",
+          "pr": "이네! 삿키카라 키니 낫테탄다케도, 쿠라라찬테 후단와 돈나 이라스토야 에오 카이타리시테루노?",
+          "tip": "〜って는 친근한 호칭 뒤에서 주제를 띄우는 구어 조사이며 〜たりしてるの？는 부담 없이 취향이나 일상을 물을 때 써요.",
+          "as": 117.89,
+          "ae": 124.523,
+          "blocks": [
+            {
+              "as": 117.9,
+              "ae": 120.927,
+              "en": "いいね！さっきから気になってたんだけど、"
+            },
+            {
+              "as": 121.222,
+              "ae": 122.451,
+              "en": "クララちゃんって普段は"
+            },
+            {
+              "as": 122.454,
+              "ae": 124.483,
+              "en": "どんなイラストや絵を描いたりしてるの？"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "요즘엔 비 오는 날의 소호 골목이나 동네 카페를 주로 스케치해요. 슬럼프가 와서 새 영감이 필요했거든요.",
+          "text": "最近は雨の日のソーホーの路地とか静かなカフェをよく描いてるよ。スランプ気味で新しい刺激が欲しかったんだ。",
+          "ipa": "さいきんは あめの ひの そーほーの ろじとか しずかな かふぇを よく かいてるよ。 すらんぷぎみで あたらしい しげきが ほしかったんだ。",
+          "pr": "사이킨와 아메노 히노 소호노 로지토카 시즈카나 카페오 요쿠 카이테루요. 스람푸기미데 아타라시 시게키가 호시캇탄다.",
+          "tip": "〜気味(ぎみ)는 '약간 ~한 기미, ~한 편'이라는 접미사로 スランプ気味('슬럼프 기운')처럼 자연스럽게 쓰입니다.",
+          "as": 125.259,
+          "ae": 134.079,
+          "blocks": [
+            {
+              "as": 125.269,
+              "ae": 127.933,
+              "en": "最近は雨の日のソーホーの路地とか"
+            },
+            {
+              "as": 127.935,
+              "ae": 130.097,
+              "en": "静かなカフェをよく描いてるよ。"
+            },
+            {
+              "as": 130.904,
+              "ae": 132.99,
+              "en": "スランプ気味で新しい刺激が"
+            },
+            {
+              "as": 132.991,
+              "ae": 134.039,
+              "en": "欲しかったんだ。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "멋지네요! 실례가 안 된다면 이번 토요일에 식사한 뒤에 노트에 그린 스케치 몇 장 구경할 수 있을까요?",
+          "text": "それ素敵だね！もし嫌じゃなければ、土曜のご飯のあとでそのスケッチブック少し見せてもらえないかな？",
+          "ipa": "それ すてきだね！ もし いやじゃなければ、 どようの ごはんの あとで その すけっちぶっく すこし みせて もらえないかな？",
+          "pr": "소레 스테키다네! 모시 이야쟈나케레바, 도요노 고한노 아토데 소노 스켓치북쿠 스코시 미세테 모라에나이카나?",
+          "tip": "もし嫌じゃなければ는 친한 사이에서 조심스럽게 부탁할 때 쓰며 〜てもらえないかな？는 부드러운 요청 표현입니다.",
+          "as": 134.882,
+          "ae": 142.114,
+          "blocks": [
+            {
+              "as": 134.892,
+              "ae": 135.882,
+              "en": "それ素敵だね！"
+            },
+            {
+              "as": 136.627,
+              "ae": 137.794,
+              "en": "もし嫌じゃなければ、"
+            },
+            {
+              "as": 138.214,
+              "ae": 140.144,
+              "en": "土曜のご飯のあとでそのスケッチ"
+            },
+            {
+              "as": 140.144,
+              "ae": 142.075,
+              "en": "ブック少し見せてもらえないかな？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "갑자기 그렇게 말씀하시니 쑥스럽네요. 연습장 낙서 보고 웃지 않겠다고 약속하면 몇 장 가져갈게요—어, 우리 차례예요!",
+          "text": "急にそんなこと言われたら照れるよ。ラフ描きでも笑わないって約束してくれたら持ってくるね——あ、次うちらの番だ！",
+          "ipa": "きゅうに そんな こと いわれたら てれるよ。 らふがきでも わらわないって やくそくしてくれたら もってくるね—— あ、 つぎ うちらの ばんだ！",
+          "pr": "큐니 손나 코토 이와레타라 테레루요. 라후가키데모 와라와나잇테 야쿠소쿠시테쿠레타라 못테쿠루네—— 아, 츠기 우치라노 반다!",
+          "tip": "照れる는 '쑥스러워하다, 부끄러워하다', うちら는 친근한 사이에서 쓰는 '우리들'이라는 캐주얼한 회화 표현입니다.",
+          "as": 142.875,
+          "ae": 151.982,
+          "blocks": [
+            {
+              "as": 142.885,
+              "ae": 145.262,
+              "en": "急にそんなこと言われたら照れるよ。"
+            },
+            {
+              "as": 146.07,
+              "ae": 148.556,
+              "en": "ラフ描きでも笑わないって約束して"
+            },
+            {
+              "as": 148.557,
+              "ae": 150.387,
+              "en": "くれたら持ってくるね——あ、"
+            },
+            {
+              "as": 150.595,
+              "ae": 151.942,
+              "en": "次うちらの番だ！"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "먼저 가셔서 책 계산하세요, 저도 사진집 얼른 들고 바로 뒤따라갈 테니까요.",
+          "text": "先に行って会計済ませてきなよ、僕もその写真集持ってすぐ後ろに並ぶからさ。",
+          "ipa": "さきに いって かいけい すませてきなよ、 ぼくも その しゃしんしゅう もって すぐ うしろに ならぶからさ。",
+          "pr": "사키니 잇테 카이케이 스마세테키나요, 보쿠모 소노 샤신슈 못테 스구 우시로니 나라부카라사.",
+          "tip": "〜きなよ는 〜きなさいよ의 부드러운 반말 축약으로 가까운 상대에게 가볍게 권할 때 자주 씁니다.",
+          "as": 152.786,
+          "ae": 158.343,
+          "blocks": [
+            {
+              "as": 152.796,
+              "ae": 154.874,
+              "en": "先に行って会計済ませてきなよ、"
+            },
+            {
+              "as": 155.106,
+              "ae": 156.661,
+              "en": "僕もその写真集持って"
+            },
+            {
+              "as": 156.661,
+              "ae": 158.304,
+              "en": "すぐ後ろに並ぶからさ。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "드디어 제 손에 넣었어요! 직원분이 세트 일러스트 책갈피까지 서비스로 끼워 주셨지 뭐예요.",
+          "text": "ついに私のものになった！店員さんがお揃いのイラストしおりまでおまけで挟んでくれたんだよ。",
+          "ipa": "ついに わたしの ものに なった！ てんいんさんが おそろいの いらすと しおりまで おまけで はさんでくれたんだよ。",
+          "pr": "츠이니 와타시노 모노니 낫타! 텐인산가 오소로이노 이라스토 시오리마데 오마케데 하산데쿠레탄다요.",
+          "tip": "お揃い(おそろい)는 '같은 디자인, 세트', おまけで는 '덤으로, 서비스로'라는 일상 회화 필수 어휘입니다.",
+          "as": 159.089,
+          "ae": 166.371,
+          "blocks": [
+            {
+              "as": 159.099,
+              "ae": 160.964,
+              "en": "ついに私のものになった！"
+            },
+            {
+              "as": 161.771,
+              "ae": 164.332,
+              "en": "店員さんがお揃いのイラストしおりまで"
+            },
+            {
+              "as": 164.333,
+              "ae": 166.331,
+              "en": "おまけで挟んでくれたんだよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "책갈피까지 챙기셨다니 완전 횡재했네요. 저도 빈손으로 나가기 아쉬워서 에코백이랑 사진집 하나 샀어요.",
+          "text": "しおりまで付いてくるなんて大当たりだね。僕も手ぶらで帰るのがもったいなくて、エコバッグと写真集買っちゃった。",
+          "ipa": "しおりまで ついてくるなんて おおあたりだね。 ぼくも てぶらで かえるのが もったいなくて、 えこばっぐと しゃしんしゅう かっちゃった。",
+          "pr": "시오리마데 츠이테쿠루난테 오아타리다네. 보쿠모 테부라데 카에루노가 못타이나쿠테, 에코밧구토 샤신슈 캇챳타.",
+          "tip": "手ぶら(てぶら)는 '빈손으로'라는 관용 명사이며, 〜ちゃった는 의도치 않게 소비했을 때의 귀여운 어감을 줍니다.",
+          "as": 167.162,
+          "ae": 175.019,
+          "blocks": [
+            {
+              "as": 167.172,
+              "ae": 168.193,
+              "en": "しおりまで付いて"
+            },
+            {
+              "as": 168.194,
+              "ae": 169.587,
+              "en": "くるなんて大当たりだね。"
+            },
+            {
+              "as": 170.307,
+              "ae": 171.725,
+              "en": "僕も手ぶらで帰るのが"
+            },
+            {
+              "as": 171.725,
+              "ae": 172.562,
+              "en": "もったいなくて、"
+            },
+            {
+              "as": 172.894,
+              "ae": 174.98,
+              "en": "エコバッグと写真集買っちゃった。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 밖에 어느새 부슬비가 내리네요! 하필 우산도 안 챙겨 나왔는데 지하철역까지 막 뛰어야 하나 봐요.",
+          "text": "あれ、外いつの間にか小雨が降ってるよ！あいにく傘も持ってきてないし、駅までダッシュするしかないかな。",
+          "ipa": "あれ、 そと いつのまにか こさめが ふってるよ！ あいにく かさも もってきてないし、 えきまで だっしゅ するしか ないかな。",
+          "pr": "아레, 소토 이츠노마니카 코사메가 훗테루요! 아이니쿠 카사모 못테키테나이시, 에키마데 닷슈 스루시카 나이카나.",
+          "tip": "いつの間にか는 '어느새', あいにく는 '공교롭게도, 하필'이라는 뜻으로 예상치 못한 상황에서 자연스럽게 쓰입니다.",
+          "as": 175.769,
+          "ae": 184.126,
+          "blocks": [
+            {
+              "as": 175.779,
+              "ae": 178.794,
+              "en": "あれ、外いつの間にか小雨が降ってるよ！"
+            },
+            {
+              "as": 179.638,
+              "ae": 181.669,
+              "en": "あいにく傘も持ってきてないし、"
+            },
+            {
+              "as": 181.939,
+              "ae": 184.086,
+              "en": "駅までダッシュするしかないかな。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "마침 잘됐네요, 제가 가방에 여분 접이식 우산을 늘 넣어 다니거든요. 제가 역까지 같이 씌워 드릴게요.",
+          "text": "ちょうどよかった、カバンに予備の折りたたみ傘いつも入れてるんだ。よかったら駅まで一緒に入ってく？",
+          "ipa": "ちょうど よかった、 かばんに よびの おりたたみがさ いつも いれてるんだ。 よかったら えきまで いっしょに はいってく？",
+          "pr": "초도 요캇타, 카반니 요비노 오리타타미가사 이츠모 이레테룬다. 요캇타라 에키마데 잇쇼니 하잇테쿠?",
+          "tip": "折りたたみ傘는 '접이식 우산'이며 入ってく？는 入って行く？('같이 쓰고 갈래?')의 자연스러운 구어 축약입니다.",
+          "as": 184.922,
+          "ae": 191.68,
+          "blocks": [
+            {
+              "as": 184.932,
+              "ae": 185.847,
+              "en": "ちょうどよかった、"
+            },
+            {
+              "as": 186.167,
+              "ae": 187.485,
+              "en": "カバンに予備の折りたたみ"
+            },
+            {
+              "as": 187.485,
+              "ae": 188.835,
+              "en": "傘いつも入れてるんだ。"
+            },
+            {
+              "as": 189.517,
+              "ae": 191.64,
+              "en": "よかったら駅まで一緒に入ってく？"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "세상에, 원래 그렇게 늘 준비성이 철저하신 거예요, 아니면 저한테 잘 보이려고 일부러 챙기신 거예요?",
+          "text": "ええっ、いつもそんなに準備万端なの？それとも土曜の前にポイント稼ぎしようとしてるのかな？",
+          "ipa": "ええっ、 いつも そんなに じゅんび ばんたんなの？ それとも どようの まえに ぽいんと かせぎ しようと してるのかな？",
+          "pr": "에엣, 이츠모 손나니 준비 반탄나노? 소레토모 도요노 마에니 포인토 카세기 시요토 시테루노카나?",
+          "tip": "準備万端(じゅんびばんたん)은 '준비 만전', ポイント稼ぎ는 '점수 따기'라는 뜻으로 장난스럽게 놀릴 때 좋아요.",
+          "as": 192.497,
+          "ae": 200.104,
+          "blocks": [
+            {
+              "as": 192.507,
+              "ae": 195.434,
+              "en": "ええっ、いつもそんなに準備万端なの？"
+            },
+            {
+              "as": 196.242,
+              "ae": 198.24,
+              "en": "それとも土曜の前にポイント"
+            },
+            {
+              "as": 198.241,
+              "ae": 200.064,
+              "en": "稼ぎしようとしてるのかな？"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "들켰네요! 사실 토요일 저녁 전에 미리 점수 좀 따두려는 작전이었죠. 아, 그 파스타 집 창가 자리 예약 잊지 마세요!",
+          "text": "バレちゃったか！土曜の夜に向けてちょっとでも好印象残したくてさ。あ、パスタ屋の窓際の席、忘れずにね！",
+          "ipa": "ばれちゃったか！ どようの よるに むけて ちょっとでも こういんしょう のこしたくてさ。 あ、 ぱすたやの まどぎわの せき、 わすれずにね！",
+          "pr": "바레챳타카! 도요노 요루니 무케테 춋토데모 코인쇼 노코시타쿠테사. 아, 파스타야노 마도기와노 세키, 와스레즈니네!",
+          "tip": "バレる는 '들키다'의 구어 동사이고, 忘れずにね는 忘れないでね보다 한결 세련되고 다정한 당부 표현입니다.",
+          "as": 200.906,
+          "ae": 210.139,
+          "blocks": [
+            {
+              "as": 200.916,
+              "ae": 201.819,
+              "en": "バレちゃったか！"
+            },
+            {
+              "as": 202.551,
+              "ae": 203.695,
+              "en": "土曜の夜に向けて"
+            },
+            {
+              "as": 203.714,
+              "ae": 207.119,
+              "en": "ちょっとでも好印象残したくてさ。あ、"
+            },
+            {
+              "as": 207.264,
+              "ae": 208.919,
+              "en": "パスタ屋の窓際の席、"
+            },
+            {
+              "as": 209.126,
+              "ae": 210.099,
+              "en": "忘れずにね！"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "지하철 타자마자 바로 아늑한 2인용 창가 자리로 예약 넣을게요. 참, 토요일 여섯 시면 퇴근하고 오시기에 여유 있겠죠?",
+          "text": "電車に乗ったらすぐ居心地のいい窓際の二人席押さえとくね。ねえ、土曜の六時って準備して来るのに余裕ある？",
+          "ipa": "でんしゃに のったら すぐ いごこちの いい まどぎわの ふたりせき おさえとくね。 ねえ、 どようの ろくじって じゅんびして くるのに よゆう ある？",
+          "pr": "덴샤니 놋타라 스구 이고코치노 이 마도기와노 후타리세키 오사에토쿠네. 네에, 도요노 로쿠짓테 준비시테 쿠루노니 요유 아루?",
+          "tip": "席を押さえる는 '자리를 미리 잡다(예약하다)'라는 고급 구어 표현이며 余裕ある？는 '시간 여유가 있어?'란 뜻입니다.",
+          "as": 210.915,
+          "ae": 219.86,
+          "blocks": [
+            {
+              "as": 210.925,
+              "ae": 212.821,
+              "en": "電車に乗ったらすぐ居心地の"
+            },
+            {
+              "as": 212.822,
+              "ae": 216.49,
+              "en": "いい窓際の二人席押さえとくね。ねえ、"
+            },
+            {
+              "as": 216.698,
+              "ae": 218.421,
+              "en": "土曜の六時って準備して"
+            },
+            {
+              "as": 218.422,
+              "ae": 219.82,
+              "en": "来るのに余裕ある？"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "그럼요, 여섯 시 딱 좋죠. 어차피 제가 설레서 십 분쯤 먼저 도착해 있을지도 몰라요—자, 비 맞기 전에 우산 펴 드릴게요.",
+          "text": "もちろん、六時ちょうどで完璧だよ。どうせ僕、十分前には着いてると思うし——ほら、濡れる前に傘さしてあげるね。",
+          "ipa": "もちろん、 ろくじ ちょうどで かんぺきだよ。 どうせ 僕、 じゅっぷんまえには ついてると おもうし—— ほら、 ぬれる まえに かさ さしてあげるね。",
+          "pr": "모치론, 로쿠지 초도데 칸페키다요. 도세 보쿠, 쥼뿐마에니와 츠이테루토 오모우시—— 호라, 누레루 마에니 카사 사시테아게루네.",
+          "tip": "傘をさす는 '우산을 쓰다(펴다)'라는 고정 연어이며, どうせ는 '어차피'라는 뜻으로 편한 말투에 자연스럽게 녹아듭니다.",
+          "as": 220.658,
+          "ae": 229.903,
+          "blocks": [
+            {
+              "as": 220.668,
+              "ae": 221.308,
+              "en": "もちろん、"
+            },
+            {
+              "as": 221.653,
+              "ae": 223.346,
+              "en": "六時ちょうどで完璧だよ。"
+            },
+            {
+              "as": 224.053,
+              "ae": 224.858,
+              "en": "どうせ僕、"
+            },
+            {
+              "as": 225.178,
+              "ae": 226.039,
+              "en": "十分前には"
+            },
+            {
+              "as": 226.04,
+              "ae": 227.846,
+              "en": "着いてると思うし——ほら、"
+            },
+            {
+              "as": 228.053,
+              "ae": 229.863,
+              "en": "濡れる前に傘さしてあげるね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그 약속 꼭 지키셔야 해요! 그럼 토요일 여섯 시에 파스타 집 앞에서 봐요, 오늘 책 추천이랑 우산 정말 고마웠어요.",
+          "text": "その言葉、忘れないからね！じゃあ今週の土曜六時にね、ノアくん——今日は素敵な本と傘、本当にありがとう。",
+          "ipa": "その ことば、 わすれないからね！ じゃあ こんしゅうの どよう ろくじにね、 のあくん—— きょうは すてきな ほんと かさ、 ほんとうに ありがとう。",
+          "pr": "소노 코토바, 와스레나이카라네! 쟈 콘슈노 도요 로쿠지니네, 노아쿤—— 쿄와 스테키나 혼토 카사, 혼토니 아리가토.",
+          "tip": "その言葉、忘れないからね는 '방금 한 약속 꼭 지켜야 해'라는 다정한 다짐이며 여운을 남기는 엔딩 표현입니다.",
+          "as": 230.619,
+          "ae": 240.339,
+          "blocks": [
+            {
+              "as": 230.629,
+              "ae": 231.457,
+              "en": "その言葉、"
+            },
+            {
+              "as": 231.664,
+              "ae": 232.857,
+              "en": "忘れないからね！"
+            },
+            {
+              "as": 233.664,
+              "ae": 235.844,
+              "en": "じゃあ今週の土曜六時にね、"
+            },
+            {
+              "as": 236.139,
+              "ae": 238.757,
+              "en": "ノアくん——今日は素敵な本と傘、"
+            },
+            {
+              "as": 238.939,
+              "ae": 240.299,
+              "en": "本当にありがとう。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/soho_02_zh.mp3",
-      "audioDuration": 62.35,
+      "audioDuration": 218.9,
       "lines": [
         {
           "ep": "#01",
@@ -919,6 +2339,696 @@
               "as": 60.456,
               "ae": 61.841,
               "en": "免得被别人买走！"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "잠깐만요, 계산대 줄이 꽤 기네요. 가는 김에 저도 아까 봐둔 사진집 한 권 같이 챙길게요.",
+          "text": "哎等一下，收银台排了好长一队呢，顺便我也把刚才看中的那本摄影集拿过来吧。",
+          "ipa": "Āi děng yíxià, shōuyíntái pái le hǎo cháng yí duì ne, shùnbiàn wǒ yě bǎ gāngcái kànzhòng de nà běn shèyǐngjí ná guòlai ba.",
+          "pr": "아이 덩 이샤, 쇼우인타이 파일러 하오 창 이 두이 너, 슌볜 워 예 바 강차이 칸쭝 더 나 번 써잉지 나 궈라이 바.",
+          "tip": "顺便은 '하는 김에'라는 뜻이고, 看中(kànzhòng)은 '마음에 들다, 찜하다'로 쇼핑·서점 상황에서 자주 쓰여요.",
+          "as": 62.402,
+          "ae": 68.447,
+          "blocks": [
+            {
+              "as": 62.412,
+              "ae": 63.139,
+              "en": "哎等一下，"
+            },
+            {
+              "as": 63.385,
+              "ae": 64.977,
+              "en": "收银台排了好长一队呢，"
+            },
+            {
+              "as": 65.272,
+              "ae": 66.927,
+              "en": "顺便我也把刚才看中的"
+            },
+            {
+              "as": 66.96,
+              "ae": 68.407,
+              "en": "那本摄影集拿过来吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "아 참, 그 파스타 집이 주말 저녁엔 자리가 금방 차서 제가 계산 끝나자마자 바로 예약해 둘게요.",
+          "text": "哎对了，那家意面馆周末晚上特别容易满座，等我结完账就赶紧把位子订上吧。",
+          "ipa": "Āi duì le, nà jiā yìmiànguǎn zhōumò wǎnshang tèbié róngyì mǎnzuò, děng wǒ jiéwán zhàng jiù gǎnjǐn bǎ wèizi dìngshàng ba.",
+          "pr": "아이 두일러, 나 쟈 이몐관 쪼우모 완샹 터비에 롱이 만쭤, 덩 워 지에완 짱 지우 간진 바 웨이즈 딩샹 바.",
+          "tip": "对了는 말머리를 돌릴 때 '참, 그러고 보니'로 쓰며, 订上(dìngshàng)은 '미리 예약해 두다'라는 결과보어 표현입니다.",
+          "as": 69.242,
+          "ae": 76.1,
+          "blocks": [
+            {
+              "as": 69.252,
+              "ae": 71.523,
+              "en": "哎对了，那家意面馆周末"
+            },
+            {
+              "as": 71.524,
+              "ae": 73.055,
+              "en": "晚上特别容易满座，"
+            },
+            {
+              "as": 73.337,
+              "ae": 74.916,
+              "en": "等我结完账就赶紧"
+            },
+            {
+              "as": 74.918,
+              "ae": 76.059,
+              "en": "把位子订上吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋죠, 혹시 못 먹는 음식 있냐고 물어보려 했는데, 그보다 우리 아직 서로 번호도 모르는 거 알아요?",
+          "text": "太贴心了，我还想问你有没有忌口呢，话说回来，我们俩好像连彼此的电话都还没留呢吧？",
+          "ipa": "Tài tiēxīn le, wǒ hái xiǎng wèn nǐ yǒu méiyǒu jìkǒu ne, huà shuō huílái, wǒmen liǎ hǎoxiàng lián bǐcǐ de diànhuà dōu hái méi liú ne ba?",
+          "pr": "타이 티에신 러, 워 하이 샹 원 니 요우 메이요우 지코우 너, 화 슈어 후이라이, 워먼 랴 하오샹 리엔 비츠 더 디엔화 도우 하이 메이 리우 너 바?",
+          "tip": "忌口(jìkǒu)는 '가리는 음식'을 묻는 실전 표현이고, 话说回来는 '그건 그렇고, 말이 나와서 말인데'라는 연결구예요.",
+          "as": 76.61,
+          "ae": 83.63,
+          "blocks": [
+            {
+              "as": 76.62,
+              "ae": 77.61,
+              "en": "太贴心了，"
+            },
+            {
+              "as": 77.93,
+              "ae": 79.897,
+              "en": "我还想问你有没有忌口呢，"
+            },
+            {
+              "as": 80.118,
+              "ae": 80.873,
+              "en": "话说回来，"
+            },
+            {
+              "as": 81.23,
+              "ae": 82.403,
+              "en": "我们俩好像连彼此的"
+            },
+            {
+              "as": 82.404,
+              "ae": 83.59,
+              "en": "电话都还没留呢吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 진짜 그렇네요! 두 번이나 우연히 마주쳐 놓고 정작 연락처도 없이 헤어질 뻔했잖아요.",
+          "text": "哎呀，还真是！咱俩都偶遇两回了，结果连个联系方式都没留就差点各自散了。",
+          "ipa": "Āiyā, hái zhēn shì! Zánliǎ dōu ǒuyù liǎng huí le, jiéguǒ lián ge liánxì fāngshì dōu méi liú jiù chàdiǎn gèzì sàn le.",
+          "pr": "아이야, 하이 쩐 쓰! 잔랴 도우 오우위 량 후이 러, 지에궈 리엔 거 리엔시 팡쓰 도우 메이 리우 지우 차디엔 거즈 산 러.",
+          "tip": "咱俩(zánliǎ)는 '우리 둘', 差点(chàdiǎn)은 '하마터면 ~할 뻔했다'라는 뜻으로 친근한 구어체에서 매우 자주 쓰입니다.",
+          "as": 84.434,
+          "ae": 91.817,
+          "blocks": [
+            {
+              "as": 84.444,
+              "ae": 85.996,
+              "en": "哎呀，还真是！"
+            },
+            {
+              "as": 86.466,
+              "ae": 87.996,
+              "en": "咱俩都偶遇两回了，"
+            },
+            {
+              "as": 88.291,
+              "ae": 90.022,
+              "en": "结果连个联系方式都"
+            },
+            {
+              "as": 90.022,
+              "ae": 91.776,
+              "en": "没留就差点各自散了。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "제 번호로 방금 문자 하나 보냈으니 저장해 두세요. 그나저나 앞사람이 선물 포장을 잔뜩 하느라 줄이 안 줄어드네요.",
+          "text": "喏，刚给你发了条短信，你存一下吧。话说前面那位一次包这么多礼物，这队怕是一时半会儿动不了啦。",
+          "ipa": "Nuò, gāng gěi nǐ fā le tiáo duǎnxìn, nǐ cún yíxià ba. Huàshuō qiánmiàn nà wèi yícì bāo zhème duō lǐwù, zhè duì pàshì yìshí bànhuìr dòngbuliǎo la.",
+          "pr": "누어, 강 게이 니 팔러 탸오 두안신, 니 춘 이샤 바. 화슈어 치엔몐 나 웨이 이츠 바오 쩌머 두어 리우, 쩌 두이 파쓰 이쓰 반후얼 둥부랴오 라.",
+          "tip": "一时半会儿는 '당분간, 금방은'이라는 구어 관용구이며 动不了(dòngbuliǎo)는 '움직일 수 없다'라는 가능보어입니다.",
+          "as": 92.33,
+          "ae": 100.65,
+          "blocks": [
+            {
+              "as": 92.34,
+              "ae": 94.455,
+              "en": "喏，刚给你发了条短信，"
+            },
+            {
+              "as": 94.737,
+              "ae": 95.63,
+              "en": "你存一下吧。"
+            },
+            {
+              "as": 96.112,
+              "ae": 97.155,
+              "en": "话说前面那位一次"
+            },
+            {
+              "as": 97.155,
+              "ae": 98.18,
+              "en": "包这么多礼物，"
+            },
+            {
+              "as": 98.513,
+              "ae": 100.61,
+              "en": "这队怕是一时半会儿动不了啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그러게요, 괜히 멀뚱히 서 있기 심심하니까 기다리는 동안 바로 옆 엽서 코너나 구경할래요?",
+          "text": "可不是嘛，在这儿干站着也挺无聊的，趁着等位的功夫，咱去旁边逛逛明信片架怎么样？",
+          "ipa": "Kěbúshì ma, zài zhèr gān zhànzhe yě tǐng wúliáo de, chènzhe děngwèi de gōngfu, zán qù pángbiān guàngguang míngxìnpiàn jià zěnmeyàng?",
+          "pr": "커부쓰 마, 짜이 쩔 간 짠저 예 팅 우랴오 더, 천저 덩웨이 더 쿵푸, 잔 취 팡볜 광광 밍신피엔 쟈 전머양?",
+          "tip": "可不是嘛는 상대 말에 적극 동의하는 '그러게 말이에요'란 뜻이고 干站着는 '아무것도 안 하고 멀뚱히 서 있다'입니다.",
+          "as": 101.45,
+          "ae": 108.883,
+          "blocks": [
+            {
+              "as": 101.46,
+              "ae": 102.275,
+              "en": "可不是嘛，"
+            },
+            {
+              "as": 102.583,
+              "ae": 104.75,
+              "en": "在这儿干站着也挺无聊的，"
+            },
+            {
+              "as": 104.945,
+              "ae": 106.213,
+              "en": "趁着等位的功夫，"
+            },
+            {
+              "as": 106.358,
+              "ae": 108.843,
+              "en": "咱去旁边逛逛明信片架怎么样？"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "좋아요, 아까부터 궁금했는데 클라라 씨는 평소에 어떤 일러스트나 그림을 직접 그리세요?",
+          "text": "好啊，其实我刚才就想问了，克拉拉你平时自己都喜欢画些什么风格的插画呀？",
+          "ipa": "Hǎo a, qíshí wǒ gāngcái jiù xiǎng wèn le, Kèlālā nǐ píngshí zìjǐ dōu xǐhuan huà xiē shénme fēnggé de chāhuà ya?",
+          "pr": "하오 아, 치쓰 워 강차이 지우 샹 원 러, 커라라 니 핑쓰 즈지 도우 시환 화 시에 선머 펑거 더 차화 야?",
+          "tip": "画些(huà xiē)의 些는 '조금, 여러 가지'라는 가벼운 어감을 더해주며 문장 끝 呀(ya)로 다정한 질문 톤을 살려요.",
+          "as": 109.394,
+          "ae": 115.152,
+          "blocks": [
+            {
+              "as": 109.404,
+              "ae": 111.707,
+              "en": "好啊，其实我刚才就想问了，"
+            },
+            {
+              "as": 111.914,
+              "ae": 113.7,
+              "en": "克拉拉你平时自己都喜欢"
+            },
+            {
+              "as": 113.701,
+              "ae": 115.112,
+              "en": "画些什么风格的插画呀？"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "요즘엔 비 오는 날의 소호 골목이나 동네 카페를 주로 스케치해요. 슬럼프가 와서 새 영감이 필요했거든요.",
+          "text": "最近我常画下雨天的苏豪小巷和安静的咖啡馆，前阵子有点卡壳了，正好需要找点新灵感。",
+          "ipa": "Zuìjìn wǒ cháng huà xiàyǔtiān de Sūháo xiǎoxiàng hé ānjìng de kāfēiguǎn, qiánzhènzi yǒudiǎn kǎké le, zhènghǎo xūyào zhǎo diǎn xīn línggǎn.",
+          "pr": "쭈이진 워 창 화 샤위티엔 더 쑤하오 샤오샹 허 안징 더 카페이관, 치엔쩐즈 요우디엔 카커 러, 쩡하오 쉬야오 자오 디엔 신 링간.",
+          "tip": "卡壳(kǎké)는 원래 총알이 걸린다는 뜻에서 나와 회화에서 '생각이나 작업이 막히다, 슬럼프가 오다'로 널리 쓰여요.",
+          "as": 115.946,
+          "ae": 123.916,
+          "blocks": [
+            {
+              "as": 115.956,
+              "ae": 117.902,
+              "en": "最近我常画下雨天的苏豪"
+            },
+            {
+              "as": 117.903,
+              "ae": 119.859,
+              "en": "小巷和安静的咖啡馆，"
+            },
+            {
+              "as": 120.116,
+              "ae": 121.871,
+              "en": "前阵子有点卡壳了，"
+            },
+            {
+              "as": 122.004,
+              "ae": 123.876,
+              "en": "正好需要找点新灵感。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "멋지네요! 실례가 안 된다면 이번 토요일에 식사한 뒤에 노트에 그린 스케치 몇 장 구경할 수 있을까요?",
+          "text": "听起来太棒了！要是不介意的话，周六吃完饭后能让我看看你的速写本吗？",
+          "ipa": "Tīngqǐlái tài bàng le! Yàoshi bú jièyì de huà, zhōuliù chīwán fàn hòu néng ràng wǒ kànkan nǐ de sùxiěběn ma?",
+          "pr": "팅치라이 타이 방 러! 야오쓰 부 지에이 더 화, 쪼우리우 츠완 판 호우 넝 랑 워 칸칸 니 더 쑤시에번 마?",
+          "tip": "要是不介意的话는 '실례가 안 된다면, 괜찮다면'이란 뜻이고 看看처럼 동사를 중첩하면 '가볍게 한번 보다'가 돼요.",
+          "as": 124.418,
+          "ae": 130.601,
+          "blocks": [
+            {
+              "as": 124.428,
+              "ae": 125.706,
+              "en": "听起来太棒了！"
+            },
+            {
+              "as": 126.188,
+              "ae": 127.381,
+              "en": "要是不介意的话，"
+            },
+            {
+              "as": 127.726,
+              "ae": 129.399,
+              "en": "周六吃完饭后能让我"
+            },
+            {
+              "as": 129.4,
+              "ae": 130.561,
+              "en": "看看你的速写本吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "갑자기 그렇게 말씀하시니 쑥스럽네요. 연습장 낙서 보고 웃지 않겠다고 약속하면 몇 장 가져갈게요—어, 우리 차례예요!",
+          "text": "你这么一说我都不好意思了，保证不笑话我的草稿我就带几张来——哎，轮到咱们了！",
+          "ipa": "Nǐ zhème yì shuō wǒ dōu bù hǎoyìsi le, bǎozhèng bú xiàohua wǒ de cǎogǎo wǒ jiù dài jǐ zhāng lái—— āi, lúndào zánmen le!",
+          "pr": "니 쩌머 이 슈어 워 도우 부 하오이쓰 러, 바오쩡 부 샤오화 워 더 차오가오 워 지우 다이 지 짱 라이—— 아이, 룬다오 잔먼 러!",
+          "tip": "轮到咱们了는 '우리 차례가 되었다'라는 필수 회화 문장이며 笑话(xiàohua)는 동사로 '비웃다, 놀리다'라는 뜻이에요.",
+          "as": 131.402,
+          "ae": 138.347,
+          "blocks": [
+            {
+              "as": 131.412,
+              "ae": 133.64,
+              "en": "你这么一说我都不好意思了，"
+            },
+            {
+              "as": 133.897,
+              "ae": 135.497,
+              "en": "保证不笑话我的草稿"
+            },
+            {
+              "as": 135.522,
+              "ae": 137.115,
+              "en": "我就带几张来——哎，"
+            },
+            {
+              "as": 137.347,
+              "ae": 138.307,
+              "en": "轮到咱们了！"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "먼저 가셔서 책 계산하세요, 저도 사진집 얼른 들고 바로 뒤따라갈 테니까요.",
+          "text": "你先过去结账吧，我也拿着这本摄影集紧跟在你后头排队去。",
+          "ipa": "Nǐ xiān guòqù jiézhàng ba, wǒ yě názhe zhè běn shèyǐngjí jǐn gēn zài nǐ hòutou páiduì qù.",
+          "pr": "니 시엔 궈취 지에짱 바, 워 예 나저 쩌 번 써잉지 진 건 짜이 니 호우토우 파이두이 취.",
+          "tip": "紧跟在…后头는 '바로 뒤에 바짝 따라가다'라는 생생한 구어 표현이며 后头(hòutou)는 경성으로 가볍게 발음해요.",
+          "as": 138.842,
+          "ae": 143.487,
+          "blocks": [
+            {
+              "as": 138.852,
+              "ae": 140.18,
+              "en": "你先过去结账吧，"
+            },
+            {
+              "as": 140.549,
+              "ae": 141.98,
+              "en": "我也拿着这本摄影集"
+            },
+            {
+              "as": 142.012,
+              "ae": 143.447,
+              "en": "紧跟在你后头排队去。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "드디어 제 손에 넣었어요! 직원분이 세트 일러스트 책갈피까지 서비스로 끼워 주셨지 뭐예요.",
+          "text": "终于到手啦！刚才店员还顺手往袋子里塞了张同款插画书签当作小赠品呢。",
+          "ipa": "Zhōngyú dàoshǒu la! Gāngcái diànyuán hái shùnshǒu wǎng dàizi li sāi le zhāng tóngkuǎn chāhuà shūqiān dàngzuò xiǎo zèngpǐn ne.",
+          "pr": "쫑위 다오쇼우 라! 강차이 디엔위안 하이 슌쇼우 왕 다이즈 리 싸일러 장 통콴 차화 슈치엔 당쭤 샤오 쩡핀 너.",
+          "tip": "到手(dàoshǒu)는 '손에 넣다', 同款(tóngkuǎn)은 '같은 디자인/시리즈의 제품'을 가리킬 때 자주 쓰는 단어입니다.",
+          "as": 144.29,
+          "ae": 151.56,
+          "blocks": [
+            {
+              "as": 144.3,
+              "ae": 145.39,
+              "en": "终于到手啦！"
+            },
+            {
+              "as": 145.873,
+              "ae": 148.565,
+              "en": "刚才店员还顺手往袋子里塞了"
+            },
+            {
+              "as": 148.565,
+              "ae": 151.52,
+              "en": "张同款插画书签当作小赠品呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "책갈피까지 챙기셨다니 완전 횡재했네요. 저도 빈손으로 나가기 아쉬워서 에코백이랑 사진집 하나 샀어요.",
+          "text": "还能白得一张书签也太赚了吧。我也舍不得空手走，干脆顺手买了个帆布包和摄影集。",
+          "ipa": "Hái néng báidé yì zhāng shūqiān yě tài zhuàn le ba. Wǒ yě shěbude kōngshǒu zǒu, gāncuì shùnshǒu mǎi le ge fānbùbāo hé shèyǐngjí.",
+          "pr": "하이 넝 바이더 이 장 슈치엔 예 타이 쫜 러 바. 워 예 써부더 콩쇼우 조우, 간추이 슌쇼우 마일러 거 판부바오 허 써잉지.",
+          "tip": "白得(báidé)는 '공짜로 얻다', 太赚了는 '완전 이득이다'라는 뜻으로 기분 좋은 횡재를 표현할 때 딱 맞아요.",
+          "as": 152.066,
+          "ae": 159.899,
+          "blocks": [
+            {
+              "as": 152.076,
+              "ae": 154.666,
+              "en": "还能白得一张书签也太赚了吧。"
+            },
+            {
+              "as": 155.149,
+              "ae": 156.566,
+              "en": "我也舍不得空手走，"
+            },
+            {
+              "as": 156.899,
+              "ae": 158.29,
+              "en": "干脆顺手买了个"
+            },
+            {
+              "as": 158.292,
+              "ae": 159.859,
+              "en": "帆布包和摄影集。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "어머, 밖에 어느새 부슬비가 내리네요! 하필 우산도 안 챙겨 나왔는데 지하철역까지 막 뛰어야 하나 봐요.",
+          "text": "哎呀，外面不知什么时候下起毛毛雨了！偏偏我还没带伞，看来一会儿得一路小跑去地铁站了。",
+          "ipa": "Āiyā, wàimiàn bùzhī shénme shíhou xiàqǐ máomáoyǔ le! Piānpiān wǒ hái méi dài sǎn, kànlái yíhuìr děi yílù xiǎopǎo qù dìtiězhàn le.",
+          "pr": "아이야, 와이몐 부즈 선머 쓰호우 샤치 마오마오위 러! 피엔피엔 워 하이 메이 다이 산, 칸라이 이후얼 더이 이루 샤오파오 취 디티에짠 러.",
+          "tip": "毛毛雨(máomáoyǔ)는 '보슬비', 偏偏(piānpiān)은 '하필이면'이란 뜻으로 얄궂은 타이밍을 강조할 때 쓰여요.",
+          "as": 160.706,
+          "ae": 168.413,
+          "blocks": [
+            {
+              "as": 160.716,
+              "ae": 162.469,
+              "en": "哎呀，外面不知什么时候"
+            },
+            {
+              "as": 162.469,
+              "ae": 163.656,
+              "en": "下起毛毛雨了！"
+            },
+            {
+              "as": 164.126,
+              "ae": 165.544,
+              "en": "偏偏我还没带伞，"
+            },
+            {
+              "as": 165.776,
+              "ae": 166.962,
+              "en": "看来一会儿得一路"
+            },
+            {
+              "as": 166.963,
+              "ae": 168.374,
+              "en": "小跑去地铁站了。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "마침 잘됐네요, 제가 가방에 여분 접이식 우산을 늘 넣어 다니거든요. 제가 역까지 같이 씌워 드릴게요.",
+          "text": "那可太巧了，我包里常年备着一把备用折叠伞呢，要不我顺路撑伞送你去地铁站吧？",
+          "ipa": "Nà kě tài qiǎo le, wǒ bāo li chángnián bèizhe yì bǎ bèiyòng zhédiésǎn ne, yàobù wǒ shùnlù chēngsǎn sòng nǐ qù dìtiězhàn ba?",
+          "pr": "나 커 타이 챠오 러, 워 바오 리 창니엔 베이저 이 바 베이융 저디에산 너, 야오부 워 슌루 청산 쏭 니 취 디티에짠 바?",
+          "tip": "常年备着는 '늘 챙겨 다니다', 撑伞(chēngsǎn)은 '우산을 펴다/쓰다'라는 뜻으로 실제 생활에서 꼭 필요한 어휘예요.",
+          "as": 168.914,
+          "ae": 175.822,
+          "blocks": [
+            {
+              "as": 168.924,
+              "ae": 170.027,
+              "en": "那可太巧了，"
+            },
+            {
+              "as": 170.447,
+              "ae": 171.539,
+              "en": "我包里常年备着一"
+            },
+            {
+              "as": 171.539,
+              "ae": 172.814,
+              "en": "把备用折叠伞呢，"
+            },
+            {
+              "as": 173.147,
+              "ae": 174.452,
+              "en": "要不我顺路撑伞"
+            },
+            {
+              "as": 174.484,
+              "ae": 175.782,
+              "en": "送你去地铁站吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "세상에, 원래 그렇게 늘 준비성이 철저하신 거예요, 아니면 저한테 잘 보이려고 일부러 챙기신 거예요?",
+          "text": "哇，你平时就这么考虑周全吗，还是故意想在周六约会前在我这儿刷一波好感呀？",
+          "ipa": "Wa, nǐ píngshí jiù zhème kǎolǜ zhōuquán ma, háishì gùyì xiǎng zài zhōuliù yuēhuì qián zài wǒ zhèr shuā yì bō hǎogǎn ya?",
+          "pr": "와, 니 핑쓰 지우 쩌머 카오뤼 쪼우취안 마, 하이쓰 구이 샹 짜이 쪼우리우 위에후이 치엔 짜이 워 쩔 슈아 이 보 하오간 야?",
+          "tip": "刷好感(shuā hǎogǎn)은 '호감도를 쌓다, 점수를 따다'라는 젊은 층의 인기 구어 표현으로 유쾌한 농담에 제격입니다.",
+          "as": 176.618,
+          "ae": 183.163,
+          "blocks": [
+            {
+              "as": 176.628,
+              "ae": 179.193,
+              "en": "哇，你平时就这么考虑周全吗，"
+            },
+            {
+              "as": 179.388,
+              "ae": 181.445,
+              "en": "还是故意想在周六约会前"
+            },
+            {
+              "as": 181.463,
+              "ae": 183.123,
+              "en": "在我这儿刷一波好感呀？"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "들켰네요! 사실 토요일 저녁 전에 미리 점수 좀 따두려는 작전이었죠. 아, 그 파스타 집 창가 자리 예약 잊지 마세요!",
+          "text": "这都被你看穿啦！我确实想提前攒点好印象呢。对了，可别忘了顺便定个靠窗的位置呀！",
+          "ipa": "Zhè dōu bèi nǐ kànchuān la! Wǒ quèshí xiǎng tíqián zǎn diǎn hǎo yìnxiàng ne. Duì le, kě bié wàng le shùnbiàn dìng ge kàochuāng de wèizhi ya!",
+          "pr": "쩌 도우 베이 니 칸촨 라! 워 취에쓰 샹 티치엔 잔 디엔 하오 인샹 너. 두이 러, 커 비에 왕 러 슌볜 딩 거 카오촹 더 웨이즈 야!",
+          "tip": "看穿(kànchuān)은 '속마음을 꿰뚫어 보다'란 뜻이고 可别忘了의 可는 '절대 잊지 마'처럼 어기를 강조해 줍니다.",
+          "as": 183.674,
+          "ae": 191.782,
+          "blocks": [
+            {
+              "as": 183.684,
+              "ae": 185.037,
+              "en": "这都被你看穿啦！"
+            },
+            {
+              "as": 185.519,
+              "ae": 188.874,
+              "en": "我确实想提前攒点好印象呢。对了，"
+            },
+            {
+              "as": 189.182,
+              "ae": 190.487,
+              "en": "可别忘了顺便定"
+            },
+            {
+              "as": 190.487,
+              "ae": 191.742,
+              "en": "个靠窗的位置呀！"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "지하철 타자마자 바로 아늑한 2인용 창가 자리로 예약 넣을게요. 참, 토요일 여섯 시면 퇴근하고 오시기에 여유 있겠죠?",
+          "text": "等我一上地铁就马上把舒服的靠窗双人座订好。对了，周六六点的话，你过来时间充裕吗？",
+          "ipa": "Děng wǒ yí shàng dìtiě jiù mǎshàng bǎ shūfu de kàochuāng shuāngrénzuò dìnghǎo. Duì le, zhōuliù liùdiǎn de huà, nǐ guòlái shíjiān chōngyù ma?",
+          "pr": "덩 워 이 샹 디티에 지우 마샹 바 슈푸 더 카오촹 솽런쭤 딩하오. 두이 러, 쪼우리우 리우디엔 더 화, 니 궈라이 쓰지엔 총위 마?",
+          "tip": "一…就…는 '~하자마자 바로 ~하다'라는 구문이고 时间充裕(shíjiān chōngyù)는 '시간이 넉넉하다'는 자연스러운 표현입니다.",
+          "as": 192.578,
+          "ae": 200.498,
+          "blocks": [
+            {
+              "as": 192.588,
+              "ae": 194.577,
+              "en": "等我一上地铁就马上把"
+            },
+            {
+              "as": 194.579,
+              "ae": 197.528,
+              "en": "舒服的靠窗双人座订好。对了，"
+            },
+            {
+              "as": 197.773,
+              "ae": 198.903,
+              "en": "周六六点的话，"
+            },
+            {
+              "as": 199.061,
+              "ae": 200.458,
+              "en": "你过来时间充裕吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "노아",
+          "gender": "m",
+          "ko": "그럼요, 여섯 시 딱 좋죠. 어차피 제가 설레서 십 분쯤 먼저 도착해 있을지도 몰라요—자, 비 맞기 전에 우산 펴 드릴게요.",
+          "text": "当然没问题，六点整再合适不过了。反正我多半也会提前十分钟到——来，趁还没淋湿，我先把伞撑开吧。",
+          "ipa": "Dāngrán méiwèntí, liùdiǎn zhěng zài héshì búguò le. Fǎnzhèng wǒ duōbàn yě huì tíqián shí fēnzhōng dào—— lái, chèn hái méi línshī, wǒ xiān bǎ sǎn chēngkāi ba.",
+          "pr": "당란 메이원티, 리우디엔 쩡 짜이 허쓰 부궈 러. 판쩡 워 두어반 예 후이 티치엔 쓰 펀종 다오—— 라이, 천 하이 메이 린쓰, 워 시엔 바 산 청카이 바.",
+          "tip": "再…不过了는 '더할 나위 없이 ~하다'라는 최상급 표현이며 趁(chèn)은 '아직 ~하기 전에, ~한 틈을 타서'란 뜻이에요.",
+          "as": 201.002,
+          "ae": 210.11,
+          "blocks": [
+            {
+              "as": 201.012,
+              "ae": 202.015,
+              "en": "当然没问题，"
+            },
+            {
+              "as": 202.297,
+              "ae": 203.815,
+              "en": "六点整再合适不过了。"
+            },
+            {
+              "as": 204.297,
+              "ae": 205.701,
+              "en": "反正我多半也会提前"
+            },
+            {
+              "as": 205.703,
+              "ae": 207.277,
+              "en": "十分钟到——来，"
+            },
+            {
+              "as": 207.497,
+              "ae": 208.59,
+              "en": "趁还没淋湿，"
+            },
+            {
+              "as": 208.785,
+              "ae": 210.07,
+              "en": "我先把伞撑开吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "클라라",
+          "gender": "f",
+          "ko": "그 약속 꼭 지키셔야 해요! 그럼 토요일 여섯 시에 파스타 집 앞에서 봐요, 오늘 책 추천이랑 우산 정말 고마웠어요.",
+          "text": "我可把你这话当真啦！那咱们周六六点不见不散，诺亚——今天真的谢谢你的书和雨伞！",
+          "ipa": "Wǒ kě bǎ nǐ zhè huà dàngzhēn la! Nà zánmen zhōuliù liùdiǎn bújiànbúsàn, Nuòyà—— jīntiān zhēnde xièxie nǐ de shū hé yǔsǎn!",
+          "pr": "워 커 바 니 쩌 화 당쩐 라! 나 잔먼 쪼우리우 리우디엔 부지엔부싼, 누어야—— 진티엔 쩐더 시에시에 니 더 슈 허 위산!",
+          "tip": "不见不散(bújiànbúsàn)은 '만날 때까지 흩어지지 않는다' 즉 '그때 꼭 만나자'라는 약속 인사말로 완벽한 마무리예요.",
+          "as": 210.914,
+          "ae": 218.447,
+          "blocks": [
+            {
+              "as": 210.924,
+              "ae": 212.614,
+              "en": "我可把你这话当真啦！"
+            },
+            {
+              "as": 213.097,
+              "ae": 215.102,
+              "en": "那咱们周六六点不见不散，"
+            },
+            {
+              "as": 215.372,
+              "ae": 216.55,
+              "en": "诺亚——今天"
+            },
+            {
+              "as": 216.553,
+              "ae": 218.407,
+              "en": "真的谢谢你的书和雨伞！"
             }
           ]
         }

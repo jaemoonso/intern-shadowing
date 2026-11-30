@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/startup_03_en.mp3",
-      "audioDuration": 52.37,
+      "audioDuration": 169.03,
       "lines": [
         {
           "ep": "#01",
@@ -334,12 +334,727 @@
               "en": "right now."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "고마워요 샘. 그런데 다섯 개만 추리려고 하니 마케팅팀에서 벌써 반발할 게 눈에 선해서 조금 걱정이네요.",
+          "text": "Thanks, Sam, though I'm a little worried marketing will push back hard once we narrow it down to five.",
+          "ipa": "/θæŋks sæm | ðoʊ aɪm ə ˈlɪtəl ˈwɜːrid ˈmɑːrkɪtɪŋ wɪl pʊʃ bæk hɑːrd wʌns wi ˈnæroʊ ɪt daʊn tə faɪv/",
+          "pr": "땡스 샘, 도우 아임 어 리를 워리드 마키링 윌 푸쉬 백 하드 원스 위 내로우 잇 다운 터 파이브",
+          "tip": "`push back`은 '반발·반대하다', `narrow ~ down`은 '~을 좁혀 추리다'라는 원어민 핵심 구동사입니다.",
+          "as": 52.418,
+          "ae": 58.25,
+          "blocks": [
+            {
+              "as": 52.428,
+              "ae": 53.468,
+              "en": "Thanks, Sam,"
+            },
+            {
+              "as": 53.7,
+              "ae": 54.824,
+              "en": "though I'm a little worried"
+            },
+            {
+              "as": 54.825,
+              "ae": 56.299,
+              "en": "marketing will push back hard"
+            },
+            {
+              "as": 56.3,
+              "ae": 57.486,
+              "en": "once we narrow it down"
+            },
+            {
+              "as": 57.487,
+              "ae": 58.21,
+              "en": "to five."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "아, 맞다! 마케팅팀이 어제 스무 가지 기능 홍보 배너를 이미 다 뽑아 뒀다고 했죠, 제가 깜빡했네요.",
+          "text": "Oh right, I totally spaced that marketing already wrapped up all the promo banners for twenty features yesterday.",
+          "ipa": "/oʊ raɪt | aɪ ˈtoʊtəli speɪst ðæt ˈmɑːrkɪtɪŋ ɔːlˈredi ræpt ʌp ɔːl ðə ˈproʊmoʊ ˈbænərz fɔːr ˈtwenti ˈfiːtʃərz ˈjestərdeɪ/",
+          "pr": "오 라잇, 아이 토우러리 스페이스트 댓 마키링 올레디 랩트 업 올 더 프로모우 배너즈 포 투웨니 피처즈 예스터데이",
+          "tip": "`space (out)`은 '깜빡 잊다', `wrap up`은 '마무리하다'라는 미국 구어체이며 `twenty`의 t 탈락이 포인트입니다.",
+          "as": 58.562,
+          "ae": 64.557,
+          "blocks": [
+            {
+              "as": 58.572,
+              "ae": 59.237,
+              "en": "Oh right,"
+            },
+            {
+              "as": 59.482,
+              "ae": 60.393,
+              "en": "I totally spaced"
+            },
+            {
+              "as": 60.394,
+              "ae": 62.005,
+              "en": "that marketing already wrapped up"
+            },
+            {
+              "as": 62.006,
+              "ae": 63.055,
+              "en": "all the promo banners"
+            },
+            {
+              "as": 63.056,
+              "ae": 64.517,
+              "en": "for twenty features yesterday."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "바로 그거예요! 오늘 오후에 클로이한테 말 꺼냈다가 제가 회의실 밖으로 쫓겨나지나 않을지 모르겠네요.",
+          "text": "Tell me about it! I'm afraid Chloe might kick me out when I break the news this afternoon.",
+          "ipa": "/tel mi əˈbaʊt ɪt | aɪm əˈfreɪd ˈkloʊi maɪt kɪk mi aʊt wen aɪ breɪk ðə nuːz ðɪs ˌæftərˈnuːn/",
+          "pr": "텔 미 어바웃 잇! 아임 어프레이드 클로이 마잇 킥 미 아웃 웬 아이 브레이크 더 누즈 디스 애프터눈",
+          "tip": "`Tell me about it`은 '내 말이 그 말이에요(공감)', `break the news`는 '안 좋은 소식을 전하다'입니다.",
+          "as": 64.85,
+          "ae": 69.683,
+          "blocks": [
+            {
+              "as": 64.86,
+              "ae": 65.775,
+              "en": "Tell me about it!"
+            },
+            {
+              "as": 66.057,
+              "ae": 67.668,
+              "en": "I'm afraid Chloe might kick"
+            },
+            {
+              "as": 67.669,
+              "ae": 68.456,
+              "en": "me out when I break"
+            },
+            {
+              "as": 68.457,
+              "ae": 69.642,
+              "en": "the news this afternoon."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "걱정 마세요, 제가 같이 들어가서 이건 기능 축소가 아니라 기대감을 높이는 선공개 전략이라고 잘 설득해 볼게요.",
+          "text": "Don't sweat it, I'll back you up and pitch this as a teaser campaign instead of a cutback.",
+          "ipa": "/doʊnt swet ɪt | aɪl bæk ju ʌp ænd pɪtʃ ðɪs æz ə ˈtiːzər kæmˈpeɪn ɪnˈsted əv ə ˈkʌtbæk/",
+          "pr": "돈트 스웨릿, 아일 백 유 업 앤 피치 디스 애즈 어 티저 캠페인 인스테럽 어 컷백",
+          "tip": "`Don't sweat it`은 '걱정 마', `back ~ up`은 '지원 사격하다', `instead of`는 `인스테럽`으로 연음됩니다.",
+          "as": 69.986,
+          "ae": 74.543,
+          "blocks": [
+            {
+              "as": 69.996,
+              "ae": 70.748,
+              "en": "Don't sweat it,"
+            },
+            {
+              "as": 71.006,
+              "ae": 71.652,
+              "en": "I'll back you up"
+            },
+            {
+              "as": 71.658,
+              "ae": 72.829,
+              "en": "and pitch this as a teaser"
+            },
+            {
+              "as": 72.83,
+              "ae": 74.503,
+              "en": "campaign instead of a cutback."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "와, '기능 축소'를 '독점 프리뷰'라고 부르니까 클로이 귀가 번쩍 뜨일 말로 기가 막히게 바꿨네요!",
+          "text": "Oh, spinning a feature cut as an exclusive sneak peek is actually a brilliant way to win Chloe over.",
+          "ipa": "/oʊ | ˈspɪnɪŋ ə ˈfiːtʃər kʌt æz ən ɪkˈskluːsɪv sniːk piːk ɪz ˈæktʃuəli ə ˈbrɪljənt weɪ tə wɪn ˈkloʊi ˈoʊvər/",
+          "pr": "오, 스피닝 어 피처 컷 애즈 언 익스클루시브 스니크 피크 이즈 액추얼리 어 브릴리언트 웨이 터 윈 클로이 오우버",
+          "tip": "`spin A as B`는 'A를 B로 포장하다', `win ~ over`는 '상대의 마음을 사로잡아 설득하다'입니다.",
+          "as": 74.834,
+          "ae": 81.116,
+          "blocks": [
+            {
+              "as": 74.844,
+              "ae": 76.731,
+              "en": "Oh, spinning a feature cut"
+            },
+            {
+              "as": 76.736,
+              "ae": 78.259,
+              "en": "as an exclusive sneak peek"
+            },
+            {
+              "as": 78.316,
+              "ae": 79.84,
+              "en": "is actually a brilliant way"
+            },
+            {
+              "as": 79.841,
+              "ae": 81.076,
+              "en": "to win Chloe over."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "게다가 개발팀도 숨 돌릴 틈이 생기니 월요일 전에 거슬리는 버그들을 깔끔하게 잡을 수 있을 거예요.",
+          "text": "Plus, it gives engineering some breathing room to squash those pesky bugs before Monday rolls around.",
+          "ipa": "/plʌs | ɪt ɡɪvz ˌendʒɪˈnɪrɪŋ sʌm ˈbriːðɪŋ ruːm tə skwɑːʃ ðoʊz ˈpeski bʌɡz bɪˈfɔːr ˈmʌndeɪ roʊlz əˈraʊnd/",
+          "pr": "플러스, 잇 기브즈 엔지니어링 썸 브리딩 룸 터 스콰시 도우즈 페스키 버그즈 비포어 먼데이 롤즈 어라운드",
+          "tip": "`breathing room`은 '숨 돌릴 여유', `squash bugs`는 '버그를 잡다', `roll around`는 '(날이) 다가오다'입니다.",
+          "as": 81.41,
+          "ae": 86.905,
+          "blocks": [
+            {
+              "as": 81.42,
+              "ae": 83.566,
+              "en": "Plus, it gives engineering some breathing"
+            },
+            {
+              "as": 83.567,
+              "ae": 84.966,
+              "en": "room to squash those pesky"
+            },
+            {
+              "as": 84.967,
+              "ae": 86.865,
+              "en": "bugs before Monday rolls around."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "맞아요, 어젯밤 늦게 리오가 서버 오류를 잡느라 다크서클이 내려온 채로 씨름하는 걸 봤거든요.",
+          "text": "True, I caught Leo wrestling with a stubborn server glitch late last night looking completely wiped out.",
+          "ipa": "/truː | aɪ kɔːt ˈliːoʊ ˈreslɪŋ wɪð ə ˈstʌbərn ˈsɜːrvər ɡlɪtʃ leɪt læst naɪt ˈlʊkɪŋ kəmˈpliːtli waɪpt aʊt/",
+          "pr": "트루, 아이 컷 리오 레슬링 위드 어 스터번 서버 글리치 레잇 래스트 나잇 루킹 컴플리틀리 와잎트 아웃",
+          "tip": "`wrestle with`는 '~와 씨름하다', `wiped out`은 '완전히 지친'이라는 구어 표현이고 `wrestling`의 t는 묵음입니다.",
+          "as": 87.218,
+          "ae": 93.1,
+          "blocks": [
+            {
+              "as": 87.228,
+              "ae": 89.074,
+              "en": "True, I caught Leo wrestling"
+            },
+            {
+              "as": 89.075,
+              "ae": 90.511,
+              "en": "with a stubborn server glitch"
+            },
+            {
+              "as": 90.512,
+              "ae": 92.361,
+              "en": "late last night looking completely"
+            },
+            {
+              "as": 92.362,
+              "ae": 93.06,
+              "en": "wiped out."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼 우리가 다섯 개로 줄이자고 하면 리오는 너무 기뻐서 우리한테 커피라도 한 잔씩 돌릴걸요.",
+          "text": "If we tell Leo we're scaling back to five, he'll probably buy us both coffee out of pure relief.",
+          "ipa": "/ɪf wi tel ˈliːoʊ wɪr ˈskeɪlɪŋ bæk tə faɪv | hiːl ˈprɑːbəbli baɪ ʌs boʊθ ˈkɔːfi aʊt əv pjʊr rɪˈliːf/",
+          "pr": "이프 위 텔 리오 위어 스케일링 백 터 파이브, 힐 프라버블리 바이 어스 보쓰 커피 아우럽 퓨어 릴리프",
+          "tip": "`scale back`은 '규모를 줄이다', `out of relief`는 '안도감에'라는 표현으로 `out of`는 `아우럽`으로 연음됩니다.",
+          "as": 93.41,
+          "ae": 98.692,
+          "blocks": [
+            {
+              "as": 93.42,
+              "ae": 94.441,
+              "en": "If we tell Leo we're"
+            },
+            {
+              "as": 94.442,
+              "ae": 95.672,
+              "en": "scaling back to five,"
+            },
+            {
+              "as": 95.817,
+              "ae": 97.128,
+              "en": "he'll probably buy us both"
+            },
+            {
+              "as": 97.129,
+              "ae": 98.652,
+              "en": "coffee out of pure relief."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "커피는 제가 사야죠! 참, 그런데 핵심 기능 다섯 개 안에 우리 주력 결제 기능은 꼭 들어가는 거 맞죠?",
+          "text": "Coffee's on me! Just to be sure, our flagship checkout feature definitely makes the top five cut, right?",
+          "ipa": "/ˈkɔːfiz ɑːn mi | dʒʌst tə bi ʃʊr | ˈaʊər ˈflæɡʃɪp ˈtʃekaʊt ˈfiːtʃər ˈdefɪnətli meɪks ðə tɑːp faɪv kʌt raɪt/",
+          "pr": "커피스 온 미! 저스트 터 비 슈어, 아우어 플래그쉽 체카웃 피처 데피니틀리 메익스 더 탑 파이브 컷, 라잇?",
+          "tip": "`~ is on me`는 '내가 낼게', `make the cut`은 '최종 선발/목록에 들다'라는 유용한 실무 관용구입니다.",
+          "as": 99.002,
+          "ae": 105.384,
+          "blocks": [
+            {
+              "as": 99.012,
+              "ae": 99.952,
+              "en": "Coffee's on me!"
+            },
+            {
+              "as": 100.234,
+              "ae": 101.264,
+              "en": "Just to be sure,"
+            },
+            {
+              "as": 101.459,
+              "ae": 103.658,
+              "en": "our flagship checkout feature definitely"
+            },
+            {
+              "as": 103.659,
+              "ae": 105.344,
+              "en": "makes the top five cut, right?"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "당연하죠, 결제 흐름이랑 실시간 알림까지 묶어서 출시 첫날부터 바로 매출이 돌게 맞춰 둘게요.",
+          "text": "Oh, for sure—we'll pair the checkout flow with live alerts so revenue starts rolling in on day one.",
+          "ipa": "/oʊ fɔːr ʃʊr | wiːl per ðə ˈtʃekaʊt floʊ wɪð laɪv əˈlɜːrts soʊ ˈrevənuː stɑːrts ˈroʊlɪŋ ɪn ɑːn deɪ wʌn/",
+          "pr": "오 포 슈어, 윌 페어 더 체카웃 플로우 위드 라이브 얼러츠 소우 레버누 스타츠 롤링 인 온 데이 원",
+          "tip": "`pair A with B`는 'A와 B를 짝짓다', `roll in`은 '(돈·주문이) 계속 들어오다'라는 비즈니스 구동사입니다.",
+          "as": 105.698,
+          "ae": 111.193,
+          "blocks": [
+            {
+              "as": 105.708,
+              "ae": 106.948,
+              "en": "Oh, for sure"
+            },
+            {
+              "as": 107.118,
+              "ae": 108.266,
+              "en": "we'll pair the checkout flow"
+            },
+            {
+              "as": 108.267,
+              "ae": 109.054,
+              "en": "with live alerts"
+            },
+            {
+              "as": 109.055,
+              "ae": 110.391,
+              "en": "so revenue starts rolling"
+            },
+            {
+              "as": 110.392,
+              "ae": 111.153,
+              "en": "in on day one."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "완벽해요. 사실 아까 회의 초반에 제 생각에 부드럽게 브레이크를 걸어 준 거, 속으로는 진짜 고마웠어요.",
+          "text": "Sounds solid. Honestly, I'm really glad you gently pumped the brakes on my idea earlier in this meeting.",
+          "ipa": "/saʊndz ˈsɑːlɪd | ˈɑːnəstli aɪm ˈrɪli ɡlæd ju ˈdʒentli pʌmpt ðə breɪks ɑːn maɪ aɪˈdiːə ˈɜːrliər ɪn ðɪs ˈmiːtɪŋ/",
+          "pr": "사운즈 살리드. 아니스틀리 아임 릴리 글래드 유 젠틀리 펌프트 더 브레익스 온 마이 아이디어 얼리어 인 디스 미링",
+          "tip": "`pump the brakes`는 '속도를 늦추다/잠시 제동을 걸다'라는 비유이며, `meeting`의 t가 플랩되어 `미링`으로 들립니다.",
+          "as": 111.506,
+          "ae": 117.976,
+          "blocks": [
+            {
+              "as": 111.516,
+              "ae": 112.606,
+              "en": "Sounds solid."
+            },
+            {
+              "as": 112.888,
+              "ae": 113.633,
+              "en": "Honestly,"
+            },
+            {
+              "as": 113.651,
+              "ae": 115.174,
+              "en": "I'm really glad you gently"
+            },
+            {
+              "as": 115.175,
+              "ae": 115.974,
+              "en": "pumped the brakes"
+            },
+            {
+              "as": 115.975,
+              "ae": 117.112,
+              "en": "on my idea earlier"
+            },
+            {
+              "as": 117.113,
+              "ae": 117.936,
+              "en": "in this meeting."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다행이네요, 솔직히 마야가 정말 공들인 계획이라 괜히 초 치는 것처럼 보일까 봐 말 꺼내기가 조심스러웠거든요.",
+          "text": "I'm relieved to hear that, since you poured your heart into it and I hated raining on your parade.",
+          "ipa": "/aɪm rɪˈliːvd tə hɪr ðæt | sɪns ju pɔːrd jʊr hɑːrt ˈɪntuː ɪt ænd aɪ ˈheɪtɪd ˈreɪnɪŋ ɑːn jʊr pəˈreɪd/",
+          "pr": "아임 릴리브드 터 히어 댓, 신스 유 포어드 여 하트 인투 잇 앤 아이 헤이리드 레이닝 온 여 퍼레이드",
+          "tip": "`rain on someone's parade`는 '남의 기분·계획에 찬물을 끼얹다(초 치다)'라는 대표 원어민 관용구입니다.",
+          "as": 118.274,
+          "ae": 123.219,
+          "blocks": [
+            {
+              "as": 118.284,
+              "ae": 119.536,
+              "en": "I'm relieved to hear that,"
+            },
+            {
+              "as": 119.806,
+              "ae": 120.855,
+              "en": "since you poured your heart"
+            },
+            {
+              "as": 120.856,
+              "ae": 121.942,
+              "en": "into it and I hated"
+            },
+            {
+              "as": 121.943,
+              "ae": 123.179,
+              "en": "raining on your parade."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "무슨 말씀을요, 제가 너무 들떠 있을 때 현실 감각을 잡아 주는 사람이 곁에 꼭 필요해요.",
+          "text": "Not at all—I really need someone around to keep me grounded whenever I get carried away like that.",
+          "ipa": "/nɑːt æt ɔːl | aɪ ˈrɪli niːd ˈsʌmwʌn əˈraʊnd tə kiːp mi ˈɡraʊndɪd wenˈevər aɪ ɡet ˈkærid əˈweɪ laɪk ðæt/",
+          "pr": "나댓올, 아이 릴리 니드 썸원 어라운드 터 킵 미 그라운디드 웨네버 아이 겟 캐리드 어웨이 라익 댓",
+          "tip": "`keep ~ grounded`는 '현실 감각을 잃지 않게 잡아주다', `get carried away`는 '너무 흥분해 앞서가다'입니다.",
+          "as": 123.53,
+          "ae": 128.825,
+          "blocks": [
+            {
+              "as": 123.54,
+              "ae": 124.43,
+              "en": "Not at all"
+            },
+            {
+              "as": 124.625,
+              "ae": 125.898,
+              "en": "I really need someone around"
+            },
+            {
+              "as": 125.899,
+              "ae": 127.261,
+              "en": "to keep me grounded whenever"
+            },
+            {
+              "as": 127.262,
+              "ae": 128.785,
+              "en": "I get carried away like that."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그렇게 봐 주니 고맙죠. 다들 좋은 게 좋은 거라고 입 다물고 있는 것보단 건강한 토론이 훨씬 낫잖아요.",
+          "text": "I'm glad you see it that way, because healthy pushback always beats polite silence in the long run.",
+          "ipa": "/aɪm ɡlæd ju si ɪt ðæt weɪ | bɪˈkɔːz ˈhelθi ˈpʊʃbæk ˈɔːlweɪz biːts pəˈlaɪt ˈsaɪləns ɪn ðə lɔːŋ rʌn/",
+          "pr": "아임 글래드 유 시 잇 댓 웨이, 비커즈 헬씨 푸쉬백 올웨이즈 비츠 퍼라잇 사일런스 인 더 롱 런",
+          "tip": "`beat`는 '~보다 훨씬 낫다/이기다', `in the long run`은 '장기적으로 보면'이라는 비즈니스 필수 숙어입니다.",
+          "as": 129.122,
+          "ae": 134.242,
+          "blocks": [
+            {
+              "as": 129.132,
+              "ae": 130.04,
+              "en": "I'm glad you see it"
+            },
+            {
+              "as": 130.041,
+              "ae": 130.56,
+              "en": "that way,"
+            },
+            {
+              "as": 130.692,
+              "ae": 132.465,
+              "en": "because healthy pushback always beats"
+            },
+            {
+              "as": 132.466,
+              "ae": 134.202,
+              "en": "polite silence in the long run."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "전적으로 동의해요. 다음에도 제가 너무 앞서나간다 싶으면 오늘처럼 눈치 보지 말고 바로 짚어 주세요.",
+          "text": "Couldn't agree more. Next time you think I'm getting ahead of myself, don't hesitate to call it out.",
+          "ipa": "/ˈkʊdənt əˈɡriː mɔːr | nekst taɪm ju θɪŋk aɪm ˈɡetɪŋ əˈhed əv maɪˈself | doʊnt ˈhezɪteɪt tə kɔːl ɪt aʊt/",
+          "pr": "쿠든 어그리 모어. 넥스트 타임 유 띵크 아임 게링 어헤럽 마이셀프, 돈트 헤지테잇 터 콜 잇 아웃",
+          "tip": "`get ahead of oneself`는 '너무 성급히 앞서가다', `call ~ out`은 '문제를 솔직히 짚어내다'입니다.",
+          "as": 134.546,
+          "ae": 139.841,
+          "blocks": [
+            {
+              "as": 134.556,
+              "ae": 135.571,
+              "en": "Couldn't agree more."
+            },
+            {
+              "as": 135.853,
+              "ae": 137.177,
+              "en": "Next time you think I'm getting"
+            },
+            {
+              "as": 137.178,
+              "ae": 138.121,
+              "en": "ahead of myself,"
+            },
+            {
+              "as": 138.304,
+              "ae": 139.801,
+              "en": "don't hesitate to call it out."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "약속할게요. 대신 저도 아이디어를 너무 안전하게만 굴리려 하면 마야가 옆에서 과감하게 밀어붙여 줘야 해요.",
+          "text": "Deal, as long as you give me a gentle nudge whenever I start playing it way too safe.",
+          "ipa": "/diːl | æz lɔːŋ æz ju ɡɪv mi ə ˈdʒentəl nʌdʒ wenˈevər aɪ stɑːrt ˈpleɪɪŋ ɪt weɪ tuː seɪf/",
+          "pr": "딜, 애즈 롱 애즈 유 기브 미 어 젠틀 너지 웨네버 아이 스타트 플레잉 잇 웨이 투 세이프",
+          "tip": "`play it safe`는 '안전하게만 가다/모험을 피하다', `give ~ a nudge`는 '옆에서 슬쩍 자극·추진력을 주다'입니다.",
+          "as": 140.138,
+          "ae": 144.558,
+          "blocks": [
+            {
+              "as": 140.148,
+              "ae": 141.631,
+              "en": "Deal, as long as you give"
+            },
+            {
+              "as": 141.632,
+              "ae": 142.794,
+              "en": "me a gentle nudge whenever"
+            },
+            {
+              "as": 142.795,
+              "ae": 143.731,
+              "en": "I start playing it way"
+            },
+            {
+              "as": 143.732,
+              "ae": 144.518,
+              "en": "too safe."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "거래 성립이네요! 자, 그럼 클로이 만나러 가기 전에 커피부터 한 잔씩 들고 잠깐 작전 좀 맞출까요?",
+          "text": "You've got yourself a deal! Should we grab some coffee and sync up quickly before we face Chloe?",
+          "ipa": "/juːv ɡɑːt jərˈself ə diːl | ʃʊd wi ɡræb sʌm ˈkɔːfi ænd sɪŋk ʌp ˈkwɪkli bɪˈfɔːr wi feɪs ˈkloʊi/",
+          "pr": "유브 갓 여셀프 어 딜! 슈드 위 그랩 썸 커피 앤 싱크 업 퀴클리 비포어 위 페이스 클로이?",
+          "tip": "`You've got yourself a deal`은 '거래 성립!', `sync up`은 '의견·일정을 잠깐 맞추다'라는 직장 필수 표현입니다.",
+          "as": 144.866,
+          "ae": 150.399,
+          "blocks": [
+            {
+              "as": 144.876,
+              "ae": 146.241,
+              "en": "You've got yourself a deal!"
+            },
+            {
+              "as": 146.524,
+              "ae": 147.897,
+              "en": "Should we grab some coffee"
+            },
+            {
+              "as": 147.898,
+              "ae": 149.009,
+              "en": "and sync up quickly"
+            },
+            {
+              "as": 149.01,
+              "ae": 150.359,
+              "en": "before we face Chloe?"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 라운지로 내려가서 아이스 아메리카노 마시면서 핵심 기능 다섯 개 목록부터 얼른 확정합시다.",
+          "text": "Let's do it—we can head down to the lounge, grab iced americanos, and lock in that top-five list.",
+          "ipa": "/lets du ɪt | wi kən hed daʊn tə ðə laʊndʒ | ɡræb aɪst əˌmerɪˈkɑːnoʊz | ænd lɑːk ɪn ðæt tɑːp faɪv lɪst/",
+          "pr": "레츠 두 잇, 위 컨 헤드 다운 터 더 라운지, 그랩 아이스트 어메리카노우즈, 앤 락 인 댓 탑 파이브 리스트",
+          "tip": "`lock in`은 '최종 확정 짓다', `we can`의 `can`은 강세 없이 약화되어 `컨(/kən/)`으로 가볍게 발음됩니다.",
+          "as": 150.698,
+          "ae": 156.318,
+          "blocks": [
+            {
+              "as": 150.708,
+              "ae": 151.373,
+              "en": "Let's do it"
+            },
+            {
+              "as": 151.618,
+              "ae": 152.266,
+              "en": "we can head down"
+            },
+            {
+              "as": 152.267,
+              "ae": 153.036,
+              "en": "to the lounge,"
+            },
+            {
+              "as": 153.081,
+              "ae": 154.448,
+              "en": "grab iced americanos,"
+            },
+            {
+              "as": 154.606,
+              "ae": 156.278,
+              "en": "and lock in that top-five list."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 이번 출시는 속도도 챙기고 완성도도 잡아서 다 같이 기분 좋게 축배 들 수 있을 것 같네요.",
+          "text": "Love it—with both speed and polish on our side, I feel like we'll have plenty to toast to soon.",
+          "ipa": "/lʌv ɪt | wɪð boʊθ spiːd ænd ˈpɑːlɪʃ ɑːn ˈaʊər saɪd | aɪ fiːl laɪk wiːl hæv ˈplenti tə toʊst tu suːn/",
+          "pr": "러빗, 위드 보쓰 스피드 앤 팔리쉬 온 아우어 사이드, 아이 필 라익 윌 해브 플레니 터 토우스트 투 순",
+          "tip": "`polish`는 '완성도/세련미', `toast to ~`는 '~을 위해 축배를 들다', `plenty`는 t 탈락으로 `플레니`가 됩니다.",
+          "as": 156.626,
+          "ae": 162.434,
+          "blocks": [
+            {
+              "as": 156.636,
+              "ae": 157.234,
+              "en": "Love it"
+            },
+            {
+              "as": 157.259,
+              "ae": 158.244,
+              "en": "with both speed"
+            },
+            {
+              "as": 158.245,
+              "ae": 159.689,
+              "en": "and polish on our side,"
+            },
+            {
+              "as": 160.096,
+              "ae": 161.332,
+              "en": "I feel like we'll have plenty"
+            },
+            {
+              "as": 161.333,
+              "ae": 162.394,
+              "en": "to toast to soon."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼요, 이 기세 그대로 밀고 나가면 다음 주 월요일엔 분명 모두가 환하게 웃으며 출근할 거예요.",
+          "text": "For sure—if we keep this momentum going, everybody's gonna walk into the office next Monday smiling ear to ear.",
+          "ipa": "/fɔːr ʃʊr | ɪf wi kiːp ðɪs moʊˈmentəm ˈɡoʊɪŋ | ˈevribɑːdiz ˈɡʌnə wɔːk ˈɪntuː ði ˈɔːfɪs nekst ˈmʌndeɪ ˈsmaɪlɪŋ ɪr tə ɪr/",
+          "pr": "포 슈어, 이프 위 킵 디스 모멘텀 고잉, 에브리바디즈 거너 워크 인투 디 오피스 넥스트 먼데이 스마일링 이어 터 이어",
+          "tip": "`keep ~ momentum going`은 '기세를 이어가다', `smile ear to ear`는 '귀까지 닿을 듯 활짝 웃다'입니다.",
+          "as": 162.746,
+          "ae": 168.791,
+          "blocks": [
+            {
+              "as": 162.756,
+              "ae": 163.446,
+              "en": "For sure"
+            },
+            {
+              "as": 163.666,
+              "ae": 165.121,
+              "en": "if we keep this momentum going,"
+            },
+            {
+              "as": 165.316,
+              "ae": 166.352,
+              "en": "everybody's gonna walk"
+            },
+            {
+              "as": 166.353,
+              "ae": 167.664,
+              "en": "into the office next Monday"
+            },
+            {
+              "as": 167.665,
+              "ae": 168.751,
+              "en": "smiling ear to ear."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/startup_03_ja.mp3",
-      "audioDuration": 76.63,
+      "audioDuration": 251.9,
       "lines": [
         {
           "ep": "#01",
@@ -665,12 +1380,707 @@
               "en": "組むのを喜んでお手伝いしますよ。"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "고마워요 샘. 그런데 다섯 개만 추리려고 하니 마케팅팀에서 벌써 반발할 게 눈에 선해서 조금 걱정이네요.",
+          "text": "ありがとうございます、サムさん。ただ五つに絞るとなると、マーケティング部が反発しそうで少し心配ですね。",
+          "ipa": "ありがとうございます、 さむさん。 ただ いつつ に しぼる と なる と、 まーけてぃんぐぶ が はんぱつ し そう で すこし しんぱい です ね。",
+          "pr": "아리가또-고자이마스, 사무상. 타다 이쯔쯔니 시보루토 나루토, 마-케팅구부가 함빠쯔시소-데 스꼬시 심빠이데스네.",
+          "tip": "`絞る(しぼる)`는 '범위를 좁히다', `〜となると`는 '~라고 하면/가정하면'이라는 자연스러운 구어 연결입니다.",
+          "as": 76.745,
+          "ae": 85.615,
+          "blocks": [
+            {
+              "as": 76.754,
+              "ae": 78.02,
+              "en": "ありがとうございます、"
+            },
+            {
+              "as": 78.227,
+              "ae": 78.919,
+              "en": "サムさん。"
+            },
+            {
+              "as": 79.727,
+              "ae": 81.594,
+              "en": "ただ五つに絞るとなると、"
+            },
+            {
+              "as": 81.889,
+              "ae": 82.863,
+              "en": "マーケティング部が"
+            },
+            {
+              "as": 82.864,
+              "ae": 85.575,
+              "en": "反発しそうで少し心配ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "아, 맞다! 마케팅팀이 어제 스무 가지 기능 홍보 배너를 이미 다 뽑아 뒀다고 했죠, 제가 깜빡했네요.",
+          "text": "あっ、そうでした！昨日マーケティング部が二十個分の宣伝バナーをもう作り終えたんでしたね、うっかりしてました。",
+          "ipa": "あっ、 そう でした！ きのう まーけてぃんぐぶ が にじゅっこぶん の せんでん ばなー を もう つくりおえた ん でした ね、 うっかり して ました。",
+          "pr": "앗, 소-데시타! 키노- 마-케팅구부가 니죽꼬분노 센뎀바나-오 모- 쯔꾸리오에딴데시타네, 웃까리 시테마시타.",
+          "tip": "`うっかりする`는 '깜빡하다', 회상할 때 쓰는 `〜んでしたね`와 `てました` 축약이 실전 감각을 살립니다.",
+          "as": 86.426,
+          "ae": 94.409,
+          "blocks": [
+            {
+              "as": 86.436,
+              "ae": 87.838,
+              "en": "あっ、そうでした！"
+            },
+            {
+              "as": 88.559,
+              "ae": 91.076,
+              "en": "昨日マーケティング部が二十個分の宣伝"
+            },
+            {
+              "as": 91.076,
+              "ae": 92.876,
+              "en": "バナーをもう作り終えたんでしたね、"
+            },
+            {
+              "as": 93.221,
+              "ae": 94.368,
+              "en": "うっかりしてました。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "바로 그거예요! 오늘 오후에 클로이한테 말 꺼냈다가 제가 회의실 밖으로 쫓겨나지나 않을지 모르겠네요.",
+          "text": "まさにそれです！今日の午後クロエさんに切り出したら、会議室から追い出されそうでちょっと怖いですよ。",
+          "ipa": "まさに それ です！ きょう の ごご くろえさん に きりだしたら、 かいぎしつ から おいだされ そう で ちょっと こわい です よ。",
+          "pr": "마사니 소레데스! 쿄-노 고고 쿠로에상니 키리다시타라, 카이기시쯔까라 오이다사레소-데 촛또 코와이데스요.",
+          "tip": "`切り出す(きりだす)`는 '어려운 말을 꺼내다', `追い出される`는 '쫓겨나다'라는 수동형 구어 표현입니다.",
+          "as": 95.139,
+          "ae": 103.034,
+          "blocks": [
+            {
+              "as": 95.149,
+              "ae": 96.327,
+              "en": "まさにそれです！"
+            },
+            {
+              "as": 97.172,
+              "ae": 98.545,
+              "en": "今日の午後クロエさんに"
+            },
+            {
+              "as": 98.546,
+              "ae": 99.377,
+              "en": "切り出したら、"
+            },
+            {
+              "as": 99.634,
+              "ae": 101.587,
+              "en": "会議室から追い出されそうで"
+            },
+            {
+              "as": 101.592,
+              "ae": 102.994,
+              "en": "ちょっと怖いですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "걱정 마세요, 제가 같이 들어가서 이건 기능 축소가 아니라 기대감을 높이는 선공개 전략이라고 잘 설득해 볼게요.",
+          "text": "心配いりませんよ。僕も一緒に行って、削減ではなく期待感を高める先行公開戦略だと説得しますから。",
+          "ipa": "しんぱい いりません よ。 ぼく も いっしょ に いって、 さくげん で は なく きたいかん を たかめる せんこう こうかい せんりゃく だ と せっとく します から。",
+          "pr": "심빠이 이리마셍요. 보꾸모 잇쇼니 잇떼, 사꾸겐데와 나꾸 키따이깡오 타까메루 센꼬- 코-까이 센랴꾸다또 셋또꾸 시마스까라.",
+          "tip": "`心配いりません`은 부드러운 안심 표현이며, `〜ではなく`로 'A가 아니라 B'의 대조를 깔끔히 잡았습니다.",
+          "as": 103.826,
+          "ae": 112.159,
+          "blocks": [
+            {
+              "as": 103.836,
+              "ae": 105.226,
+              "en": "心配いりませんよ。"
+            },
+            {
+              "as": 105.921,
+              "ae": 107.101,
+              "en": "僕も一緒に行って、"
+            },
+            {
+              "as": 107.534,
+              "ae": 109.939,
+              "en": "削減ではなく期待感を高める先行"
+            },
+            {
+              "as": 109.939,
+              "ae": 112.119,
+              "en": "公開戦略だと説得しますから。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "와, '기능 축소'를 '독점 프리뷰'라고 부르니까 클로이 귀가 번쩍 뜨일 말로 기가 막히게 바꿨네요!",
+          "text": "わあ、機能削減を「限定プレビュー」って言い換えるなんて、クロエさんが食いつきそうな上手い見せ方ですね！",
+          "ipa": "わあ、 きのう さくげん を 「げんてい ぷれびゅー」 って いいかえる なんて、 くろえさん が くいつき そう な うまい みせかた です ね！",
+          "pr": "와-, 키노- 사꾸겐오 '겐떼이 푸레뷰-'떼 이이까에루난떼, 쿠로에상가 쿠이쯔끼소-나 우마이 미세까따데스네!",
+          "tip": "`食いつく(くいつく)`는 '관심을 보이며 덥석 물다', `〜って`는 회화체 인용 조사 `〜と`의 구어 축약입니다.",
+          "as": 112.875,
+          "ae": 120.308,
+          "blocks": [
+            {
+              "as": 112.885,
+              "ae": 115.858,
+              "en": "わあ、機能削減を「限定プレビュー」"
+            },
+            {
+              "as": 115.883,
+              "ae": 117.15,
+              "en": "って言い換えるなんて、"
+            },
+            {
+              "as": 117.308,
+              "ae": 118.806,
+              "en": "クロエさんが食いつきそうな"
+            },
+            {
+              "as": 118.807,
+              "ae": 120.268,
+              "en": "上手い見せ方ですね！"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "게다가 개발팀도 숨 돌릴 틈이 생기니 월요일 전에 거슬리는 버그들을 깔끔하게 잡을 수 있을 거예요.",
+          "text": "それに開発チームにも一息つく余裕ができるので、月曜の前に細かいバグをすっきり潰せるはずです。",
+          "ipa": "それ に かいはつ ちーむ に も ひといき つく よゆう が できる の で、 げつよう の まえ に こまかい ばぐ を すっきり つぶせる はず です。",
+          "pr": "소레니 카이하쯔 치-무니모 히또이끼 쯔꾸 요유-가 데끼루노데, 게쯔요-노 마에니 코마까이 바구오 숫끼리 쯔부세루 하즈데스.",
+          "tip": "`一息つく`는 '한숨 돌리다', `バグを潰す`는 IT 실무에서 '버그를 잡다/수정하다'로 자주 쓰는 표현입니다.",
+          "as": 121.106,
+          "ae": 128.076,
+          "blocks": [
+            {
+              "as": 121.116,
+              "ae": 122.531,
+              "en": "それに開発チームにも"
+            },
+            {
+              "as": 122.651,
+              "ae": 124.381,
+              "en": "一息つく余裕ができるので、"
+            },
+            {
+              "as": 124.776,
+              "ae": 126.394,
+              "en": "月曜の前に細かいバグを"
+            },
+            {
+              "as": 126.394,
+              "ae": 128.036,
+              "en": "すっきり潰せるはずです。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "맞아요, 어젯밤 늦게 리오가 서버 오류를 잡느라 다크서클이 내려온 채로 씨름하는 걸 봤거든요.",
+          "text": "確かに、昨晩遅くにレオさんが目の下にクマを作ってサーバーのエラーと格闘しているのを見ましたよ。",
+          "ipa": "たしか に、 さくばん おそく に れおさん が め の した に くま を つくって さーばー の えらー と かくとう して いる の を みました よ。",
+          "pr": "타시까니, 사꾸방 오소꾸니 레오상가 메노 시따니 쿠마오 쯔꿋떼 사-바-노 에라-또 카꾸또- 시떼이루노오 미마시타요.",
+          "tip": "`目の下にクマができる/作る`는 '다크서클이 생기다', `格闘する(かくとうする)`는 '고군분투하다'입니다.",
+          "as": 128.861,
+          "ae": 136.181,
+          "blocks": [
+            {
+              "as": 128.871,
+              "ae": 133.175,
+              "en": "確かに、昨晩遅くにレオさんが目の下にクマを作って"
+            },
+            {
+              "as": 133.194,
+              "ae": 136.141,
+              "en": "サーバーのエラーと格闘しているのを見ましたよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼 우리가 다섯 개로 줄이자고 하면 리오는 너무 기뻐서 우리한테 커피라도 한 잔씩 돌릴걸요.",
+          "text": "それなら五つに減らすと伝えたら、レオさんは安心のあまり僕らにコーヒーをおごってくれるかもしれませんね。",
+          "ipa": "それ なら いつつ に へらす と つたえたら、 れおさん は あんしん の あまり ぼくら に こーひー を おごって くれる かも しれません ね。",
+          "pr": "소레나라 이쯔쯔니 헤라스또 쯔따에따라, 레오상와 안신노 아마리 보꾸라니 코-히-오 오곳떼 꾸레루까모 시레마셍네.",
+          "tip": "`〜のあまり`는 '너무 ~한 나머지', `おごる`는 '한턱내다/사주다'라는 일상 회화 필수 동사입니다.",
+          "as": 136.274,
+          "ae": 142.832,
+          "blocks": [
+            {
+              "as": 136.284,
+              "ae": 138.299,
+              "en": "それなら五つに減らすと伝えたら、"
+            },
+            {
+              "as": 138.644,
+              "ae": 141.012,
+              "en": "レオさんは安心のあまり僕らにコーヒーを"
+            },
+            {
+              "as": 141.012,
+              "ae": 142.792,
+              "en": "おごってくれるかもしれませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "커피는 제가 사야죠! 참, 그런데 핵심 기능 다섯 개 안에 우리 주력 결제 기능은 꼭 들어가는 거 맞죠?",
+          "text": "コーヒーは私がおごりますよ！ところで念のためですが、主力の決済機能はちゃんと五つに入りますよね。",
+          "ipa": "こーひー は わたし が おごります よ！ ところ で ねんのため です が、 しゅりょく の けっさい きのう は ちゃんと いつつ に はいります よ ね。",
+          "pr": "코-히-와 와따시가 오고리마스요! 토꼬로데 네음노타메데스가, 슈료꾸노 켓사이 끼노-와 찬또 이쯔쯔니 하이리마스요네.",
+          "tip": "`念のため(ねんのため)`는 '혹시 몰라 확인차'라는 비즈니스 상용구이며, `ちゃんと`는 '제대로/빠짐없이'입니다.",
+          "as": 143.621,
+          "ae": 152.241,
+          "blocks": [
+            {
+              "as": 143.631,
+              "ae": 145.709,
+              "en": "コーヒーは私がおごりますよ！"
+            },
+            {
+              "as": 146.516,
+              "ae": 148.184,
+              "en": "ところで念のためですが、"
+            },
+            {
+              "as": 148.353,
+              "ae": 150.134,
+              "en": "主力の決済機能は"
+            },
+            {
+              "as": 150.179,
+              "ae": 152.201,
+              "en": "ちゃんと五つに入りますよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "당연하죠, 결제 흐름이랑 실시간 알림까지 묶어서 출시 첫날부터 바로 매출이 돌게 맞춰 둘게요.",
+          "text": "もちろんです。決済フローとリアルタイム通知をセットにして、初日からしっかり売上が立つように組んでおきます。",
+          "ipa": "もちろん です。 けっさい ふろー と りあるたいむ つうち を せっと に して、 しょにち から しっかり うりあげ が たつ よう に くんで おきます。",
+          "pr": "모찌롱데스. 켓사이 후로-또 리아루타이무 쯔-찌오 셋또니 시떼, 쇼니찌까라 식까리 우리아게가 타쯔요-니 쿤데 오끼마스.",
+          "tip": "`売上が立つ`는 '매출이 발생하다'라는 비즈니스 관용 표현이며, `組んでおく`는 '미리 짜 두다'입니다.",
+          "as": 153.05,
+          "ae": 160.995,
+          "blocks": [
+            {
+              "as": 153.06,
+              "ae": 154.062,
+              "en": "もちろんです。"
+            },
+            {
+              "as": 154.745,
+              "ae": 156.613,
+              "en": "決済フローとリアルタイム通知を"
+            },
+            {
+              "as": 156.613,
+              "ae": 157.413,
+              "en": "セットにして、"
+            },
+            {
+              "as": 157.782,
+              "ae": 159.325,
+              "en": "初日からしっかり売上が"
+            },
+            {
+              "as": 159.325,
+              "ae": 160.955,
+              "en": "立つように組んでおきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "완벽해요. 사실 아까 회의 초반에 제 생각에 부드럽게 브레이크를 걸어 준 거, 속으로는 진짜 고마웠어요.",
+          "text": "完璧ですね。実はさっき会議の最初で私の案に優しくブレーキをかけてくれて、内心すごく感謝していました。",
+          "ipa": "かんぺき です ね。 じつ は さっき かいぎ の さいしょ で わたし の あん に やさしく ぶれーき を かけて くれて、 ないしん すごく かんしゃ して いました。",
+          "pr": "캄뻬끼데스네. 지쯔와 삭끼 카이기노 사이쇼데 와따시노 암니 야사시꾸 부레-끼오 카께떼 꾸레떼, 나이신 스고꾸 칸샤 시떼이마시타.",
+          "tip": "`ブレーキをかける`는 '제동을 걸다', `内心(ないしん)`은 '속마음으로는'이라는 섬세한 심경 표현입니다.",
+          "as": 161.765,
+          "ae": 170.972,
+          "blocks": [
+            {
+              "as": 161.775,
+              "ae": 162.815,
+              "en": "完璧ですね。"
+            },
+            {
+              "as": 163.622,
+              "ae": 166.496,
+              "en": "実はさっき会議の最初で私の案に"
+            },
+            {
+              "as": 166.497,
+              "ae": 168.577,
+              "en": "優しくブレーキをかけてくれて、"
+            },
+            {
+              "as": 168.685,
+              "ae": 170.933,
+              "en": "内心すごく感謝していました。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다행이네요, 솔직히 마야가 정말 공들인 계획이라 괜히 초 치는 것처럼 보일까 봐 말 꺼내기가 조심스러웠거든요.",
+          "text": "そう言ってもらえて安心しました。マヤさんが心を込めた計画に水を差すようで、実は言い出しにくかったんです。",
+          "ipa": "そう いって もらえて あんしん しました。 まやさん が こころ を こめた けいかく に みずをさす よう で、 じつ は いいだし にくかった ん です。",
+          "pr": "소- 잇떼 모라에떼 안신 시마시타. 마야상가 코꼬로오 코메따 케이까꾸니 미즈오 사스요-데, 지쯔와 이이다시 니꾸깟딴데스.",
+          "tip": "`水を差す(みずをさす)`는 '찬물을 끼얹다/분위기를 깨다', `言い出しにくい`는 '말 꺼내기 어렵다'입니다.",
+          "as": 171.77,
+          "ae": 179.89,
+          "blocks": [
+            {
+              "as": 171.78,
+              "ae": 173.845,
+              "en": "そう言ってもらえて安心しました。"
+            },
+            {
+              "as": 174.565,
+              "ae": 176.563,
+              "en": "マヤさんが心を込めた計画に"
+            },
+            {
+              "as": 176.564,
+              "ae": 177.595,
+              "en": "水を差すようで、"
+            },
+            {
+              "as": 177.94,
+              "ae": 179.85,
+              "en": "実は言い出しにくかったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "무슨 말씀을요, 제가 너무 들떠 있을 때 현실 감각을 잡아 주는 사람이 곁에 꼭 필요해요.",
+          "text": "とんでもないです。私が舞い上がっているときに現実へ引き戻してくれる人が、そばにいてくれて助かります。",
+          "ipa": "とんでもない です。 わたし が まいあがって いる とき に げんじつ へ ひきもどして くれる ひと が、 そば に いて くれて たすかります。",
+          "pr": "톤데모나이데스. 와따시가 마이아갓떼이루 토끼니 겐지쯔에 히끼모도시떼 꾸레루 히또가, 소바니 이떼 꾸레떼 타스까리마스.",
+          "tip": "`舞い上がる(まいあがる)`는 '들뜨다', `引き戻す`는 '현실로 되돌려 놓다'라는 비유적 복합동사입니다.",
+          "as": 180.665,
+          "ae": 189.297,
+          "blocks": [
+            {
+              "as": 180.674,
+              "ae": 181.815,
+              "en": "とんでもないです。"
+            },
+            {
+              "as": 182.622,
+              "ae": 184.59,
+              "en": "私が舞い上がっているときに"
+            },
+            {
+              "as": 184.635,
+              "ae": 187.002,
+              "en": "現実へ引き戻してくれる人が、"
+            },
+            {
+              "as": 187.234,
+              "ae": 189.257,
+              "en": "そばにいてくれて助かります。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그렇게 봐 주니 고맙죠. 다들 좋은 게 좋은 거라고 입 다물고 있는 것보단 건강한 토론이 훨씬 낫잖아요.",
+          "text": "そう受け止めてくれて嬉しいです。波風を立てずに黙っているより、建設的にぶつかり合う方がずっと健全ですから。",
+          "ipa": "そう うけとめて くれて うれしい です。 なみかぜ を たてず に だまって いる より、 けんせつてき に ぶつかりあう ほう が ずっと けんぜん です から。",
+          "pr": "소- 우께또메떼 꾸레떼 우레시이데스. 나미까제오 타떼즈니 다맛떼이루요리, 켄세쯔떼끼니 부쯔까리아우 호-가 즛또 켄젠데스까라.",
+          "tip": "`波風を立てる(なみかぜをたてる)`는 '분란을 일으키다'라는 관용구로, 부정의 `〜ずに`와 자주 쓰입니다.",
+          "as": 190.106,
+          "ae": 198.401,
+          "blocks": [
+            {
+              "as": 190.116,
+              "ae": 192.168,
+              "en": "そう受け止めてくれて嬉しいです。"
+            },
+            {
+              "as": 192.876,
+              "ae": 194.956,
+              "en": "波風を立てずに黙っているより、"
+            },
+            {
+              "as": 195.213,
+              "ae": 196.968,
+              "en": "建設的にぶつかり合う方が"
+            },
+            {
+              "as": 196.968,
+              "ae": 198.361,
+              "en": "ずっと健全ですから。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "전적으로 동의해요. 다음에도 제가 너무 앞서나간다 싶으면 오늘처럼 눈치 보지 말고 바로 짚어 주세요.",
+          "text": "まったく同感です。これからも私が先走りすぎていると思ったら、今日みたいに遠慮なく指摘してくださいね。",
+          "ipa": "まったく どうかん です。 これ から も わたし が さきばしり すぎて いる と おもったら、 きょう みたい に えんりょ なく してき して ください ね。",
+          "pr": "맛따꾸 도-깐데스. 코레까라모 와따시가 사끼바시리 스기떼이루또 오못따라, 쿄-미따이니 엔료나꾸 시떼끼 시떼 꾸다사이네.",
+          "tip": "`まったく同感です`는 '백 번 동감해요', `先走る(さきばしる)`는 '혼자 너무 앞서나가다'라는 동사입니다.",
+          "as": 199.131,
+          "ae": 207.951,
+          "blocks": [
+            {
+              "as": 199.141,
+              "ae": 200.594,
+              "en": "まったく同感です。"
+            },
+            {
+              "as": 201.438,
+              "ae": 203.549,
+              "en": "これからも私が先走りすぎて"
+            },
+            {
+              "as": 203.55,
+              "ae": 204.581,
+              "en": "いると思ったら、"
+            },
+            {
+              "as": 204.851,
+              "ae": 206.474,
+              "en": "今日みたいに遠慮なく"
+            },
+            {
+              "as": 206.475,
+              "ae": 207.911,
+              "en": "指摘してくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "약속할게요. 대신 저도 아이디어를 너무 안전하게만 굴리려 하면 마야가 옆에서 과감하게 밀어붙여 줘야 해요.",
+          "text": "約束します。その代わり僕が安全策ばかり選ぼうとしたら、マヤさんが背中をぐっと押してくださいね。",
+          "ipa": "やくそく します。 その かわり ぼく が あんぜんさく ばかり えらぼう と したら、 まやさん が せなか を ぐっと おして ください ね。",
+          "pr": "야꾸소꾸 시마스. 소노 까와리 보꾸가 안젠사꾸 바까리 에라보-또 시따라, 마야상가 세나까오 굿또 오시떼 꾸다사이네.",
+          "tip": "`背中を押す(せなかをおす)`는 '용기를 북돋워 밀어주다', `ぐっと`는 '힘껏/확'이라는 생생한 의태어입니다.",
+          "as": 208.754,
+          "ae": 216.174,
+          "blocks": [
+            {
+              "as": 208.764,
+              "ae": 209.854,
+              "en": "約束します。"
+            },
+            {
+              "as": 210.561,
+              "ae": 211.541,
+              "en": "その代わり僕が"
+            },
+            {
+              "as": 211.541,
+              "ae": 213.379,
+              "en": "安全策ばかり選ぼうとしたら、"
+            },
+            {
+              "as": 213.699,
+              "ae": 214.754,
+              "en": "マヤさんが背中を"
+            },
+            {
+              "as": 214.754,
+              "ae": 216.134,
+              "en": "ぐっと押してくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "거래 성립이네요! 자, 그럼 클로이 만나러 가기 전에 커피부터 한 잔씩 들고 잠깐 작전 좀 맞출까요?",
+          "text": "交渉成立ですね！じゃあ、クロエさんに会う前にコーヒーでも買って、軽く作戦会議をしておきましょうか。",
+          "ipa": "こうしょう せいりつ です ね！ じゃあ、 くろえさん に あう まえ に こーひー でも かって、 かるく さくせん かいぎ を して おきましょう か。",
+          "pr": "코-쇼- 세이리쯔데스네! 자-, 쿠로에상니 아우 마에니 코-히-데모 캇떼, 카루꾸 사꾸센 까이기오 시떼 오끼마쇼-까.",
+          "tip": "`コーヒーでも買って`의 `でも`는 '커피라도'라는 가벼운 제안 뉘앙스, `軽く`는 '간단히'라는 회화체 부사입니다.",
+          "as": 216.965,
+          "ae": 225.46,
+          "blocks": [
+            {
+              "as": 216.975,
+              "ae": 219.777,
+              "en": "交渉成立ですね！じゃあ、"
+            },
+            {
+              "as": 219.96,
+              "ae": 221.421,
+              "en": "クロエさんに会う前に"
+            },
+            {
+              "as": 221.422,
+              "ae": 222.665,
+              "en": "コーヒーでも買って、"
+            },
+            {
+              "as": 222.872,
+              "ae": 225.42,
+              "en": "軽く作戦会議をしておきましょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 라운지로 내려가서 아이스 아메리카노 마시면서 핵심 기능 다섯 개 목록부터 얼른 확정합시다.",
+          "text": "いいですね。ラウンジに降りてアイスアメリカーノを飲みながら、コア機能五つのリストをさっと固めましょう。",
+          "ipa": "いい です ね。 らうんじ に おりて あいす あめりかーの を のみ ながら、 こあ きのう いつつ の りすと を さっと かためましょう。",
+          "pr": "이이데스네. 라운지니 오리떼 아이스 아메리카-노오 노미나가라, 코아 끼노- 이쯔쯔노 리스또오 삿또 카따메마쇼-.",
+          "tip": "`さっと`는 '재빨리/후딱', `リストを固める`는 '목록을 확정 짓다'라는 비즈니스에서 자주 쓰는 동사입니다.",
+          "as": 226.274,
+          "ae": 233.531,
+          "blocks": [
+            {
+              "as": 226.284,
+              "ae": 227.061,
+              "en": "いいですね。"
+            },
+            {
+              "as": 227.794,
+              "ae": 228.727,
+              "en": "ラウンジに降りて"
+            },
+            {
+              "as": 228.733,
+              "ae": 230.462,
+              "en": "アイスアメリカーノを飲みながら、"
+            },
+            {
+              "as": 230.731,
+              "ae": 232.212,
+              "en": "コア機能五つのリストを"
+            },
+            {
+              "as": 232.212,
+              "ae": 233.492,
+              "en": "さっと固めましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 이번 출시는 속도도 챙기고 완성도도 잡아서 다 같이 기분 좋게 축배 들 수 있을 것 같네요.",
+          "text": "最高です。スピードも完成度も両方しっかり押さえて、みんなで気持ちよく乾杯できるリリースになりそうですね。",
+          "ipa": "さいこう です。 すぴーど も かんせいど も りょうほう しっかり おさえて、 みんな で きもち よく かんぱい できる りりーす に なり そう です ね。",
+          "pr": "사이꼬-데스. 스피-도모 칸세이도모 료-호- 식까리 오사에떼, 민나데 키모찌요꾸 캄빠이 데끼루 리리-스니 나리소-데스네.",
+          "tip": "`押さえる(おさえる)`는 '핵심을 놓치지 않고 챙기다', `〜になりそう`는 '~가 될 것 같다'는 추측 표현입니다.",
+          "as": 234.267,
+          "ae": 243.062,
+          "blocks": [
+            {
+              "as": 234.277,
+              "ae": 235.317,
+              "en": "最高です。"
+            },
+            {
+              "as": 236.124,
+              "ae": 237.573,
+              "en": "スピードも完成度も"
+            },
+            {
+              "as": 237.574,
+              "ae": 239.242,
+              "en": "両方しっかり押さえて、"
+            },
+            {
+              "as": 239.349,
+              "ae": 241.373,
+              "en": "みんなで気持ちよく乾杯できる"
+            },
+            {
+              "as": 241.374,
+              "ae": 243.022,
+              "en": "リリースになりそうですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼요, 이 기세 그대로 밀고 나가면 다음 주 월요일엔 분명 모두가 환하게 웃으며 출근할 거예요.",
+          "text": "ええ、この勢いのまま進めば、来週の月曜日はきっと全員が晴れやかな笑顔で出社できるはずですよ。",
+          "ipa": "ええ、 この いきおい の まま すすめば、 らいしゅう の げつようび は きっと ぜんいん が はれやか な えがお で しゅっしゃ できる はず です よ。",
+          "pr": "에에, 코노 이끼오이노 마마 스스메바, 라이슈-노 게쯔요-비와 킷또 젠잉가 하레야까나 에가오데 슛샤 데끼루 하즈데스요.",
+          "tip": "`この勢いのまま`는 '이 기세 그대로', `晴れやかな笑顔`은 '구름 한 점 없이 환한 미소'라는 여운 있는 표현입니다.",
+          "as": 243.866,
+          "ae": 251.261,
+          "blocks": [
+            {
+              "as": 243.876,
+              "ae": 246.316,
+              "en": "ええ、この勢いのまま進めば、"
+            },
+            {
+              "as": 246.698,
+              "ae": 248.828,
+              "en": "来週の月曜日はきっと全員が"
+            },
+            {
+              "as": 248.828,
+              "ae": 251.221,
+              "en": "晴れやかな笑顔で出社できるはずですよ。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/startup_03_zh.mp3",
-      "audioDuration": 65.93,
+      "audioDuration": 220.25,
       "lines": [
         {
           "ep": "#01",
@@ -964,6 +2374,671 @@
               "as": 63.261,
               "ae": 65.133,
               "en": "一起把分阶段的排期定下来。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "고마워요 샘. 그런데 다섯 개만 추리려고 하니 마케팅팀에서 벌써 반발할 게 눈에 선해서 조금 걱정이네요.",
+          "text": "谢谢你山姆，不过一说要精简到五个功能，市场部肯定会立马反对，我心里有点没底。",
+          "ipa": "Xièxie nǐ Shānmǔ, búguò yì shuō yào jīngjiǎn dào wǔ gè gōngnéng, shìchǎngbù kěndìng huì lìmǎ fǎnduì, wǒ xīnlǐ yǒudiǎn méidǐ.",
+          "pr": "씨에시에 니 샨무, 부구어 이 슈어 야오 징지엔 따오 우 거 꽁넝, 스창부 컨딩 후에이 리마 판뚜이, 워 신리 여우디엔 메이띠.",
+          "tip": "`心里没底`는 '마음속에 확신이 없어 불안하다'는 원어민 관용 표현이며, `精简`은 '간추리다'입니다.",
+          "as": 65.978,
+          "ae": 73.348,
+          "blocks": [
+            {
+              "as": 65.988,
+              "ae": 67.066,
+              "en": "谢谢你山姆，"
+            },
+            {
+              "as": 67.31,
+              "ae": 69.503,
+              "en": "不过一说要精简到五个功能，"
+            },
+            {
+              "as": 69.685,
+              "ae": 71.765,
+              "en": "市场部肯定会立马反对，"
+            },
+            {
+              "as": 71.96,
+              "ae": 73.308,
+              "en": "我心里有点没底。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "아, 맞다! 마케팅팀이 어제 스무 가지 기능 홍보 배너를 이미 다 뽑아 뒀다고 했죠, 제가 깜빡했네요.",
+          "text": "哎呀对！市场部昨天还说二十个功能的宣传海报全做好了，我差点把这茬儿给忘了。",
+          "ipa": "Āiyā duì! Shìchǎngbù zuótiān hái shuō èrshí gè gōngnéng de xuānchuán hǎibào quán zuòhǎo le, wǒ chàdiǎn bǎ zhè chár gěi wàng le.",
+          "pr": "아이야 뚜이! 스창부 쭈어티엔 하이 슈어 얼스 거 꽁넝 더 쉬엔촨 하이바오 취엔 쭈어하오 러, 워 차디엔 바 쩌 찰 게이 왕 러.",
+          "tip": "`把这茬儿给忘了`는 '이 일/대목을 깜빡 잊었다'는 아주 생생한 북방식 구어체로, `差点`과 잘 어울립니다.",
+          "as": 73.85,
+          "ae": 81.207,
+          "blocks": [
+            {
+              "as": 73.86,
+              "ae": 77.143,
+              "en": "哎呀对！市场部昨天还说二十个"
+            },
+            {
+              "as": 77.144,
+              "ae": 78.95,
+              "en": "功能的宣传海报全做好了，"
+            },
+            {
+              "as": 79.282,
+              "ae": 81.167,
+              "en": "我差点把这茬儿给忘了。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "바로 그거예요! 오늘 오후에 클로이한테 말 꺼냈다가 제가 회의실 밖으로 쫓겨나지나 않을지 모르겠네요.",
+          "text": "可不是嘛！下午我要是跟克洛伊开口提这事，真怕她直接把我从会议室给轰出来。",
+          "ipa": "Kě búshì ma! Xiàwǔ wǒ yàoshi gēn Kèluòyī kāikǒu tí zhè shì, zhēn pà tā zhíjiē bǎ wǒ cóng huìyìshì gěi hōng chūlái.",
+          "pr": "커 부스 마! 샤우 워 야오스 껀 커루어이 카이커우 티 쩌 스, 쩐 파 타 즈지에 바 워 총 후에이이스 게이 홍 추라이.",
+          "tip": "`可不是嘛`는 '그러게 말이에요!'라는 강한 맞장구이며, `轰出来`는 '밖으로 내쫓다'의 구어적 동사입니다.",
+          "as": 82.01,
+          "ae": 89.218,
+          "blocks": [
+            {
+              "as": 82.02,
+              "ae": 82.947,
+              "en": "可不是嘛！"
+            },
+            {
+              "as": 83.43,
+              "ae": 84.509,
+              "en": "下午我要是跟"
+            },
+            {
+              "as": 84.511,
+              "ae": 86.06,
+              "en": "克洛伊开口提这事，"
+            },
+            {
+              "as": 86.292,
+              "ae": 87.941,
+              "en": "真怕她直接把我从"
+            },
+            {
+              "as": 87.942,
+              "ae": 89.177,
+              "en": "会议室给轰出来。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "걱정 마세요, 제가 같이 들어가서 이건 기능 축소가 아니라 기대감을 높이는 선공개 전략이라고 잘 설득해 볼게요.",
+          "text": "别慌，我陪你一块儿去，跟她把这包装成制造悬念的预热活动，而不是砍功能。",
+          "ipa": "Bié huāng, wǒ péi nǐ yíkuàir qù, gēn tā bǎ zhè bāozhuāng chéng zhìzào xuánniàn de yùrè huódòng, ér búshì kǎn gōngnéng.",
+          "pr": "비에 황, 워 페이 니 이콸 취, 껀 타 바 쩌 바오좡 청 즈자오 쉬엔니엔 더 위러 후어뚱, 얼 부스 칸 꽁넝.",
+          "tip": "`一块儿(yíkuàir)`은 얼화가 들어간 '함께'라는 구어체고, `砍功能`은 '기능을 잘라내다(축소하다)'라는 뜻입니다.",
+          "as": 89.714,
+          "ae": 95.946,
+          "blocks": [
+            {
+              "as": 89.724,
+              "ae": 91.714,
+              "en": "别慌，我陪你一块儿去，"
+            },
+            {
+              "as": 92.059,
+              "ae": 93.364,
+              "en": "跟她把这包装成制造"
+            },
+            {
+              "as": 93.364,
+              "ae": 94.489,
+              "en": "悬念的预热活动，"
+            },
+            {
+              "as": 94.759,
+              "ae": 95.906,
+              "en": "而不是砍功能。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "와, '기능 축소'를 '독점 프리뷰'라고 부르니까 클로이 귀가 번쩍 뜨일 말로 기가 막히게 바꿨네요!",
+          "text": "哇，把缩减功能说成“独家抢先体验”，这招换个说法简直太对克洛伊的胃口了！",
+          "ipa": "Wā, bǎ suōjiǎn gōngnéng shuōchéng “dújiā qiǎngxiān tǐyàn”, zhè zhāo huàn gè shuōfǎ jiǎnzhí tài duì Kèluòyī de wèikǒu le!",
+          "pr": "와, 바 쑤어지엔 꽁넝 슈어청 '두지아 창시엔 티옌', 쩌 자오 환 거 슈어파 지엔즈 타이 뚜이 커루어이 더 웨이커우 러!",
+          "tip": "`对胃口`는 '입맛에 맞다·취향 저격이다'라는 비유적 관용구이며, `独家抢先体验`은 '독점 선공개'입니다.",
+          "as": 96.77,
+          "ae": 103.59,
+          "blocks": [
+            {
+              "as": 96.78,
+              "ae": 98.794,
+              "en": "哇，把缩减功能说成“"
+            },
+            {
+              "as": 98.796,
+              "ae": 100.045,
+              "en": "独家抢先体验”，"
+            },
+            {
+              "as": 100.302,
+              "ae": 102.107,
+              "en": "这招换个说法简直太"
+            },
+            {
+              "as": 102.107,
+              "ae": 103.55,
+              "en": "对克洛伊的胃口了！"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "게다가 개발팀도 숨 돌릴 틈이 생기니 월요일 전에 거슬리는 버그들을 깔끔하게 잡을 수 있을 거예요.",
+          "text": "而且研发团队也能喘口气，赶在周一之前把那些烦人的漏洞彻底清理干净。",
+          "ipa": "Érqiě yánfā tuánduì yě néng chuǎn kǒu qì, gǎn zài Zhōuyī zhīqián bǎ nàxiē fánrén de lòudòng chèdǐ qīnglǐ gānjìng.",
+          "pr": "얼치에 옌파 투안뚜이 예 넝 촨 커우 치, 간 짜이 저우이 즈치엔 바 나시에 판런 더 러우똥 처디 칭리 간징.",
+          "tip": "`喘口气`는 '숨을 돌리다'라는 필수 구어 표현이며, `赶在~之前`은 '~전에 맞추어 서두르다'입니다.",
+          "as": 104.09,
+          "ae": 110.785,
+          "blocks": [
+            {
+              "as": 104.1,
+              "ae": 106.477,
+              "en": "而且研发团队也能喘口气，"
+            },
+            {
+              "as": 106.822,
+              "ae": 108.551,
+              "en": "赶在周一之前把那些"
+            },
+            {
+              "as": 108.554,
+              "ae": 110.745,
+              "en": "烦人的漏洞彻底清理干净。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "맞아요, 어젯밤 늦게 리오가 서버 오류를 잡느라 다크서클이 내려온 채로 씨름하는 걸 봤거든요.",
+          "text": "确实，昨晚很晚我还看见里奥挂着黑眼圈，一直在跟一个服务器报错死磕呢。",
+          "ipa": "Quèshí, zuówǎn hěn wǎn wǒ hái kànjiàn Lǐ'ào guàzhe hēiyǎnquān, yìzhí zài gēn yí gè fúwùqì bàocuò sǐkē ne.",
+          "pr": "취에스, 쭈어완 헌 완 워 하이 칸지엔 리아오 과저 헤이옌취엔, 이즈 짜이 껀 이 거 푸우치 바오추어 쓰커 너.",
+          "tip": "`挂着黑眼圈`은 '다크서클을 달고 있다', `死磕`는 '끝까지 물고 늘어지며 씨름하다'라는 유행 구어입니다.",
+          "as": 111.602,
+          "ae": 118.084,
+          "blocks": [
+            {
+              "as": 111.612,
+              "ae": 113.938,
+              "en": "确实，昨晚很晚我还看见"
+            },
+            {
+              "as": 113.941,
+              "ae": 115.302,
+              "en": "里奥挂着黑眼圈，"
+            },
+            {
+              "as": 115.547,
+              "ae": 116.42,
+              "en": "一直在跟一个"
+            },
+            {
+              "as": 116.421,
+              "ae": 118.044,
+              "en": "服务器报错死磕呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼 우리가 다섯 개로 줄이자고 하면 리오는 너무 기뻐서 우리한테 커피라도 한 잔씩 돌릴걸요.",
+          "text": "那咱们要是跟里奥说缩减到五个，他估计松一口气之余，还得请咱们喝咖啡呢。",
+          "ipa": "Nà zánmen yàoshi gēn Lǐ'ào shuō suōjiǎn dào wǔ gè, tā gūjì sōng yì kǒu qì zhīyú, hái děi qǐng zánmen hē kāfēi ne.",
+          "pr": "나 잔먼 야오스 껀 리아오 슈어 쑤어지엔 따오 우 거, 타 구지 쏭 이 커우 치 즈위, 하이 데이 칭 잔먼 허 카페이 너.",
+          "tip": "`松一口气`는 '안도의 한숨을 쉬다', `〜之余`는 '~한 김에/나머지'라는 깔끔한 연결 표현입니다.",
+          "as": 118.586,
+          "ae": 124.318,
+          "blocks": [
+            {
+              "as": 118.596,
+              "ae": 119.436,
+              "en": "那咱们要是跟里"
+            },
+            {
+              "as": 119.436,
+              "ae": 121.098,
+              "en": "奥说缩减到五个，"
+            },
+            {
+              "as": 121.343,
+              "ae": 122.848,
+              "en": "他估计松一口气之余，"
+            },
+            {
+              "as": 123.031,
+              "ae": 124.278,
+              "en": "还得请咱们喝咖啡呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "커피는 제가 사야죠! 참, 그런데 핵심 기능 다섯 개 안에 우리 주력 결제 기능은 꼭 들어가는 거 맞죠?",
+          "text": "咖啡必须我来请！对了，先确认一下，咱们的王牌支付功能肯定能进前五个名单吧？",
+          "ipa": "Kāfēi bìxū wǒ lái qǐng! Duìle, xiān quèrèn yíxià, zánmen de wángpái zhīfù gōngnéng kěndìng néng jìn qián wǔ gè míngdān ba?",
+          "pr": "카페이 비쉬 워 라이 칭! 뚜이러, 시엔 취에런 이샤, 잔먼 더 왕파이 즈푸 꽁넝 컨딩 넝 진 치엔 우 거 밍단 바?",
+          "tip": "`我来请`은 '내가 살게', `王牌`는 '에이스/주력'을 뜻하는 비유적 명사로 제품 회의에서 자주 쓰입니다.",
+          "as": 125.114,
+          "ae": 132.772,
+          "blocks": [
+            {
+              "as": 125.124,
+              "ae": 127.576,
+              "en": "咖啡必须我来请！对了，"
+            },
+            {
+              "as": 127.784,
+              "ae": 128.789,
+              "en": "先确认一下，"
+            },
+            {
+              "as": 129.071,
+              "ae": 130.884,
+              "en": "咱们的王牌支付功能"
+            },
+            {
+              "as": 130.909,
+              "ae": 132.732,
+              "en": "肯定能进前五个名单吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "당연하죠, 결제 흐름이랑 실시간 알림까지 묶어서 출시 첫날부터 바로 매출이 돌게 맞춰 둘게요.",
+          "text": "那当然，我们会把支付流程和实时提醒打包在一起，确保上线头一天就能顺利进账。",
+          "ipa": "Nà dāngrán, wǒmen huì bǎ zhīfù liúchéng hé shíshí tíxǐng dǎbāo zài yìqǐ, quèbǎo shàngxiàn tóu yìtiān jiù néng shùnlì jìnzhàng.",
+          "pr": "나 땅란, 워먼 후에이 바 즈푸 리우청 허 스스 티싱 다바오 짜이 이치, 취에바오 샹시엔 터우 이티엔 지우 넝 슌리 진장.",
+          "tip": "`打包在一起`는 '한데 묶다', `头一天`은 '첫날', `进账`은 '수입/매출이 들어오다'라는 실무 구어체입니다.",
+          "as": 133.274,
+          "ae": 140.006,
+          "blocks": [
+            {
+              "as": 133.284,
+              "ae": 135.717,
+              "en": "那当然，我们会把支付流程和"
+            },
+            {
+              "as": 135.718,
+              "ae": 137.186,
+              "en": "实时提醒打包在一起，"
+            },
+            {
+              "as": 137.544,
+              "ae": 139.966,
+              "en": "确保上线头一天就能顺利进账。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "완벽해요. 사실 아까 회의 초반에 제 생각에 부드럽게 브레이크를 걸어 준 거, 속으로는 진짜 고마웠어요.",
+          "text": "太稳了。说实话，刚才开会一上来你委婉地帮我踩了脚刹车，我心里其实特别感激。",
+          "ipa": "Tài wěn le. Shuō shíhuà, gāngcái kāihuì yì shànglái nǐ wěiwǎn de bāng wǒ cǎi le jiǎo shāchē, wǒ xīnlǐ qíshí tèbié gǎnjī.",
+          "pr": "타이 원 러. 슈어 스화, 강차이 카이후이 이 샹라이 니 웨이완 더 방 워 차이 러 지아오 샤처, 워 신리 치스 터비에 간지.",
+          "tip": "`一上来`는 '시작하자마자', `踩一脚刹车`는 '브레이크를 밟다(제동을 걸다)'라는 생생한 비유 표현입니다.",
+          "as": 140.81,
+          "ae": 148.742,
+          "blocks": [
+            {
+              "as": 140.82,
+              "ae": 142.923,
+              "en": "太稳了。说实话，"
+            },
+            {
+              "as": 143.155,
+              "ae": 144.741,
+              "en": "刚才开会一上来你"
+            },
+            {
+              "as": 144.742,
+              "ae": 146.535,
+              "en": "委婉地帮我踩了脚刹车，"
+            },
+            {
+              "as": 146.805,
+              "ae": 148.703,
+              "en": "我心里其实特别感激。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다행이네요, 솔직히 마야가 정말 공들인 계획이라 괜히 초 치는 것처럼 보일까 봐 말 꺼내기가 조심스러웠거든요.",
+          "text": "听你这么说我就放心了。这计划你花了不少心思，我真怕自己扫了你的兴，刚才还有点犹豫呢。",
+          "ipa": "Tīng nǐ zhème shuō wǒ jiù fàngxīn le. Zhè jìhuà nǐ huā le bùshǎo xīnsi, wǒ zhēn pà zìjǐ sǎo le nǐ de xìng, gāngcái hái yǒudiǎn yóuyù ne.",
+          "pr": "팅 니 쩌머 슈어 워 지우 팡신 러. 쩌 지화 니 화 러 부샤오 신스, 워 쩐 파 즈지 사오 러 니 더 싱, 강차이 하이 여우디엔 여우위 너.",
+          "tip": "`扫兴(sǎoxìng)`은 '김을 빼다/흥을 깨다'라는 이합사라 목적어를 사이에 넣어 `扫你的兴`으로 씁니다.",
+          "as": 149.234,
+          "ae": 157.541,
+          "blocks": [
+            {
+              "as": 149.244,
+              "ae": 151.347,
+              "en": "听你这么说我就放心了。"
+            },
+            {
+              "as": 151.829,
+              "ae": 154.234,
+              "en": "这计划你花了不少心思，"
+            },
+            {
+              "as": 154.529,
+              "ae": 155.996,
+              "en": "我真怕自己扫了你的兴，"
+            },
+            {
+              "as": 156.316,
+              "ae": 157.502,
+              "en": "刚才还有点犹豫呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "무슨 말씀을요, 제가 너무 들떠 있을 때 현실 감각을 잡아 주는 사람이 곁에 꼭 필요해요.",
+          "text": "哪儿的话，每当我一头热的时候，正需要像你这样的人在旁边拉我一把、帮我接地气。",
+          "ipa": "Nǎr de huà, měidāng wǒ yìtóurè de shíhou, zhèng xūyào xiàng nǐ zhèyàng de rén zài pángbiān lā wǒ yìbǎ, bāng wǒ jiēdìqì.",
+          "pr": "날 더 화, 메이당 워 이터우러 더 스허우, 정 쉬야오 시앙 니 저양 더 런 짜이 팡비엔 라 워 이바, 방 워 지에디치.",
+          "tip": "`一头热`는 '혼자 열 올리다', `接地气`는 '현실 감각이 있다'라는 현대 중국어 핵심 유행어입니다.",
+          "as": 158.354,
+          "ae": 165.174,
+          "blocks": [
+            {
+              "as": 158.364,
+              "ae": 159.079,
+              "en": "哪儿的话，"
+            },
+            {
+              "as": 159.311,
+              "ae": 160.917,
+              "en": "每当我一头热的时候，"
+            },
+            {
+              "as": 161.074,
+              "ae": 162.329,
+              "en": "正需要像你这样的"
+            },
+            {
+              "as": 162.329,
+              "ae": 163.917,
+              "en": "人在旁边拉我一把、"
+            },
+            {
+              "as": 164.049,
+              "ae": 165.134,
+              "en": "帮我接地气。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그렇게 봐 주니 고맙죠. 다들 좋은 게 좋은 거라고 입 다물고 있는 것보단 건강한 토론이 훨씬 낫잖아요.",
+          "text": "你能这么想真好。与其大家为了不得罪人而闷头不吭声，咱们这样良性碰撞可强多了。",
+          "ipa": "Nǐ néng zhème xiǎng zhēn hǎo. Yǔqí dàjiā wèile bù dézuì rén ér mēntóu bù kēngshēng, zánmen zhèyàng liángxìng pèngzhuàng kě qiáng duō le.",
+          "pr": "니 넝 저머 시앙 쩐 하오. 위치 따지아 웨이러 부 더쭈이 런 얼 먼터우 부 컹셩, 잔먼 저양 리앙싱 펑좡 커 치앙 뚜어 러.",
+          "tip": "`与其A，(不如)B` 구문과 `不吭声(입 다물고 아무 말 안 하다)`이 자연스럽게 어우러진 문장입니다.",
+          "as": 165.674,
+          "ae": 173.144,
+          "blocks": [
+            {
+              "as": 165.684,
+              "ae": 167.024,
+              "en": "你能这么想真好。"
+            },
+            {
+              "as": 167.506,
+              "ae": 168.574,
+              "en": "与其大家为了不"
+            },
+            {
+              "as": 168.574,
+              "ae": 170.449,
+              "en": "得罪人而闷头不吭声，"
+            },
+            {
+              "as": 170.756,
+              "ae": 173.104,
+              "en": "咱们这样良性碰撞可强多了。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "전적으로 동의해요. 다음에도 제가 너무 앞서나간다 싶으면 오늘처럼 눈치 보지 말고 바로 짚어 주세요.",
+          "text": "太认同了。以后只要觉得我步子迈得太快，千万别客气，像今天这样直接给我指出来。",
+          "ipa": "Tài rèntóng le. Yǐhòu zhǐyào juéde wǒ bùzi mài de tài kuài, qiānwàn bié kèqi, xiàng jīntiān zhèyàng zhíjiē gěi wǒ zhǐ chūlái.",
+          "pr": "타이 런통 러. 이후어 즈야오 쥐에더 워 부즈 마이 더 타이 콰이, 치엔완 비에 커치, 시앙 진티엔 저양 즈지에 게이 워 즈 추라이.",
+          "tip": "`步子迈得太快`는 '발걸음을 너무 성급히 내딛다(앞서가다)'라는 비유이며, `千万别客气`는 '절대 사양 마'입니다.",
+          "as": 173.954,
+          "ae": 181.874,
+          "blocks": [
+            {
+              "as": 173.964,
+              "ae": 174.929,
+              "en": "太认同了。"
+            },
+            {
+              "as": 175.399,
+              "ae": 177.867,
+              "en": "以后只要觉得我步子迈得太快，"
+            },
+            {
+              "as": 178.061,
+              "ae": 179.204,
+              "en": "千万别客气，"
+            },
+            {
+              "as": 179.511,
+              "ae": 181.834,
+              "en": "像今天这样直接给我指出来。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "약속할게요. 대신 저도 아이디어를 너무 안전하게만 굴리려 하면 마야가 옆에서 과감하게 밀어붙여 줘야 해요.",
+          "text": "一言为定。不过我要是太保守、只敢打安全牌，你也得在旁边推我一把才行。",
+          "ipa": "Yìyán-wéidìng. Búguò wǒ yàoshi tài bǎoshǒu, zhǐ gǎn dǎ ānquánpái, nǐ yě děi zài pángbiān tuī wǒ yìbǎ cái xíng.",
+          "pr": "이옌 웨이딩. 부구어 워 야오스 타이 바오셔우, 즈 간 다 안취엔파이, 니 예 데이 짜이 팡비엔 투이 워 이바 차이 싱.",
+          "tip": "`一言为定`은 '약속했다!', `打安全牌`는 '안전한 카드만 쓰다(보수적으로 가다)'라는 비즈니스 관용구입니다.",
+          "as": 182.378,
+          "ae": 189.123,
+          "blocks": [
+            {
+              "as": 182.388,
+              "ae": 183.316,
+              "en": "一言为定。"
+            },
+            {
+              "as": 183.798,
+              "ae": 185.641,
+              "en": "不过我要是太保守、"
+            },
+            {
+              "as": 185.823,
+              "ae": 186.803,
+              "en": "只敢打安全牌，"
+            },
+            {
+              "as": 186.998,
+              "ae": 189.083,
+              "en": "你也得在旁边推我一把才行。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "거래 성립이네요! 자, 그럼 클로이 만나러 가기 전에 커피부터 한 잔씩 들고 잠깐 작전 좀 맞출까요?",
+          "text": "成交！那在去找克洛伊之前，咱们要不要先一人买杯咖啡，快速对一下口风？",
+          "ipa": "Chéngjiāo! Nà zài qù zhǎo Kèluòyī zhīqián, zánmen yào bu yào xiān yìrén mǎi bēi kāfēi, kuàisù duì yíxià kǒufēng?",
+          "pr": "청지아오! 나 짜이 취 자오 커루어이 즈치엔, 잔먼 야오 부 야오 시엔 이런 마이 베이 카페이, 콰이쑤 뚜이 이샤 커우펑?",
+          "tip": "`对口风`은 '서로 말을 맞추다'라는 실무 구어체이며, `成交`는 '거래 성립/콜!'이라는 경쾌한 호응입니다.",
+          "as": 189.914,
+          "ae": 196.846,
+          "blocks": [
+            {
+              "as": 189.924,
+              "ae": 192.852,
+              "en": "成交！那在去找克洛伊之前，"
+            },
+            {
+              "as": 193.047,
+              "ae": 195.139,
+              "en": "咱们要不要先一人买杯咖啡，"
+            },
+            {
+              "as": 195.371,
+              "ae": 196.807,
+              "en": "快速对一下口风？"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 라운지로 내려가서 아이스 아메리카노 마시면서 핵심 기능 다섯 개 목록부터 얼른 확정합시다.",
+          "text": "走起，咱们下楼去休息区喝杯冰美式，顺便把那五个核心功能的清单拍板定下来。",
+          "ipa": "Zǒuqǐ, zánmen xià lóu qù xiūxīqū hē bēi bīngměishì, shùnbiàn bǎ nà wǔ gè héxīn gōngnéng de qīngdān pāibǎn dìng xiàlái.",
+          "pr": "저우치, 잔먼 샤 러우 취 시우시취 허 베이 빙메이스, 슌비엔 바 나 우 거 허신 꽁넝 더 칭단 파이반 딩 시아라이.",
+          "tip": "`走起`는 '자 가자!'라는 신세대 구어체, `拍板`은 '최종 결정하다/도장을 쾅 찍다'라는 직장 필수 표현입니다.",
+          "as": 197.354,
+          "ae": 203.749,
+          "blocks": [
+            {
+              "as": 197.364,
+              "ae": 200.379,
+              "en": "走起，咱们下楼去休息区喝杯冰美式，"
+            },
+            {
+              "as": 200.674,
+              "ae": 201.835,
+              "en": "顺便把那五个核心"
+            },
+            {
+              "as": 201.836,
+              "ae": 203.709,
+              "en": "功能的清单拍板定下来。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 이번 출시는 속도도 챙기고 완성도도 잡아서 다 같이 기분 좋게 축배 들 수 있을 것 같네요.",
+          "text": "太棒了，这次上线既保住了速度又兼顾了品质，看来很快就能大伙儿一块儿举杯庆功了。",
+          "ipa": "Tài bàng le, zhè cì shàngxiàn jì bǎozhù le sùdù yòu jiāngù le pǐnzhì, kànlái hěn kuài jiù néng dàhuǒr yíkuàir jǔbēi qìnggōng le.",
+          "pr": "타이 방 러, 쩌 츠 샹시엔 지 바오주 러 쑤두 여우 지엔구 러 핀즈, 칸라이 헌 콰이 지우 넝 따훠얼 이콸 쥐베이 칭꽁 러.",
+          "tip": "`既A又B`는 'A도 하고 B도 하다', `兼顾`는 '둘 다 아울러 챙기다', `庆功`은 '성공을 축하하다'입니다.",
+          "as": 204.554,
+          "ae": 212.024,
+          "blocks": [
+            {
+              "as": 204.564,
+              "ae": 207.185,
+              "en": "太棒了，这次上线既保住了"
+            },
+            {
+              "as": 207.186,
+              "ae": 209.042,
+              "en": "速度又兼顾了品质，"
+            },
+            {
+              "as": 209.286,
+              "ae": 210.69,
+              "en": "看来很快就能大伙儿"
+            },
+            {
+              "as": 210.693,
+              "ae": 211.984,
+              "en": "一块儿举杯庆功了。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그럼요, 이 기세 그대로 밀고 나가면 다음 주 월요일엔 분명 모두가 환하게 웃으며 출근할 거예요.",
+          "text": "那必须的，照这个劲头推进下去，下周一大家准能高高兴兴、满面笑容地来上班。",
+          "ipa": "Nà bìxū de, zhào zhège jìntóu tuījìn xiàqù, xià Zhōuyī dàjiā zhǔn néng gāogāoxìngxìng, mǎnmiàn-xiàoróng de lái shàngbān.",
+          "pr": "나 비쉬 더, 자오 저거 진터우 투이진 시아취, 샤 저우이 따지아 준 넝 가오가오싱싱, 만미엔 시아오롱 더 라이 샹반.",
+          "tip": "`那必须的`는 '당연하지!', `照这个劲头`는 '이 기세대로'라는 활기찬 구어이며, `准能`은 '틀림없이 ~할 수 있다'입니다.",
+          "as": 212.522,
+          "ae": 219.492,
+          "blocks": [
+            {
+              "as": 212.532,
+              "ae": 213.422,
+              "en": "那必须的，"
+            },
+            {
+              "as": 213.667,
+              "ae": 215.234,
+              "en": "照这个劲头推进下去，"
+            },
+            {
+              "as": 215.517,
+              "ae": 217.809,
+              "en": "下周一大家准能高高兴兴、"
+            },
+            {
+              "as": 217.929,
+              "ae": 219.452,
+              "en": "满面笑容地来上班。"
             }
           ]
         }

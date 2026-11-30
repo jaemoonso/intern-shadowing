@@ -107,13 +107,15 @@ def main():
             part_id = sc.get("part") or f"{sid}_s1"
             used_parts[part_id] = True
             lang_tags = [lbl for k, lbl in (("en", "EN"), ("ja", "日"), ("zh", "中")) if k in langs]
+            dur_s = first_lang.get("audioDuration") or 0
+            dur_str = f" · {int(dur_s // 60)}:{int(dur_s % 60):02d}" if dur_s >= 30 else ""
             lessons.append({
                 "id": sc["id"],
                 "group": part_id,
                 "movie": s["name"],
                 "title": sc["title"],
                 "desc": sc.get("desc") or lines[0].get("ko", "")[:55],
-                "durationText": f"{len(lines)}문장 · {'·'.join(lang_tags)}",
+                "durationText": f"{len(lines)}문장{dur_str} · {'·'.join(lang_tags)}",
             })
         if used_parts:
             movies.append({

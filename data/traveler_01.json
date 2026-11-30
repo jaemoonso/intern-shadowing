@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/traveler_01_en.mp3",
-      "audioDuration": 48.48,
+      "audioDuration": 176.35,
       "lines": [
         {
           "ep": "#01",
@@ -324,12 +324,767 @@
               "en": "to worry about it."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 제가 내일 아침 일찍 중요한 미팅이 있는데 오늘 밤에 셔츠 같은 걸 사야 하면 항공사에서 보상해 주나요?",
+          "text": "Actually, I have an early meeting tomorrow, so if I buy a shirt tonight, will the airline reimburse me?",
+          "ipa": "/ˈæktʃuəli | aɪ hæv ən ˈɜːrli ˈmiːtɪŋ təˈmɑːroʊ | soʊ ɪf aɪ baɪ ə ʃɜːrt təˈnaɪt | wɪl ði ˈerlaɪn ˌriːɪmˈbɜːrs mi/",
+          "pr": "액츄얼리, 아이 해번 얼리 미링 터마로우, 쏘 이파이 바이어 셔트 터나잇, 윌 디 에어라인 리임버스 미?",
+          "tip": "`first thing tomorrow` 대신 `early meeting`과 함께 쓴 `reimburse`는 비용을 '환급·보상하다'예요.",
+          "as": 48.53,
+          "ae": 54.287,
+          "blocks": [
+            {
+              "as": 48.54,
+              "ae": 49.255,
+              "en": "Actually,"
+            },
+            {
+              "as": 49.387,
+              "ae": 50.93,
+              "en": "I have an early meeting tomorrow,"
+            },
+            {
+              "as": 51.137,
+              "ae": 52.505,
+              "en": "so if I buy a shirt tonight,"
+            },
+            {
+              "as": 52.787,
+              "ae": 54.247,
+              "en": "will the airline reimburse me?"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 지연 수하물로 인한 필수품 구매 비용은 지원해 드려요. 품목이 적힌 영수증만 잘 챙겨두셨다가 나중에 온라인으로 청구해 주세요.",
+          "text": "Yes, we cover reasonable essentials for delayed bags—just hang on to your itemized receipts and submit them online later.",
+          "ipa": "/jes | wi ˈkʌvər ˈriːzənəbəl ɪˈsenʃəlz fər dɪˈleɪd bæɡz | dʒʌst hæŋ ˈɑːn tə jər ˈaɪtəmaɪzd rɪˈsiːts ən səbˈmɪt ðəm ˈɑːnlaɪn ˈleɪtər/",
+          "pr": "예스, 위 커벌 리저너블 이센셜즈 펄 딜레이드 백즈—저스트 행 온 투 열 아이러마이즈드 리씨츠 앤 섭밋 덤 온라인 레이럴.",
+          "tip": "`hang on to`는 '잘 보관하다', `itemized receipt`는 품목별 상세 영수증이에요. `submit them`은 '섭밋덤'으로 연음돼요.",
+          "as": 54.578,
+          "ae": 62.048,
+          "blocks": [
+            {
+              "as": 54.588,
+              "ae": 56.809,
+              "en": "Yes, we cover reasonable essentials"
+            },
+            {
+              "as": 56.81,
+              "ae": 57.878,
+              "en": "for delayed bags"
+            },
+            {
+              "as": 58.085,
+              "ae": 59.546,
+              "en": "just hang on to your itemized"
+            },
+            {
+              "as": 59.547,
+              "ae": 62.008,
+              "en": "receipts and submit them online later."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 정말 다행이네요! 그런데 혹시 너무 과하게 쓰지 않게 제가 염두에 둬야 할 금액 상한선이 따로 있나요?",
+          "text": "Oh, great! Is there a spending cap I should keep in mind so I don't go overboard?",
+          "ipa": "/oʊ ɡreɪt | ɪz ðer ə ˈspendɪŋ kæp aɪ ʃʊd kiːp ɪn maɪnd soʊ aɪ doʊnt ɡoʊ ˈoʊvərbɔːrd/",
+          "pr": "오우 그레잇! 이즈 데러 스펜딩 캡 아이 슈드 키핀 마인드 쏘 아이 돈 고우 오버볼드?",
+          "tip": "`spending cap`은 '지출 상한선', `go overboard`는 '도를 넘다/과소비하다'예요. `keep in mind`는 '키핀마인드'로 연음돼요.",
+          "as": 62.354,
+          "ae": 66.811,
+          "blocks": [
+            {
+              "as": 62.364,
+              "ae": 63.341,
+              "en": "Oh, great!"
+            },
+            {
+              "as": 63.624,
+              "ae": 64.685,
+              "en": "Is there a spending cap"
+            },
+            {
+              "as": 64.686,
+              "ae": 65.172,
+              "en": "I should keep"
+            },
+            {
+              "as": 65.173,
+              "ae": 66.772,
+              "en": "in mind so I don't go overboard?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "보통 하루에 백 달러 정도까지 기본 생필품은 인정되는데, 아쉽지만 명품 정장 같은 건 통과되기 어려울 거예요.",
+          "text": "Usually around a hundred bucks a day for basics, though designer suits probably won't make the cut, I'm afraid.",
+          "ipa": "/ˈjuːʒuəli əˈraʊnd ə ˈhʌndrəd bʌks ə deɪ fər ˈbeɪsɪks | ðoʊ dɪˈzaɪnər suːts ˈprɑːbəbli woʊnt meɪk ðə kʌt | aɪm əˈfreɪd/",
+          "pr": "유주얼리 어라운더 헌드레드 벅써 데이 펄 베이식스, 도우 디자이널 쑷츠 프라버블리 원트 메이크 더 컷, 아임 어프레이드.",
+          "tip": "`bucks`는 달러의 구어, `make the cut`은 '기준을 통과하다'라는 관용구예요. `around a`는 '어라운더'로 부드럽게 이어져요.",
+          "as": 67.106,
+          "ae": 73.739,
+          "blocks": [
+            {
+              "as": 67.116,
+              "ae": 68.724,
+              "en": "Usually around a hundred bucks"
+            },
+            {
+              "as": 68.725,
+              "ae": 69.868,
+              "en": "a day for basics,"
+            },
+            {
+              "as": 70.114,
+              "ae": 72.049,
+              "en": "though designer suits probably won't"
+            },
+            {
+              "as": 72.05,
+              "ae": 73.698,
+              "en": "make the cut, I'm afraid."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "하하, 당연하죠. 전 기본적인 것만 살게요! 아, 참, 제가 실수로 가방 앞주머니에 보조배터리를 넣어놨어요.",
+          "text": "Haha, fair enough—I'll stick to basics! Oh, wait, I accidentally tossed a power bank into the front pocket.",
+          "ipa": "/hɑːˈhɑː fer ɪˈnʌf | aɪl stɪk tə ˈbeɪsɪks | oʊ weɪt | aɪ ˌæksɪˈdentəli tɔːst ə ˈpaʊər bæŋk ˈɪntə ðə frʌnt ˈpɑːkɪt/",
+          "pr": "하하, 페어 이너프—아일 스틱 투 베이식스! 오우 웨잇, 아이 액시덴털리 토스터 파월 뱅크 인투 더 프런트 파킷.",
+          "tip": "`fair enough`는 '일리가 있네/납득했어', `stick to`는 '~만 고수하다'예요. `tossed a`는 '토스터'처럼 연음돼요.",
+          "as": 74.042,
+          "ae": 81.399,
+          "blocks": [
+            {
+              "as": 74.052,
+              "ae": 75.404,
+              "en": "Haha, fair enough"
+            },
+            {
+              "as": 75.687,
+              "ae": 76.754,
+              "en": "I'll stick to basics!"
+            },
+            {
+              "as": 77.037,
+              "ae": 78.179,
+              "en": "Oh, wait,"
+            },
+            {
+              "as": 78.474,
+              "ae": 80.06,
+              "en": "I accidentally tossed a power"
+            },
+            {
+              "as": 80.061,
+              "ae": 81.359,
+              "en": "bank into the front pocket."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "잠깐만요, 리튬 보조배터리 말씀이세요? 혹시 경유지 보안 검색에서 걸리지 않았는지 기록을 바로 확인해 볼게요.",
+          "text": "Wait, a lithium battery? Let me pull up the security log right away to see if it got flagged.",
+          "ipa": "/weɪt | ə ˈlɪθiəm ˈbætəri | let mi pʊl ʌp ðə sɪˈkjʊrəti lɔːɡ raɪt əˈweɪ tə si ɪf ɪt ɡɑːt flæɡd/",
+          "pr": "웨잇, 어 리띠엄 배러리? 레미 풀업 더 시큐러리 로그 라이러웨이 투 씨 이핏 갓 플랙드.",
+          "tip": "`pull up`은 '(기록·화면을) 불러오다', `get flagged`는 '보안 등에 걸려 표시되다'예요. `right away`는 '라이러웨이'로 발음해요.",
+          "as": 81.698,
+          "ae": 87.13,
+          "blocks": [
+            {
+              "as": 81.708,
+              "ae": 83.398,
+              "en": "Wait, a lithium battery?"
+            },
+            {
+              "as": 83.68,
+              "ae": 84.991,
+              "en": "Let me pull up the security"
+            },
+            {
+              "as": 84.992,
+              "ae": 85.704,
+              "en": "log right away"
+            },
+            {
+              "as": 85.705,
+              "ae": 87.09,
+              "en": "to see if it got flagged."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아차, 급하게 다시 짐 싸느라 깜빡 정신이 나갔었네요! 혹시 그것 때문에 가방이 더 늦어지진 않겠죠?",
+          "text": "Shoot, I completely spaced out while repacking! Do you think that's gonna delay my suitcase even further?",
+          "ipa": "/ʃuːt | aɪ kəmˈpliːtli speɪst aʊt waɪl ˌriːˈpækɪŋ | du jə θɪŋk ðæts ˈɡʌnə dɪˈleɪ maɪ ˈsuːtkeɪs ˈiːvən ˈfɜːrðər/",
+          "pr": "슛, 아이 컴플리틀리 스페이스트 아웃 와일 리패킹! 두여 띵크 댓츠 거너 딜레이 마이 쑷케이스 이븐 펄덜?",
+          "tip": "`Shoot`은 가벼운 탄식('아차'), `space out`은 '멍해져서 깜빡하다'예요. `spaced out`은 '스페이스타웃'으로 연음돼요.",
+          "as": 87.434,
+          "ae": 93.129,
+          "blocks": [
+            {
+              "as": 87.444,
+              "ae": 87.959,
+              "en": "Shoot,"
+            },
+            {
+              "as": 88.266,
+              "ae": 90.246,
+              "en": "I completely spaced out while repacking!"
+            },
+            {
+              "as": 90.529,
+              "ae": 91.415,
+              "en": "Do you think that's gonna"
+            },
+            {
+              "as": 91.416,
+              "ae": 93.089,
+              "en": "delay my suitcase even further?"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "안심하세요. 보안 요원이 이미 배터리만 꺼내고 안에 안내 확인서를 넣어둔 기록이 있어서 다음 항공편에 예정대로 실릴 거예요.",
+          "text": "Breathe easy—security already pulled the battery and left a slip inside, so your bag's still cleared to fly.",
+          "ipa": "/briːð ˈiːzi | sɪˈkjʊrəti ɔːlˈredi pʊld ðə ˈbætəri ənd left ə slɪp ɪnˈsaɪd | soʊ jər bæɡz stɪl klɪrd tə flaɪ/",
+          "pr": "브리드 이지—시큐러리 올레디 풀드 더 배러리 앤 레프터 슬립 인사이드, 쏘 열 백즈 스틸 클리어드 투 플라이.",
+          "tip": "`breathe easy`는 '안심하다', `cleared to fly`는 '항공편 탑승 허가가 난'이란 항공 용어예요. `left a`는 '레프터'로 연음돼요.",
+          "as": 93.434,
+          "ae": 100.242,
+          "blocks": [
+            {
+              "as": 93.444,
+              "ae": 94.272,
+              "en": "Breathe easy"
+            },
+            {
+              "as": 94.354,
+              "ae": 96.379,
+              "en": "security already pulled the battery"
+            },
+            {
+              "as": 96.404,
+              "ae": 97.784,
+              "en": "and left a slip inside,"
+            },
+            {
+              "as": 98.004,
+              "ae": 99.527,
+              "en": "so your bag's still cleared"
+            },
+            {
+              "as": 99.528,
+              "ae": 100.201,
+              "en": "to fly."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "휴, 그 말 들으니 한결 마음이 놓이네요! 혹시 배송 기사님이 오셨을 때 제가 미팅 때문에 호텔에 없으면 어떻게 되나요?",
+          "text": "Phew, that's a huge weight off my shoulders! What if I'm out at my meeting when the courier drops it off?",
+          "ipa": "/fjuː | ðæts ə hjuːdʒ weɪt ɔːf maɪ ˈʃoʊldərz | wʌt ɪf aɪm aʊt ət maɪ ˈmiːtɪŋ wen ðə ˈkʊriər drɑːps ɪt ɔːf/",
+          "pr": "휴, 댓처 휴즈 웨잇 오프 마이 숄덜즈! 와리파임 아우랫 마이 미링 웬 더 커리얼 드랍시롭?",
+          "tip": "`weight off my shoulders`는 '마음의 짐을 덜다', `drop off`는 '전달하다'예요. `what if`는 '와리프'처럼 플랩T로 발음해요.",
+          "as": 100.538,
+          "ae": 106.145,
+          "blocks": [
+            {
+              "as": 100.548,
+              "ae": 102.344,
+              "en": "Phew, that's a huge weight off"
+            },
+            {
+              "as": 102.345,
+              "ae": 103.15,
+              "en": "my shoulders!"
+            },
+            {
+              "as": 103.433,
+              "ae": 104.069,
+              "en": "What if I'm out"
+            },
+            {
+              "as": 104.07,
+              "ae": 104.644,
+              "en": "at my meeting"
+            },
+            {
+              "as": 104.645,
+              "ae": 106.105,
+              "en": "when the courier drops it off?"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "전혀 문제없어요. 프런트에 미리 귀띔만 해 두시면 컨시어지가 대신 서명해서 안전하게 보관해 줄 거예요.",
+          "text": "No sweat at all—just give the front desk a heads-up, and the concierge can sign for it and hold it.",
+          "ipa": "/noʊ swet ət ɔːl | dʒʌst ɡɪv ðə frʌnt desk ə ˈhedzʌp | ən ðə ˌkɑːnsiˈerʒ kən saɪn fər ɪt ən hoʊld ɪt/",
+          "pr": "노우 스웨래롤—저스트 기브 더 프런트 데스크 어 헤접, 앤 더 컨씨엘쥐 캔 싸인 포릿 앤 홀딧.",
+          "tip": "`no sweat`은 '전혀 문제없다', `give a heads-up`은 '미리 귀띔해 주다'예요. `sweat at all`은 '스웨래롤'로 연음돼요.",
+          "as": 106.442,
+          "ae": 112.612,
+          "blocks": [
+            {
+              "as": 106.452,
+              "ae": 107.629,
+              "en": "No sweat at all"
+            },
+            {
+              "as": 107.812,
+              "ae": 109.016,
+              "en": "just give the front desk"
+            },
+            {
+              "as": 109.018,
+              "ae": 109.654,
+              "en": "a heads-up,"
+            },
+            {
+              "as": 109.862,
+              "ae": 111.423,
+              "en": "and the concierge can sign"
+            },
+            {
+              "as": 111.424,
+              "ae": 112.572,
+              "en": "for it and hold it."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋네요, 체크인하자마자 바로 말해 둘게요. 그런데 혹시 변동 사항이 생기면 제가 바로 걸 수 있는 직통 번호가 있을까요?",
+          "text": "Awesome, I'll let them know at check-in. By the way, is there a direct line I can call if anything changes?",
+          "ipa": "/ˈɔːsəm | aɪl let ðəm noʊ ət ˈtʃekɪn | baɪ ðə weɪ | ɪz ðer ə dəˈrekt laɪn aɪ kən kɔːl ɪf ˈeniθɪŋ ˈtʃeɪndʒɪz/",
+          "pr": "어썸, 아일 레럼 노우 앳 체킨. 바이 더 웨이, 이즈 데러 디렉트 라인 아이 캔 콜 이프 에니씽 체인지즈?",
+          "tip": "`direct line`은 자동응답이 아닌 '직통 번호'예요. `let them know`는 '레럼노우'처럼 부드럽게 줄여 말해요.",
+          "as": 112.922,
+          "ae": 118.755,
+          "blocks": [
+            {
+              "as": 112.932,
+              "ae": 113.522,
+              "en": "Awesome,"
+            },
+            {
+              "as": 113.754,
+              "ae": 114.909,
+              "en": "I'll let them know at check-in."
+            },
+            {
+              "as": 115.192,
+              "ae": 115.909,
+              "en": "By the way,"
+            },
+            {
+              "as": 116.017,
+              "ae": 117.078,
+              "en": "is there a direct line"
+            },
+            {
+              "as": 117.079,
+              "ae": 117.603,
+              "en": "I can call"
+            },
+            {
+              "as": 117.604,
+              "ae": 118.715,
+              "en": "if anything changes?"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "물론이죠. 이 24시간 수하물 전용 번호로 거시면 지루하게 대기하실 필요 없이 바로 상담원과 연결돼요.",
+          "text": "You bet—this twenty-four-hour baggage line connects straight to a live agent, so you won't get stuck on hold forever.",
+          "ipa": "/ju bet | ðɪs ˌtwentiˈfɔːr ˈaʊər ˈbæɡɪdʒ laɪn kəˈnekts streɪt tu ə laɪv ˈeɪdʒənt | soʊ ju woʊnt ɡet stʌk ɑːn hoʊld fərˈevər/",
+          "pr": "유 벳—디스 트웨니포라월 배기지 라인 커넥츠 스트레이트 투어 라이브 에이전트, 쏘 유 원트 겟 스턱 온 홀드 포레벌.",
+          "tip": "`you bet`은 경쾌한 '물론이죠', `live agent`는 '실제 상담원', `get stuck on hold`는 '통화 대기 상태에 갇히다'예요.",
+          "as": 119.066,
+          "ae": 125.936,
+          "blocks": [
+            {
+              "as": 119.076,
+              "ae": 119.741,
+              "en": "You bet"
+            },
+            {
+              "as": 119.911,
+              "ae": 122.109,
+              "en": "this twenty-four-hour baggage line connects"
+            },
+            {
+              "as": 122.11,
+              "ae": 123.441,
+              "en": "straight to a live agent,"
+            },
+            {
+              "as": 123.749,
+              "ae": 124.765,
+              "en": "so you won't get stuck"
+            },
+            {
+              "as": 124.767,
+              "ae": 125.896,
+              "en": "on hold forever."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "14시간이나 비행하고 나서 듣기엔 최고로 반가운 말이네요! 사실 벨트가 멈춘 순간 최악의 상황을 각오하고 있었거든요.",
+          "text": "That's music to my ears after a fourteen-hour flight! Honestly, I was bracing myself for a total nightmare out there.",
+          "ipa": "/ðæts ˈmjuːzɪk tə maɪ ɪrz ˈæftər ə ˌfɔːrˈtiːn ˈaʊər flaɪt | ˈɑːnɪstli | aɪ wəz ˈbreɪsɪŋ maɪˈself fər ə ˈtoʊtəl ˈnaɪtmer aʊt ðer/",
+          "pr": "댓츠 뮤직 투 마이 이어즈 애프터러 폴틴 아월 플라잇! 아니스틀리, 아이 워즈 브레이싱 마이셀프 퍼러 토를 나잇메어 아웃 데어.",
+          "tip": "`music to my ears`는 '정말 반가운 소리', `brace oneself for`는 '최악의 상황에 마음의 준비를 하다'예요.",
+          "as": 126.242,
+          "ae": 132.75,
+          "blocks": [
+            {
+              "as": 126.252,
+              "ae": 127.485,
+              "en": "That's music to my ears"
+            },
+            {
+              "as": 127.486,
+              "ae": 128.98,
+              "en": "after a fourteen-hour flight!"
+            },
+            {
+              "as": 129.262,
+              "ae": 129.892,
+              "en": "Honestly,"
+            },
+            {
+              "as": 130.012,
+              "ae": 131.198,
+              "en": "I was bracing myself"
+            },
+            {
+              "as": 131.199,
+              "ae": 132.71,
+              "en": "for a total nightmare out there."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "그 마음 충분히 이해해요. 특히 장거리 여행으로 녹초가 됐을 땐 더 그렇죠. 그래도 정말 침착하고 프로답게 대처하셨어요!",
+          "text": "I totally get how stressful that feels, especially when you're running on fumes. You handled it like a pro, though!",
+          "ipa": "/aɪ ˈtoʊtəli ɡet haʊ ˈstresfəl ðæt fiːlz | ɪˈspeʃəli wen jʊr ˈrʌnɪŋ ɑːn fjuːmz | ju ˈhændəld ɪt laɪk ə proʊ ðoʊ/",
+          "pr": "아이 토럴리 겟 하우 스트레스풀 댓 필즈, 이스페셜리 웬 율 러닝 온 퓸즈. 유 핸들딧 라이커 프로우, 도우!",
+          "tip": "`run on fumes`는 '기진맥진한 채 간신히 버티다', `handle it like a pro`는 '노련하게 대처하다'라는 관용구예요.",
+          "as": 133.058,
+          "ae": 139.478,
+          "blocks": [
+            {
+              "as": 133.068,
+              "ae": 134.739,
+              "en": "I totally get how stressful"
+            },
+            {
+              "as": 134.74,
+              "ae": 135.383,
+              "en": "that feels,"
+            },
+            {
+              "as": 135.528,
+              "ae": 137.496,
+              "en": "especially when you're running on fumes."
+            },
+            {
+              "as": 137.778,
+              "ae": 138.489,
+              "en": "You handled it"
+            },
+            {
+              "as": 138.49,
+              "ae": 139.438,
+              "en": "like a pro, though!"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아뇨, 전부 직원분 덕분이에요. 이렇게 하나씩 차근차근 안내해 주지 않으셨으면 저는 아직도 텅 빈 벨트만 멍하니 쳐다보고 있었을 거예요.",
+          "text": "It's all thanks to you—I'd still be staring at that empty belt if you hadn't walked me through everything.",
+          "ipa": "/ɪts ɔːl θæŋks tə ju | aɪd stɪl bi ˈsterɪŋ ət ðæt ˈempti belt ɪf ju ˈhædənt wɔːkt mi θru ˈevriθɪŋ/",
+          "pr": "잇츠 올 땡쓰 투 유—아잇 스틸 비 스테어링 앳 댓 엠티 벨트 이퓨 해든트 워크트 미 쓰루 에브리씽.",
+          "tip": "`walk someone through`는 '절차를 하나씩 차근차근 설명해 주다'라는 매우 유용한 구동사예요.",
+          "as": 139.778,
+          "ae": 144.573,
+          "blocks": [
+            {
+              "as": 139.788,
+              "ae": 140.841,
+              "en": "It's all thanks to you"
+            },
+            {
+              "as": 141.136,
+              "ae": 142.046,
+              "en": "I'd still be staring"
+            },
+            {
+              "as": 142.047,
+              "ae": 142.896,
+              "en": "at that empty belt"
+            },
+            {
+              "as": 142.897,
+              "ae": 143.759,
+              "en": "if you hadn't walked me"
+            },
+            {
+              "as": 143.76,
+              "ae": 144.533,
+              "en": "through everything."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "제 할 일을 한 것뿐인 걸요! 가시기 전에 종이를 잃어버릴 수도 있으니 이 접수증 사진 한 장 얼른 찍어 두세요.",
+          "text": "Just doing my job! Before you head out, snap a quick photo of this form in case it gets misplaced.",
+          "ipa": "/dʒʌst ˈduːɪŋ maɪ dʒɑːb | bɪˈfɔːr ju hed aʊt | snæp ə kwɪk ˈfoʊtoʊ əv ðɪs fɔːrm ɪn keɪs ɪt ɡets ˌmɪsˈpleɪst/",
+          "pr": "저스트 두잉 마이 잡! 비포어 유 헤다웃, 스내퍼 퀵 포로우 오브 디스 폼 인 케이스 잇 겟츠 미스플레이스트.",
+          "tip": "`head out`은 '나가다/출발하다', `snap a photo`는 '사진을 찰칵 찍다', `get misplaced`는 '어디 둬서 분실되다'예요.",
+          "as": 144.866,
+          "ae": 151.011,
+          "blocks": [
+            {
+              "as": 144.876,
+              "ae": 146.066,
+              "en": "Just doing my job!"
+            },
+            {
+              "as": 146.349,
+              "ae": 147.391,
+              "en": "Before you head out,"
+            },
+            {
+              "as": 147.661,
+              "ae": 149.297,
+              "en": "snap a quick photo of this form"
+            },
+            {
+              "as": 149.298,
+              "ae": 150.971,
+              "en": "in case it gets misplaced."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋은 생각이네요, 지금 바로 찍어 둘게요… 됐어요! 그리고 혹시 몰라서 묻는데, 기사님이 출발 전에 제 로밍 번호로 전화 주시나요?",
+          "text": "Smart call, let me grab a shot right now. Got it! Does the driver call my roaming number before heading over?",
+          "ipa": "/smɑːrt kɔːl | let mi ɡræb ə ʃɑːt raɪt naʊ | ˈɡɑːt ɪt | dʌz ðə ˈdraɪvər kɔːl maɪ ˈroʊmɪŋ ˈnʌmbər bɪˈfɔːr ˈhedɪŋ ˈoʊvər/",
+          "pr": "스마트 콜, 레미 그래버 샷 라이트 나우. 가릿! 더즈 더 드라이벌 콜 마이 로우밍 넘벌 비포어 헤딩 오벌?",
+          "tip": "`smart call`은 '현명한 판단', `grab a shot`은 '사진을 한 장 찍다', `head over`는 '이쪽으로 오다'예요.",
+          "as": 151.322,
+          "ae": 157.392,
+          "blocks": [
+            {
+              "as": 151.332,
+              "ae": 152.147,
+              "en": "Smart call,"
+            },
+            {
+              "as": 152.329,
+              "ae": 153.178,
+              "en": "let me grab a shot"
+            },
+            {
+              "as": 153.179,
+              "ae": 153.709,
+              "en": "right now."
+            },
+            {
+              "as": 153.992,
+              "ae": 154.447,
+              "en": "Got it!"
+            },
+            {
+              "as": 154.73,
+              "ae": 156.115,
+              "en": "Does the driver call my roaming"
+            },
+            {
+              "as": 156.116,
+              "ae": 157.352,
+              "en": "number before heading over?"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 보통 도착 30분쯤 전에 문자나 전화를 드리고요, 호텔 벨보이 쪽에서도 객실로 바로 연락을 드릴 거예요.",
+          "text": "Yep, they usually text or ring your number thirty minutes out, and the hotel bellhop will buzz your room too.",
+          "ipa": "/jep | ðeɪ ˈjuːʒuəli tekst ɔːr rɪŋ jər ˈnʌmbər ˈθɜːrti ˈmɪnɪts aʊt | ən ðə hoʊˈtel ˈbelhɑːp wɪl bʌz jər ruːm tuː/",
+          "pr": "옙, 데이 유주얼리 텍스트 오어 링 열 넘벌 썰리 미닛츠 아웃, 앤 더 호우텔 벨합 윌 버즈 열 룸 투.",
+          "tip": "`thirty minutes out`은 '도착 30분 전', `buzz your room`은 객실로 '인터폰·벨을 울려 연락하다'라는 뜻이에요.",
+          "as": 157.706,
+          "ae": 163.888,
+          "blocks": [
+            {
+              "as": 157.716,
+              "ae": 159.492,
+              "en": "Yep, they usually text"
+            },
+            {
+              "as": 159.495,
+              "ae": 160.674,
+              "en": "or ring your number thirty"
+            },
+            {
+              "as": 160.675,
+              "ae": 161.294,
+              "en": "minutes out,"
+            },
+            {
+              "as": 161.401,
+              "ae": 163.024,
+              "en": "and the hotel bellhop will buzz"
+            },
+            {
+              "as": 163.025,
+              "ae": 163.849,
+              "en": "your room too."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "완벽하네요, 이제야 택시 타고 들어가서 푹 잘 수 있겠어요. 오늘 저녁 기분을 완전히 바꿔 주셔서 다시 한번 감사드립니다!",
+          "text": "Perfect, I'm finally ready to grab a cab and crash. Thanks again for turning my whole evening around!",
+          "ipa": "/ˈpɜːrfɪkt | aɪm ˈfaɪnəli ˈredi tə ɡræb ə kæb ən kræʃ | θæŋks əˈɡen fər ˈtɜːrnɪŋ maɪ hoʊl ˈiːvnɪŋ əˈraʊnd/",
+          "pr": "퍼펙트, 아임 파이널리 레리 투 그래버 캡 앤 크래쉬. 땡써겐 펄 터닝 마이 홀 이브닝 어라운드!",
+          "tip": "`crash`는 구어로 '곯아떨어져 자다', `turn something around`는 나쁜 상황을 '완전히 반전시키다'예요.",
+          "as": 164.186,
+          "ae": 169.831,
+          "blocks": [
+            {
+              "as": 164.196,
+              "ae": 164.786,
+              "en": "Perfect,"
+            },
+            {
+              "as": 165.081,
+              "ae": 165.817,
+              "en": "I'm finally ready"
+            },
+            {
+              "as": 165.818,
+              "ae": 167.323,
+              "en": "to grab a cab and crash."
+            },
+            {
+              "as": 167.606,
+              "ae": 169.017,
+              "en": "Thanks again for turning my whole"
+            },
+            {
+              "as": 169.018,
+              "ae": 169.791,
+              "en": "evening around!"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "별말씀을요! 내일 미팅도 순조롭게 잘 치르시고 남은 일정 즐겁게 보내세요. 가방은 눈 깜짝할 새에 뒤따라갈 거예요.",
+          "text": "Anytime! Have a smooth meeting tomorrow, enjoy your stay, and your bag will catch up before you know it.",
+          "ipa": "/ˈenitaɪm | hæv ə smuːð ˈmiːtɪŋ təˈmɑːroʊ | ɪnˈdʒɔɪ jər steɪ | ən jər bæɡ wɪl kætʃ ʌp bɪˈfɔːr ju noʊ ɪt/",
+          "pr": "에니타임! 해버 스무드 미링 터마로우, 인조이 열 스테이, 앤 열 백 윌 캐첩 비포어 유 노우 잇.",
+          "tip": "`catch up`은 '따라잡다', `before you know it`은 '눈 깜짝할 사이에/금세'라는 영화 같은 마무리 관용구예요.",
+          "as": 170.138,
+          "ae": 176.095,
+          "blocks": [
+            {
+              "as": 170.148,
+              "ae": 170.951,
+              "en": "Anytime!"
+            },
+            {
+              "as": 171.233,
+              "ae": 172.834,
+              "en": "Have a smooth meeting tomorrow,"
+            },
+            {
+              "as": 172.845,
+              "ae": 173.84,
+              "en": "enjoy your stay,"
+            },
+            {
+              "as": 173.858,
+              "ae": 174.931,
+              "en": "and your bag will catch"
+            },
+            {
+              "as": 174.932,
+              "ae": 176.055,
+              "en": "up before you know it."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/traveler_01_ja.mp3",
-      "audioDuration": 79.39,
+      "audioDuration": 273.46,
       "lines": [
         {
           "ep": "#01",
@@ -655,12 +1410,747 @@
               "en": "しますのでご安心くださいね。"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 제가 내일 아침 일찍 중요한 미팅이 있는데 오늘 밤에 셔츠 같은 걸 사야 하면 항공사에서 보상해 주나요?",
+          "text": "あ、実は明日の朝一で大事な打ち合わせがあるんですが、今夜シャツなどを買ったら補償してもらえますか？",
+          "ipa": "あ、 じつは あしたの あさいちで だいじな うちあわせが あるんですが、 こんや しゃつなどを かったら ほしょうして もらえますか？",
+          "pr": "아, 지쓰와 아시타노 아사이치데 다이지나 우치아와세가 아룬데스가, 콘야 샤쓰나도오 캇타라 호쇼오시테 모라에마스카?",
+          "tip": "`朝一(あさいち)`는 '아침 일찍/첫 일정'을 뜻하는 실전 구어체이고, `補償してもらう`는 '보상받다'라는 뜻이에요.",
+          "as": 79.442,
+          "ae": 86.337,
+          "blocks": [
+            {
+              "as": 79.452,
+              "ae": 81.48,
+              "en": "あ、実は明日の朝一で"
+            },
+            {
+              "as": 81.48,
+              "ae": 83.317,
+              "en": "大事な打ち合わせがあるんですが、"
+            },
+            {
+              "as": 83.575,
+              "ae": 84.554,
+              "en": "今夜シャツなどを"
+            },
+            {
+              "as": 84.554,
+              "ae": 86.297,
+              "en": "買ったら補償してもらえますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 지연 수하물로 인한 필수품 구매 비용은 지원해 드려요. 품목이 적힌 영수증만 잘 챙겨두셨다가 나중에 온라인으로 청구해 주세요.",
+          "text": "はい、遅延に伴う必需品の購入費は対象になりますので、明細付きのレシートを保管して後日申請してください。",
+          "ipa": "はい、 ちえんに ともなう ひつじゅひんの こうにゅうひは たいしょうに なりますので、 めいさいつきの れしーとを ほかんして ごじつ しんせいして ください。",
+          "pr": "하이, 치엔니 토모나우 히쓰주힌노 코오뉴우히와 타이쇼오니 나리마스노데, 메이사이스키노 레시이토오 호칸시테 고지쓰 신세이시테 쿠다사이.",
+          "tip": "`〜に伴う(ともなう)`는 '~에 따른', `対象になる`는 '보상 대상이 되다'로 공항·보험 안내에서 자주 쓰여요.",
+          "as": 87.099,
+          "ae": 95.981,
+          "blocks": [
+            {
+              "as": 87.109,
+              "ae": 90.209,
+              "en": "はい、遅延に伴う必需品の購入費は"
+            },
+            {
+              "as": 90.214,
+              "ae": 91.736,
+              "en": "対象になりますので、"
+            },
+            {
+              "as": 91.844,
+              "ae": 94.077,
+              "en": "明細付きのレシートを保管して"
+            },
+            {
+              "as": 94.083,
+              "ae": 95.942,
+              "en": "後日申請してください。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 정말 다행이네요! 그런데 혹시 너무 과하게 쓰지 않게 제가 염두에 둬야 할 금액 상한선이 따로 있나요?",
+          "text": "それは助かります！ちなみに、つい買いすぎないように、気をつけておくべき上限金額などはありますか？",
+          "ipa": "それは たすかります！ ちなみに、 つい かいすぎないように、 きをつけて おくべき じょうげん きんがくなどは ありますか？",
+          "pr": "소레와 타스카리마스! 치나미니, 쓰이 카이스기나이요오니, 키오 쓰케테 오쿠베키 조오겐 킨가쿠나도와 아리마스카?",
+          "tip": "`つい〜すぎる`는 '무심코 너무 ~하다'는 뉘앙스이고, `助かります`는 '정말 다행이다/큰 도움이 된다'는 표현이에요.",
+          "as": 96.794,
+          "ae": 104.602,
+          "blocks": [
+            {
+              "as": 96.804,
+              "ae": 98.106,
+              "en": "それは助かります！"
+            },
+            {
+              "as": 98.839,
+              "ae": 99.494,
+              "en": "ちなみに、"
+            },
+            {
+              "as": 99.826,
+              "ae": 101.181,
+              "en": "つい買いすぎないように、"
+            },
+            {
+              "as": 101.564,
+              "ae": 103.106,
+              "en": "気をつけておくべき上限"
+            },
+            {
+              "as": 103.106,
+              "ae": 104.561,
+              "en": "金額などはありますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "보통 하루에 백 달러 정도까지 기본 생필품은 인정되는데, 아쉽지만 명품 정장 같은 건 통과되기 어려울 거예요.",
+          "text": "通常は一日あたり百ドル前後までが目安ですが、高級ブランドのフォーマルスーツは厳しいかもしれませんね。",
+          "ipa": "つうじょうは いちにちあたり ひゃくどる ぜんごまでが めやすですが、 こうきゅう ぶらんどの ふぉーまるすーつは きびしいかも しれませんね。",
+          "pr": "쓰우조오와 이치니치아타리 햐쿠도루 젠고마데가 메야스데스가, 코오큐우 부란도노 포오마루수우쓰와 키비시이카모 시레마센네.",
+          "tip": "`目安(めやす)`는 '기준치/가늠선'이라는 뜻이고, `厳しいかもしれません`은 거절을 완곡하게 돌려서 말할 때 써요.",
+          "as": 105.424,
+          "ae": 113.344,
+          "blocks": [
+            {
+              "as": 105.434,
+              "ae": 107.493,
+              "en": "通常は一日あたり百ドル"
+            },
+            {
+              "as": 107.494,
+              "ae": 109.174,
+              "en": "前後までが目安ですが、"
+            },
+            {
+              "as": 109.319,
+              "ae": 111.507,
+              "en": "高級ブランドのフォーマルスーツは"
+            },
+            {
+              "as": 111.532,
+              "ae": 113.304,
+              "en": "厳しいかもしれませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "하하, 당연하죠. 전 기본적인 것만 살게요! 아, 참, 제가 실수로 가방 앞주머니에 보조배터리를 넣어놨어요.",
+          "text": "はは、ごもっともです。無難なシャツにしておきます！あ、そうだ、うっかり前のポケットにモバイルバッテリーを入れっぱなしでした。",
+          "ipa": "はは、 ごもっともです。 ぶなんな しゃつにして おきます！ あ、 そうだ、 うっかり まえの ぽけっとに もばいるばってりーを いれっぱなしでした。",
+          "pr": "하하, 고못토모데스. 부난나 샤쓰니 시테 오키마스! 아, 소오다, 웃카리 마에노 포켓토니 모바이루밧테리오 이렛파나시데시타.",
+          "tip": "`ごもっともです`는 '지당한 말씀이에요'라는 재치 있는 맞장구이고, `〜っぱなし`는 '~한 채 방치함'을 나타내요.",
+          "as": 114.146,
+          "ae": 123.841,
+          "blocks": [
+            {
+              "as": 114.156,
+              "ae": 115.984,
+              "en": "はは、ごもっともです。"
+            },
+            {
+              "as": 116.704,
+              "ae": 120.221,
+              "en": "無難なシャツにしておきます！あ、そうだ、"
+            },
+            {
+              "as": 120.379,
+              "ae": 122.133,
+              "en": "うっかり前のポケットにモバイル"
+            },
+            {
+              "as": 122.133,
+              "ae": 123.801,
+              "en": "バッテリーを入れっぱなしでした。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "잠깐만요, 리튬 보조배터리 말씀이세요? 혹시 경유지 보안 검색에서 걸리지 않았는지 기록을 바로 확인해 볼게요.",
+          "text": "えっ、リチウムイオン電池ですか？念のため、経由地の保安検査で引っかかっていないか記録を確認してみますね。",
+          "ipa": "えっ、 りちうむいおん でんちですか？ ねんのため、 けいゆちの ほあんけんさで ひっかかって いないか きろくを かくにんして みますね。",
+          "pr": "엣, 리치우무이온 덴치데스카? 넨노타메, 케유치노 호안켄사데 힛카캇테 이나이카 키로쿠오 카쿠닌시테 미마스네.",
+          "tip": "`念のため`는 '혹시 모르니/만약을 위해', `引っかかる`는 '검문이나 검색에 걸리다'라는 뜻의 자주 쓰는 동사예요.",
+          "as": 124.6,
+          "ae": 133.546,
+          "blocks": [
+            {
+              "as": 124.61,
+              "ae": 126.913,
+              "en": "えっ、リチウムイオン電池ですか？"
+            },
+            {
+              "as": 127.721,
+              "ae": 128.488,
+              "en": "念のため、"
+            },
+            {
+              "as": 128.708,
+              "ae": 130.906,
+              "en": "経由地の保安検査で引っかかって"
+            },
+            {
+              "as": 130.907,
+              "ae": 133.506,
+              "en": "いないか記録を確認してみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아차, 급하게 다시 짐 싸느라 깜빡 정신이 나갔었네요! 혹시 그것 때문에 가방이 더 늦어지진 않겠죠?",
+          "text": "しまった、急いで詰め直したときにうっかり忘れていました！そのせいで到着がさらに遅れたりしませんよね？",
+          "ipa": "しまった、 いそいで つめなおした ときに うっかり わすれて いました！ そのせいで とうちゃくが さらに おくれたり しませんよね？",
+          "pr": "시맛타, 이소이데 쓰메나오시타 토키니 웃카리 와스레테 이마시타! 소노세이데 토오차쿠가 사라니 오쿠레타리 시마센요네?",
+          "tip": "`しまった`는 '아차/큰일 났다'는 감탄사이고, `〜たりしませんよね`는 '~하지는 않겠죠?'라며 안심을 구하는 말투예요.",
+          "as": 134.354,
+          "ae": 141.987,
+          "blocks": [
+            {
+              "as": 134.364,
+              "ae": 135.004,
+              "en": "しまった、"
+            },
+            {
+              "as": 135.374,
+              "ae": 136.841,
+              "en": "急いで詰め直したときに"
+            },
+            {
+              "as": 136.841,
+              "ae": 138.279,
+              "en": "うっかり忘れていました！"
+            },
+            {
+              "as": 138.999,
+              "ae": 140.554,
+              "en": "そのせいで到着がさらに"
+            },
+            {
+              "as": 140.554,
+              "ae": 141.947,
+              "en": "遅れたりしませんよね？"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "안심하세요. 보안 요원이 이미 배터리만 꺼내고 안에 안내 확인서를 넣어둔 기록이 있어서 다음 항공편에 예정대로 실릴 거예요.",
+          "text": "大丈夫、検査員がバッテリーだけ抜いて控えのメモを入れた記録があるので、次の便には予定通り乗れますよ。",
+          "ipa": "だいじょうぶ、 けんさいんが ばってりーだけ ぬいて ひかえの めもを いれた きろくが あるので、 つぎの びんには よていどおり のれますよ。",
+          "pr": "다이조오부, 켄사인가 밧테리이다케 누이테 히카에노 메모오 이레타 키로쿠가 아루노데, 쓰기노 빈니와 요테이도오리 노레마스요.",
+          "tip": "`控え(ひかえ)`는 '사본/안내 확인서', `予定通り(よていどおり)`는 '예정대로'라는 뜻으로 일정 안내에 꼭 필요해요.",
+          "as": 142.755,
+          "ae": 151.0,
+          "blocks": [
+            {
+              "as": 142.765,
+              "ae": 145.761,
+              "en": "大丈夫、検査員がバッテリーだけ抜いて"
+            },
+            {
+              "as": 145.762,
+              "ae": 148.143,
+              "en": "控えのメモを入れた記録があるので、"
+            },
+            {
+              "as": 148.25,
+              "ae": 150.96,
+              "en": "次の便には予定通り乗れますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "휴, 그 말 들으니 한결 마음이 놓이네요! 혹시 배송 기사님이 오셨을 때 제가 미팅 때문에 호텔에 없으면 어떻게 되나요?",
+          "text": "ふう、それを聞いて肩の荷が下りました！もし配達員さんが来たとき、私が打ち合わせで不在だったらどうなりますか？",
+          "ipa": "ふう、 それを きいて かたの にが おりました！ もし はいたついんさんが きたとき、 わたしが うちあわせで ふざいだったら どうなりますか？",
+          "pr": "후우, 소레오 키이테 카타노 니가 오리마시타! 모시 하이타쓰인산가 키타토키, 와타시가 우치아와세데 후자이닷타라 도오나리마스카?",
+          "tip": "`肩の荷が下りる`는 '마음의 짐을 내려놓다/안심하다'라는 관용구이고, `不在(ふざい)`는 '자리에 없음/부재중'이에요.",
+          "as": 151.802,
+          "ae": 160.26,
+          "blocks": [
+            {
+              "as": 151.812,
+              "ae": 154.49,
+              "en": "ふう、それを聞いて肩の荷が下りました！"
+            },
+            {
+              "as": 155.21,
+              "ae": 157.077,
+              "en": "もし配達員さんが来たとき、"
+            },
+            {
+              "as": 157.359,
+              "ae": 158.577,
+              "en": "私が打ち合わせで"
+            },
+            {
+              "as": 158.577,
+              "ae": 160.22,
+              "en": "不在だったらどうなりますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "전혀 문제없어요. 프런트에 미리 귀띔만 해 두시면 컨시어지가 대신 서명해서 안전하게 보관해 줄 거예요.",
+          "text": "全く問題ありませんよ。フロントに一言伝えておけば、コンシェルジュが代わりに受け取って大切に保管してくれます。",
+          "ipa": "まったく もんだい ありませんよ。 ふろんとに ひとこと つたえて おけば、 こんしぇるじゅが かわりに うけとって たいせつに ほかんして くれます。",
+          "pr": "맛타쿠 몬다이 아리마센요. 후론토니 히토코토 쓰타에테 오케바, 콘셰루주가 카와리니 우케톳테 타이세쓰니 호칸시테 쿠레마스.",
+          "tip": "`一言伝えておく`는 '미리 한마디 일러두다'란 뜻이고, `〜ておけば`는 '~해 두면'이라는 조건 표현이에요.",
+          "as": 161.043,
+          "ae": 170.026,
+          "blocks": [
+            {
+              "as": 161.053,
+              "ae": 162.956,
+              "en": "全く問題ありませんよ。"
+            },
+            {
+              "as": 163.763,
+              "ae": 165.856,
+              "en": "フロントに一言伝えておけば、"
+            },
+            {
+              "as": 166.101,
+              "ae": 167.399,
+              "en": "コンシェルジュが代わりに"
+            },
+            {
+              "as": 167.4,
+              "ae": 169.986,
+              "en": "受け取って大切に保管してくれます。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋네요, 체크인하자마자 바로 말해 둘게요. 그런데 혹시 변동 사항이 생기면 제가 바로 걸 수 있는 직통 번호가 있을까요?",
+          "text": "助かります、チェックインしたらすぐ伝えておきますね。もし配送の時間帯が変わった場合、直接かけられる直通番号はありますか？",
+          "ipa": "たすかります、 ちぇっくいんしたら すぐ つたえて おきますね。 もし はいそうの じかんたいが かわった ばあい、 ちょくせつ かけられる ちょくつう ばんごうは ありますか？",
+          "pr": "타스카리마스, 쳇쿠인시타라 스구 쓰타에테 오키마스네. 모시 하이소오노 지칸타이가 카왓타 바아이, 초쿠세쓰 카케라레루 초쿠쓰우 반고오와 아리마스카?",
+          "tip": "`〜た場合(ばあい)`는 '~한 경우'로 격식 있고 명확한 가정이고, `直通番号`는 '직통 전화번호'예요.",
+          "as": 170.834,
+          "ae": 180.492,
+          "blocks": [
+            {
+              "as": 170.844,
+              "ae": 171.759,
+              "en": "助かります、"
+            },
+            {
+              "as": 172.067,
+              "ae": 173.622,
+              "en": "チェックインしたらすぐ伝えて"
+            },
+            {
+              "as": 173.622,
+              "ae": 174.322,
+              "en": "おきますね。"
+            },
+            {
+              "as": 175.042,
+              "ae": 177.472,
+              "en": "もし配送の時間帯が変わった場合、"
+            },
+            {
+              "as": 177.717,
+              "ae": 179.747,
+              "en": "直接かけられる直通番号は"
+            },
+            {
+              "as": 179.747,
+              "ae": 180.452,
+              "en": "ありますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "물론이죠. 이 24시간 수하물 전용 번호로 거시면 지루하게 대기하실 필요 없이 바로 상담원과 연결돼요.",
+          "text": "もちろんです。この24時間対応の専用ダイヤルなら自動音声を待たずに、すぐオペレーターに繋がりますよ。",
+          "ipa": "もちろんです。 この にじゅうよじかん たいおうの せんよう だいやるなら じどうおんせいを またずに、 すぐ おぺれーたーに つながりますよ。",
+          "pr": "모치론데스. 코노 니주우요지칸 타이오오노 센요오 다이야루나라 지도오온세이오 마타즈니, 스구 오페레에타아니 쓰나가리마스요.",
+          "tip": "`〜ずに`는 '~하지 않고'라는 문어·구어 겸용 표현이고, `繋がる(つながる)`는 전화가 '연결되다'라는 뜻이에요.",
+          "as": 181.251,
+          "ae": 190.271,
+          "blocks": [
+            {
+              "as": 181.261,
+              "ae": 182.264,
+              "en": "もちろんです。"
+            },
+            {
+              "as": 183.121,
+              "ae": 185.807,
+              "en": "この24時間対応の専用ダイヤル"
+            },
+            {
+              "as": 185.808,
+              "ae": 187.876,
+              "en": "なら自動音声を待たずに、"
+            },
+            {
+              "as": 187.984,
+              "ae": 190.231,
+              "en": "すぐオペレーターに繋がりますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "14시간이나 비행하고 나서 듣기엔 최고로 반가운 말이네요! 사실 벨트가 멈춘 순간 최악의 상황을 각오하고 있었거든요.",
+          "text": "14時間のフライトのあとには最高の言葉ですね！実はベルトが止まった瞬間、最悪の事態を覚悟していたんです。",
+          "ipa": "じゅうよじかんの ふらいとの あとには さいこうの ことばですね！ じつは べるとが とまった しゅんかん、 さいあくの じたいを かくごして いたんです。",
+          "pr": "주우요지칸노 후라이토노 아토니와 사이코오노 코토바데스네! 지쓰와 베루토가 토맛타 슌칸, 사이아쿠노 지타이오 카쿠고시테 이탄데스.",
+          "tip": "`覚悟する(かくごする)`는 '마음의 준비·각오를 하다'이고, `最悪の事態`는 '최악의 상황'이라는 실전 어휘예요.",
+          "as": 191.066,
+          "ae": 199.849,
+          "blocks": [
+            {
+              "as": 191.076,
+              "ae": 192.929,
+              "en": "14時間のフライトのあとには"
+            },
+            {
+              "as": 193.099,
+              "ae": 194.491,
+              "en": "最高の言葉ですね！"
+            },
+            {
+              "as": 195.224,
+              "ae": 197.091,
+              "en": "実はベルトが止まった瞬間、"
+            },
+            {
+              "as": 197.436,
+              "ae": 199.809,
+              "en": "最悪の事態を覚悟していたんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "그 마음 충분히 이해해요. 특히 장거리 여행으로 녹초가 됐을 땐 더 그렇죠. 그래도 정말 침착하고 프로답게 대처하셨어요!",
+          "text": "そのお気持ち、よく分かりますよ。長旅でくたくたなときは特にそうですよね。でも、すごく落ち着いて対応されましたね！",
+          "ipa": "その おきもち、 よく わかりますよ。 ながたびで くたくたな ときは とくに そうですよね。 でも、 すごく おちついて たいおう されましたね！",
+          "pr": "소노 오키모치, 요쿠 와카리마스요. 나가타비데 쿠타쿠타나 토키와 토쿠니 소오데스요네. 데모, 스고쿠 오치쓰이테 타이오오 사레마시타네!",
+          "tip": "`くたくた`는 '녹초가 된 상태'를 나타내는 의태어이고, `落ち着いて`는 '침착하게/당황하지 않고'란 뜻이에요.",
+          "as": 200.571,
+          "ae": 211.029,
+          "blocks": [
+            {
+              "as": 200.581,
+              "ae": 201.621,
+              "en": "そのお気持ち、"
+            },
+            {
+              "as": 201.853,
+              "ae": 203.059,
+              "en": "よく分かりますよ。"
+            },
+            {
+              "as": 203.866,
+              "ae": 205.703,
+              "en": "長旅でくたくたなときは"
+            },
+            {
+              "as": 205.728,
+              "ae": 208.434,
+              "en": "特にそうですよね。でも、"
+            },
+            {
+              "as": 208.591,
+              "ae": 210.989,
+              "en": "すごく落ち着いて対応されましたね！"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아뇨, 전부 직원분 덕분이에요. 이렇게 하나씩 차근차근 안내해 주지 않으셨으면 저는 아직도 텅 빈 벨트만 멍하니 쳐다보고 있었을 거예요.",
+          "text": "いえ、本当にあなたのおかげです。こんなに丁寧に案内してもらえなかったら、まだ空っぽのベルトを呆然と眺めていたと思います。",
+          "ipa": "いえ、 ほんとうに あなたの おかげです。 こんなに ていねいに あんないして もらえなかったら、 まだ からっぽの べるとを ぼうぜんと ながめていたと おもいます。",
+          "pr": "이에, 혼토오니 아나타노 오카게데스. 콘나니 테이네이니 안나이시테 모라에나캇타라, 마다 카랏포노 베루토오 보오젠토 나가메테 이타토 오모이마스.",
+          "tip": "`〜のおかげです`는 '~덕분이에요', `呆然と眺める`는 '멍하니 바라보다'라는 뜻의 생생한 문학·일상 표현이에요.",
+          "as": 211.826,
+          "ae": 221.309,
+          "blocks": [
+            {
+              "as": 211.836,
+              "ae": 214.414,
+              "en": "いえ、本当にあなたのおかげです。"
+            },
+            {
+              "as": 215.121,
+              "ae": 216.639,
+              "en": "こんなに丁寧に案内して"
+            },
+            {
+              "as": 216.639,
+              "ae": 217.576,
+              "en": "もらえなかったら、"
+            },
+            {
+              "as": 217.896,
+              "ae": 219.176,
+              "en": "まだ空っぽのベルトを"
+            },
+            {
+              "as": 219.176,
+              "ae": 221.269,
+              "en": "呆然と眺めていたと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "제 할 일을 한 것뿐인 걸요! 가시기 전에 종이를 잃어버릴 수도 있으니 이 접수증 사진 한 장 얼른 찍어 두세요.",
+          "text": "当然のことをしたまでですよ！あ、お出かけになる前に、紙を失くさないようこの控えの写真を撮っておいてくださいね。",
+          "ipa": "とうぜんの ことを したまでですよ！ あ、 おでかけに なる まえに、 かみを なくさないよう この ひかえの しゃしんを とって おいて くださいね。",
+          "pr": "토오젠노 코토오 시타마데데스요! 아, 오데카케니 나루 마에니, 카미오 나쿠사나이요오 코노 히카에노 샤신오 톳테 오이테 쿠다사이네.",
+          "tip": "`〜たまでです`는 '그저 ~했을 뿐이에요(겸손)', `〜ておいてください`는 '미리 ~해 두세요'라는 실전 권유예요.",
+          "as": 222.065,
+          "ae": 231.359,
+          "blocks": [
+            {
+              "as": 222.075,
+              "ae": 225.09,
+              "en": "当然のことをしたまでですよ！あ、"
+            },
+            {
+              "as": 225.334,
+              "ae": 226.827,
+              "en": "お出かけになる前に、"
+            },
+            {
+              "as": 227.035,
+              "ae": 229.833,
+              "en": "紙を失くさないようこの控えの写真を"
+            },
+            {
+              "as": 229.834,
+              "ae": 231.32,
+              "en": "撮っておいてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋은 생각이네요, 지금 바로 찍어 둘게요… 됐어요! 그리고 혹시 몰라서 묻는데, 기사님이 출발 전에 제 로밍 번호로 전화 주시나요?",
+          "text": "いいアイデアですね、今すぐ撮っておきます……よし、オッケーです！念のためですが、配達員さんは向かう前に電話をくれますか？",
+          "ipa": "いい あいであですね、 いま すぐ とって おきます…… よし、 おっけーです！ ねんのためですが、 はいたついんさんは むかう まえに でんわを くれますか？",
+          "pr": "이이 아이데아데스네, 이마스구 톳테 오키마스…… 요시, 옷케에데스! 넨노타메데스가, 하이타쓰인산와 무카우 마에니 덴와오 쿠레마스카?",
+          "tip": "`電話をくれる`는 '나에게 전화를 걸어주다'라는 수수 표현이고, `向かう(むかう)`는 목적지를 향해 '출발하다'예요.",
+          "as": 232.154,
+          "ae": 241.561,
+          "blocks": [
+            {
+              "as": 232.164,
+              "ae": 233.229,
+              "en": "いいアイデアですね、"
+            },
+            {
+              "as": 233.574,
+              "ae": 235.404,
+              "en": "今すぐ撮っておきます……よし、"
+            },
+            {
+              "as": 235.624,
+              "ae": 236.566,
+              "en": "オッケーです！"
+            },
+            {
+              "as": 237.286,
+              "ae": 238.329,
+              "en": "念のためですが、"
+            },
+            {
+              "as": 238.686,
+              "ae": 240.335,
+              "en": "配達員さんは向かう前に"
+            },
+            {
+              "as": 240.336,
+              "ae": 241.522,
+              "en": "電話をくれますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 보통 도착 30분쯤 전에 문자나 전화를 드리고요, 호텔 벨보이 쪽에서도 객실로 바로 연락을 드릴 거예요.",
+          "text": "はい、通常は到着の30分前くらいに連絡が入りますし、ホテルのベルボーイからもお部屋にお知らせがありますよ。",
+          "ipa": "はい、 つうじょうは とうちゃくの さんじゅっぷんまえ くらいに れんらくが はいりますし、 ほてるの べるぼーいからも おへやに おしらせが ありますよ。",
+          "pr": "하이, 쓰우조오와 토오차쿠노 산쥽푼마에 쿠라이니 렌라쿠가 하이리마스시, 호테루노 베루보오이카라모 오헤야니 오시라세가 아리마스요.",
+          "tip": "`連絡が入る`는 '연락이 오다'라는 자연스러운 일본어 관용이고, `〜くらいに`는 '~쯤에'라는 어림 표현이에요.",
+          "as": 242.331,
+          "ae": 251.038,
+          "blocks": [
+            {
+              "as": 242.341,
+              "ae": 245.815,
+              "en": "はい、通常は到着の30分前くらいに"
+            },
+            {
+              "as": 245.826,
+              "ae": 247.356,
+              "en": "連絡が入りますし、"
+            },
+            {
+              "as": 247.463,
+              "ae": 249.574,
+              "en": "ホテルのベルボーイからもお部屋に"
+            },
+            {
+              "as": 249.575,
+              "ae": 250.998,
+              "en": "お知らせがありますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "완벽하네요, 이제야 택시 타고 들어가서 푹 잘 수 있겠어요. 오늘 저녁 기분을 완전히 바꿔 주셔서 다시 한번 감사드립니다!",
+          "text": "完璧です、これでやっとタクシーに乗ってぐっすり休めます。今夜の気分をすっかり救ってくださって、本当にありがとうございました！",
+          "ipa": "かんぺきです、 これで やっと たくしーに のって ぐっすり やすめます。 こんやの きぶんを すっかり すくって くださって、 ほんとうに ありがとう ございました！",
+          "pr": "칸페키데스, 코레데 얏토 타쿠시이니 놋테 굿스리 야스메마스. 콘야노 키분오 슷카리 스쿳테 쿠다삿테, 혼토오니 아리가토오 고자이마시타!",
+          "tip": "`ぐっすり`는 '푹/깊이' 자는 모양의 부사, `救ってくださって`는 힘든 기분·상황을 '구해 주셔서'라는 감사 표현이에요.",
+          "as": 251.834,
+          "ae": 261.216,
+          "blocks": [
+            {
+              "as": 251.844,
+              "ae": 252.796,
+              "en": "完璧です、"
+            },
+            {
+              "as": 253.016,
+              "ae": 254.234,
+              "en": "これでやっとタクシーに"
+            },
+            {
+              "as": 254.234,
+              "ae": 255.784,
+              "en": "乗ってぐっすり休めます。"
+            },
+            {
+              "as": 256.479,
+              "ae": 257.396,
+              "en": "今夜の気分を"
+            },
+            {
+              "as": 257.396,
+              "ae": 258.909,
+              "en": "すっかり救ってくださって、"
+            },
+            {
+              "as": 259.279,
+              "ae": 261.176,
+              "en": "本当にありがとうございました！"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "별말씀을요! 내일 미팅도 순조롭게 잘 치르시고 남은 일정 즐겁게 보내세요. 가방은 눈 깜짝할 새에 뒤따라갈 거예요.",
+          "text": "どういたしまして！明日の打ち合わせも順調にいきますように。滞在を楽しんでくださいね、お荷物もあっという間に追いつきますよ。",
+          "ipa": "どういたしまして！ あしたの うちあわせも じゅんちょうに いきますように。 たいざいを たのしんで くださいね、 おにもつも あっというまに おいつきますよ。",
+          "pr": "도오이타시마시테! 아시타노 우치아와세모 준초오니 이키마스요오니. 타이자이오 타노신데 쿠다사이네, 오니모쓰모 앗토이우마니 오이쓰키마스요.",
+          "tip": "`〜ますように`는 상대의 행운을 비는 기원 표현이고, `あっという間に`는 '눈 깜짝할 사이에'라는 관용구예요.",
+          "as": 261.963,
+          "ae": 272.695,
+          "blocks": [
+            {
+              "as": 261.973,
+              "ae": 263.2,
+              "en": "どういたしまして！"
+            },
+            {
+              "as": 264.008,
+              "ae": 266.019,
+              "en": "明日の打ち合わせも順調に"
+            },
+            {
+              "as": 266.02,
+              "ae": 267.025,
+              "en": "いきますように。"
+            },
+            {
+              "as": 267.833,
+              "ae": 269.775,
+              "en": "滞在を楽しんでくださいね、"
+            },
+            {
+              "as": 270.008,
+              "ae": 271.631,
+              "en": "お荷物もあっという間に"
+            },
+            {
+              "as": 271.632,
+              "ae": 272.655,
+              "en": "追いつきますよ。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/traveler_01_zh.mp3",
-      "audioDuration": 68.71,
+      "audioDuration": 238.22,
       "lines": [
         {
           "ep": "#01",
@@ -954,6 +2444,691 @@
               "as": 67.166,
               "ae": 68.227,
               "en": "请不用担心。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 제가 내일 아침 일찍 중요한 미팅이 있는데 오늘 밤에 셔츠 같은 걸 사야 하면 항공사에서 보상해 주나요?",
+          "text": "对了，我明早一上班就有个重要会议，如果今晚先买件衬衫应急，航空公司能报销吗？",
+          "ipa": "Duìle, wǒ míngzǎo yī shàngbān jiù yǒu gè zhòngyào huìyì, rúguǒ jīnwǎn xiān mǎi jiàn chènshān yìngjí, hángkōng gōngsī néng bàoxiāo ma?",
+          "pr": "뚜이러, 워 밍자오 이 상반 지우 여우 거 쫑야오 후이이, 루궈 진완 시엔 마이 지엔 천산 잉지, 항콩 꽁쓰 넝 빠오샤오 마?",
+          "tip": "`一…就…`는 '~하자마자 바로'라는 구문이고, `报销(bàoxiāo)`는 영수증을 내고 비용을 '정산·환급받다'예요.",
+          "as": 68.762,
+          "ae": 75.682,
+          "blocks": [
+            {
+              "as": 68.772,
+              "ae": 71.6,
+              "en": "对了，我明早一上班就有个重要会议，"
+            },
+            {
+              "as": 71.919,
+              "ae": 73.987,
+              "en": "如果今晚先买件衬衫应急，"
+            },
+            {
+              "as": 74.245,
+              "ae": 75.642,
+              "en": "航空公司能报销吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 지연 수하물로 인한 필수품 구매 비용은 지원해 드려요. 품목이 적힌 영수증만 잘 챙겨두셨다가 나중에 온라인으로 청구해 주세요.",
+          "text": "可以的，因行李延误产生的必需品费用我们都能赔付，您把明细小票留好，之后在网上提交申请就行。",
+          "ipa": "Kěyǐ de, yīn xínglǐ yánwù chǎnshēng de bìxūpǐn fèiyòng wǒmen dōu néng péifù, nín bǎ míngxì xiǎopiào liú hǎo, zhīhòu zài wǎngshàng tíjiāo shēnqǐng jiù xíng.",
+          "pr": "커이 더, 인 싱리 옌우 찬성 더 비쉬핀 페이용 워먼 떠우 넝 페이푸, 닌 바 밍시 샤오퍄오 리우 하오, 즈허우 짜이 왕상 티지아오 선칭 지우 싱.",
+          "tip": "`把`자 구문으로 목적어(`明细小票`)를 동사 앞으로 당겼고, `赔付(péifù)`는 항공사·보험사가 '배상·보상하다'예요.",
+          "as": 76.49,
+          "ae": 85.385,
+          "blocks": [
+            {
+              "as": 76.5,
+              "ae": 79.308,
+              "en": "可以的，因行李延误产生的必需品"
+            },
+            {
+              "as": 79.309,
+              "ae": 80.953,
+              "en": "费用我们都能赔付，"
+            },
+            {
+              "as": 81.197,
+              "ae": 82.727,
+              "en": "您把明细小票留好，"
+            },
+            {
+              "as": 82.873,
+              "ae": 85.345,
+              "en": "之后在网上提交申请就行。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 정말 다행이네요! 그런데 혹시 너무 과하게 쓰지 않게 제가 염두에 둬야 할 금액 상한선이 따로 있나요?",
+          "text": "那就太好了！请问报销金额有上限吗？我心里好有个谱，免得买超了。",
+          "ipa": "Nà jiù tài hǎo le! Qǐngwèn bàoxiāo jīn'é yǒu shàngxiàn ma? Wǒ xīnlǐ hǎo yǒu gè pǔ, miǎndé mǎi chāo le.",
+          "pr": "나 지우 타이 하오 러! 칭원 빠오샤오 진어 여우 상시엔 마? 워 신리 하오 여우 거 푸, 미엔더 마이 차오 러.",
+          "tip": "`心里有个谱`는 '마음속에 기준/감이 잡히다', `免得(miǎndé)`는 '~하지 않도록/면하기 위해'라는 유용한 구어예요.",
+          "as": 85.898,
+          "ae": 92.743,
+          "blocks": [
+            {
+              "as": 85.908,
+              "ae": 86.935,
+              "en": "那就太好了！"
+            },
+            {
+              "as": 87.418,
+              "ae": 89.598,
+              "en": "请问报销金额有上限吗？"
+            },
+            {
+              "as": 90.068,
+              "ae": 91.41,
+              "en": "我心里好有个谱，"
+            },
+            {
+              "as": 91.718,
+              "ae": 92.703,
+              "en": "免得买超了。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "보통 하루에 백 달러 정도까지 기본 생필품은 인정되는데, 아쉽지만 명품 정장 같은 건 통과되기 어려울 거예요.",
+          "text": "一般每天一百美元左右的日常开销没问题，不过太高档的名牌西装恐怕就不太好批了。",
+          "ipa": "Yībān měitiān yībǎi měiyuán zuǒyòu de rìcháng kāixiāo méi wèntí, bùguò tài gāodàng de míngpái xīzhuāng kǒngpà jiù bù tài hǎo pī le.",
+          "pr": "이반 메이티엔 이바이 메이위엔 줘여우 더 르창 카이샤오 메이 원티, 부궈 타이 까오당 더 밍파이 시좡 콩파 지우 부 타이 하오 피 러.",
+          "tip": "`开销(kāixiāo)`는 '지출·경비'이고, `不好批`는 '승인(批)받기 어렵다'는 뜻의 실무형 구어 표현이에요.",
+          "as": 93.554,
+          "ae": 100.899,
+          "blocks": [
+            {
+              "as": 93.564,
+              "ae": 95.047,
+              "en": "一般每天一百美元"
+            },
+            {
+              "as": 95.048,
+              "ae": 97.017,
+              "en": "左右的日常开销没问题，"
+            },
+            {
+              "as": 97.312,
+              "ae": 99.212,
+              "en": "不过太高档的名牌西装"
+            },
+            {
+              "as": 99.237,
+              "ae": 100.859,
+              "en": "恐怕就不太好批了。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "하하, 당연하죠. 전 기본적인 것만 살게요! 아, 참, 제가 실수로 가방 앞주머니에 보조배터리를 넣어놨어요.",
+          "text": "哈哈，那是当然，我就买件普通的吧！对了，我刚才突然想起，好像不小心把充电宝塞在前兜里了。",
+          "ipa": "Hāhā, nà shì dāngrán, wǒ jiù mǎi jiàn pǔtōng de ba! Duìle, wǒ gāngcái tūrán xiǎngqǐ, hǎoxiàng bù xiǎoxīn bǎ chōngdiànbǎo sāi zài qiándōu lǐ le.",
+          "pr": "하하, 나 스 당란, 워 지우 마이 지엔 푸통 더 바! 뚜이러, 워 깡차이 투란 샹치, 하오샹 부 샤오신 바 총디엔바오 싸이 짜이 치엔떠우 리 러.",
+          "tip": "`充电宝`는 보조배터리, `塞(sāi)`는 '쑤셔 넣다', `前兜(qiándōu)`는 가방 '앞주머니'를 뜻하는 생생한 구어예요.",
+          "as": 101.402,
+          "ae": 109.722,
+          "blocks": [
+            {
+              "as": 101.412,
+              "ae": 103.389,
+              "en": "哈哈，那是当然，"
+            },
+            {
+              "as": 103.559,
+              "ae": 105.715,
+              "en": "我就买件普通的吧！对了，"
+            },
+            {
+              "as": 105.984,
+              "ae": 107.215,
+              "en": "我刚才突然想起，"
+            },
+            {
+              "as": 107.51,
+              "ae": 108.738,
+              "en": "好像不小心把充电宝"
+            },
+            {
+              "as": 108.741,
+              "ae": 109.682,
+              "en": "塞在前兜里了。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "잠깐만요, 리튬 보조배터리 말씀이세요? 혹시 경유지 보안 검색에서 걸리지 않았는지 기록을 바로 확인해 볼게요.",
+          "text": "哎呀，锂电池充电宝吗？我马上再帮您调一下中转站的安检记录，看看有没有被扣下来。",
+          "ipa": "Āiyā, lǐdiànchí chōngdiànbǎo ma? Wǒ mǎshàng zài bāng nín diào yīxià zhōngzhuǎnzhàn de ānjiǎn jìlù, kànkan yǒu méiyǒu bèi kòu xiàlái.",
+          "pr": "아이야, 리디엔츠 총디엔바오 마? 워 마상 짜이 방 닌 띠아오 이샤 쫑좐잔 더 안지엔 지루, 칸칸 여우 메이여우 베이 커우 샤라이.",
+          "tip": "`调一下(diào yīxià)`는 기록을 '조회해 꺼내보다', `被扣下来`는 물건이 검색대에서 '압수·보류되다'라는 뜻이에요.",
+          "as": 110.522,
+          "ae": 118.242,
+          "blocks": [
+            {
+              "as": 110.532,
+              "ae": 112.61,
+              "en": "哎呀，锂电池充电宝吗？"
+            },
+            {
+              "as": 113.092,
+              "ae": 114.733,
+              "en": "我马上再帮您调一下"
+            },
+            {
+              "as": 114.736,
+              "ae": 116.247,
+              "en": "中转站的安检记录，"
+            },
+            {
+              "as": 116.48,
+              "ae": 118.202,
+              "en": "看看有没有被扣下来。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아차, 급하게 다시 짐 싸느라 깜빡 정신이 나갔었네요! 혹시 그것 때문에 가방이 더 늦어지진 않겠죠?",
+          "text": "糟了，我重新收拾行李时太赶了，一时脑子发懵！这不会让箱子耽搁得更久吧？",
+          "ipa": "Zāole, wǒ chóngxīn shōushi xínglǐ shí tài gǎn le, yīshí nǎozi fāměng! Zhè bùhuì ràng xiāngzi dāngē de gèng jiǔ ba?",
+          "pr": "자오러, 워 총신 서우쓰 싱리 스 타이 간 러, 이스 나오즈 파멍! 저 부후이 랑 샹즈 당거 더 껑 지우 바?",
+          "tip": "`脑子发懵(fāměng)`은 '머리가 멍해지다/정신이 없다'라는 생생한 표현이고, `耽搁(dāngē)`는 일정이 '지연되다'예요.",
+          "as": 118.754,
+          "ae": 125.337,
+          "blocks": [
+            {
+              "as": 118.764,
+              "ae": 121.404,
+              "en": "糟了，我重新收拾行李时太赶了，"
+            },
+            {
+              "as": 121.637,
+              "ae": 122.717,
+              "en": "一时脑子发懵！"
+            },
+            {
+              "as": 123.199,
+              "ae": 125.297,
+              "en": "这不会让箱子耽搁得更久吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "안심하세요. 보안 요원이 이미 배터리만 꺼내고 안에 안내 확인서를 넣어둔 기록이 있어서 다음 항공편에 예정대로 실릴 거예요.",
+          "text": "放心吧，记录显示安检员已经把电池取出来并留了说明单，箱子还是能按原计划装上飞机。",
+          "ipa": "Fàngxīn ba, jìlù xiǎnshì ānjiǎnyuán yǐjīng bǎ diànchí qǔ chūlái bìng liúle shuōmíngdān, xiāngzi háishì néng àn yuán jìhuà zhuāng shàng fēijī.",
+          "pr": "팡신 바, 지루 시엔스 안지엔위엔 이징 바 디엔츠 취 추라이 빙 리우러 숴밍단, 샹즈 하이스 넝 안 위엔 지화 좡 상 페이지.",
+          "tip": "`按原计划`는 '원래 계획대로', `取出来`는 안에서 물건을 '꺼내다'라는 결과·방향 보어가 결합된 표현이에요.",
+          "as": 126.122,
+          "ae": 134.267,
+          "blocks": [
+            {
+              "as": 126.132,
+              "ae": 129.253,
+              "en": "放心吧，记录显示安检员已经把"
+            },
+            {
+              "as": 129.254,
+              "ae": 131.372,
+              "en": "电池取出来并留了说明单，"
+            },
+            {
+              "as": 131.492,
+              "ae": 134.227,
+              "en": "箱子还是能按原计划装上飞机。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "휴, 그 말 들으니 한결 마음이 놓이네요! 혹시 배송 기사님이 오셨을 때 제가 미팅 때문에 호텔에 없으면 어떻게 되나요?",
+          "text": "呼，听您这么一说我心里石头总算落地了！要是派送员到的时候我刚好不在酒店，那该怎么办？",
+          "ipa": "Hū, tīng nín zhème yī shuō wǒ xīnlǐ shítou zǒngsuàn luòdì le! Yàoshi pàisòngyuán dào de shíhou wǒ gānghǎo bù zài jiǔdiàn, nà gāi zěnme bàn?",
+          "pr": "후, 팅 닌 저머 이 숴 워 신리 스터우 쫑솬 뤄띠 러! 야오스 파이쏭위엔 따오 더 스허우 워 깡하오 부 짜이 지우디엔, 나 가이 전머 반?",
+          "tip": "`心里石头落地`는 '마음속 돌이 떨어지다(=큰 안심이 되다)'라는 사자성어식 관용구이고, `派送员`은 배송 기사예요.",
+          "as": 134.786,
+          "ae": 143.243,
+          "blocks": [
+            {
+              "as": 134.796,
+              "ae": 137.392,
+              "en": "呼，听您这么一说我心里"
+            },
+            {
+              "as": 137.393,
+              "ae": 138.624,
+              "en": "石头总算落地了！"
+            },
+            {
+              "as": 139.106,
+              "ae": 140.673,
+              "en": "要是派送员到的时候"
+            },
+            {
+              "as": 140.706,
+              "ae": 141.961,
+              "en": "我刚好不在酒店，"
+            },
+            {
+              "as": 142.231,
+              "ae": 143.203,
+              "en": "那该怎么办？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "전혀 문제없어요. 프런트에 미리 귀띔만 해 두시면 컨시어지가 대신 서명해서 안전하게 보관해 줄 거예요.",
+          "text": "完全没问题，您提前跟前台打个招呼，礼宾部就可以代签，然后帮您妥善保管起来。",
+          "ipa": "Wánquán méi wèntí, nín tíqián gēn qiántái dǎ gè zhāohu, lǐbīnbù jiù kěyǐ dài qiān, ránhòu bāng nín tuǒshàn bǎoguǎn qǐlái.",
+          "pr": "완취엔 메이 원티, 닌 티치엔 건 치엔타이 다 거 자오후, 리빈부 지우 커이 따이 치엔, 란허우 방 닌 퉈산 바오관 치라이.",
+          "tip": "`打个招呼`는 '인사하다/미리 귀띔해 두다'라는 뜻이고, `代签(dài qiān)`은 '대신 서명해 수령하다'예요.",
+          "as": 144.05,
+          "ae": 151.257,
+          "blocks": [
+            {
+              "as": 144.06,
+              "ae": 145.175,
+              "en": "完全没问题，"
+            },
+            {
+              "as": 145.445,
+              "ae": 147.388,
+              "en": "您提前跟前台打个招呼，"
+            },
+            {
+              "as": 147.607,
+              "ae": 149.062,
+              "en": "礼宾部就可以代签，"
+            },
+            {
+              "as": 149.282,
+              "ae": 151.218,
+              "en": "然后帮您妥善保管起来。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋네요, 체크인하자마자 바로 말해 둘게요. 그런데 혹시 변동 사항이 생기면 제가 바로 걸 수 있는 직통 번호가 있을까요?",
+          "text": "太棒了，我一办完入住就去交代一声。对了，如果配送时间有变动，有可以直接打过去的直线电话吗？",
+          "ipa": "Tài bàng le, wǒ yī bànwán rùzhù jiù qù jiāodài yīshēng. Duìle, rúguǒ pèisòng shíjiān yǒu biàndòng, yǒu kěyǐ zhíjiē dǎ guòqù de zhíxiàn diànhuà ma?",
+          "pr": "타이 방 러, 워 이 반완 루주 지우 취 지아오따이 이성. 뚜이러, 루궈 페이쏭 스지엔 여우 비엔똥, 여우 커이 즈지에 다 궈취 더 즈시엔 디엔화 마?",
+          "tip": "`办完入住`는 '체크인을 마치다', `交代一声`은 '한마디 당부·전달하다'라는 자연스러운 일상 구어예요.",
+          "as": 151.778,
+          "ae": 160.46,
+          "blocks": [
+            {
+              "as": 151.788,
+              "ae": 155.978,
+              "en": "太棒了，我一办完入住就去交代一声。对了，"
+            },
+            {
+              "as": 156.335,
+              "ae": 157.953,
+              "en": "如果配送时间有变动，"
+            },
+            {
+              "as": 158.223,
+              "ae": 159.066,
+              "en": "有可以直接打"
+            },
+            {
+              "as": 159.066,
+              "ae": 160.421,
+              "en": "过去的直线电话吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "물론이죠. 이 24시간 수하물 전용 번호로 거시면 지루하게 대기하실 필요 없이 바로 상담원과 연결돼요.",
+          "text": "有的，您打小票上这个24小时行李专线，不用听繁琐的语音提示，就能直接接通人工客服。",
+          "ipa": "Yǒu de, nín dǎ xiǎopiào shàng zhège èrshísì xiǎoshí xínglǐ zhuānxiàn, bùyòng tīng fánsuǒ de yǔyīn tíshì, jiù néng zhíjiē jiētōng réngōng kèfú.",
+          "pr": "여우 더, 닌 다 샤오퍄오 상 저거 얼스쓰 샤오스 싱리 좐시엔, 부용 팅 판숴 더 위인 티스, 지우 넝 즈지에 지에통 런공 커푸.",
+          "tip": "`语音提示`는 '자동응답 음성 안내', `人工客服`는 '상담원 연결'로 중국 고객센터에서 흔히 쓰는 어휘예요.",
+          "as": 161.258,
+          "ae": 169.365,
+          "blocks": [
+            {
+              "as": 161.268,
+              "ae": 163.307,
+              "en": "有的，您打小票上这个"
+            },
+            {
+              "as": 163.309,
+              "ae": 164.983,
+              "en": "24小时行李专线，"
+            },
+            {
+              "as": 165.203,
+              "ae": 167.083,
+              "en": "不用听繁琐的语音提示，"
+            },
+            {
+              "as": 167.228,
+              "ae": 169.326,
+              "en": "就能直接接通人工客服。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "14시간이나 비행하고 나서 듣기엔 최고로 반가운 말이네요! 사실 벨트가 멈춘 순간 최악의 상황을 각오하고 있었거든요.",
+          "text": "飞了十四个小时后听到这话简直太舒心了！老实说，转盘停的那一刻我都做好最坏的打算了。",
+          "ipa": "Fēile shísì gè xiǎoshí hòu tīngdào zhè huà jiǎnzhí tài shūxīn le! Lǎoshi shuō, zhuànpán tíng de nà yīkè wǒ dōu zuò hǎo zuìhuài de dǎsuàn le.",
+          "pr": "페이러 쓰쓰 거 샤오스 허우 팅따오 저 화 지엔즈 타이 수신 러! 라오스 숴, 좐판 팅 더 나 이커 워 떠우 쭤 하오 쭈이후아이 더 따솬 러.",
+          "tip": "`老实说`는 '솔직히 말해서', `做好最坏的打算`은 '최악의 경우까지 각오하다'라는 관용적인 문장 패턴이에요.",
+          "as": 169.874,
+          "ae": 178.344,
+          "blocks": [
+            {
+              "as": 169.884,
+              "ae": 171.83,
+              "en": "飞了十四个小时后听到"
+            },
+            {
+              "as": 171.831,
+              "ae": 174.962,
+              "en": "这话简直太舒心了！老实说，"
+            },
+            {
+              "as": 175.269,
+              "ae": 176.967,
+              "en": "转盘停的那一刻我都"
+            },
+            {
+              "as": 176.968,
+              "ae": 178.304,
+              "en": "做好最坏的打算了。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "그 마음 충분히 이해해요. 특히 장거리 여행으로 녹초가 됐을 땐 더 그렇죠. 그래도 정말 침착하고 프로답게 대처하셨어요!",
+          "text": "我特别理解您的心情，尤其是长途飞行后累得不行的时候。不过您处理得已经非常冷静专业了！",
+          "ipa": "Wǒ tèbié lǐjiě nín de xīnqíng, yóuqí shì chángtú fēixíng hòu lèi de bùxíng de shíhou. Bùguò nín chǔlǐ de yǐjīng fēicháng lěngjìng zhuānyè le!",
+          "pr": "워 터비에 리지에 닌 더 신칭, 여우치 스 창투 페이싱 허우 레이 더 부싱 더 스허우. 부궈 닌 추리 더 이징 페이창 렁징 좐예 러!",
+          "tip": "`累得不行`은 '말도 못 하게 피곤하다'라는 정도 보어 구문이고, `尤其是`는 '특히나'라는 강조 접속사예요.",
+          "as": 179.138,
+          "ae": 187.596,
+          "blocks": [
+            {
+              "as": 179.148,
+              "ae": 180.851,
+              "en": "我特别理解您的心情，"
+            },
+            {
+              "as": 181.083,
+              "ae": 182.833,
+              "en": "尤其是长途飞行后"
+            },
+            {
+              "as": 182.858,
+              "ae": 184.113,
+              "en": "累得不行的时候。"
+            },
+            {
+              "as": 184.608,
+              "ae": 186.119,
+              "en": "不过您处理得已经"
+            },
+            {
+              "as": 186.12,
+              "ae": 187.556,
+              "en": "非常冷静专业了！"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아뇨, 전부 직원분 덕분이에요. 이렇게 하나씩 차근차근 안내해 주지 않으셨으면 저는 아직도 텅 빈 벨트만 멍하니 쳐다보고 있었을 거예요.",
+          "text": "这全靠您帮忙呢，要不是您一步步耐心指导，我这会儿估计还在那儿傻傻盯着空转盘发呆呢。",
+          "ipa": "Zhè quán kào nín bāngmáng ne, yàobushì nín yībùbù nàixīn zhǐdǎo, wǒ zhèhuìr gūjì hái zài nàr shǎshǎ dīngzhe kōng zhuànpán fādāi ne.",
+          "pr": "저 취엔 카오 닌 방망 너, 야오부스 닌 이부부 나이신 즈다오, 워 저후얼 구지 하이 짜이 나얼 사사 딩저 콩 좐판 파다이 너.",
+          "tip": "`全靠`는 '전적으로 ~덕분이다', `发呆(fādāi)`는 '멍 때리다'예요. `要不是`는 '~가 아니었더라면'이라는 가정법이에요.",
+          "as": 188.09,
+          "ae": 195.36,
+          "blocks": [
+            {
+              "as": 188.1,
+              "ae": 189.453,
+              "en": "这全靠您帮忙呢，"
+            },
+            {
+              "as": 189.735,
+              "ae": 191.415,
+              "en": "要不是您一步步耐心指导，"
+            },
+            {
+              "as": 191.735,
+              "ae": 193.253,
+              "en": "我这会儿估计还在那儿"
+            },
+            {
+              "as": 193.253,
+              "ae": 195.32,
+              "en": "傻傻盯着空转盘发呆呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "제 할 일을 한 것뿐인 걸요! 가시기 전에 종이를 잃어버릴 수도 있으니 이 접수증 사진 한 장 얼른 찍어 두세요.",
+          "text": "您太客气了，这都是我应该做的！临走前您最好用手机拍一下这张单子，免得纸质版弄丢或揉皱了。",
+          "ipa": "Nín tài kèqi le, zhè dōu shì wǒ yīnggāi zuò de! Línzǒu qián nín zuìhǎo yòng shǒujī pāi yīxià zhè zhāng dānzi, miǎndé zhǐzhìbǎn nòngdiū huò róuzhòu le.",
+          "pr": "닌 타이 커치 러, 저 떠우 스 워 잉가이 쭤 더! 린저우 치엔 닌 쭈이하오 용 서우지 파이 이샤 저 장 단즈, 미엔더 즈즈반 넝띠우 훠 러우저우 러.",
+          "tip": "`临走前`은 '떠나기 직전에', `弄丢`는 '잃어버리다', `揉皱`는 종이가 '구겨지다'라는 실용 어휘예요.",
+          "as": 196.154,
+          "ae": 204.962,
+          "blocks": [
+            {
+              "as": 196.164,
+              "ae": 197.229,
+              "en": "您太客气了，"
+            },
+            {
+              "as": 197.449,
+              "ae": 198.854,
+              "en": "这都是我应该做的！"
+            },
+            {
+              "as": 199.324,
+              "ae": 201.115,
+              "en": "临走前您最好用手机"
+            },
+            {
+              "as": 201.118,
+              "ae": 202.467,
+              "en": "拍一下这张单子，"
+            },
+            {
+              "as": 202.737,
+              "ae": 204.922,
+              "en": "免得纸质版弄丢或揉皱了。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "좋은 생각이네요, 지금 바로 찍어 둘게요… 됐어요! 그리고 혹시 몰라서 묻는데, 기사님이 출발 전에 제 로밍 번호로 전화 주시나요?",
+          "text": "好主意，我这就拍下来……搞定了！稳妥起见再问一句，送货师傅过来之前会打我的漫游号码吗？",
+          "ipa": "Hǎo zhǔyi, wǒ zhè jiù pāi xiàlái…… gǎodìng le! Wěntuǒ qǐjiàn zài wèn yījù, sònghuò shīfu guòlái zhīqián huì dǎ wǒ de mànyóu hàomǎ ma?",
+          "pr": "하오 주이, 워 저 지우 파이 샤라이…… 까오띵 러! 원퉈 치지엔 짜이 원 이쥐, 쏭훠 스푸 궈라이 즈치엔 후이 다 워 더 만여우 하오마 마?",
+          "tip": "`搞定了`는 '다 됐다/해결했다'는 회화 필수어, `稳妥起见`은 '안전을 기하기 위해/혹시 몰라서'라는 표현이에요.",
+          "as": 205.466,
+          "ae": 213.586,
+          "blocks": [
+            {
+              "as": 205.476,
+              "ae": 208.379,
+              "en": "好主意，我这就拍下来……搞定了！"
+            },
+            {
+              "as": 208.861,
+              "ae": 210.266,
+              "en": "稳妥起见再问一句，"
+            },
+            {
+              "as": 210.524,
+              "ae": 212.279,
+              "en": "送货师傅过来之前会"
+            },
+            {
+              "as": 212.279,
+              "ae": 213.546,
+              "en": "打我的漫游号码吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "네, 보통 도착 30분쯤 전에 문자나 전화를 드리고요, 호텔 벨보이 쪽에서도 객실로 바로 연락을 드릴 거예요.",
+          "text": "会的，他们一般提前半小时左右发消息或打电话给您，酒店行李员也会再通知到您房间的。",
+          "ipa": "Huì de, tāmen yībān tíqián bàn xiǎoshí zuǒyòu fā xiāoxi huò dǎ diànhuà gěi nín, jiǔdiàn xínglǐyuán yě huì zài tōngzhī dào nín fángjiān de.",
+          "pr": "후이 더, 타먼 이반 티치엔 반 샤오스 줘여우 파 샤오시 훠 다 디엔화 게이 닌, 지우디엔 싱리위엔 예 후이 짜이 통즈 따오 닌 팡지엔 더.",
+          "tip": "`提前半小时`는 '30분 앞당겨/미리', `通知到…`는 연락이 특정 대상까지 '전달되다'라는 결과 보어 구조예요.",
+          "as": 214.394,
+          "ae": 222.252,
+          "blocks": [
+            {
+              "as": 214.404,
+              "ae": 217.143,
+              "en": "会的，他们一般提前半小时左右"
+            },
+            {
+              "as": 217.145,
+              "ae": 219.119,
+              "en": "发消息或打电话给您，"
+            },
+            {
+              "as": 219.252,
+              "ae": 220.85,
+              "en": "酒店行李员也会再"
+            },
+            {
+              "as": 220.851,
+              "ae": 222.212,
+              "en": "通知到您房间的。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "완벽하네요, 이제야 택시 타고 들어가서 푹 잘 수 있겠어요. 오늘 저녁 기분을 완전히 바꿔 주셔서 다시 한번 감사드립니다!",
+          "text": "太完美了，我终于能打车回酒店踏实睡一觉了。再次感谢您，让我的心情一下子由阴转晴！",
+          "ipa": "Tài wánměi le, wǒ zhōngyú néng dǎchē huí jiǔdiàn tāshi shuì yī jiào le. Zàicì gǎnxiè nín, ràng wǒ de xīnqíng yīxiàzi yóu yīn zhuǎn qíng!",
+          "pr": "타이 완메이 러, 워 종위 넝 다처 후이 지우디엔 타스 숴이 이 지아오 러. 짜이츠 간시에 닌, 랑 워 더 신칭 이샤즈 여우 인 좐 칭!",
+          "tip": "`踏实(tāshi)`는 '마음이 놓이고 편안하게', `由阴转晴`은 흐린 날씨가 개듯 기분이 '좋아지다'라는 멋진 비유예요.",
+          "as": 222.746,
+          "ae": 230.704,
+          "blocks": [
+            {
+              "as": 222.756,
+              "ae": 223.659,
+              "en": "太完美了，"
+            },
+            {
+              "as": 223.966,
+              "ae": 224.984,
+              "en": "我终于能打车回"
+            },
+            {
+              "as": 224.984,
+              "ae": 226.534,
+              "en": "酒店踏实睡一觉了。"
+            },
+            {
+              "as": 227.016,
+              "ae": 228.096,
+              "en": "再次感谢您，"
+            },
+            {
+              "as": 228.304,
+              "ae": 230.664,
+              "en": "让我的心情一下子由阴转晴！"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "항공사 직원",
+          "gender": "f",
+          "ko": "별말씀을요! 내일 미팅도 순조롭게 잘 치르시고 남은 일정 즐겁게 보내세요. 가방은 눈 깜짝할 새에 뒤따라갈 거예요.",
+          "text": "不客气！祝您明早会议顺利，旅途愉快，您的箱子很快就会跟上来的！",
+          "ipa": "Bù kèqi! Zhù nín míngzǎo huìyì shùnlì, lǚtú yúkuài, nín de xiāngzi hěn kuài jiù huì gēn shànglái de!",
+          "pr": "부 커치! 주 닌 밍자오 후이이 순리, 뤼투 위콰이, 닌 더 샹즈 헌 콰이 지우 후이 건 상라이 더!",
+          "tip": "`祝您…顺利`는 '일이 잘 풀리길 빈다'는 인사, `跟上来`는 뒤처진 것이 '곧 따라잡다'라는 방향 보어 표현이에요.",
+          "as": 231.506,
+          "ae": 237.764,
+          "blocks": [
+            {
+              "as": 231.516,
+              "ae": 234.444,
+              "en": "不客气！祝您明早会议顺利，"
+            },
+            {
+              "as": 234.601,
+              "ae": 235.431,
+              "en": "旅途愉快，"
+            },
+            {
+              "as": 235.701,
+              "ae": 237.724,
+              "en": "您的箱子很快就会跟上来的！"
             }
           ]
         }

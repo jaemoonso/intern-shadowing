@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/soundlab_01_en.mp3",
-      "audioDuration": 49.9,
+      "audioDuration": 164.78,
       "lines": [
         {
           "ep": "#01",
@@ -319,12 +319,747 @@
               "en": "before the cafe gets packed."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "문 열고 나오니까 생각보다 바람이 꽤 쌀쌀한데, 나 가벼운 재킷 하나 더 걸치고 나와야 할까?",
+          "text": "Whoa, it's kinda chilly out here, so do I hafta run back inside for a light jacket?",
+          "ipa": "/woʊ ɪts ˈkaɪndə ˈtʃɪli aʊt hɪr soʊ du aɪ ˈhæftə rʌn bæk ɪnˈsaɪd fɔr ə laɪt ˈdʒækɪt/",
+          "pr": "워우 잇츠 카이너 칠리 아웃 히어 쏘우 두 아이 해프터 런 백 인사이드 포러 라잇 재킷",
+          "tip": "`kinda`(kind of)와 `hafta`(have to)를 연음해 가볍고 자연스럽게 묻는 구어체입니다.",
+          "as": 49.946,
+          "ae": 54.741,
+          "blocks": [
+            {
+              "as": 49.956,
+              "ae": 51.933,
+              "en": "Whoa, it's kinda chilly out here,"
+            },
+            {
+              "as": 52.191,
+              "ae": 53.014,
+              "en": "so do I hafta run"
+            },
+            {
+              "as": 53.015,
+              "ae": 54.701,
+              "en": "back inside for a light jacket?"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "두 블록만 걸어가면 금방 따뜻해질 거야. 그보다 나 지갑에 현금이 아예 없어서 ATM에 들러야 해.",
+          "text": "You're gonna warm right up once we get moving, though I gotta swing by an ATM for cash first.",
+          "ipa": "/jʊr ˈɡʌnə wɔrm raɪt ʌp wʌns wi ɡɛt ˈmuvɪŋ ðoʊ aɪ ˈɡɑtə swɪŋ baɪ ən ˌeɪtiˈɛm fɔr kæʃ fɜrst/",
+          "pr": "유어 거너 웜 라잇 업 원스 위 겟 무빙 도우 아이 가러 스윙 바이 언 에이티엠 포 캐쉬 퍼스트",
+          "tip": "`warm right up`은 금방 따뜻해진다는 뜻이고 `swing by`는 잠시 들른다는 구동사입니다.",
+          "as": 55.034,
+          "ae": 59.992,
+          "blocks": [
+            {
+              "as": 55.044,
+              "ae": 56.215,
+              "en": "You're gonna warm right up"
+            },
+            {
+              "as": 56.216,
+              "ae": 57.073,
+              "en": "once we get moving,"
+            },
+            {
+              "as": 57.092,
+              "ae": 58.865,
+              "en": "though I gotta swing by an ATM"
+            },
+            {
+              "as": 58.866,
+              "ae": 59.952,
+              "en": "for cash first."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "거기 카페도 카드 다 받는데 굳이 현금을 왜 뽑아? 앱 결제까지 되던걸.",
+          "text": "Why do you wanna pull out cash when that cafe takes cards and even lets you pay by phone?",
+          "ipa": "/waɪ du jə ˈwɑnə pʊl aʊt kæʃ wɛn ðæt kæˈfeɪ teɪks kɑrdz ænd ˈivən lɛts jə peɪ baɪ foʊn/",
+          "pr": "와이 두여 워너 풀 아웃 캐쉬 웬 댓 캐페이 테익스 카즈 앤 이븐 렛츠여 페이 바이 포운",
+          "tip": "`Why do you wanna`를 빠르게 `와이 두여 워너`로 붙이고 `pull out`은 현금 인출을 뜻합니다.",
+          "as": 60.29,
+          "ae": 65.047,
+          "blocks": [
+            {
+              "as": 60.3,
+              "ae": 61.258,
+              "en": "Why do you wanna pull"
+            },
+            {
+              "as": 61.259,
+              "ae": 61.958,
+              "en": "out cash when"
+            },
+            {
+              "as": 61.959,
+              "ae": 63.401,
+              "en": "that cafe takes cards"
+            },
+            {
+              "as": 63.404,
+              "ae": 64.308,
+              "en": "and even lets you pay"
+            },
+            {
+              "as": 64.309,
+              "ae": 65.008,
+              "en": "by phone?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "카페 말고 마트 옆 주말 과일 노점은 현금만 받거든. 거기 딸기가 진짜 싸고 싱싱해.",
+          "text": "Not for the cafe, silly, the weekend fruit stand next door is cash-only and has super cheap berries.",
+          "ipa": "/nɑt fɔr ðə kæˈfeɪ ˈsɪli ðə ˈwikˌɛnd frut stænd nɛkst dɔr ɪz kæʃ ˈoʊnli ænd hæz ˈsupər tʃip ˈbɛriz/",
+          "pr": "낫 포 더 캐페이 실리 더 위켄 프룻 스탠 넥스트 도어 이즈 캐쉬 오운리 앤 해즈 수퍼 칩 베리즈",
+          "tip": "`cash-only`는 현금 결제 전용을 뜻하며 `next door`와 `fruit stand`를 한 호흡으로 묶습니다.",
+          "as": 65.354,
+          "ae": 72.112,
+          "blocks": [
+            {
+              "as": 65.364,
+              "ae": 66.966,
+              "en": "Not for the cafe, silly,"
+            },
+            {
+              "as": 67.186,
+              "ae": 68.66,
+              "en": "the weekend fruit stand next"
+            },
+            {
+              "as": 68.661,
+              "ae": 70.129,
+              "en": "door is cash-only"
+            },
+            {
+              "as": 70.311,
+              "ae": 72.072,
+              "en": "and has super cheap berries."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "아 맞다, 지난번에 거기서 산 블루베리도 완전 꿀맛이었지! 그럼 나도 좀 보탤 테니 같이 사자.",
+          "text": "Oh right, those blueberries we got there last week were amazing, so lemme chip in for a big box.",
+          "ipa": "/oʊ raɪt ðoʊz ˈbluˌbɛriz wi ɡɑt ðɛr læst wik wɜr əˈmeɪzɪŋ soʊ ˈlɛmi tʃɪp ɪn fɔr ə bɪɡ bɑks/",
+          "pr": "오우 라잇 도우즈 블루베리즈 위 갓 데어 래스트 윅 워 어메이징 쏘우 레미 칩 인 포러 빅 박스",
+          "tip": "`lemme chip in`은 '나도 돈 보탤게'라는 실전 표현으로 `let me`가 `레미`로 축약됩니다.",
+          "as": 72.41,
+          "ae": 78.03,
+          "blocks": [
+            {
+              "as": 72.42,
+              "ae": 73.01,
+              "en": "Oh right,"
+            },
+            {
+              "as": 73.293,
+              "ae": 74.603,
+              "en": "those blueberries we got there"
+            },
+            {
+              "as": 74.604,
+              "ae": 75.86,
+              "en": "last week were amazing,"
+            },
+            {
+              "as": 76.142,
+              "ae": 76.828,
+              "en": "so lemme chip"
+            },
+            {
+              "as": 76.829,
+              "ae": 77.99,
+              "en": "in for a big box."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "어, 저기 카페 앞에 벌써 줄 길게 선 거 보여? 이러다 야외 테라스 자리는 다 뺏기겠는데.",
+          "text": "Uh-oh, look at that line already forming outside, I bet all the patio seats are gonna be gone.",
+          "ipa": "/ˈʌʔoʊ lʊk æt ðæt laɪn ɔlˈrɛdi ˈfɔrmɪŋ ˌaʊtˈsaɪd aɪ bɛt ɔl ðə ˈpætiˌoʊ sits ɑr ˈɡʌnə bi ɡɔn/",
+          "pr": "어오우 루캣 댓 라인 올레디 포밍 아웃사이드 아이 벳 올 더 패티오 시츠 아 거너 비 곤",
+          "tip": "`gonna be gone`은 '금세 사라질 것'이라는 뉘앙스로 `gonna`와 `gone`의 리듬이 돋보입니다.",
+          "as": 78.338,
+          "ae": 84.283,
+          "blocks": [
+            {
+              "as": 78.348,
+              "ae": 78.888,
+              "en": "Uh-oh,"
+            },
+            {
+              "as": 79.183,
+              "ae": 80.381,
+              "en": "look at that line already"
+            },
+            {
+              "as": 80.382,
+              "ae": 81.425,
+              "en": "forming outside,"
+            },
+            {
+              "as": 81.758,
+              "ae": 82.919,
+              "en": "I bet all the patio"
+            },
+            {
+              "as": 82.92,
+              "ae": 84.243,
+              "en": "seats are gonna be gone."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "내가 먼저 뛰어갈 테니까 너는 은행 들러서 돈 뽑아 와. 나 혼자 미리 줄 서 있을게.",
+          "text": "You go on ahead to the bank, and I'm gonna hurry over to save us a spot in line.",
+          "ipa": "/ju ɡoʊ ɑn əˈhɛd tə ðə bæŋk ænd aɪm ˈɡʌnə ˈhɜri ˈoʊvər tə seɪv ʌs ə spɑt ɪn laɪn/",
+          "pr": "유 고우 온 어헤드 터 더 뱅크 앤 아임 거너 허리 오우버 터 세이버스 어 스팟 인 라인",
+          "tip": "`save us a spot`은 '우리 자리를 맡아두다'로 `save us`를 `세이버스`처럼 이어 발음합니다.",
+          "as": 84.578,
+          "ae": 88.698,
+          "blocks": [
+            {
+              "as": 84.588,
+              "ae": 85.371,
+              "en": "You go on ahead"
+            },
+            {
+              "as": 85.372,
+              "ae": 85.953,
+              "en": "to the bank,"
+            },
+            {
+              "as": 86.235,
+              "ae": 87.234,
+              "en": "and I'm gonna hurry over"
+            },
+            {
+              "as": 87.235,
+              "ae": 88.146,
+              "en": "to save us a spot"
+            },
+            {
+              "as": 88.147,
+              "ae": 88.658,
+              "en": "in line."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "고마워! 내 차례 되면 아이스 아메리카노 한 잔에 바삭한 아몬드 크루아상도 같이 시켜 놔 줄래?",
+          "text": "Awesome, could you gimme a hand and order me an iced Americano plus a flaky almond croissant?",
+          "ipa": "/ˈɔsəm kʊd jə ˈɡɪmi ə hænd ænd ˈɔrdər mi ən aɪst əˌmɛrɪˈkɑnoʊ plʌs ə ˈfleɪki ˈɑmənd krəˈsɑnt/",
+          "pr": "어썸 쿠져 기미 어 핸드 앤 오더 미 언 아이스트 어메리카노 플러스 어 플레이키 아먼드 크러싼트",
+          "tip": "`could you gimme a hand`는 '좀 도와줄래?'로 `could you`는 `쿠져`, `give me`는 `기미`로 줄어듭니다.",
+          "as": 88.994,
+          "ae": 94.589,
+          "blocks": [
+            {
+              "as": 89.004,
+              "ae": 89.706,
+              "en": "Awesome,"
+            },
+            {
+              "as": 89.876,
+              "ae": 90.987,
+              "en": "could you gimme a hand"
+            },
+            {
+              "as": 90.988,
+              "ae": 92.062,
+              "en": "and order me an iced"
+            },
+            {
+              "as": 92.063,
+              "ae": 94.549,
+              "en": "Americano plus a flaky almond croissant?"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "잠깐, 방금 전까지 다른 메뉴 고른 거 아니었어, 아니면 우리 둘 다 시켜서 나눠 먹자는 뜻이야?",
+          "text": "Hold on, didn't you pick something else five minutes ago, or are we actually gonna split both?",
+          "ipa": "/hoʊld ɑn ˈdɪdənt jə pɪk ˈsʌmθɪŋ ɛls faɪv ˈmɪnɪts əˈɡoʊ ɔr ɑr wi ˈæktʃuəli ˈɡʌnə splɪt boʊθ/",
+          "pr": "호울드 온 디든쳐 픽 썸띵 엘스 파이브 미닛츠 어고우 오아 위 액츄얼리 거너 스플릿 보우쓰",
+          "tip": "`didn't you`가 구개음화로 `디든쳐`로 들리고 `split both`는 '둘 다 나눠 먹다'라는 뜻입니다.",
+          "as": 94.898,
+          "ae": 100.13,
+          "blocks": [
+            {
+              "as": 94.908,
+              "ae": 95.685,
+              "en": "Hold on,"
+            },
+            {
+              "as": 95.955,
+              "ae": 97.029,
+              "en": "didn't you pick something else"
+            },
+            {
+              "as": 97.03,
+              "ae": 97.935,
+              "en": "five minutes ago,"
+            },
+            {
+              "as": 98.255,
+              "ae": 99.316,
+              "en": "or are we actually gonna"
+            },
+            {
+              "as": 99.317,
+              "ae": 100.09,
+              "en": "split both?"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "당연하지, 마트 돌면서 장 보려면 든든하게 당 충전부터 해 둬야 힘내서 쇼핑할 수 있거든!",
+          "text": "Obviously we're sharing both, because I gotta get a serious sugar rush before hauling groceries around all morning.",
+          "ipa": "/ˈɑbviəsli wɪr ˈʃɛrɪŋ boʊθ bɪˈkɑz aɪ ˈɡɑtə ɡɛt ə ˈsɪriəs ˈʃʊɡər rʌʃ bɪˈfɔr ˈhɔlɪŋ ˈɡroʊsəriz əˈraʊnd ɔl ˈmɔrnɪŋ/",
+          "pr": "아비어슬리 위어 쉐어링 보우쓰 비커즈 아이 가러 게러 시리어스 슈거 러쉬 비포 홀링 그로서리즈 어라운드 올 모닝",
+          "tip": "`sugar rush`는 단 음식으로 얻는 에너지 충전, `haul around`는 무거운 짐을 끌고 다님입니다.",
+          "as": 100.442,
+          "ae": 107.437,
+          "blocks": [
+            {
+              "as": 100.452,
+              "ae": 102.217,
+              "en": "Obviously we're sharing both,"
+            },
+            {
+              "as": 102.437,
+              "ae": 103.973,
+              "en": "because I gotta get a serious"
+            },
+            {
+              "as": 103.974,
+              "ae": 106.085,
+              "en": "sugar rush before hauling groceries"
+            },
+            {
+              "as": 106.086,
+              "ae": 107.397,
+              "en": "around all morning."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 네 식욕 앞에서는 못 당하겠네. 난 배고파서 쓰러지기 전에 얼른 줄 서러 갈게!",
+          "text": "Fair enough, I'm not even gonna argue with that, so lemme bolt over there before the line gets crazy.",
+          "ipa": "/fɛr ɪˈnʌf aɪm nɑt ˈivən ˈɡʌnə ˈɑrɡju wɪð ðæt soʊ ˈlɛmi boʊlt ˈoʊvər ðɛr bɪˈfɔr ðə laɪn ɡɛts ˈkreɪzi/",
+          "pr": "페어 이너프 아임 낫 이븐 거너 아규 윗 댓 쏘우 레미 보울트 오우버 데어 비포 더 라인 겟츠 크레이지",
+          "tip": "`Fair enough`는 '일리가 있네/알겠어'로 받아치고, `bolt over`는 재빨리 달려간다는 뜻입니다.",
+          "as": 107.738,
+          "ae": 113.295,
+          "blocks": [
+            {
+              "as": 107.748,
+              "ae": 108.45,
+              "en": "Fair enough,"
+            },
+            {
+              "as": 108.783,
+              "ae": 109.844,
+              "en": "I'm not even gonna argue"
+            },
+            {
+              "as": 109.845,
+              "ae": 110.288,
+              "en": "with that,"
+            },
+            {
+              "as": 110.645,
+              "ae": 111.781,
+              "en": "so lemme bolt over there"
+            },
+            {
+              "as": 111.782,
+              "ae": 113.255,
+              "en": "before the line gets crazy."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "잠깐, 아까 에코백 하나만 들고 온 건 아니지? 세제랑 우유 담으려면 최소 두 개는 있어야 돼.",
+          "text": "Hey, you didn't just bring one bag, did you? We're gonna need two for all those heavy bottles.",
+          "ipa": "/heɪ ju ˈdɪdənt dʒʌst brɪŋ wʌn bæɡ dɪd jə wɪr ˈɡʌnə nid tu fɔr ɔl ðoʊz ˈhɛvi ˈbɑtəlz/",
+          "pr": "헤이 유 디든 저스트 브링 원 백 디져 위어 거너 니드 투 포 올 도우즈 헤비 바틀즈",
+          "tip": "부가의문문 `did you?`는 빠르게 발음할 때 구개음화가 일어나 `디져`처럼 연음됩니다.",
+          "as": 113.594,
+          "ae": 118.664,
+          "blocks": [
+            {
+              "as": 113.604,
+              "ae": 115.461,
+              "en": "Hey, you didn't just bring one bag,"
+            },
+            {
+              "as": 115.465,
+              "ae": 115.969,
+              "en": "did you?"
+            },
+            {
+              "as": 116.251,
+              "ae": 117.187,
+              "en": "We're gonna need two"
+            },
+            {
+              "as": 117.188,
+              "ae": 118.624,
+              "en": "for all those heavy bottles."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "걱정 마, 큰 가방 안에 여분으로 하나 더 접어 넣었지. 내가 이래 봬도 꽤 꼼꼼한 룸메이트라고.",
+          "text": "Gotcha covered, I tucked an extra foldable one inside, because I'm actually a pretty organized roommate.",
+          "ipa": "/ˈɡɑtʃə ˈkʌvərd aɪ tʌkt ən ˈɛkstrə ˈfoʊldəbəl wʌn ɪnˈsaɪd bɪˈkɑz aɪm ˈæktʃuəli ə ˈprɪti ˈɔrɡəˌnaɪzd ˈrumˌmeɪt/",
+          "pr": "가챠 커버드 아이 턱턴 엑스트라 포울더블 원 인사이드 비커즈 아임 액츄얼리 어 프리리 오거나이즈드 룸메잇",
+          "tip": "`Gotcha covered`는 '다 준비해 뒀어'라는 원어민 관용구이며 `tucked inside`는 안쪽에 쏙 넣음입니다.",
+          "as": 118.97,
+          "ae": 124.702,
+          "blocks": [
+            {
+              "as": 118.98,
+              "ae": 119.845,
+              "en": "Gotcha covered,"
+            },
+            {
+              "as": 120.052,
+              "ae": 121.326,
+              "en": "I tucked an extra foldable"
+            },
+            {
+              "as": 121.327,
+              "ae": 122.02,
+              "en": "one inside,"
+            },
+            {
+              "as": 122.252,
+              "ae": 123.476,
+              "en": "because I'm actually a pretty"
+            },
+            {
+              "as": 123.477,
+              "ae": 124.662,
+              "en": "organized roommate."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "오, 웬일로 빈틈이 하나도 없네? 나 딱 3분 만에 다녀올 테니까 햇볕 잘 드는 창가 자리 사수해!",
+          "text": "Whoa, look at you being all prepared! Gimme three minutes and try to snag a sunny table by the window.",
+          "ipa": "/woʊ lʊk æt jə ˈbiɪŋ ɔl prɪˈpɛrd ˈɡɪmi θri ˈmɪnɪts ænd traɪ tə snæɡ ə ˈsʌni ˈteɪbəl baɪ ðə ˈwɪndoʊ/",
+          "pr": "워우 루캣츄 비잉 올 프리페어드 기미 쓰리 미닛츠 앤 트라이러 스낵 어 써니 테이블 바이 더 윈도우",
+          "tip": "`look at you`는 감탄 섞인 칭찬이며 `snag`는 좋은 자리나 물건을 재빨리 차지한다는 뜻입니다.",
+          "as": 124.994,
+          "ae": 131.201,
+          "blocks": [
+            {
+              "as": 125.004,
+              "ae": 127.319,
+              "en": "Whoa, look at you being all prepared!"
+            },
+            {
+              "as": 127.601,
+              "ae": 128.587,
+              "en": "Gimme three minutes"
+            },
+            {
+              "as": 128.588,
+              "ae": 130.025,
+              "en": "and try to snag a sunny"
+            },
+            {
+              "as": 130.026,
+              "ae": 131.161,
+              "en": "table by the window."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 자리 비어 있으면 바로 맡아 둘게. 횡단보도 건널 때 뛰다가 넘어지지 말고 조심해서 와!",
+          "text": "Will do, I'll claim it if it's open, just watch your step and don't trip while rushing back.",
+          "ipa": "/wɪl du aɪl kleɪm ɪt ɪf ɪts ˈoʊpən dʒʌst wɑtʃ jʊr stɛp ænd doʊnt trɪp waɪl ˈrʌʃɪŋ bæk/",
+          "pr": "윌 두 아일 클레임 잇 이핏츠 오우픈 저스트 왓츄어 스텝 앤 돈 트립 와일 러슁 백",
+          "tip": "`Will do`는 '그렇게 할게', `watch your step`은 발밑 조심하라는 일상 표현입니다.",
+          "as": 131.498,
+          "ae": 136.518,
+          "blocks": [
+            {
+              "as": 131.508,
+              "ae": 132.111,
+              "en": "Will do,"
+            },
+            {
+              "as": 132.33,
+              "ae": 132.891,
+              "en": "I'll claim it"
+            },
+            {
+              "as": 132.892,
+              "ae": 133.535,
+              "en": "if it's open,"
+            },
+            {
+              "as": 133.818,
+              "ae": 134.748,
+              "en": "just watch your step"
+            },
+            {
+              "as": 134.868,
+              "ae": 135.516,
+              "en": "and don't trip"
+            },
+            {
+              "as": 135.517,
+              "ae": 136.478,
+              "en": "while rushing back."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "휴, 생각보다 빨리 끝내고 딱 맞춰 왔네! 벌써 주문까지 다 한 거야, 아니면 아직 기다리는 중이야?",
+          "text": "Phew, made it back in no time! Did you already place our order, or are we still waiting?",
+          "ipa": "/fju meɪd ɪt bæk ɪn noʊ taɪm dɪd jə ɔlˈrɛdi pleɪs aʊr ˈɔrdər ɔr ɑr wi stɪl ˈweɪtɪŋ/",
+          "pr": "휴 메이딧 백 인 노우 타임 디져 올레디 플레이스 아워 오더 오아 위 스틸 웨이팅",
+          "tip": "`in no time`은 '눈 깜짝할 사이에'라는 뜻이며 `place an order`는 주문하다입니다.",
+          "as": 136.826,
+          "ae": 141.958,
+          "blocks": [
+            {
+              "as": 136.836,
+              "ae": 138.057,
+              "en": "Phew, made it back"
+            },
+            {
+              "as": 138.058,
+              "ae": 138.776,
+              "en": "in no time!"
+            },
+            {
+              "as": 139.058,
+              "ae": 140.094,
+              "en": "Did you already place our order,"
+            },
+            {
+              "as": 140.095,
+              "ae": 141.918,
+              "en": "or are we still waiting?"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "네가 은행 간 사이에 줄이 금방 줄어서 방금 막 결제까지 끝냈지. 진동벨 울리면 내가 바로 가지러 갈게.",
+          "text": "The line moved fast while you were gone, so I've gotta listen for the buzzer to go off.",
+          "ipa": "/ðə laɪn muvd fæst waɪl jə wɜr ɡɔn soʊ aɪv ˈɡɑtə ˈlɪsən fɔr ðə ˈbʌzər tə ɡoʊ ɔf/",
+          "pr": "더 라인 무브드 패스트 와일 여 워 곤 쏘우 아이브 가러 리슨 포 더 버저 터 고우 오프",
+          "tip": "`I've gotta`로 의무감을 살리고 `go off`는 진동벨이나 알람이 울린다는 필수 구동사입니다.",
+          "as": 142.25,
+          "ae": 146.77,
+          "blocks": [
+            {
+              "as": 142.26,
+              "ae": 143.393,
+              "en": "The line moved fast"
+            },
+            {
+              "as": 143.394,
+              "ae": 144.225,
+              "en": "while you were gone,"
+            },
+            {
+              "as": 144.507,
+              "ae": 145.381,
+              "en": "so I've gotta listen"
+            },
+            {
+              "as": 145.382,
+              "ae": 145.943,
+              "en": "for the buzzer"
+            },
+            {
+              "as": 145.944,
+              "ae": 146.73,
+              "en": "to go off."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "역시 손이 빠르네! 오늘 장 보고 집에 돌아가면 저녁에는 마늘 오일 파스타 해 먹을까?",
+          "text": "Nice timing! After we wrap up the errands, do you wanna whip up garlic pasta for dinner tonight?",
+          "ipa": "/naɪs ˈtaɪmɪŋ ˈæftər wi ræp ʌp ði ˈɛrəndz du jə ˈwɑnə wɪp ʌp ˈɡɑrlɪk ˈpɑstə fɔr ˈdɪnər təˈnaɪt/",
+          "pr": "나이스 타이밍 애프터 위 랩 업 디 에런즈 두여 워너 윕 업 갈릭 파스타 포 디너 터나잇",
+          "tip": "`wrap up`은 일을 마무리하다, `whip up`은 음식을 뚝딱 만들어 내다는 원어민 구동사입니다.",
+          "as": 147.074,
+          "ae": 152.694,
+          "blocks": [
+            {
+              "as": 147.084,
+              "ae": 148.074,
+              "en": "Nice timing!"
+            },
+            {
+              "as": 148.357,
+              "ae": 149.912,
+              "en": "After we wrap up the errands,"
+            },
+            {
+              "as": 150.332,
+              "ae": 151.03,
+              "en": "do you wanna whip up"
+            },
+            {
+              "as": 151.031,
+              "ae": 152.654,
+              "en": "garlic pasta for dinner tonight?"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "완전 좋지! 그럼 마트 갔을 때 싱싱한 바질이랑 방울토마토도 잊지 말고 같이 담아 오자.",
+          "text": "I'm so down for that, so we'll hafta remember to toss fresh basil and cherry tomatoes in the cart.",
+          "ipa": "/aɪm soʊ daʊn fɔr ðæt soʊ wil ˈhæftə rɪˈmɛmbər tə tɔs frɛʃ ˈbeɪzəl ænd ˈtʃɛri təˈmeɪtoʊz ɪn ðə kɑrt/",
+          "pr": "아임 쏘우 다운 포 댓 쏘우 윌 해프터 리멤버 터 토스 프레쉬 베이즐 앤 체리 터메이토우즈 인 더 카트",
+          "tip": "`I'm down for that`은 '나 완전 찬성'이라는 슬랭이고 `toss in`은 가볍게 툭 담는 느낌입니다.",
+          "as": 153.002,
+          "ae": 158.035,
+          "blocks": [
+            {
+              "as": 153.012,
+              "ae": 154.152,
+              "en": "I'm so down for that,"
+            },
+            {
+              "as": 154.359,
+              "ae": 155.283,
+              "en": "so we'll hafta remember"
+            },
+            {
+              "as": 155.284,
+              "ae": 156.483,
+              "en": "to toss fresh basil"
+            },
+            {
+              "as": 156.484,
+              "ae": 157.408,
+              "en": "and cherry tomatoes"
+            },
+            {
+              "as": 157.409,
+              "ae": 157.995,
+              "en": "in the cart."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "좋아, 커피 마시고 든든하게 배 채운 다음에 냉장고 꽉꽉 채우러 가자! 주말이 완벽하게 시작되네.",
+          "text": "Deal! Once we finish eating and get our caffeine fix, we're gonna kick off this weekend the right way.",
+          "ipa": "/dil wʌns wi ˈfɪnɪʃ ˈitɪŋ ænd ɡɛt aʊr ˈkæfin fɪks wɪr ˈɡʌnə kɪk ɔf ðɪs ˈwikˌɛnd ðə raɪt weɪ/",
+          "pr": "딜 원스 위 피니쉬 이팅 앤 게라워 캐핀 픽스 위어 거너 킥 오프 디스 위켄드 더 라잇 웨이",
+          "tip": "`caffeine fix`는 카페인 수혈을 뜻하며 `kick off ~ the right way`는 제대로 시작함입니다.",
+          "as": 158.33,
+          "ae": 164.525,
+          "blocks": [
+            {
+              "as": 158.34,
+              "ae": 158.918,
+              "en": "Deal!"
+            },
+            {
+              "as": 159.2,
+              "ae": 160.561,
+              "en": "Once we finish eating"
+            },
+            {
+              "as": 160.562,
+              "ae": 161.993,
+              "en": "and get our caffeine fix,"
+            },
+            {
+              "as": 162.225,
+              "ae": 163.716,
+              "en": "we're gonna kick off this weekend"
+            },
+            {
+              "as": 163.719,
+              "ae": 164.485,
+              "en": "the right way."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/soundlab_01_ja.mp3",
-      "audioDuration": 63.96,
+      "audioDuration": 226.68,
       "lines": [
         {
           "ep": "#01",
@@ -615,12 +1350,682 @@
               "en": "さっさと出かけよう。"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "문 열고 나오니까 생각보다 바람이 꽤 쌀쌀한데, 나 가벼운 재킷 하나 더 걸치고 나와야 할까?",
+          "text": "うわ、外に出たら思ったより肌寒いんだけど、薄いジャケット羽織ってきたほうがいいかな？",
+          "ipa": "うわ そとに でたら おもったより はだざむいんだけど うすい じゃけっと はおってきた ほうが いいかな",
+          "pr": "우와 소토니 데타라 오못타요리 하다자무인다케도 우스이 자켓토 하옷테키타 호오가 이이카나",
+          "tip": "`肌寒い`는 '으슬으슬 춥다', `羽織る`는 옷을 가볍게 '걸치다'라는 뜻의 회화 표현입니다.",
+          "as": 64.01,
+          "ae": 69.955,
+          "blocks": [
+            {
+              "as": 64.02,
+              "ae": 66.035,
+              "en": "うわ、外に出たら思ったより"
+            },
+            {
+              "as": 66.035,
+              "ae": 67.172,
+              "en": "肌寒いんだけど、"
+            },
+            {
+              "as": 67.38,
+              "ae": 68.71,
+              "en": "薄いジャケット羽織って"
+            },
+            {
+              "as": 68.71,
+              "ae": 69.915,
+              "en": "きたほうがいいかな？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "두 블록만 걸어가면 금방 따뜻해질 거야. 그보다 나 지갑에 현금이 아예 없어서 ATM에 들러야 해.",
+          "text": "2ブロックも歩けばすぐ暖かくなるよ。それより財布に現金ゼロだから、途中でATM寄らなきゃ。",
+          "ipa": "にぶろっくも あるけば すぐ あたたかくなるよ それより さいふに げんきん ぜろだから とちゅうで えーてぃーえむ よらなきゃ",
+          "pr": "니부록쿠모 아루케바 스구 아타타카쿠나루요 소레요리 사이후니 겐킨 제로다카라 토츄우데 에이티에무 요라나캬",
+          "tip": "`〜なきゃ`는 `〜なければならない`의 구어 축약형으로 해야 할 일을 말할 때 씁니다.",
+          "as": 70.707,
+          "ae": 78.977,
+          "blocks": [
+            {
+              "as": 70.717,
+              "ae": 72.0,
+              "en": "2ブロックも歩けば"
+            },
+            {
+              "as": 72.001,
+              "ae": 73.495,
+              "en": "すぐ暖かくなるよ。"
+            },
+            {
+              "as": 74.302,
+              "ae": 76.707,
+              "en": "それより財布に現金ゼロだから、"
+            },
+            {
+              "as": 76.927,
+              "ae": 78.937,
+              "en": "途中でATM寄らなきゃ。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "거기 카페도 카드 다 받는데 굳이 현금을 왜 뽑아? 앱 결제까지 되던걸.",
+          "text": "あのカフェってカードも使えるしスマホ決済もできるのに、なんでわざわざ現金おろすの？",
+          "ipa": "あの かふぇって かーども つかえるし すまほけっさいも できるのに なんで わざわざ げんきん おろすの",
+          "pr": "아노 카펫테 카아도모 츠카에루시 스마호켓사이모 데키루노니 난데 와자와자 겐킨 오로스노",
+          "tip": "`わざわざ`는 '굳이, 일부러'라는 뉘앙스이며, 계좌에서 돈을 '인출하다'는 `おろす`입니다.",
+          "as": 79.778,
+          "ae": 85.586,
+          "blocks": [
+            {
+              "as": 79.788,
+              "ae": 81.478,
+              "en": "あのカフェってカードも使える"
+            },
+            {
+              "as": 81.478,
+              "ae": 83.166,
+              "en": "しスマホ決済もできるのに、"
+            },
+            {
+              "as": 83.598,
+              "ae": 85.546,
+              "en": "なんでわざわざ現金おろすの？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "카페 말고 마트 옆 주말 과일 노점은 현금만 받거든. 거기 딸기가 진짜 싸고 싱싱해.",
+          "text": "カフェじゃなくて、スーパーの隣の週末フルーツ屋台が現金オンリーで、イチゴが超安いんだよ。",
+          "ipa": "かふぇじゃなくて すーぱーの となりの しゅうまつ ふるーつ やたいが げんきん おんりーで いちごが ちょうやすいんだよ",
+          "pr": "카페쟈나쿠테 스우파아노 토나리노 슈우마츠 후루우츠 야타이가 겐킨 온리이데 이치고가 초오야스인다요",
+          "tip": "`〜じゃなくて`로 상대 말을 정정하고, `超(ちょう)`는 젊은 층이 쓰는 '엄청'이라는 강조어입니다.",
+          "as": 86.369,
+          "ae": 93.564,
+          "blocks": [
+            {
+              "as": 86.379,
+              "ae": 87.356,
+              "en": "カフェじゃなくて、"
+            },
+            {
+              "as": 87.576,
+              "ae": 90.32,
+              "en": "スーパーの隣の週末フルーツ屋台が"
+            },
+            {
+              "as": 90.339,
+              "ae": 91.619,
+              "en": "現金オンリーで、"
+            },
+            {
+              "as": 91.764,
+              "ae": 93.524,
+              "en": "イチゴが超安いんだよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "아 맞다, 지난번에 거기서 산 블루베리도 완전 꿀맛이었지! 그럼 나도 좀 보탤 테니 같이 사자.",
+          "text": "あっそうだ、こないだそこで買ったブルーベリーも最高だったよね！じゃあ俺も少し出すから一緒に買おう。",
+          "ipa": "あっ そうだ こないだ そこで かった ぶるーべりーも さいこうだったよね じゃあ おれも すこし だすから いっしょに かおう",
+          "pr": "앗 소오다 코나이다 소코데 캇타 부루우베리이모 사이코오닷타요네 쟈아 오레모 스코시 다스카라 잇쇼니 카오오",
+          "tip": "`こないだ`는 `この間(최근/지난번)`의 구어 발음이고, `少し出す`는 돈을 조금 보탠다는 뜻입니다.",
+          "as": 94.37,
+          "ae": 101.64,
+          "blocks": [
+            {
+              "as": 94.38,
+              "ae": 95.083,
+              "en": "あっそうだ、"
+            },
+            {
+              "as": 95.353,
+              "ae": 96.245,
+              "en": "こないだそこで"
+            },
+            {
+              "as": 96.245,
+              "ae": 98.37,
+              "en": "買ったブルーベリーも最高だったよね！"
+            },
+            {
+              "as": 99.103,
+              "ae": 100.545,
+              "en": "じゃあ俺も少し出すから"
+            },
+            {
+              "as": 100.545,
+              "ae": 101.6,
+              "en": "一緒に買おう。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "어, 저기 카페 앞에 벌써 줄 길게 선 거 보여? 이러다 야외 테라스 자리는 다 뺏기겠는데.",
+          "text": "あっ、見て、カフェの前にもう行列できてるじゃん！このままだとテラス席全部埋まっちゃいそう。",
+          "ipa": "あっ みて かふぇの まえに もう ぎょうれつ できてるじゃん このままだと てらすせき ぜんぶ うまっちゃいそう",
+          "pr": "앗 미테 카페노 마에니 모오 교오레츠 데키테루쟌 코노마마다토 테라스세키 젠부 우맛챠이소오",
+          "tip": "`〜じゃん`은 가벼운 발견·확인 어미이고, `埋まっちゃう`는 자리가 꽉 차 버린다는 표현입니다.",
+          "as": 102.401,
+          "ae": 109.921,
+          "blocks": [
+            {
+              "as": 102.411,
+              "ae": 103.351,
+              "en": "あっ、見て、"
+            },
+            {
+              "as": 103.608,
+              "ae": 104.462,
+              "en": "カフェの前に"
+            },
+            {
+              "as": 104.464,
+              "ae": 106.076,
+              "en": "もう行列できてるじゃん！"
+            },
+            {
+              "as": 106.921,
+              "ae": 108.419,
+              "en": "このままだとテラス席"
+            },
+            {
+              "as": 108.42,
+              "ae": 109.881,
+              "en": "全部埋まっちゃいそう。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "내가 먼저 뛰어갈 테니까 너는 은행 들러서 돈 뽑아 와. 나 혼자 미리 줄 서 있을게.",
+          "text": "俺が先に行って並んでおくから、ソフィはお金おろしてから合流してよ。すぐ追いつけるでしょ。",
+          "ipa": "おれが さきに いって ならんでおくから そふぃは おかね おろしてから ごうりゅうしてよ すぐ おいつけるでしょ",
+          "pr": "오레가 사키니 잇테 나란데오쿠카라 소피와 오카네 오로시테카라 고오류우시테요 스구 오이츠케루데쇼",
+          "tip": "`並んでおく`의 `〜ておく`는 미리 해 두다, `合流する`는 나중에 합류하다는 자주 쓰는 동사입니다.",
+          "as": 110.714,
+          "ae": 117.397,
+          "blocks": [
+            {
+              "as": 110.724,
+              "ae": 112.664,
+              "en": "俺が先に行って並んでおくから、"
+            },
+            {
+              "as": 113.009,
+              "ae": 114.389,
+              "en": "ソフィはお金おろしてから"
+            },
+            {
+              "as": 114.389,
+              "ae": 115.327,
+              "en": "合流してよ。"
+            },
+            {
+              "as": 116.009,
+              "ae": 117.357,
+              "en": "すぐ追いつけるでしょ。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "고마워! 내 차례 되면 아이스 아메리카노 한 잔에 바삭한 아몬드 크루아상도 같이 시켜 놔 줄래?",
+          "text": "助かる！もし私のぶんも頼めるなら、アイスアメリカーノとアーモンドクロワッサンも一緒にお願い。",
+          "ipa": "たすかる もし わたしの ぶんも たのめるなら あいすあめりかーのと あーもんどくろわっさんも いっしょに おねがい",
+          "pr": "타스카루 모시 와타시노 분모 타노메루나라 아이스아메리카아노토 아아몬도쿠로왓산모 잇쇼니 오네가이",
+          "tip": "`助かる！`은 '덕분에 살았다/고마워'의 대표 리액션이며 `〜のぶん`은 '~의 몫'을 뜻합니다.",
+          "as": 118.193,
+          "ae": 126.213,
+          "blocks": [
+            {
+              "as": 118.203,
+              "ae": 121.718,
+              "en": "助かる！もし私のぶんも頼めるなら、"
+            },
+            {
+              "as": 121.988,
+              "ae": 124.136,
+              "en": "アイスアメリカーノとアーモンド"
+            },
+            {
+              "as": 124.137,
+              "ae": 126.173,
+              "en": "クロワッサンも一緒にお願い。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "잠깐, 방금 전까지 다른 메뉴 고른 거 아니었어, 아니면 우리 둘 다 시켜서 나눠 먹자는 뜻이야?",
+          "text": "ちょっと待って、さっき別のやつ食べたいって言ってなかった？それとも両方頼んでシェアするつもり？",
+          "ipa": "ちょっと まって さっき べつの やつ たべたいって いってなかった それとも りょうほう たのんで しぇあする つもり",
+          "pr": "춋토 맛테 삭키 베츠노 야츠 타베타잇테 잇테나캇타 소레토모 료오호오 타논데 셰아스루 츠모리",
+          "tip": "`〜って言ってなかった？`는 '~라고 하지 않았어?'로 상대의 말 바뀜을 재치 있게 짚습니다.",
+          "as": 127.01,
+          "ae": 133.893,
+          "blocks": [
+            {
+              "as": 127.02,
+              "ae": 127.835,
+              "en": "ちょっと待って、"
+            },
+            {
+              "as": 128.255,
+              "ae": 129.423,
+              "en": "さっき別のやつ食べ"
+            },
+            {
+              "as": 129.423,
+              "ae": 130.735,
+              "en": "たいって言ってなかった？"
+            },
+            {
+              "as": 131.43,
+              "ae": 132.848,
+              "en": "それとも両方頼んで"
+            },
+            {
+              "as": 132.848,
+              "ae": 133.853,
+              "en": "シェアするつもり？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "당연하지, 마트 돌면서 장 보려면 든든하게 당 충전부터 해 둬야 힘내서 쇼핑할 수 있거든!",
+          "text": "もちろんシェアに決まってるじゃん！これからスーパーで買い出しするのに、甘いもので気合入れなきゃね。",
+          "ipa": "もちろん しぇあに きまってるじゃん これから すーぱーで かいだし するのに あまい もので きあい いれなきゃね",
+          "pr": "모치론 셰아니 키맛테루쟌 코레카라 스우파아데 카이다시 스루노니 아마이 모노데 키아이 이레나캬네",
+          "tip": "`買い出し`는 대량 장보기, `気合を入れる`는 '기합/에너지를 불어넣다'라는 생생한 표현입니다.",
+          "as": 134.643,
+          "ae": 142.05,
+          "blocks": [
+            {
+              "as": 134.653,
+              "ae": 136.656,
+              "en": "もちろんシェアに決まってるじゃん！"
+            },
+            {
+              "as": 137.501,
+              "ae": 138.611,
+              "en": "これからスーパーで"
+            },
+            {
+              "as": 138.612,
+              "ae": 139.731,
+              "en": "買い出しするのに、"
+            },
+            {
+              "as": 139.938,
+              "ae": 142.011,
+              "en": "甘いもので気合入れなきゃね。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 네 식욕 앞에서는 못 당하겠네. 난 배고파서 쓰러지기 전에 얼른 줄 서러 갈게!",
+          "text": "わかったよ、その食い意地には勝てないな。こっちも腹ペコで倒れる前に急いで並んでくるわ！",
+          "ipa": "わかったよ その くいいじには かてないな こっちも はらぺこで たおれる まえに いそいで ならんでくるわ",
+          "pr": "와캇타요 소노 쿠이이지니와 카테나이나 콧치모 하라페코데 타오레루 마에니 이소이데 나란데쿠루와",
+          "tip": "`食い意地`는 음식에 대한 욕심이라는 유머러스한 단어이고 `〜くるわ`는 남성적 구어 종결입니다.",
+          "as": 142.85,
+          "ae": 149.532,
+          "blocks": [
+            {
+              "as": 142.86,
+              "ae": 143.613,
+              "en": "わかったよ、"
+            },
+            {
+              "as": 143.97,
+              "ae": 145.625,
+              "en": "その食い意地には勝てないな。"
+            },
+            {
+              "as": 146.32,
+              "ae": 148.1,
+              "en": "こっちも腹ペコで倒れる前に"
+            },
+            {
+              "as": 148.1,
+              "ae": 149.493,
+              "en": "急いで並んでくるわ！"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "잠깐, 아까 에코백 하나만 들고 온 건 아니지? 세제랑 우유 담으려면 최소 두 개는 있어야 돼.",
+          "text": "あ、そういえばエコバッグ1枚だけじゃないよね？重いもの入れるなら最低2つはないと破れそうだし。",
+          "ipa": "あ そういえば えこばっぐ いちまいだけじゃないよね おもい もの いれるなら さいてい ふたつは ないと やぶれそうだし",
+          "pr": "아 소오이에바 에코박구 이치마이 다케쟈나이요네 오모이 모노 이레루나라 사이테이 후타츠와 나이토 야부레소오다시",
+          "tip": "`そういえば`는 문득 떠올랐을 때 쓰는 '그러고 보니'이며 `〜ないと`는 '~하지 않으면'입니다.",
+          "as": 150.329,
+          "ae": 158.424,
+          "blocks": [
+            {
+              "as": 150.339,
+              "ae": 152.147,
+              "en": "あ、そういえばエコバッグ"
+            },
+            {
+              "as": 152.148,
+              "ae": 153.679,
+              "en": "1枚だけじゃないよね？"
+            },
+            {
+              "as": 154.524,
+              "ae": 156.872,
+              "en": "重いもの入れるなら最低2つは"
+            },
+            {
+              "as": 156.873,
+              "ae": 158.384,
+              "en": "ないと破れそうだし。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "걱정 마, 큰 가방 안에 여분으로 하나 더 접어 넣었지. 내가 이래 봬도 꽤 꼼꼼한 룸메이트라고.",
+          "text": "抜かりないよ、大きいバッグの中に予備のやつ畳んで入れてあるから。俺って意外と計画的なんだよね。",
+          "ipa": "ぬかりないよ おおきい ばっぐの なかに よびの やつ たたんで いれてあるから おれって いがいと けいかくてきなんだよね",
+          "pr": "누카리나이요 오오키이 박구노 나카니 요비노 야츠 타탄데 이레테아루카라 오렛테 이가이토 케이카쿠테키난다요네",
+          "tip": "`抜かりない`는 '빈틈없다', `〜てある`는 이미 준비가 완료된 상태를 나타내는 문형입니다.",
+          "as": 159.218,
+          "ae": 166.326,
+          "blocks": [
+            {
+              "as": 159.228,
+              "ae": 160.031,
+              "en": "抜かりないよ、"
+            },
+            {
+              "as": 160.338,
+              "ae": 161.574,
+              "en": "大きいバッグの中に"
+            },
+            {
+              "as": 161.575,
+              "ae": 163.406,
+              "en": "予備のやつ畳んで入れてあるから。"
+            },
+            {
+              "as": 164.101,
+              "ae": 166.286,
+              "en": "俺って意外と計画的なんだよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "오, 웬일로 빈틈이 하나도 없네? 나 딱 3분 만에 다녀올 테니까 햇볕 잘 드는 창가 자리 사수해!",
+          "text": "おお、珍しくちゃんとしてるじゃん！3分で戻ってくるから、日当たりのいい窓際の席確保してて！",
+          "ipa": "おお めずらしく ちゃんとしてるじゃん さんぷんで もどってくるから ひあたりの いい まどぎわの せき かくほしてて",
+          "pr": "오오 메즈라시쿠 챤토 시테루쟌 산푼데 모돗테쿠루카라 히아타리노 이이 마도기와노 세키 카쿠호시테테",
+          "tip": "`珍しく`는 '드물게도/웬일로'라는 놀람 표현이고 `窓際`는 창가 쪽 자리를 가리킵니다.",
+          "as": 167.129,
+          "ae": 174.824,
+          "blocks": [
+            {
+              "as": 167.139,
+              "ae": 169.504,
+              "en": "おお、珍しくちゃんとしてるじゃん！"
+            },
+            {
+              "as": 170.311,
+              "ae": 172.016,
+              "en": "3分で戻ってくるから、"
+            },
+            {
+              "as": 172.186,
+              "ae": 174.784,
+              "en": "日当たりのいい窓際の席確保してて！"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 자리 비어 있으면 바로 맡아 둘게. 횡단보도 건널 때 뛰다가 넘어지지 말고 조심해서 와!",
+          "text": "了解、空いてたらすぐ押さえておくね。走って転んだりしないように、足元ちゃんと気をつけてね！",
+          "ipa": "りょうかい あいてたら すぐ おさえておくね はしって ころんだり しないように あしもと ちゃんと きをつけてね",
+          "pr": "료오카이 아이테타라 스구 오사에테오쿠네 하싯테 코론다리 시나이요오니 아시모토 챤토 키오츠케테네",
+          "tip": "`押さえておく`는 자리 등을 미리 맡아 두다, `〜たりしないように`는 '~하지 않도록'입니다.",
+          "as": 175.634,
+          "ae": 182.867,
+          "blocks": [
+            {
+              "as": 175.644,
+              "ae": 178.359,
+              "en": "了解、空いてたらすぐ押さえておくね。"
+            },
+            {
+              "as": 179.079,
+              "ae": 180.809,
+              "en": "走って転んだりしないように、"
+            },
+            {
+              "as": 181.104,
+              "ae": 182.827,
+              "en": "足元ちゃんと気をつけてね！"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "휴, 생각보다 빨리 끝내고 딱 맞춰 왔네! 벌써 주문까지 다 한 거야, 아니면 아직 기다리는 중이야?",
+          "text": "ふぅ、思ったより早く戻ってこられた！もう注文まで済ませちゃった感じ、それともまだ待ってる？",
+          "ipa": "ふぅ おもったより はやく もどってこられた もう ちゅうもんまで すませちゃった かんじ それとも まだ まってる",
+          "pr": "후우 오못타요리 하야쿠 모돗테코라레타 모오 츄우몬마데 스마세챳타 칸지 소레토모 마다 맛테루",
+          "tip": "`戻ってこられる`는 가능형이고 `〜ちゃった感じ`는 '~해 버린 거야?'라는 부드러운 확인입니다.",
+          "as": 183.651,
+          "ae": 191.871,
+          "blocks": [
+            {
+              "as": 183.661,
+              "ae": 186.801,
+              "en": "ふぅ、思ったより早く戻ってこられた！"
+            },
+            {
+              "as": 187.646,
+              "ae": 189.901,
+              "en": "もう注文まで済ませちゃった感じ、"
+            },
+            {
+              "as": 190.096,
+              "ae": 191.831,
+              "en": "それともまだ待ってる？"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "네가 은행 간 사이에 줄이 금방 줄어서 방금 막 결제까지 끝냈지. 진동벨 울리면 내가 바로 가지러 갈게.",
+          "text": "ソフィが行ってる間に列がサクッと進んで、さっき会計まで終わったよ。呼び出しベル鳴ったら取りに行くね。",
+          "ipa": "そふぃが いってる あいだに れつが さくっと すすんで さっき かいけいまで おわったよ よびだしべる なったら とりに いくね",
+          "pr": "소피가 잇테루 아이다니 레츠가 사쿳토 스슨데 삭키 카이케이마데 오왓타요 요비다시베루 낫타라 토리니 이쿠네",
+          "tip": "`サクッと`는 일이 '빠르고 깔끔하게' 진행되는 의태어, `呼び出しベル`은 진동벨입니다.",
+          "as": 192.674,
+          "ae": 200.069,
+          "blocks": [
+            {
+              "as": 192.684,
+              "ae": 193.93,
+              "en": "ソフィが行ってる間に"
+            },
+            {
+              "as": 193.931,
+              "ae": 195.337,
+              "en": "列がサクッと進んで、"
+            },
+            {
+              "as": 195.682,
+              "ae": 197.374,
+              "en": "さっき会計まで終わったよ。"
+            },
+            {
+              "as": 198.057,
+              "ae": 200.029,
+              "en": "呼び出しベル鳴ったら取りに行くね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "역시 손이 빠르네! 오늘 장 보고 집에 돌아가면 저녁에는 마늘 오일 파스타 해 먹을까?",
+          "text": "さすが仕事が早い！買い物済ませて家に帰ったら、夜ごはんはガーリックオイルパスタでも作ろうか？",
+          "ipa": "さすが しごとが はやい かいもの すませて いえに かえったら よるごはんは がーりっく おいる ぱすたでも つくろうか",
+          "pr": "사스가 시고토가 하야이 카이모노 스마세테 이에니 카엣타라 요루고한와 가아릿쿠 오이루 파스타데모 츠쿠로오카",
+          "tip": "`仕事が早い`는 일 처리가 빠르다는 칭찬이며, `〜でも作ろうか`는 가볍게 메뉴를 제안합니다.",
+          "as": 200.835,
+          "ae": 208.83,
+          "blocks": [
+            {
+              "as": 200.845,
+              "ae": 202.46,
+              "en": "さすが仕事が早い！"
+            },
+            {
+              "as": 203.305,
+              "ae": 205.385,
+              "en": "買い物済ませて家に帰ったら、"
+            },
+            {
+              "as": 205.63,
+              "ae": 207.053,
+              "en": "夜ごはんはガーリック"
+            },
+            {
+              "as": 207.054,
+              "ae": 208.79,
+              "en": "オイルパスタでも作ろうか？"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "완전 좋지! 그럼 마트 갔을 때 싱싱한 바질이랑 방울토마토도 잊지 말고 같이 담아 오자.",
+          "text": "それ最高だね！じゃあお店に着いたら、フレッシュなバジルとミニトマトも忘れずにカゴに入れなきゃね。",
+          "ipa": "それ さいこうだね じゃあ おみせに ついたら ふれっしゅな ばじると みにとまとも わすれずに かごに いれなきゃね",
+          "pr": "소레 사이코오다네 쟈아 오미세니 츠이타라 후렛슈나 바지루토 미니토마토모 와스레즈니 카고니 이레나캬네",
+          "tip": "`忘れずに`는 '잊지 말고', `カゴに入れる`는 마트 장바구니에 물건을 넣는다는 표현입니다.",
+          "as": 209.642,
+          "ae": 216.487,
+          "blocks": [
+            {
+              "as": 209.652,
+              "ae": 210.755,
+              "en": "それ最高だね！"
+            },
+            {
+              "as": 211.5,
+              "ae": 212.83,
+              "en": "じゃあお店に着いたら、"
+            },
+            {
+              "as": 213.137,
+              "ae": 214.792,
+              "en": "フレッシュなバジルとミニトマトも"
+            },
+            {
+              "as": 214.792,
+              "ae": 216.447,
+              "en": "忘れずにカゴに入れなきゃね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "좋아, 커피 마시고 든든하게 배 채운 다음에 냉장고 꽉꽉 채우러 가자! 주말이 완벽하게 시작되네.",
+          "text": "決まりだね！美味しいコーヒーで目を覚ましたら、冷蔵庫パンパンにするぞ。最高の週末のスタートだ！",
+          "ipa": "きまりだね おいしい こーひーで めを さましたら れいぞうこ ぱんぱんに するぞ さいこうの しゅうまつの すたーとだ",
+          "pr": "키마리다네 오이시이 코오히이데 메오 사마시타라 레이조오코 판판니 스루조 사이코오노 슈우마츠노 스타아토다",
+          "tip": "`決まりだね`는 '결정됐네', `パンパンにする`는 냉장고 등이 꽉 차도록 채운다는 뜻입니다.",
+          "as": 217.277,
+          "ae": 225.935,
+          "blocks": [
+            {
+              "as": 217.287,
+              "ae": 218.09,
+              "en": "決まりだね！"
+            },
+            {
+              "as": 218.935,
+              "ae": 221.002,
+              "en": "美味しいコーヒーで目を覚ましたら、"
+            },
+            {
+              "as": 221.26,
+              "ae": 223.002,
+              "en": "冷蔵庫パンパンにするぞ。"
+            },
+            {
+              "as": 223.81,
+              "ae": 225.895,
+              "en": "最高の週末のスタートだ！"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/soundlab_01_zh.mp3",
-      "audioDuration": 59.23,
+      "audioDuration": 213.86,
       "lines": [
         {
           "ep": "#01",
@@ -889,6 +2294,651 @@
               "as": 57.503,
               "ae": 58.751,
               "en": "咱俩赶紧走吧！"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "문 열고 나오니까 생각보다 바람이 꽤 쌀쌀한데, 나 가벼운 재킷 하나 더 걸치고 나와야 할까?",
+          "text": "哇，一出门感觉风比想象中凉多了，我要不要回去套件薄外套再走？",
+          "ipa": "Wa, yì chūmén gǎnjué fēng bǐ xiǎngxiàng zhōng liáng duō le, wǒ yào bu yào huíqù tào jiàn báo wàitào zài zǒu?",
+          "pr": "와 이 추먼 간쥐에 펑 비 샹샹 중 량 두어 러 워 야오 부 야오 후이취 타오 지엔 바오 와이타오 짜이 저우",
+          "tip": "`一~就`의 생략형인 `一出门`과 정반의문문 `要不要`, '걸치다'의 `套`를 익혀 보세요.",
+          "as": 59.282,
+          "ae": 65.652,
+          "blocks": [
+            {
+              "as": 59.292,
+              "ae": 63.195,
+              "en": "哇，一出门感觉风比想象中凉多了，"
+            },
+            {
+              "as": 63.44,
+              "ae": 65.612,
+              "en": "我要不要回去套件薄外套再走？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "두 블록만 걸어가면 금방 따뜻해질 거야. 그보다 나 지갑에 현금이 아예 없어서 ATM에 들러야 해.",
+          "text": "才走两个街区，走动起来马上就暖和了。话说我钱包里一分现金都没带，得先去取点儿钱。",
+          "ipa": "Cái zǒu liǎng gè jiēqū, zǒudòng qǐlái mǎshàng jiù nuǎnhuo le. Huàshuō wǒ qiánbāo lǐ yì fēn xiànjīn dōu méi dài, děi xiān qù qǔ diǎnr qián.",
+          "pr": "차이 저우 량 거 지에취 저우둥 치라이 마샹 지우 누안후어 러 화슈어 워 치엔바오 리 이 펀 시엔진 도우 메이 따이 데이 시엔 취 취 디알 치엔",
+          "tip": "`一分~都没`은 '조금도 ~없다'는 강조 표현이며, `取钱`은 돈을 인출한다는 뜻입니다.",
+          "as": 66.458,
+          "ae": 74.728,
+          "blocks": [
+            {
+              "as": 66.468,
+              "ae": 67.708,
+              "en": "才走两个街区，"
+            },
+            {
+              "as": 67.928,
+              "ae": 70.033,
+              "en": "走动起来马上就暖和了。"
+            },
+            {
+              "as": 70.516,
+              "ae": 73.183,
+              "en": "话说我钱包里一分现金都没带，"
+            },
+            {
+              "as": 73.391,
+              "ae": 74.688,
+              "en": "得先去取点儿钱。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "거기 카페도 카드 다 받는데 굳이 현금을 왜 뽑아? 앱 결제까지 되던걸.",
+          "text": "那家咖啡馆明明能刷卡，连手机扫码支付都行，干嘛还特意跑去取现金啊？",
+          "ipa": "Nà jiā kāfēiguǎn míngmíng néng shuākǎ, lián shǒujī sǎomǎ zhīfù dōu xíng, gànmá hái tèyì pǎo qù qǔ xiànjīn a?",
+          "pr": "나 지아 카페이관 밍밍 넝 슈아카 리엔 쇼우지 사오마 즈푸 도우 싱 간마 하이 터이 파오 취 취 시엔진 아",
+          "tip": "`明明`은 '분명히 ~인데', `干嘛`는 구어에서 '왜, 뭐 하러'라고 되물을 때 씁니다.",
+          "as": 75.242,
+          "ae": 80.737,
+          "blocks": [
+            {
+              "as": 75.252,
+              "ae": 76.917,
+              "en": "那家咖啡馆明明能刷卡，"
+            },
+            {
+              "as": 77.1,
+              "ae": 78.667,
+              "en": "连手机扫码支付都行，"
+            },
+            {
+              "as": 78.975,
+              "ae": 80.697,
+              "en": "干嘛还特意跑去取现金啊？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "카페 말고 마트 옆 주말 과일 노점은 현금만 받거든. 거기 딸기가 진짜 싸고 싱싱해.",
+          "text": "不是为了咖啡馆啦，超市旁边周末摆的水果摊只收现金，那儿的草莓便宜又新鲜。",
+          "ipa": "Bú shì wèile kāfēiguǎn la, chāoshì pángbiān zhōumò bǎi de shuǐguǒtān zhǐ shōu xiànjīn, nàr de cǎoméi piányi yòu xīnxiān.",
+          "pr": "부 스 웨일러 카페이관 라 차오스 팡비엔 저우모 바이 더 슈이구어탄 즈 쇼우 시엔진 날 더 차오메이 피엔이 요우 신시엔",
+          "tip": "`摆摊`은 노점을 펼친다는 뜻이고, `便宜又新鲜`은 두 가지 장점을 나열할 때 씁니다.",
+          "as": 81.53,
+          "ae": 88.488,
+          "blocks": [
+            {
+              "as": 81.54,
+              "ae": 83.018,
+              "en": "不是为了咖啡馆啦，"
+            },
+            {
+              "as": 83.263,
+              "ae": 84.804,
+              "en": "超市旁边周末摆的"
+            },
+            {
+              "as": 84.806,
+              "ae": 86.318,
+              "en": "水果摊只收现金，"
+            },
+            {
+              "as": 86.588,
+              "ae": 88.448,
+              "en": "那儿的草莓便宜又新鲜。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "아 맞다, 지난번에 거기서 산 블루베리도 완전 꿀맛이었지! 그럼 나도 좀 보탤 테니 같이 사자.",
+          "text": "哎对，咱俩上次在那儿买的蓝莓也特别甜！那我也凑一份钱，待会儿多买点儿分着吃。",
+          "ipa": "Āi duì, zánliǎ shàngcì zài nàr mǎi de lánméi yě tèbié tián! Nà wǒ yě còu yí fèn qián, dāihuìr duō mǎi diǎnr fēnzhe chī.",
+          "pr": "아이 뚜이 잔량 샹츠 짜이 날 마이 더 란메이 예 터비에 티엔 나 워 예 처우 이 펀 치엔 따이활 두어 마이 디알 펀저 츠",
+          "tip": "`凑一份钱`은 '한 몫 보태다'라는 생활 구어이며, `待会儿`는 '이따가'를 뜻하는 권설음입니다.",
+          "as": 88.994,
+          "ae": 95.777,
+          "blocks": [
+            {
+              "as": 89.004,
+              "ae": 90.725,
+              "en": "哎对，咱俩上次在那儿"
+            },
+            {
+              "as": 90.726,
+              "ae": 92.194,
+              "en": "买的蓝莓也特别甜！"
+            },
+            {
+              "as": 92.689,
+              "ae": 93.819,
+              "en": "那我也凑一份钱，"
+            },
+            {
+              "as": 94.114,
+              "ae": 95.737,
+              "en": "待会儿多买点儿分着吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "어, 저기 카페 앞에 벌써 줄 길게 선 거 보여? 이러다 야외 테라스 자리는 다 뺏기겠는데.",
+          "text": "哎呀你看，咖啡馆门口已经排起长队了！再这么慢悠悠的，露台座位怕是要全被抢光了。",
+          "ipa": "Āiyā nǐ kàn, kāfēiguǎn ménkǒu yǐjīng páiqǐ chángduì le! Zài zhème mànyōuyōu de, lùtái zuòwèi pàshì yào quán bèi qiǎngguāng le.",
+          "pr": "아이야 니 칸 카페이관 먼코우 이징 파이치 창뚜이 러 짜이 저머 만요우요우 더 루타이 쭈어웨이 파스 야오 취안 베이 치앙광 러",
+          "tip": "`排起长队`는 긴 줄이 서다, `抢光`은 싹 다 팔리거나 뺏겨서 남지 않음을 뜻합니다.",
+          "as": 96.578,
+          "ae": 104.648,
+          "blocks": [
+            {
+              "as": 96.588,
+              "ae": 97.353,
+              "en": "哎呀你看，"
+            },
+            {
+              "as": 97.573,
+              "ae": 100.016,
+              "en": "咖啡馆门口已经排起长队了！"
+            },
+            {
+              "as": 100.498,
+              "ae": 101.791,
+              "en": "再这么慢悠悠的，"
+            },
+            {
+              "as": 102.086,
+              "ae": 104.608,
+              "en": "露台座位怕是要全被抢光了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "내가 먼저 뛰어갈 테니까 너는 은행 들러서 돈 뽑아 와. 나 혼자 미리 줄 서 있을게.",
+          "text": "那我先跑过去排队占个座，你去取完钱直接过来找我。咱俩分头行动，这样最快。",
+          "ipa": "Nà wǒ xiān pǎo guòqù páiduì zhàn gè zuò, nǐ qù qǔwán qián zhíjiē guòlái zhǎo wǒ. Zánliǎ fēntóu xíngdòng, zhèyàng zuì kuài.",
+          "pr": "나 워 시엔 파오 구어취 파이뚜이 잔 거 쭈어 니 취 취완 치엔 즈지에 구어라이 자오 워 잔량 펀토우 싱둥 저양 쭈이 콰이",
+          "tip": "`占个座`는 자리를 잡다, `分头行动`은 '따로 움직여 각자 일을 처리하다'라는 표현입니다.",
+          "as": 105.146,
+          "ae": 112.804,
+          "blocks": [
+            {
+              "as": 105.156,
+              "ae": 107.471,
+              "en": "那我先跑过去排队占个座，"
+            },
+            {
+              "as": 107.741,
+              "ae": 109.884,
+              "en": "你去取完钱直接过来找我。"
+            },
+            {
+              "as": 110.366,
+              "ae": 111.634,
+              "en": "咱俩分头行动，"
+            },
+            {
+              "as": 111.891,
+              "ae": 112.764,
+              "en": "这样最快。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "고마워! 내 차례 되면 아이스 아메리카노 한 잔에 바삭한 아몬드 크루아상도 같이 시켜 놔 줄래?",
+          "text": "太感谢啦！要是轮到你点单了，顺便帮我点一杯冰美式和一份杏仁可颂，行吗？",
+          "ipa": "Tài gǎnxiè la! Yàoshi lúndào nǐ diǎndān le, shùnbiàn bāng wǒ diǎn yì bēi bīngměishì hé yí fèn xìngrén kěsòng, xíng ma?",
+          "pr": "타이 간시에 라 야오스 룬따오 니 디엔단 러 슌비엔 방 워 디엔 이 베이 빙메이스 허 이 펀 싱런 커쑹 싱 마",
+          "tip": "`轮到~`는 '~의 차례가 되다'이며, `顺便`을 쓰면 부탁이 훨씬 부드럽고 자연스러워집니다.",
+          "as": 113.594,
+          "ae": 120.839,
+          "blocks": [
+            {
+              "as": 113.604,
+              "ae": 114.644,
+              "en": "太感谢啦！"
+            },
+            {
+              "as": 115.114,
+              "ae": 116.582,
+              "en": "要是轮到你点单了，"
+            },
+            {
+              "as": 116.852,
+              "ae": 118.702,
+              "en": "顺便帮我点一杯冰美式"
+            },
+            {
+              "as": 118.727,
+              "ae": 120.799,
+              "en": "和一份杏仁可颂，行吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "잠깐, 방금 전까지 다른 메뉴 고른 거 아니었어, 아니면 우리 둘 다 시켜서 나눠 먹자는 뜻이야?",
+          "text": "等等，你刚才不是还说想吃别的嘛，怎么突然改主意了，还是说咱俩两样都点分着吃？",
+          "ipa": "Děngdeng, nǐ gāngcái bú shì hái shuō xiǎng chī biéde ma, zěnme tūrán gǎi zhǔyi le, háishì shuō zánliǎ liǎng yàng dōu diǎn fēnzhe chī?",
+          "pr": "덩덩 니 강차이 부 스 하이 슈어 샹 츠 비에더 마 전머 투란 가이 주이 러 하이스 슈어 잔량 량 양 도우 디엔 펀저 츠",
+          "tip": "`不是~嘛`는 '아까 ~라고 했잖아'라는 반문이고, `改主意`는 '마음을 바꾸다'라는 뜻입니다.",
+          "as": 121.346,
+          "ae": 128.391,
+          "blocks": [
+            {
+              "as": 121.356,
+              "ae": 124.146,
+              "en": "等等，你刚才不是还说想吃别的嘛，"
+            },
+            {
+              "as": 124.454,
+              "ae": 125.646,
+              "en": "怎么突然改主意了，"
+            },
+            {
+              "as": 125.941,
+              "ae": 128.351,
+              "en": "还是说咱俩两样都点分着吃？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "당연하지, 마트 돌면서 장 보려면 든든하게 당 충전부터 해 둬야 힘내서 쇼핑할 수 있거든!",
+          "text": "那必须都点呀！一会儿还得去超市大采购呢，不先吃点儿甜的补补能量，哪儿有力气拎东西。",
+          "ipa": "Nà bìxū dōu diǎn ya! Yíhuìr hái děi qù chāoshì dà cǎigòu ne, bù xiān chī diǎnr tiánde bǔbu néngliàng, nǎr yǒu lìqi līn dōngxi.",
+          "pr": "나 비쉬 도우 디엔 야 이활 하이 데이 취 차오스 따 차이거우 너 부 시엔 츠 디알 티엔더 부부 넝량 날 요우 리치 린 둥시",
+          "tip": "`必须~`는 강한 긍정의 뉘앙스이고, `拎`은 손으로 물건을 들고 나르는 동작을 뜻합니다.",
+          "as": 129.194,
+          "ae": 136.827,
+          "blocks": [
+            {
+              "as": 129.204,
+              "ae": 130.494,
+              "en": "那必须都点呀！"
+            },
+            {
+              "as": 130.977,
+              "ae": 133.194,
+              "en": "一会儿还得去超市大采购呢，"
+            },
+            {
+              "as": 133.427,
+              "ae": 135.207,
+              "en": "不先吃点儿甜的补补能量，"
+            },
+            {
+              "as": 135.364,
+              "ae": 136.787,
+              "en": "哪儿有力气拎东西。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 네 식욕 앞에서는 못 당하겠네. 난 배고파서 쓰러지기 전에 얼른 줄 서러 갈게!",
+          "text": "行吧，论吃我可说不过你。趁着我还没饿晕过去，赶紧冲过去占位置了啊！",
+          "ipa": "Xíng ba, lùn chī wǒ kě shuō bu guò nǐ. Chènzhe wǒ hái méi è yūn guòqù, gǎnjǐn chōng guòqù zhàn wèizi le a!",
+          "pr": "싱 바 룬 츠 워 커 슈어 부 구어 니 천저 워 하이 메이 어 윈 구어취 간진 충 구어취 잔 웨이즈 러 아",
+          "tip": "`说不过`는 말싸움에서 이기지 못함을 뜻하고 `趁着~`는 '~한 틈을 타서'라는 표현입니다.",
+          "as": 137.33,
+          "ae": 143.6,
+          "blocks": [
+            {
+              "as": 137.34,
+              "ae": 139.655,
+              "en": "行吧，论吃我可说不过你。"
+            },
+            {
+              "as": 140.125,
+              "ae": 141.793,
+              "en": "趁着我还没饿晕过去，"
+            },
+            {
+              "as": 142.075,
+              "ae": 143.56,
+              "en": "赶紧冲过去占位置了啊！"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "잠깐, 아까 에코백 하나만 들고 온 건 아니지? 세제랑 우유 담으려면 최소 두 개는 있어야 돼.",
+          "text": "哎对了，你该不会只拿了一个袋子吧？要装重东西的话，起码得准备两个才够装。",
+          "ipa": "Āi duìle, nǐ gāi bú huì zhǐ ná le yí gè dàizi ba? Yào zhuāng zhòng dōngxi de huà, qǐmǎ děi zhǔnbèi liǎng gè cái gòu zhuāng.",
+          "pr": "아이 뚜일러 니 가이 부 후이 즈 나 러 이 거 따이즈 바 야오 좡 중 둥시 더 화 치마 데이 준베이 량 거 차이 거우 좡",
+          "tip": "`该不会~吧`는 '설마 ~한 건 아니겠지'라는 추측성 반문이고 `起码`는 '최소한'입니다.",
+          "as": 144.41,
+          "ae": 151.418,
+          "blocks": [
+            {
+              "as": 144.42,
+              "ae": 147.335,
+              "en": "哎对了，你该不会只拿了一个袋子吧？"
+            },
+            {
+              "as": 147.805,
+              "ae": 149.223,
+              "en": "要装重东西的话，"
+            },
+            {
+              "as": 149.405,
+              "ae": 151.378,
+              "en": "起码得准备两个才够装。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "걱정 마, 큰 가방 안에 여분으로 하나 더 접어 넣었지. 내가 이래 봬도 꽤 꼼꼼한 룸메이트라고.",
+          "text": "早替你想周全啦，大袋子里还叠了个备用的呢。别看我这样，当室友我可是很靠谱的。",
+          "ipa": "Zǎo tì nǐ xiǎng zhōuquán la, dà dàizi lǐ hái dié le gè bèiyòng de ne. Bié kàn wǒ zhèyàng, dāng shìyǒu wǒ kěshì hěn kàopǔ de.",
+          "pr": "자오 티 니 샹 저우취안 라 따 따이즈 리 하이 디에 러 거 베이융 더 너 비에 칸 워 저양 당 스요우 워 커스 헌 카오푸 더",
+          "tip": "`别看~`은 '겉으로 보기와 달리'라는 양보 구문이고 `靠谱`는 '믿음직스럽다'는 인기 구어입니다.",
+          "as": 151.922,
+          "ae": 159.705,
+          "blocks": [
+            {
+              "as": 151.932,
+              "ae": 153.41,
+              "en": "早替你想周全啦，"
+            },
+            {
+              "as": 153.742,
+              "ae": 155.822,
+              "en": "大袋子里还叠了个备用的呢。"
+            },
+            {
+              "as": 156.305,
+              "ae": 157.235,
+              "en": "别看我这样，"
+            },
+            {
+              "as": 157.705,
+              "ae": 159.665,
+              "en": "当室友我可是很靠谱的。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "오, 웬일로 빈틈이 하나도 없네? 나 딱 3분 만에 다녀올 테니까 햇볕 잘 드는 창가 자리 사수해!",
+          "text": "哇塞，难得看你这么细心一回！我三分钟就回来，你帮我抢个采光好的靠窗座位啊！",
+          "ipa": "Wāsāi, nándé kàn nǐ zhème xìxīn yì huí! Wǒ sān fēnzhōng jiù huílái, nǐ bāng wǒ qiǎng gè cǎiguāng hǎo de kàochuāng zuòwèi a!",
+          "pr": "와사이 난더 칸 니 저머 시신 이 후이 워 산 펀중 지우 후이라이 니 방 워 치앙 거 차이광 하오 더 카오촹 쭈어웨이 아",
+          "tip": "`难得`는 '모처럼/드물게'라는 감탄사이고 `采光好`는 햇볕이 잘 들어 환하다는 뜻입니다.",
+          "as": 160.514,
+          "ae": 167.534,
+          "blocks": [
+            {
+              "as": 160.524,
+              "ae": 163.014,
+              "en": "哇塞，难得看你这么细心一回！"
+            },
+            {
+              "as": 163.484,
+              "ae": 164.827,
+              "en": "我三分钟就回来，"
+            },
+            {
+              "as": 165.109,
+              "ae": 166.17,
+              "en": "你帮我抢个采光"
+            },
+            {
+              "as": 166.171,
+              "ae": 167.494,
+              "en": "好的靠窗座位啊！"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "알겠어, 자리 비어 있으면 바로 맡아 둘게. 횡단보도 건널 때 뛰다가 넘어지지 말고 조심해서 와!",
+          "text": "收到，有空位我立马占着。你过马路慢点儿跑，看准脚下别摔着了啊！",
+          "ipa": "Shōudào, yǒu kòngwèi wǒ lìmǎ zhànzhe. Nǐ guò mǎlù màndiǎnr pǎo, kànzhǔn jiǎoxià bié shuāizhao le a!",
+          "pr": "쇼우따오 요우 쿵웨이 워 리마 잔저 니 구어 마루 만디알 파오 칸준 지아오샤 비에 슈아이자오 러 아",
+          "tip": "`立马`는 즉시·당장이라는 구어 부사이며, `别摔着了`의 `着(zháo)`는 결과보어입니다.",
+          "as": 168.026,
+          "ae": 173.759,
+          "blocks": [
+            {
+              "as": 168.036,
+              "ae": 170.276,
+              "en": "收到，有空位我立马占着。"
+            },
+            {
+              "as": 170.759,
+              "ae": 171.976,
+              "en": "你过马路慢点儿跑，"
+            },
+            {
+              "as": 172.234,
+              "ae": 173.719,
+              "en": "看准脚下别摔着了啊！"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "휴, 생각보다 빨리 끝내고 딱 맞춰 왔네! 벌써 주문까지 다 한 거야, 아니면 아직 기다리는 중이야?",
+          "text": "呼，比想象中快多了，正好赶上！你已经点好单了吗，还是还在前面等着呢？",
+          "ipa": "Hū, bǐ xiǎngxiàng zhōng kuài duō le, zhènghǎo gǎnshàng! Nǐ yǐjīng diǎnhǎo dān le ma, háishì hái zài qiánmiàn děngzhe ne?",
+          "pr": "후 비 샹샹 중 콰이 두어 러 정하오 간샹 니 이징 디엔하오 단 러 마 하이스 하이 짜이 치엔미엔 덩저 너",
+          "tip": "`正好赶上`은 때맞춰 잘 도착했다는 뜻이며, `点好单`의 `好`는 동작 완료를 나타냅니다.",
+          "as": 174.554,
+          "ae": 181.437,
+          "blocks": [
+            {
+              "as": 174.564,
+              "ae": 176.579,
+              "en": "呼，比想象中快多了，"
+            },
+            {
+              "as": 176.749,
+              "ae": 177.654,
+              "en": "正好赶上！"
+            },
+            {
+              "as": 178.149,
+              "ae": 179.642,
+              "en": "你已经点好单了吗，"
+            },
+            {
+              "as": 179.812,
+              "ae": 181.397,
+              "en": "还是还在前面等着呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "네가 은행 간 사이에 줄이 금방 줄어서 방금 막 결제까지 끝냈지. 진동벨 울리면 내가 바로 가지러 갈게.",
+          "text": "你去取钱的时候队伍走得特快，我刚刚才结完账。等取餐器响了，我马上过去拿。",
+          "ipa": "Nǐ qù qǔqián de shíhou duìwu zǒu de tè kuài, wǒ gānggāng cái jiéwán zhàng. Děng qǔcānqì xiǎng le, wǒ mǎshàng guòqù ná.",
+          "pr": "니 취 취치엔 더 스호우 뚜이우 저우 더 터 콰이 워 강강 차이 지에완 장 덩 취찬치 샹 러 워 마샹 구어취 나",
+          "tip": "`特快`는 북방 구어에서 '엄청 빠르다'는 뜻이고 `结完账`은 계산을 다 마쳤다는 표현입니다.",
+          "as": 181.946,
+          "ae": 188.691,
+          "blocks": [
+            {
+              "as": 181.956,
+              "ae": 184.321,
+              "en": "你去取钱的时候队伍走得特快，"
+            },
+            {
+              "as": 184.641,
+              "ae": 185.809,
+              "en": "我刚刚才结完账。"
+            },
+            {
+              "as": 186.291,
+              "ae": 187.409,
+              "en": "等取餐器响了，"
+            },
+            {
+              "as": 187.666,
+              "ae": 188.651,
+              "en": "我马上过去拿。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "역시 손이 빠르네! 오늘 장 보고 집에 돌아가면 저녁에는 마늘 오일 파스타 해 먹을까?",
+          "text": "办事效率真高！等咱俩买完东西回家，晚上要不要做个蒜香橄榄油意面吃吃？",
+          "ipa": "Bànshì xiàolǜ zhēn gāo! Děng zánliǎ mǎiwán dōngxi huíjiā, wǎnshang yào bu yào zuò gè suànxiāng gǎnlǎnyóu yìmiàn chīchi?",
+          "pr": "반스 샤오뤼 전 가오 덩 잔량 마이완 둥시 후이지아 완샹 야오 부 야오 쭈어 거 솬샹 간란요우 이미엔 츠츠",
+          "tip": "`办事效率高`는 일 처리가 빠르다는 칭찬이고, 동사 중첩 `吃吃`는 가볍고 편안한 어감을 줍니다.",
+          "as": 189.482,
+          "ae": 196.527,
+          "blocks": [
+            {
+              "as": 189.492,
+              "ae": 190.845,
+              "en": "办事效率真高！"
+            },
+            {
+              "as": 191.327,
+              "ae": 193.032,
+              "en": "等咱俩买完东西回家，"
+            },
+            {
+              "as": 193.315,
+              "ae": 195.057,
+              "en": "晚上要不要做个蒜香"
+            },
+            {
+              "as": 195.057,
+              "ae": 196.487,
+              "en": "橄榄油意面吃吃？"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "다니엘",
+          "gender": "m",
+          "ko": "완전 좋지! 그럼 마트 갔을 때 싱싱한 바질이랑 방울토마토도 잊지 말고 같이 담아 오자.",
+          "text": "那太赞了！那待会儿到了超市，可别忘了顺手拿点儿新鲜罗勒叶和小番茄放车里。",
+          "ipa": "Nà tài zàn le! Nà dāihuìr dàole chāoshì, kě bié wàng le shùnshǒu ná diǎnr xīnxiān luólèyè hé xiǎo fānqié fàng chē lǐ.",
+          "pr": "나 타이 짠 러 나 따이활 따오러 차오스 커 비에 왕 러 슌쇼우 나 디알 신시엔 루어러예 허 샤오 판치에 팡 처 리",
+          "tip": "`可别忘了`는 '절대 잊지 마'라는 당부이고 `顺手`는 가는 길이나 동작에 자연스럽게 곁들임입니다.",
+          "as": 197.018,
+          "ae": 204.376,
+          "blocks": [
+            {
+              "as": 197.028,
+              "ae": 198.031,
+              "en": "那太赞了！"
+            },
+            {
+              "as": 198.513,
+              "ae": 199.931,
+              "en": "那待会儿到了超市，"
+            },
+            {
+              "as": 200.476,
+              "ae": 202.161,
+              "en": "可别忘了顺手拿点儿新鲜"
+            },
+            {
+              "as": 202.162,
+              "ae": 204.336,
+              "en": "罗勒叶和小番茄放车里。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "소피",
+          "gender": "f",
+          "ko": "좋아, 커피 마시고 든든하게 배 채운 다음에 냉장고 꽉꽉 채우러 가자! 주말이 완벽하게 시작되네.",
+          "text": "一言为定！等喝完咖啡填饱肚子，咱们就把冰箱塞得满满当当的，这才叫完美的周末开场！",
+          "ipa": "Yìyán wéidìng! Děng hēwán kāfēi tiánbǎo dùzi, zánmen jiù bǎ bīngxiāng sāi de mǎnmǎndāngdāng de, zhè cái jiào wánměi de zhōumò kāichǎng!",
+          "pr": "이옌 웨이딩 덩 허완 카페이 티엔바오 뚜즈 잔먼 지우 바 빙시앙 싸이 더 만만당당 더 저 차이 지아오 완메이 더 저우모 카이창",
+          "tip": "`一言为定`은 '그렇게 정하자(약속)'라는 성어이고 `满满当当`은 아주 꽉 찬 상태의 AABB형입니다.",
+          "as": 205.178,
+          "ae": 213.411,
+          "blocks": [
+            {
+              "as": 205.188,
+              "ae": 206.166,
+              "en": "一言为定！"
+            },
+            {
+              "as": 206.661,
+              "ae": 208.528,
+              "en": "等喝完咖啡填饱肚子，"
+            },
+            {
+              "as": 208.761,
+              "ae": 211.041,
+              "en": "咱们就把冰箱塞得满满当当的，"
+            },
+            {
+              "as": 211.323,
+              "ae": 213.371,
+              "en": "这才叫完美的周末开场！"
             }
           ]
         }

@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/startup_04_en.mp3",
-      "audioDuration": 54.12,
+      "audioDuration": 174.02,
       "lines": [
         {
           "ep": "#01",
@@ -339,12 +339,692 @@
               "en": "you want me to advance."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 다들 화면 잘 보이시죠? 제가 세 번째 슬라이드 일정부터 차근차근 설명해 드릴게요.",
+          "text": "Awesome, can everyone see that clearly? Let me walk you through the updated timeline on slide three first.",
+          "ipa": "/ˈɔːsəm | kæn ˈɛvriwʌn siː ðæt ˈklɪrli | lɛt miː wɔːk juː θruː ði ʌpˈdeɪtɪd ˈtaɪmlaɪn ɑːn slaɪd θriː fɜːrst/",
+          "pr": "오썸, 캔 에브리원 씨 댓 클리어리? 레미 워큐 뜨루 디 업데이리드 타임라인 온 슬라이드 뜨리 퍼스트.",
+          "tip": "`walk someone through`는 자료나 일정을 단계별로 차근차근 짚어 설명할 때 씁니다.",
+          "as": 54.17,
+          "ae": 60.565,
+          "blocks": [
+            {
+              "as": 54.18,
+              "ae": 54.87,
+              "en": "Awesome,"
+            },
+            {
+              "as": 55.065,
+              "ae": 56.657,
+              "en": "can everyone see that clearly?"
+            },
+            {
+              "as": 56.94,
+              "ae": 57.838,
+              "en": "Let me walk you through"
+            },
+            {
+              "as": 57.839,
+              "ae": 59.038,
+              "en": "the updated timeline"
+            },
+            {
+              "as": 59.039,
+              "ae": 60.525,
+              "en": "on slide three first."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "마야, 화면은 아주 선명한데, 그쪽 마이크에서 약간의 에코가 들리거든요, 오디오 설정 한번 보실래요?",
+          "text": "The slides look super crisp, Maya, though we're picking up a slight echo from your mic right now.",
+          "ipa": "/ðə slaɪdz lʊk ˈsuːpər krɪsp ˈmaɪə | ðoʊ wɪr ˈpɪkɪŋ ʌp ə slaɪt ˈɛkoʊ frʌm jʊr maɪk raɪt naʊ/",
+          "pr": "더 슬라이즈 룩 수퍼 크리스프, 마야, 도우 위어 피킹 업 어 슬라잇 에코 프럼 유어 마익 라잇 나우.",
+          "tip": "`pick up`은 마이크가 잡음이나 울림을 '잡아내다·수신하다'라는 뜻으로 화상회의에 자주 쓰입니다.",
+          "as": 60.866,
+          "ae": 65.911,
+          "blocks": [
+            {
+              "as": 60.876,
+              "ae": 63.041,
+              "en": "The slides look super crisp, Maya,"
+            },
+            {
+              "as": 63.311,
+              "ae": 64.484,
+              "en": "though we're picking up a slight"
+            },
+            {
+              "as": 64.485,
+              "ae": 65.871,
+              "en": "echo from your mic right now."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아, 블루투스 이어폰이 노트북 스피커로 저절로 바뀐 모양이에요, 바로 입력 장치만 바꿀게요.",
+          "text": "Oh, my earbuds must've defaulted back to my laptop speakers, hang on while I switch the input.",
+          "ipa": "/oʊ | maɪ ˈɪrbʌdz ˈmʌstəv dɪˈfɔːltɪd bæk tuː maɪ ˈlæptɑːp ˈspiːkərz | hæŋ ɑːn waɪl aɪ swɪtʃ ði ˈɪnpʊt/",
+          "pr": "오, 마이 이어버즈 머스터브 디폴티드 백 투 마이 랩탑 스피커즈, 행 온 와일 아이 스위치 디 인풋.",
+          "tip": "`must've + p.p.`는 '~였음이 틀림없다'는 추측이고, `must've`는 약하게 `머스터브`로 축약됩니다.",
+          "as": 66.218,
+          "ae": 71.85,
+          "blocks": [
+            {
+              "as": 66.228,
+              "ae": 68.574,
+              "en": "Oh, my earbuds must've defaulted back"
+            },
+            {
+              "as": 68.575,
+              "ae": 69.905,
+              "en": "to my laptop speakers,"
+            },
+            {
+              "as": 70.138,
+              "ae": 71.111,
+              "en": "hang on while I switch"
+            },
+            {
+              "as": 71.112,
+              "ae": 71.81,
+              "en": "the input."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "이제 훨씬 깔끔하게 들리네요, 그리고 그사이에 채팅창에 발표 자료도 공유해 주냐는 질문이 올라왔어요.",
+          "text": "Much cleaner now, and while you were toggling that, someone asked in the chat if we'll share the deck.",
+          "ipa": "/mʌtʃ ˈkliːnər naʊ | ænd waɪl juː wɜːr ˈtɑːɡlɪŋ ðæt | ˈsʌmwʌn æskt ɪn ðə tʃæt ɪf wiːl ʃɛr ðə dɛk/",
+          "pr": "머치 클리너 나우, 앤 와일 유 워 타글링 댓, 써뭔 애스틑 인 더 챗 이프 윌 셰어 더 덱.",
+          "tip": "`toggle`은 설정을 껐다 켰다 전환한다는 뜻이며, `asked in`은 `/æskt ɪn/`으로 이어 발음됩니다.",
+          "as": 72.146,
+          "ae": 77.003,
+          "blocks": [
+            {
+              "as": 72.156,
+              "ae": 73.146,
+              "en": "Much cleaner now,"
+            },
+            {
+              "as": 73.266,
+              "ae": 74.521,
+              "en": "and while you were toggling that,"
+            },
+            {
+              "as": 74.803,
+              "ae": 75.939,
+              "en": "someone asked in the chat"
+            },
+            {
+              "as": 75.94,
+              "ae": 76.963,
+              "en": "if we'll share the deck."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "물론이죠, 회의 끝나자마자 수정된 견적표와 함께 최종 PDF 파일도 바로 보내드리겠다고 답해 주세요.",
+          "text": "Definitely, I'll send over the final PDF right after we wrap up, along with our updated quote.",
+          "ipa": "/ˈdɛfənɪtli | aɪl sɛnd ˈoʊvər ðə ˈfaɪnəl ˌpiːdiːˈɛf raɪt ˈæftər wiː ræp ʌp | əˈlɔːŋ wɪð ˈaʊər ʌpˈdeɪtɪd kwoʊt/",
+          "pr": "데퍼니틀리, 아일 센도버 더 파이널 피디엪 라잇 애프터 위 랩업, 얼롱 윋 아워 업데이리드 쿼웃.",
+          "tip": "`wrap up`은 회의를 '마무리하다', `send over`는 파일 등을 '보내주다'라는 뜻의 구동사입니다.",
+          "as": 77.306,
+          "ae": 83.151,
+          "blocks": [
+            {
+              "as": 77.316,
+              "ae": 78.081,
+              "en": "Definitely,"
+            },
+            {
+              "as": 78.176,
+              "ae": 79.362,
+              "en": "I'll send over the final"
+            },
+            {
+              "as": 79.363,
+              "ae": 81.231,
+              "en": "PDF right after we wrap up,"
+            },
+            {
+              "as": 81.538,
+              "ae": 83.111,
+              "en": "along with our updated quote."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다들 방금 퇴장하셨네요 마야, 아까 그 위기 상황에서 정말 프로답게 잘 넘기셨어요!",
+          "text": "Looks like everyone just hopped off the call, and honestly, you pulled off that recovery like a pro.",
+          "ipa": "/lʊks laɪk ˈɛvriwʌn dʒʌst hɑːpt ɔːf ðə kɔːl | ænd ˈɑːnɪstli | juː pʊld ɔːf ðæt rɪˈkʌvəri laɪk ə proʊ/",
+          "pr": "룩스 라잌 에브리원 저스트 합트오프 더 콜, 앤 아니스틀리, 유 풀도프 댓 리커버리 라잌 어 프로.",
+          "tip": "`hop off`는 통화에서 '나가다', `pull off`는 어려운 일을 '멋지게 해내다'라는 구동사입니다.",
+          "as": 83.45,
+          "ae": 88.52,
+          "blocks": [
+            {
+              "as": 83.46,
+              "ae": 84.943,
+              "en": "Looks like everyone just hopped"
+            },
+            {
+              "as": 84.944,
+              "ae": 86.462,
+              "en": "off the call, and honestly,"
+            },
+            {
+              "as": 86.52,
+              "ae": 87.131,
+              "en": "you pulled off"
+            },
+            {
+              "as": 87.132,
+              "ae": 88.48,
+              "en": "that recovery like a pro."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "휴, 이메일 회수 버튼 눌렀을 때 메일 앱이 계속 멈춰 있어서 발표 내내 심장이 쿵쾅거렸어요.",
+          "text": "Whew, my heart was racing the whole time because my inbox kept spinning after I clicked recall.",
+          "ipa": "/hjuː | maɪ hɑːrt wʌz ˈreɪsɪŋ ðə hoʊl taɪm bɪˈkɔːz maɪ ˈɪnbɑːks kɛpt ˈspɪnɪŋ ˈæftər aɪ klɪkt rɪˈkɔːl/",
+          "pr": "휴, 마이 핫 워즈 레이싱 더 홀 타임 비커즈 마이 인박스 켑트 스피닝 애프터 아이 클릭트 리콜.",
+          "tip": "`heart was racing`은 긴장으로 심장이 마구 뛴다는 관용구이며 `spinning`은 로딩 아이콘이 도는 모습입니다.",
+          "as": 88.826,
+          "ae": 94.558,
+          "blocks": [
+            {
+              "as": 88.836,
+              "ae": 91.019,
+              "en": "Whew, my heart was racing the whole"
+            },
+            {
+              "as": 91.02,
+              "ae": 92.794,
+              "en": "time because my inbox kept"
+            },
+            {
+              "as": 92.795,
+              "ae": 94.518,
+              "en": "spinning after I clicked recall."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "제 말이요, 사실 메일 회수 알림이 뜨면 오히려 상대방이 더 궁금해서 첨부파일을 열어보곤 하잖아요.",
+          "text": "Tell me about it, half the time those recall notices only make clients even more curious to peek.",
+          "ipa": "/tɛl miː əˈbaʊt ɪt | hæf ðə taɪm ðoʊz rɪˈkɔːl ˈnoʊtɪsɪz ˈoʊnli meɪk ˈklaɪənts ˈiːvən mɔːr ˈkjʊriəs tuː piːk/",
+          "pr": "텔 미 어바웃 잇, 해프 더 타임 도우즈 리콜 노티시즈 온리 메익 클라이언츠 이븐 모어 큐리어스 투 피크.",
+          "tip": "`Tell me about it`은 말 그대로 알려달라는 뜻이 아니라 '내 말이 그 말이에요(완전 공감)'라는 표현입니다.",
+          "as": 94.85,
+          "ae": 99.933,
+          "blocks": [
+            {
+              "as": 94.86,
+              "ae": 95.688,
+              "en": "Tell me about it,"
+            },
+            {
+              "as": 95.907,
+              "ae": 96.993,
+              "en": "half the time those recall"
+            },
+            {
+              "as": 96.994,
+              "ae": 98.681,
+              "en": "notices only make clients even"
+            },
+            {
+              "as": 98.682,
+              "ae": 99.892,
+              "en": "more curious to peek."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 맞다, 아까 내 노트북이 먹통 된 이유도 알고 보니 탭 마흔 개랑 무거운 엑셀 두 개를 동시에 켜둬서였어요.",
+          "text": "Wait, my laptop probably locked up because I had forty browser tabs and two massive spreadsheets open.",
+          "ipa": "/weɪt | maɪ ˈlæptɑːp ˈprɑːbəbli lɑːkt ʌp bɪˈkɔːz aɪ hæd ˈfɔːrti ˈbraʊzər tæbz ænd tuː ˈmæsɪv ˈsprɛdʃiːts ˈoʊpən/",
+          "pr": "웨잇, 마이 랩탑 프라버블리 락트업 비커즈 아이 해드 포티 브라우저 탭즈 앤 투 매시브 스프렏쉬츠 오픈.",
+          "tip": "`lock up`은 컴퓨터나 화면이 '먹통이 되다·잠기다'라는 뜻으로 `freeze`와 함께 자주 쓰는 구동사입니다.",
+          "as": 100.226,
+          "ae": 106.646,
+          "blocks": [
+            {
+              "as": 100.236,
+              "ae": 102.653,
+              "en": "Wait, my laptop probably locked up"
+            },
+            {
+              "as": 102.671,
+              "ae": 104.019,
+              "en": "because I had forty browser"
+            },
+            {
+              "as": 104.02,
+              "ae": 106.606,
+              "en": "tabs and two massive spreadsheets open."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "월요일 아침부터 탭 마흔 개면 컴퓨터가 파업할 만하죠, 그래도 다행히 클라이언트는 전혀 눈치채지 못했어요.",
+          "text": "Forty tabs on a Monday morning is asking for trouble, though at least the client didn't notice a thing.",
+          "ipa": "/ˈfɔːrti tæbz ɑːn ə ˈmʌndeɪ ˈmɔːrnɪŋ ɪz ˈæskɪŋ fɔːr ˈtrʌbəl | ðoʊ æt liːst ðə ˈklaɪənt ˈdɪdnt ˈnoʊtɪs ə θɪŋ/",
+          "pr": "포티 탭즈 온 어 먼데이 모닝 이즈 애스킹 포 트러블, 도우 앳 리스트 더 클라이언트 디든 노티스 어 띵.",
+          "tip": "`ask for trouble`은 '스스로 화를 부르다·자초하다'라는 관용구이며 `didn't notice a thing`은 전혀 몰랐다는 뜻입니다.",
+          "as": 106.946,
+          "ae": 112.053,
+          "blocks": [
+            {
+              "as": 106.956,
+              "ae": 108.177,
+              "en": "Forty tabs on a Monday"
+            },
+            {
+              "as": 108.178,
+              "ae": 109.721,
+              "en": "morning is asking for trouble,"
+            },
+            {
+              "as": 109.978,
+              "ae": 110.964,
+              "en": "though at least the client"
+            },
+            {
+              "as": 110.965,
+              "ae": 112.013,
+              "en": "didn't notice a thing."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "그래도 혹시 모르니까 어느 쪽이 최신 파일인지 정중하게 안내하는 확인 메일을 하나 더 보내는 게 나을까요?",
+          "text": "Still, just to be on the safe side, should I send a quick note clarifying which attachment is current?",
+          "ipa": "/stɪl | dʒʌst tuː biː ɑːn ðə seɪf saɪd | ʃʊd aɪ sɛnd ə kwɪk noʊt ˈklɛrəfaɪɪŋ wɪtʃ əˈtætʃmənt ɪz ˈkɜːrənt/",
+          "pr": "스틸, 저스트 투 비 온 더 세이프 사이드, 슈다이 센드 어 퀵 노트 클래러파잉 위치 어태치먼트 이즈 커런트?",
+          "tip": "`just to be on the safe side`는 '만약을 대비해서·혹시 모르니 안전하게'라는 실전 필수 관용구입니다.",
+          "as": 112.346,
+          "ae": 118.429,
+          "blocks": [
+            {
+              "as": 112.356,
+              "ae": 113.034,
+              "en": "Still,"
+            },
+            {
+              "as": 113.178,
+              "ae": 114.671,
+              "en": "just to be on the safe side,"
+            },
+            {
+              "as": 114.954,
+              "ae": 115.964,
+              "en": "should I send a quick"
+            },
+            {
+              "as": 115.965,
+              "ae": 118.389,
+              "en": "note clarifying which attachment is current?"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋은 생각이에요, 제목을 분명하게 적고 이전 초안은 무시해 달라는 짧은 메모와 함께 올바른 PDF를 첨부하세요.",
+          "text": "Good call, attach the right PDF with a clear subject line and ask them to disregard the earlier draft.",
+          "ipa": "/ɡʊd kɔːl | əˈtætʃ ðə raɪt ˌpiːdiːˈɛf wɪð ə klɪr ˈsʌbdʒɪkt laɪn ænd æsk ðɛm tuː ˌdɪsrɪˈɡɑːrd ði ˈɜːrliər dræft/",
+          "pr": "굿 콜, 어태치 더 라잇 피디엪 윋 어 클리어 서브젝트 라인 앤 애스크 뎀 투 디쓰리가드 디 얼리어 드래프트.",
+          "tip": "`Good call`은 '좋은 판단·생각이야', `disregard`는 정중한 이메일에서 '무시하다·폐기하다'로 씁니다.",
+          "as": 118.73,
+          "ae": 124.875,
+          "blocks": [
+            {
+              "as": 118.74,
+              "ae": 119.368,
+              "en": "Good call,"
+            },
+            {
+              "as": 119.663,
+              "ae": 121.073,
+              "en": "attach the right PDF"
+            },
+            {
+              "as": 121.074,
+              "ae": 122.494,
+              "en": "with a clear subject line"
+            },
+            {
+              "as": 122.513,
+              "ae": 123.073,
+              "en": "and ask them"
+            },
+            {
+              "as": 123.074,
+              "ae": 124.835,
+              "en": "to disregard the earlier draft."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "현명하네요, 그리고 이제부터는 메일이 나가기 전에 실수를 잡을 수 있게 30초 전송 취소 기능을 켜 둘 거예요.",
+          "text": "Smart, and from now on I'm turning on that thirty-second undo-send delay so I catch mistakes in time.",
+          "ipa": "/smɑːrt | ænd frʌm naʊ ɑːn aɪm ˈtɜːrnɪŋ ɑːn ðæt ˈθɜːrti ˈsɛkənd ˌʌnduːˈsɛnd dɪˈleɪ soʊ aɪ kætʃ mɪˈsteɪks ɪn taɪm/",
+          "pr": "스마트, 앤 프럼 나우 온 아임 터닝 온 댓 떠티세컨 언두센드 딜레이 소우 아이 캐치 미스테익스 인 타임.",
+          "tip": "`in time`은 약속 시각이나 마감이 끝나기 '제때에·늦지 않게'라는 뜻으로 `on time`과 구분해 씁니다.",
+          "as": 125.186,
+          "ae": 131.219,
+          "blocks": [
+            {
+              "as": 125.196,
+              "ae": 125.886,
+              "en": "Smart,"
+            },
+            {
+              "as": 125.956,
+              "ae": 126.654,
+              "en": "and from now"
+            },
+            {
+              "as": 126.655,
+              "ae": 127.254,
+              "en": "on I'm turning"
+            },
+            {
+              "as": 127.255,
+              "ae": 129.311,
+              "en": "on that thirty-second undo-send delay"
+            },
+            {
+              "as": 129.394,
+              "ae": 131.179,
+              "en": "so I catch mistakes in time."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그거 진짜 유용하죠, 저도 앱이 말썽 부릴 때를 대비해서 중요한 회의 전엔 항상 슬라이드를 PDF로 저장해 둬요.",
+          "text": "That feature is a lifesaver, and I always export my slides to PDF before big calls just in case.",
+          "ipa": "/ðæt ˈfiːtʃər ɪz ə ˈlaɪfseɪvər | ænd aɪ ˈɔːlweɪz ˈɛkspɔːrt maɪ slaɪdz tuː ˌpiːdiːˈɛf bɪˈfɔːr bɪɡ kɔːlz dʒʌst ɪn keɪs/",
+          "pr": "댓 피처 이즈 어 라이프세이버, 앤 아이 올웨이즈 엑스포트 마이 슬라이즈 투 피디엪 비포 빅 콜즈 저스트 인 케이스.",
+          "tip": "`lifesaver`는 위기를 구해주는 '구세주·효자 아이템', `just in case`는 '만약을 대비해'라는 뜻입니다.",
+          "as": 131.522,
+          "ae": 137.742,
+          "blocks": [
+            {
+              "as": 131.532,
+              "ae": 133.197,
+              "en": "That feature is a lifesaver,"
+            },
+            {
+              "as": 133.367,
+              "ae": 135.04,
+              "en": "and I always export my slides"
+            },
+            {
+              "as": 135.041,
+              "ae": 136.815,
+              "en": "to PDF before big calls"
+            },
+            {
+              "as": 136.816,
+              "ae": 137.702,
+              "en": "just in case."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "솔직히 오늘 모든 게 한꺼번에 꼬였을 때 샘이 바로 나서주지 않으셨으면 정말 어쩔 뻔했는지 몰라요.",
+          "text": "Honestly, I don't know what I would've done if you hadn't stepped in when everything went sideways.",
+          "ipa": "/ˈɑːnɪstli | aɪ doʊnt noʊ wʌt aɪ ˈwʊdəv dʌn ɪf juː ˈhædnt stɛpt ɪn wɛn ˈɛvriθɪŋ wɛnt ˈsaɪdweɪz/",
+          "pr": "아니스틀리, 아이 돈 노우 와라이 우더브 던 이프 유 해든트 스텝트인 웬 에브리띵 웬트 사이드웨이즈.",
+          "tip": "`step in`은 곤란할 때 '개입해 도와주다', `go sideways`는 일이 '예상 밖으로 틀어지다'라는 표현입니다.",
+          "as": 138.05,
+          "ae": 142.77,
+          "blocks": [
+            {
+              "as": 138.06,
+              "ae": 138.816,
+              "en": "Honestly,"
+            },
+            {
+              "as": 138.822,
+              "ae": 139.831,
+              "en": "I don't know what I would've"
+            },
+            {
+              "as": 139.832,
+              "ae": 140.943,
+              "en": "done if you hadn't stepped"
+            },
+            {
+              "as": 140.944,
+              "ae": 142.73,
+              "en": "in when everything went sideways."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "에이, 동료 좋다는 게 다 이런 거죠, 게다가 저도 지난주에 2분 내내 음소거도 안 풀고 혼자 떠들었는걸요.",
+          "text": "Hey, that's what teammates are for, and besides, I forgot to unmute for two straight minutes last week.",
+          "ipa": "/heɪ | ðæts wʌt ˈtiːmmeɪts ɑːr fɔːr | ænd bɪˈsaɪdz | aɪ fərˈɡɑːt tuː ʌnˈmjuːt fɔːr tuː streɪt ˈmɪnɪts læst wiːk/",
+          "pr": "헤이, 댓츠 왓 팀메이츠 아 포, 앤 비사이즈, 아이 퍼갓 투 언뮤트 포 투 스트레이트 미닛츠 래스트 윅.",
+          "tip": "`that's what ~ are for`는 '그러라고 ~가 있는 거죠', `straight minutes`는 '내리 몇 분 동안'입니다.",
+          "as": 143.066,
+          "ae": 149.336,
+          "blocks": [
+            {
+              "as": 143.076,
+              "ae": 145.379,
+              "en": "Hey, that's what teammates are for,"
+            },
+            {
+              "as": 145.661,
+              "ae": 146.478,
+              "en": "and besides,"
+            },
+            {
+              "as": 146.698,
+              "ae": 147.572,
+              "en": "I forgot to unmute"
+            },
+            {
+              "as": 147.573,
+              "ae": 149.296,
+              "en": "for two straight minutes last week."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 정말요? 그 얘기 들으니 한결 마음이 놓이네요, 후속 메일만 얼른 보내고 제가 아이스 커피 한 잔 쏠게요!",
+          "text": "No way, that definitely makes me feel better, so let me buy you an iced coffee after this email.",
+          "ipa": "/noʊ weɪ | ðæt ˈdɛfənɪtli meɪks miː fiːl ˈbɛtər | soʊ lɛt miː baɪ juː ən aɪst ˈkɔːfi ˈæftər ðɪs ˈiːmeɪl/",
+          "pr": "노우 웨이, 댓 데퍼니틀리 메익스 미 필 베러, 소우 레미 바이 유 언 아이스트 커피 애프터 디스 이메일.",
+          "tip": "`No way`는 놀라움과 반가움의 리액션이고, `let me buy you ~`는 '내가 ~살게'라는 자연스러운 제안입니다.",
+          "as": 149.642,
+          "ae": 155.149,
+          "blocks": [
+            {
+              "as": 149.652,
+              "ae": 150.355,
+              "en": "No way,"
+            },
+            {
+              "as": 150.512,
+              "ae": 152.342,
+              "en": "that definitely makes me feel better,"
+            },
+            {
+              "as": 152.474,
+              "ae": 153.723,
+              "en": "so let me buy you an iced"
+            },
+            {
+              "as": 153.724,
+              "ae": 155.109,
+              "en": "coffee after this email."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "와, 그 말 딱 제 취향이네요, 다만 노트북이 제트기처럼 이륙하기 전에 아까 그 탭 절반은 꼭 닫고 오세요.",
+          "text": "Now you're talking, just close half those browser tabs before your laptop takes off like a jet engine.",
+          "ipa": "/naʊ jʊr ˈtɔːkɪŋ | dʒʌst kloʊz hæf ðoʊz ˈbraʊzər tæbz bɪˈfɔːr jʊr ˈlæptɑːp teɪks ɔːf laɪk ə dʒɛt ˈɛndʒɪn/",
+          "pr": "나우 유어 토킹, 저스트 클로즈 해프 도우즈 브라우저 탭즈 비포 유어 랩탑 테익스오프 라잌 어 젯 엔진.",
+          "tip": "`Now you're talking`은 상대의 제안이 딱 마음에 들 때 '바로 그거지!'라며 반기는 구어 표현입니다.",
+          "as": 155.45,
+          "ae": 160.445,
+          "blocks": [
+            {
+              "as": 155.46,
+              "ae": 156.375,
+              "en": "Now you're talking,"
+            },
+            {
+              "as": 156.42,
+              "ae": 157.818,
+              "en": "just close half those browser"
+            },
+            {
+              "as": 157.819,
+              "ae": 159.368,
+              "en": "tabs before your laptop takes"
+            },
+            {
+              "as": 159.369,
+              "ae": 160.405,
+              "en": "off like a jet engine."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "콜이에요, 지금 바로 재부팅하고 첨부파일도 두 번씩 꼼꼼히 확인한 뒤에 10분 후에 휴게실로 갈게요.",
+          "text": "Deal, I'm rebooting right now, double-checking every attachment twice, and meeting you in the breakroom in ten.",
+          "ipa": "/diːl | aɪm ˌriːˈbuːtɪŋ raɪt naʊ | ˈdʌbəl ˈtʃɛkɪŋ ˈɛvri əˈtætʃmənt twaɪs | ænd ˈmiːtɪŋ juː ɪn ðə ˈbreɪkruːm ɪn tɛn/",
+          "pr": "딜, 아임 리부링 라잇 나우, 더블 체킹 에브리 어태치먼트 트와이스, 앤 미링 유 인 더 브레잌룸 인 텐.",
+          "tip": "`in ten`은 뒤에 `minutes`를 생략하고 '10분 뒤에'를 뜻하는 자연스러운 일상 회화 축약입니다.",
+          "as": 160.754,
+          "ae": 167.286,
+          "blocks": [
+            {
+              "as": 160.764,
+              "ae": 162.791,
+              "en": "Deal, I'm rebooting right now,"
+            },
+            {
+              "as": 162.949,
+              "ae": 165.146,
+              "en": "double-checking every attachment twice,"
+            },
+            {
+              "as": 165.15,
+              "ae": 166.597,
+              "en": "and meeting you in the breakroom"
+            },
+            {
+              "as": 166.598,
+              "ae": 167.246,
+              "en": "in ten."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 천천히 정리하고 오세요, 그나저나 월요일 대소동 속에서도 우리 이번 프레젠테이션 진짜 멋지게 해냈어요.",
+          "text": "Sounds like a plan, take your time, and hey, we actually crushed that pitch despite the Monday chaos.",
+          "ipa": "/saʊndz laɪk ə plæn | teɪk jʊr taɪm | ænd heɪ | wiː ˈæktʃuəli krʌʃt ðæt pɪtʃ dɪˈspaɪt ðə ˈmʌndeɪ ˈkeɪɑːs/",
+          "pr": "사운즈 라잌 어 플랜, 테익 유어 타임, 앤 헤이, 위 액추얼리 크러쉬트 댓 피치 디스파잇 더 먼데이 케이아스.",
+          "tip": "`crush it / crush that pitch`는 발표나 제안을 '완벽하게 해내다·대성공하다'라는 생생한 미국 구어체입니다.",
+          "as": 167.594,
+          "ae": 173.776,
+          "blocks": [
+            {
+              "as": 167.604,
+              "ae": 168.744,
+              "en": "Sounds like a plan,"
+            },
+            {
+              "as": 168.951,
+              "ae": 170.419,
+              "en": "take your time, and hey,"
+            },
+            {
+              "as": 170.664,
+              "ae": 171.687,
+              "en": "we actually crushed"
+            },
+            {
+              "as": 171.688,
+              "ae": 173.737,
+              "en": "that pitch despite the Monday chaos."
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/startup_04_ja.mp3",
-      "audioDuration": 79.08,
+      "audioDuration": 256.27,
       "lines": [
         {
           "ep": "#01",
@@ -680,12 +1360,677 @@
               "en": "かけてくださいね。"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 다들 화면 잘 보이시죠? 제가 세 번째 슬라이드 일정부터 차근차근 설명해 드릴게요.",
+          "text": "ありがとうございます。皆さん見えていますか？まず三枚目のスケジュールから順にご説明しますね。",
+          "ipa": "ありがとうございます みなさん みえていますか まず さんまいめの すけじゅーるから じゅんに ごせつめいしますね",
+          "pr": "아리가토오고자이마스 미나상 미에테이마스카 마즈 산마이메노 스케주우루카라 준니 고세츠메이시마스네",
+          "tip": "`見えていますか`는 진행 상태를 묻는 `~ている` 표현으로 화면 공유 확인 시 자주 씁니다.",
+          "as": 79.193,
+          "ae": 87.563,
+          "blocks": [
+            {
+              "as": 79.203,
+              "ae": 80.555,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 81.363,
+              "ae": 82.968,
+              "en": "皆さん見えていますか？"
+            },
+            {
+              "as": 83.775,
+              "ae": 85.765,
+              "en": "まず三枚目のスケジュールから"
+            },
+            {
+              "as": 85.77,
+              "ae": 87.523,
+              "en": "順にご説明しますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "마야, 화면은 아주 선명한데, 그쪽 마이크에서 약간의 에코가 들리거든요, 오디오 설정 한번 보실래요?",
+          "text": "マヤさん、画面はすごく綺麗ですが、そちらのマイクから少しエコーが聞こえるみたいです。",
+          "ipa": "まやさん がめんは すごく きれいですが そちらの まいくから すこし えこーが きこえるみたいです",
+          "pr": "마야상 가멘와 스고쿠 키레이데스가 소치라노 마이쿠카라 스코시 에코오가 키코에루 미타이데스",
+          "tip": "`〜みたいです`로 단정을 피하고 상대에게 음향 문제를 부드럽게 알리는 정중한 표현입니다.",
+          "as": 88.37,
+          "ae": 94.378,
+          "blocks": [
+            {
+              "as": 88.38,
+              "ae": 89.032,
+              "en": "マヤさん、"
+            },
+            {
+              "as": 89.365,
+              "ae": 91.02,
+              "en": "画面はすごく綺麗ですが、"
+            },
+            {
+              "as": 91.365,
+              "ae": 93.058,
+              "en": "そちらのマイクから少しエコーが"
+            },
+            {
+              "as": 93.058,
+              "ae": 94.338,
+              "en": "聞こえるみたいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아, 블루투스 이어폰이 노트북 스피커로 저절로 바뀐 모양이에요, 바로 입력 장치만 바꿀게요.",
+          "text": "あっ、イヤホンがパソコンのスピーカーに勝手に切り替わったみたいです。すぐに入力を戻しますね。",
+          "ipa": "あっ いやほんが ぱそこんの すぴーかーに かってに きりかわった みたいです すぐに にゅうりょくを もどしますね",
+          "pr": "앗 이야혼가 파소콘노 스피이카아니 캇테니 키리카왓타 미타이데스 스구니 뉴우료쿠오 모도시마스네",
+          "tip": "`勝手に(かってに)`는 기기가 '저절로·제멋대로' 작동해 버렸을 때 일상적으로 쓰는 말입니다.",
+          "as": 95.153,
+          "ae": 102.56,
+          "blocks": [
+            {
+              "as": 95.162,
+              "ae": 97.608,
+              "en": "あっ、イヤホンがパソコンのスピーカーに"
+            },
+            {
+              "as": 97.609,
+              "ae": 99.603,
+              "en": "勝手に切り替わったみたいです。"
+            },
+            {
+              "as": 100.41,
+              "ae": 102.52,
+              "en": "すぐに入力を戻しますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "이제 훨씬 깔끔하게 들리네요, 그리고 그사이에 채팅창에 발표 자료도 공유해 주냐는 질문이 올라왔어요.",
+          "text": "今はとてもクリアに聞こえますよ。それとチャットの方に、この資料を後から共有できるか質問が来ています。",
+          "ipa": "いまは とても くりあに きこえますよ それと ちゃっとの ほうに この しりょうを あとから きょうゆうできるか しつもんが きています",
+          "pr": "이마와 토테모 쿠리아니 키코에마스요 소레토 찻토노 호오니 코노 시료오오 아토카라 쿄오유우데키루카 시츠몬가 키테이마스",
+          "tip": "`〜の方(ほう)に`를 붙이면 채팅창 쪽이라는 방향감을 부드럽게 짚어 주는 회화체가 됩니다.",
+          "as": 103.37,
+          "ae": 111.165,
+          "blocks": [
+            {
+              "as": 103.38,
+              "ae": 105.433,
+              "en": "今はとてもクリアに聞こえますよ。"
+            },
+            {
+              "as": 106.14,
+              "ae": 107.42,
+              "en": "それとチャットの方に、"
+            },
+            {
+              "as": 107.79,
+              "ae": 108.938,
+              "en": "この資料を後から"
+            },
+            {
+              "as": 108.939,
+              "ae": 111.125,
+              "en": "共有できるか質問が来ています。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "물론이죠, 회의 끝나자마자 수정된 견적표와 함께 최종 PDF 파일도 바로 보내드리겠다고 답해 주세요.",
+          "text": "もちろんです、会議が終わったら修正版のお見積書と一緒に最終PDFをお送りするとお伝えください。",
+          "ipa": "もちろんです かいぎが おわったら しゅうせいばんの おみつもりしょと いっしょに さいしゅう ぴーでぃーえふを おおくりすると おつたえください",
+          "pr": "모치론데스 카이기가 오왓타라 슈우세이반노 오미츠모리쇼토 잇쇼니 사이슈우 피이디이에후오 오오쿠리스루토 오츠타에쿠다사이",
+          "tip": "`お送りする`와 `お伝えください`는 클라이언트 앞에서 팀원에게 쓰는 겸양·존경 조합입니다.",
+          "as": 111.891,
+          "ae": 120.111,
+          "blocks": [
+            {
+              "as": 111.901,
+              "ae": 112.891,
+              "en": "もちろんです、"
+            },
+            {
+              "as": 113.036,
+              "ae": 116.484,
+              "en": "会議が終わったら修正版のお見積書と一緒に"
+            },
+            {
+              "as": 116.485,
+              "ae": 120.071,
+              "en": "最終PDFをお送りするとお伝えください。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다들 방금 퇴장하셨네요 마야, 아까 그 위기 상황에서 정말 프로답게 잘 넘기셨어요!",
+          "text": "皆さんちょうど退出されましたね、マヤさん。さっきのピンチを本当にお見事に乗り切りましたね！",
+          "ipa": "みなさん ちょうど たいしゅつされましたね まやさん さっきの ぴんちを ほんとうに おみごとに のりきりましたね",
+          "pr": "미나상 초오도 타이슈츠사레마시타네 마야상 삿키노 핀치오 혼토오니 오미고토니 노리키리마시타네",
+          "tip": "`乗り切る(のりきる)`는 위기나 힘든 상황을 무사히 헤쳐 나갔을 때 칭찬으로 자주 씁니다.",
+          "as": 120.914,
+          "ae": 127.772,
+          "blocks": [
+            {
+              "as": 120.924,
+              "ae": 122.927,
+              "en": "皆さんちょうど退出されましたね、"
+            },
+            {
+              "as": 123.284,
+              "ae": 123.939,
+              "en": "マヤさん。"
+            },
+            {
+              "as": 124.659,
+              "ae": 126.164,
+              "en": "さっきのピンチを本当に"
+            },
+            {
+              "as": 126.164,
+              "ae": 127.731,
+              "en": "お見事に乗り切りましたね！"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "휴, 이메일 회수 버튼 눌렀을 때 메일 앱이 계속 멈춰 있어서 발표 내내 심장이 쿵쾅거렸어요.",
+          "text": "ふう、取り消しボタンを押した時メールアプリがずっと固まっていて、発表中ずっと心臓がバクバクでした。",
+          "ipa": "ふう とりけしぼたんを おしたとき めーるあぷりが ずっと かたまっていて はっぴょうちゅう ずっと しんぞうが ばくばくでした",
+          "pr": "후우 토리케시보탄오 오시타토키 메에루아푸리가 즛토 카타맛테이테 핫표오추우 즛토 신조오가 바쿠바쿠데시타",
+          "tip": "`バクバク`는 긴장이나 놀람으로 심장이 쿵쾅거리는 소리를 나타내는 생생한 의성어입니다.",
+          "as": 128.547,
+          "ae": 136.092,
+          "blocks": [
+            {
+              "as": 128.557,
+              "ae": 131.608,
+              "en": "ふう、取り消しボタンを押した時メールアプリが"
+            },
+            {
+              "as": 131.611,
+              "ae": 133.047,
+              "en": "ずっと固まっていて、"
+            },
+            {
+              "as": 133.155,
+              "ae": 136.052,
+              "en": "発表中ずっと心臓がバクバクでした。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "제 말이요, 사실 메일 회수 알림이 뜨면 오히려 상대방이 더 궁금해서 첨부파일을 열어보곤 하잖아요.",
+          "text": "本当それですよ。半分くらいは取り消し通知のせいで、逆に相手の好奇心を刺激しちゃいますからね。",
+          "ipa": "ほんとう それですよ はんぶんくらいは とりけし つうちの せいで ぎゃくに あいての こうきしんを しげきしちゃいますからね",
+          "pr": "혼토오 소레데스요 한분쿠라이와 토리케시 츠우치노 세이데 갸쿠니 아이테노 코오키신오 시게키시차이마스카라네",
+          "tip": "`本当それ`는 젊은 직장인 사이에서 '완전 공감'을 표하는 구어체이고 `〜のせいで`는 원망 섞인 원인을 말합니다.",
+          "as": 136.898,
+          "ae": 144.368,
+          "blocks": [
+            {
+              "as": 136.908,
+              "ae": 138.161,
+              "en": "本当それですよ。"
+            },
+            {
+              "as": 138.868,
+              "ae": 141.086,
+              "en": "半分くらいは取り消し通知のせいで、"
+            },
+            {
+              "as": 141.481,
+              "ae": 142.923,
+              "en": "逆に相手の好奇心を"
+            },
+            {
+              "as": 142.923,
+              "ae": 144.328,
+              "en": "刺激しちゃいますからね。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 맞다, 아까 내 노트북이 먹통 된 이유도 알고 보니 탭 마흔 개랑 무거운 엑셀 두 개를 동시에 켜둬서였어요.",
+          "text": "そういえば、さっきパソコンがフリーズしたのも、タブを四十個と重いエクセルを二つ開いていたからなんです。",
+          "ipa": "そういえば さっき ぱそこんが ふりーずしたのも たぶを よんじゅっこと おもい えくせるを ふたつ ひらいていたからなんです",
+          "pr": "소오이에바 삿키 파소콘가 후리이즈시타노모 타부오 욘줏코토 오모이 에쿠세루오 후타츠 히라이테이타카라난데스",
+          "tip": "`重い(おもい)`는 파일 용량이 크거나 프로그램이 버벅거릴 때 IT 현장에서 흔히 쓰는 형용사입니다.",
+          "as": 145.107,
+          "ae": 152.552,
+          "blocks": [
+            {
+              "as": 145.117,
+              "ae": 146.007,
+              "en": "そういえば、"
+            },
+            {
+              "as": 146.19,
+              "ae": 148.357,
+              "en": "さっきパソコンがフリーズしたのも、"
+            },
+            {
+              "as": 148.465,
+              "ae": 150.5,
+              "en": "タブを四十個と重いエクセルを"
+            },
+            {
+              "as": 150.501,
+              "ae": 152.512,
+              "en": "二つ開いていたからなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "월요일 아침부터 탭 마흔 개면 컴퓨터가 파업할 만하죠, 그래도 다행히 클라이언트는 전혀 눈치채지 못했어요.",
+          "text": "月曜の朝からタブ四十個はさすがに無茶ですよ。でも、クライアントには全く気づかれずに済みましたね。",
+          "ipa": "げつようの あさから たぶ よんじゅっこは さすがに むちゃですよ でも くらいあんとには まったく きづかれずに すみましたね",
+          "pr": "게츠요오노 아사카라 타부 욘줏코와 사스가니 무차데스요 데모 쿠라이안토니와 맛타쿠 키즈카레즈니 스미마시타네",
+          "tip": "`〜ずに済む(すむ)`는 걱정했던 안 좋은 일을 '겪지 않고 무사히 넘어가다'라는 뜻입니다.",
+          "as": 153.362,
+          "ae": 160.995,
+          "blocks": [
+            {
+              "as": 153.372,
+              "ae": 155.325,
+              "en": "月曜の朝からタブ四十個は"
+            },
+            {
+              "as": 155.407,
+              "ae": 157.762,
+              "en": "さすがに無茶ですよ。でも、"
+            },
+            {
+              "as": 158.145,
+              "ae": 159.025,
+              "en": "クライアントには"
+            },
+            {
+              "as": 159.025,
+              "ae": 160.955,
+              "en": "全く気づかれずに済みましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "그래도 혹시 모르니까 어느 쪽이 최신 파일인지 정중하게 안내하는 확인 메일을 하나 더 보내는 게 나을까요?",
+          "text": "それでも念のため、どちらが最新版かを丁寧にお伝えする確認メールをもう一通送った方がいいでしょうか。",
+          "ipa": "それでも ねんのため どちらが さいしんばんかを ていねいに おつたえする かくにんめーるを もう いっつう おくった ほうが いいでしょうか",
+          "pr": "소레데모 넨노타메 도치라가 사이신반카오 테이네이니 오츠타에스루 카쿠닌메에루오 모오 잇츠우 오쿳타 호오가 이이데쇼오카",
+          "tip": "`念のため(ねんのため)`는 '만약을 위해·확인 차원에서'라는 비즈니스 필수 숙어입니다.",
+          "as": 161.763,
+          "ae": 170.183,
+          "blocks": [
+            {
+              "as": 161.773,
+              "ae": 163.163,
+              "en": "それでも念のため、"
+            },
+            {
+              "as": 163.271,
+              "ae": 167.192,
+              "en": "どちらが最新版かを丁寧にお伝えする確認メールを"
+            },
+            {
+              "as": 167.196,
+              "ae": 170.143,
+              "en": "もう一通送った方がいいでしょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋은 생각이에요, 제목을 분명하게 적고 이전 초안은 무시해 달라는 짧은 메모와 함께 올바른 PDF를 첨부하세요.",
+          "text": "いい判断ですね。件名を分かりやすくして、先ほどの案は破棄するよう一言添えて正しいPDFを添付しましょう。",
+          "ipa": "いい はんだんですね けんめいを わかりやすくして さきほどの あんは はきする よう ひとこと そえて ただしい ぴーでぃーえふを てんぷしましょう",
+          "pr": "이이 한단데스네 켄메이오 와카리야스쿠시테 사키호도노 안와 하키스루 요오 히토코토 소에테 타다시이 피이디이에후오 텐푸시마쇼오",
+          "tip": "`一言添える(ひとことそえる)`는 본론 외에 짧은 양해나 안내 문구를 '한마디 덧붙이다'라는 표현입니다.",
+          "as": 170.978,
+          "ae": 179.523,
+          "blocks": [
+            {
+              "as": 170.988,
+              "ae": 172.203,
+              "en": "いい判断ですね。"
+            },
+            {
+              "as": 172.936,
+              "ae": 174.478,
+              "en": "件名を分かりやすくして、"
+            },
+            {
+              "as": 174.911,
+              "ae": 177.253,
+              "en": "先ほどの案は破棄するよう一言添えて"
+            },
+            {
+              "as": 177.253,
+              "ae": 179.483,
+              "en": "正しいPDFを添付しましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "현명하네요, 그리고 이제부터는 메일이 나가기 전에 실수를 잡을 수 있게 30초 전송 취소 기능을 켜 둘 거예요.",
+          "text": "賢明ですね。それにこれからは、送信前にミスに気づけるよう三十秒の送信取り消し設定をオンにしておきます。",
+          "ipa": "けんめいですね それに これからは そうしんまえに みすに きづけるよう さんじゅうびょうの そうしん とりけし せっていを おんに しておきます",
+          "pr": "켄메이데스네 소레니 코레카라와 소오신마에니 미스니 키즈케루요오 산주우뵤오노 소오신 토리케시 셋테이오 온니 시테오키마스",
+          "tip": "`〜ておく`는 미래의 실수를 방지하기 위해 '미리 해 두다'라는 준비의 뉘앙스를 더해 줍니다.",
+          "as": 180.293,
+          "ae": 189.988,
+          "blocks": [
+            {
+              "as": 180.303,
+              "ae": 181.318,
+              "en": "賢明ですね。"
+            },
+            {
+              "as": 182.126,
+              "ae": 183.443,
+              "en": "それにこれからは、"
+            },
+            {
+              "as": 183.551,
+              "ae": 186.799,
+              "en": "送信前にミスに気づけるよう三十秒の"
+            },
+            {
+              "as": 186.8,
+              "ae": 189.948,
+              "en": "送信取り消し設定をオンにしておきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그거 진짜 유용하죠, 저도 앱이 말썽 부릴 때를 대비해서 중요한 회의 전엔 항상 슬라이드를 PDF로 저장해 둬요.",
+          "text": "その機能は本当に助かりますよね。僕も大事な会議の前は、アプリが不調の時に備えてPDFに書き出しています。",
+          "ipa": "その きのうは ほんとうに たすかりますよね ぼくも だいじな かいぎの まえは あぷりが ふちょうの ときに そなえて ぴーでぃーえふに かきだしています",
+          "pr": "소노 키노오와 혼토오니 타스카리마스요네 보쿠모 다이지나 카이기노 마에와 아푸리가 후초오노 토키니 소나에테 피이디이에후니 카키다시테이마스",
+          "tip": "`〜に備えて(そなえて)`는 문제에 '대비하여', `書き出す`는 파일을 다른 형식으로 '내보내기'할 때 씁니다.",
+          "as": 190.802,
+          "ae": 199.735,
+          "blocks": [
+            {
+              "as": 190.812,
+              "ae": 193.277,
+              "en": "その機能は本当に助かりますよね。"
+            },
+            {
+              "as": 193.997,
+              "ae": 195.702,
+              "en": "僕も大事な会議の前は、"
+            },
+            {
+              "as": 196.06,
+              "ae": 197.833,
+              "en": "アプリが不調の時に備えて"
+            },
+            {
+              "as": 197.834,
+              "ae": 199.695,
+              "en": "PDFに書き出しています。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "솔직히 오늘 모든 게 한꺼번에 꼬였을 때 샘이 바로 나서주지 않으셨으면 정말 어쩔 뻔했는지 몰라요.",
+          "text": "本当に、今日すべてが同時に裏目に出た時、サムさんが助けてくれなかったらどうなっていたか分かりません。",
+          "ipa": "ほんとうに きょう すべてが どうじに うらめに でたとき さむさんが たすけてくれなかったら どうなっていたか わかりません",
+          "pr": "혼토오니 쿄오 스베테가 도오지니 우라메니 데타토키 사무상가 타스케테쿠레나캇타라 도오낫테이타카 와카리마센",
+          "tip": "`裏目に出る(うらめにでる)`는 주사위에서 딴 눈이 나오듯 일이 '뜻대로 안 되고 어긋나다'라는 관용구입니다.",
+          "as": 200.451,
+          "ae": 208.221,
+          "blocks": [
+            {
+              "as": 200.461,
+              "ae": 204.151,
+              "en": "本当に、今日すべてが同時に裏目に出た時、"
+            },
+            {
+              "as": 204.259,
+              "ae": 206.269,
+              "en": "サムさんが助けてくれなかったら"
+            },
+            {
+              "as": 206.27,
+              "ae": 208.181,
+              "en": "どうなっていたか分かりません。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "에이, 동료 좋다는 게 다 이런 거죠, 게다가 저도 지난주에 2분 내내 음소거도 안 풀고 혼자 떠들었는걸요.",
+          "text": "いやいや、それがチームってものですよ。それに僕だって先週、二分間ずっと消音のまま喋り続けてましたから。",
+          "ipa": "いやいや それが ちーむって ものですよ それに ぼくだって せんしゅう にふんかん ずっと しょうおんの まま しゃべりつづけてましたから",
+          "pr": "이야이야 소레가 치이뭇테 모노데스요 소레니 보쿠닷테 센슈우 니훈칸 즛토 쇼오온노 마마 샤베리츠즈케테마시타카라",
+          "tip": "`〜ってもの(だ)`는 '원래 ~란 그런 법이다'라는 뜻을 전하는 친근하고 따뜻한 구어 표현입니다.",
+          "as": 209.018,
+          "ae": 217.488,
+          "blocks": [
+            {
+              "as": 209.028,
+              "ae": 209.706,
+              "en": "いやいや、"
+            },
+            {
+              "as": 210.013,
+              "ae": 211.631,
+              "en": "それがチームってものですよ。"
+            },
+            {
+              "as": 212.338,
+              "ae": 213.931,
+              "en": "それに僕だって先週、"
+            },
+            {
+              "as": 214.226,
+              "ae": 215.918,
+              "en": "二分間ずっと消音のまま"
+            },
+            {
+              "as": 215.918,
+              "ae": 217.448,
+              "en": "喋り続けてましたから。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 정말요? 그 얘기 들으니 한결 마음이 놓이네요, 후속 메일만 얼른 보내고 제가 아이스 커피 한 잔 쏠게요!",
+          "text": "えっ、本当ですか？それを聞いて安心しました。お詫びメールを出したら、アイスコーヒーをご馳走させてください！",
+          "ipa": "えっ ほんとうですか それを きいて あんしんしました おわびめーるを だしたら あいすこーひーを ごちそうさせてください",
+          "pr": "엣 혼토오데스카 소레오 키이테 안신시마시타 오와비메에루오 다시타라 아이스코오히이오 고치소오사세테쿠다사이",
+          "tip": "`ご馳走させてください`는 '내가 한턱내게 해 달라'고 정중하면서도 기분 좋게 제안하는 말입니다.",
+          "as": 218.211,
+          "ae": 227.619,
+          "blocks": [
+            {
+              "as": 218.221,
+              "ae": 219.749,
+              "en": "えっ、本当ですか？"
+            },
+            {
+              "as": 220.556,
+              "ae": 222.686,
+              "en": "それを聞いて安心しました。"
+            },
+            {
+              "as": 223.531,
+              "ae": 224.924,
+              "en": "お詫びメールを出したら、"
+            },
+            {
+              "as": 225.144,
+              "ae": 226.067,
+              "en": "アイスコーヒーを"
+            },
+            {
+              "as": 226.068,
+              "ae": 227.579,
+              "en": "ご馳走させてください！"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "와, 그 말 딱 제 취향이네요, 다만 노트북이 제트기처럼 이륙하기 전에 아까 그 탭 절반은 꼭 닫고 오세요.",
+          "text": "おっ、それは最高ですね。ただ、パソコンがジェット機みたいに離陸する前にタブを半分は閉じてきてくださいね。",
+          "ipa": "おっ それは さいこうですね ただ ぱそこんが じぇっときみたいに りりくする まえに たぶを はんぶんは とじてきてくださいね",
+          "pr": "옷 소레와 사이코오데스네 타다 파소콘가 젯토키미타이니 리리쿠스루 마에니 타부오 한분와 토지테키테쿠다사이네",
+          "tip": "`〜てきてください`는 '그 일을 하고 나서 이쪽으로 오라'는 이동과 동작을 함께 담은 표현입니다.",
+          "as": 228.41,
+          "ae": 236.318,
+          "blocks": [
+            {
+              "as": 228.42,
+              "ae": 231.498,
+              "en": "おっ、それは最高ですね。ただ、"
+            },
+            {
+              "as": 231.768,
+              "ae": 234.078,
+              "en": "パソコンがジェット機みたいに離陸する前に"
+            },
+            {
+              "as": 234.079,
+              "ae": 236.278,
+              "en": "タブを半分は閉じてきてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "콜이에요, 지금 바로 재부팅하고 첨부파일도 두 번씩 꼼꼼히 확인한 뒤에 10분 후에 휴게실로 갈게요.",
+          "text": "約束ですよ。今すぐ再起動して添付ファイルもしっかり二重確認したら、十分後に休憩室へ行きますね。",
+          "ipa": "やくそくですよ いま すぐ さいきどうして てんぷふぁいるも しっかり にじゅうかくにんしたら じゅっぷんごに きゅうけいしつへ いきますね",
+          "pr": "야쿠소쿠데스요 이마 스구 사이키도오시테 텐푸화이루모 싯카리 니주우카쿠닌시타라 쥽푼고니 큐우케이시츠에 이키마스네",
+          "tip": "`約束ですよ`는 농담 섞인 제안에 '약속한 거예요(콜!)'라고 경쾌하게 응수할 때 잘 씁니다.",
+          "as": 237.051,
+          "ae": 245.996,
+          "blocks": [
+            {
+              "as": 237.061,
+              "ae": 238.214,
+              "en": "約束ですよ。"
+            },
+            {
+              "as": 239.071,
+              "ae": 241.474,
+              "en": "今すぐ再起動して添付ファイルも"
+            },
+            {
+              "as": 241.479,
+              "ae": 243.314,
+              "en": "しっかり二重確認したら、"
+            },
+            {
+              "as": 243.421,
+              "ae": 245.956,
+              "en": "十分後に休憩室へ行きますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 천천히 정리하고 오세요, 그나저나 월요일 대소동 속에서도 우리 이번 프레젠테이션 진짜 멋지게 해냈어요.",
+          "text": "了解です、ゆっくり整えてきてください。それにしても月曜のドタバタの中で、僕たち今日のプレゼン大成功でしたね。",
+          "ipa": "りょうかいです ゆっくり ととのえてきてください それにしても げつようの どたばたの なかで ぼくたち きょうの ぷれぜん だいせいこうでしたね",
+          "pr": "료오카이데스 윳쿠리 토토노에테키테쿠다사이 소레니시테모 게츠요오노 도타바타노 나카데 보쿠타치 쿄오노 푸레젠 다이세이코오데시타네",
+          "tip": "`ドタバタ`는 정신없이 소란스럽고 허둥대는 상황을 뜻하며 `それにしても`는 화제를 감탄으로 전환합니다.",
+          "as": 246.794,
+          "ae": 255.614,
+          "blocks": [
+            {
+              "as": 246.804,
+              "ae": 247.732,
+              "en": "了解です、"
+            },
+            {
+              "as": 247.989,
+              "ae": 249.707,
+              "en": "ゆっくり整えてきてください。"
+            },
+            {
+              "as": 250.452,
+              "ae": 252.732,
+              "en": "それにしても月曜のドタバタの中で、"
+            },
+            {
+              "as": 253.102,
+              "ae": 254.369,
+              "en": "僕たち今日のプレゼン"
+            },
+            {
+              "as": 254.369,
+              "ae": 255.574,
+              "en": "大成功でしたね。"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/startup_04_zh.mp3",
-      "audioDuration": 64.68,
+      "audioDuration": 225.1,
       "lines": [
         {
           "ep": "#01",
@@ -989,6 +2334,686 @@
               "as": 62.63,
               "ae": 63.89,
               "en": "随时跟我说一声就行。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "좋아요, 다들 화면 잘 보이시죠? 제가 세 번째 슬라이드 일정부터 차근차근 설명해 드릴게요.",
+          "text": "太好了，大家都能看清吗？那我就先从第三页的时间表开始，一步步跟大家过一遍。",
+          "ipa": "Tài hǎo le, dàjiā dōu néng kànqīng ma? Nà wǒ jiù xiān cóng dì sān yè de shíjiānbiǎo kāishǐ, yíbùbù gēn dàjiā guò yíbiàn.",
+          "pr": "타이하올러, 따지아 또우 넝 칸칭마? 나 워 지우 시엔 총 띠 싼 예 더 스지엔뱌오 카이스, 이뿌뿌 껀 따지아 꿔 이비엔.",
+          "tip": "`过一遍`은 회의에서 발표 자료나 일정을 처음부터 끝까지 훑어 설명할 때 쓰는 구어 표현입니다.",
+          "as": 64.73,
+          "ae": 71.875,
+          "blocks": [
+            {
+              "as": 64.74,
+              "ae": 66.967,
+              "en": "太好了，大家都能看清吗？"
+            },
+            {
+              "as": 67.45,
+              "ae": 68.948,
+              "en": "那我就先从第三页的"
+            },
+            {
+              "as": 68.949,
+              "ae": 70.042,
+              "en": "时间表开始，"
+            },
+            {
+              "as": 70.225,
+              "ae": 71.835,
+              "en": "一步步跟大家过一遍。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "마야, 화면은 아주 선명한데, 그쪽 마이크에서 약간의 에코가 들리거든요, 오디오 설정 한번 보실래요?",
+          "text": "玛雅，画面特别清楚，不过你那边的麦克风好像有点回音，要不你切一下音频输入看看？",
+          "ipa": "Mǎyǎ, huàmiàn tèbié qīngchu, búguò nǐ nàbiān de màikèfēng hǎoxiàng yǒudiǎn huíyīn, yàobù nǐ qiē yíxià yīnpín shūrù kànkan?",
+          "pr": "마야, 화미엔 터비에 칭추, 부꿔 니 나비엔 더 마이커펑 하오시앙 여우디엔 후이인, 야오부 니 치에 이시아 인핀 수루 칸칸?",
+          "tip": "`要不…看看`은 회의 중 상대에게 가볍게 확인이나 조치를 권유할 때 쓰는 자연스러운 구어체입니다.",
+          "as": 72.386,
+          "ae": 79.594,
+          "blocks": [
+            {
+              "as": 72.396,
+              "ae": 74.311,
+              "en": "玛雅，画面特别清楚，"
+            },
+            {
+              "as": 74.656,
+              "ae": 76.523,
+              "en": "不过你那边的麦克风"
+            },
+            {
+              "as": 76.556,
+              "ae": 77.561,
+              "en": "好像有点回音，"
+            },
+            {
+              "as": 77.868,
+              "ae": 79.553,
+              "en": "要不你切一下音频输入看看？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아, 블루투스 이어폰이 노트북 스피커로 저절로 바뀐 모양이에요, 바로 입력 장치만 바꿀게요.",
+          "text": "哎呀，我的蓝牙耳机肯定是自动切回电脑扬声器了，等我两秒，马上把音频切回来。",
+          "ipa": "Āiyā, wǒ de lányá ěrjī kěndìng shì zìdòng qiē huí diànnǎo yángshēngqì le, děng wǒ liǎng miǎo, mǎshàng bǎ yīnpín qiē huílái.",
+          "pr": "아이야, 워 더 란야 얼지 컨딩 스 쯔동 치에 후이 띠엔나오 양성치 러, 덩 워 량 미아오, 마상 바 인핀 치에 후이라이.",
+          "tip": "`等我两秒`는 실제로 2초가 아니라 '아주 잠깐만 기다려 달라'는 뜻의 경쾌한 구어 표현입니다.",
+          "as": 80.402,
+          "ae": 87.71,
+          "blocks": [
+            {
+              "as": 80.412,
+              "ae": 82.938,
+              "en": "哎呀，我的蓝牙耳机肯定是"
+            },
+            {
+              "as": 82.941,
+              "ae": 84.79,
+              "en": "自动切回电脑扬声器了，"
+            },
+            {
+              "as": 85.059,
+              "ae": 85.877,
+              "en": "等我两秒，"
+            },
+            {
+              "as": 86.072,
+              "ae": 87.669,
+              "en": "马上把音频切回来。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "이제 훨씬 깔끔하게 들리네요, 그리고 그사이에 채팅창에 발표 자료도 공유해 주냐는 질문이 올라왔어요.",
+          "text": "这下声音清楚多了，刚才你调设置的时候，聊天框里有人问会后能不能把文件发给大家。",
+          "ipa": "Zhèxià shēngyīn qīngchu duō le, gāngcái nǐ tiáo shèzhì de shíhou, liáotiānkuāng lǐ yǒurén wèn huìhòu néngbunéng bǎ wénjiàn fā gěi dàjiā.",
+          "pr": "쩌시아 성인 칭추 뚜어 러, 깡차이 니 탸오 서즈 더 스허우, 랴오티엔쾅 리 여우런 원 후이허우 넝부넝 바 원지엔 파 게이 따지아.",
+          "tip": "`这下`는 방금 조치를 취한 직후 '이제야·이번에는' 상황이 나아졌음을 나타내는 부사입니다.",
+          "as": 88.202,
+          "ae": 94.872,
+          "blocks": [
+            {
+              "as": 88.212,
+              "ae": 89.665,
+              "en": "这下声音清楚多了，"
+            },
+            {
+              "as": 89.909,
+              "ae": 91.402,
+              "en": "刚才你调设置的时候，"
+            },
+            {
+              "as": 91.597,
+              "ae": 93.445,
+              "en": "聊天框里有人问会后能"
+            },
+            {
+              "as": 93.446,
+              "ae": 94.832,
+              "en": "不能把文件发给大家。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "물론이죠, 회의 끝나자마자 수정된 견적표와 함께 최종 PDF 파일도 바로 보내드리겠다고 답해 주세요.",
+          "text": "没问题，你帮我回一句，等会议一结束我就把最终版PDF连同更新后的报价一起发过去。",
+          "ipa": "Méi wèntí, nǐ bāng wǒ huí yí jù, děng huìyì yì jiéshù wǒ jiù bǎ zuìzhōngbǎn PDF liántóng gēngxīn hòu de bàojià yìqǐ fā guòqù.",
+          "pr": "메이 원티, 니 방 워 후이 이 쥐, 덩 후이이 이 지에수 워 지우 바 쭈이종반 피디에프 리엔통 겅신 허우 더 바오지아 이치 파 꿔취.",
+          "tip": "`连同…一起`는 두 가지를 한꺼번에 묶어 보낼 때 유용하며, `一…就…`는 즉각적인 후속 행동을 뜻합니다.",
+          "as": 95.69,
+          "ae": 103.748,
+          "blocks": [
+            {
+              "as": 95.7,
+              "ae": 97.653,
+              "en": "没问题，你帮我回一句，"
+            },
+            {
+              "as": 97.76,
+              "ae": 101.046,
+              "en": "等会议一结束我就把最终版PDF"
+            },
+            {
+              "as": 101.047,
+              "ae": 103.707,
+              "en": "连同更新后的报价一起发过去。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "다들 방금 퇴장하셨네요 마야, 아까 그 위기 상황에서 정말 프로답게 잘 넘기셨어요!",
+          "text": "大家好像都退出了，玛雅，说真的，刚才那么慌乱的场面你居然救得这么稳，太厉害了！",
+          "ipa": "Dàjiā hǎoxiàng dōu tuìchū le, Mǎyǎ, shuō zhēnde, gāngcái nàme huāngluàn de chǎngmiàn nǐ jūrán jiù de zhème wěn, tài lìhai le!",
+          "pr": "따지아 하오시앙 또우 투이추 러, 마야, 수어 전더, 깡차이 나머 황루안 더 창미엔 니 쥐란 지우 더 쩌머 원, 타이 리하이 러!",
+          "tip": "`说真的`는 '솔직히 말해서'라는 구어적 추임새이고, `稳`은 위기 대처가 침착하고 안정적임을 칭찬합니다.",
+          "as": 104.258,
+          "ae": 111.278,
+          "blocks": [
+            {
+              "as": 104.268,
+              "ae": 107.283,
+              "en": "大家好像都退出了，玛雅，说真的，"
+            },
+            {
+              "as": 107.553,
+              "ae": 108.808,
+              "en": "刚才那么慌乱的场面"
+            },
+            {
+              "as": 108.808,
+              "ae": 110.183,
+              "en": "你居然救得这么稳，"
+            },
+            {
+              "as": 110.378,
+              "ae": 111.238,
+              "en": "太厉害了！"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "휴, 이메일 회수 버튼 눌렀을 때 메일 앱이 계속 멈춰 있어서 발표 내내 심장이 쿵쾅거렸어요.",
+          "text": "呼，刚才点撤回键的时候邮箱一直转圈卡住，我整场汇报心跳都快飙到嗓子眼了。",
+          "ipa": "Hū, gāngcái diǎn chèhuíjiàn de shíhou yóuxiāng yìzhí zhuànquān kǎzhù, wǒ zhěng chǎng huìbào xīntiào dōu kuài biāo dào sǎngziyǎn le.",
+          "pr": "후, 깡차이 띠엔 처후이지엔 더 스허우 여우시앙 이즈 주안취안 카주, 워 정 창 후이바오 신탸오 또우 콰이 뱌오 따오 상쯔옌 러.",
+          "tip": "`转圈`은 로딩 아이콘이 빙글빙글 도는 모습, `飙到嗓子眼`은 심장이 목구멍까지 치밀어 오를 만큼 떨림을 뜻합니다.",
+          "as": 112.082,
+          "ae": 119.652,
+          "blocks": [
+            {
+              "as": 112.092,
+              "ae": 114.577,
+              "en": "呼，刚才点撤回键的时候"
+            },
+            {
+              "as": 114.602,
+              "ae": 116.269,
+              "en": "邮箱一直转圈卡住，"
+            },
+            {
+              "as": 116.539,
+              "ae": 118.213,
+              "en": "我整场汇报心跳都"
+            },
+            {
+              "as": 118.214,
+              "ae": 119.612,
+              "en": "快飙到嗓子眼了。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "제 말이요, 사실 메일 회수 알림이 뜨면 오히려 상대방이 더 궁금해서 첨부파일을 열어보곤 하잖아요.",
+          "text": "谁说不是呢，十有八九那些撤回提示反而会让客户更好奇，忍不住点开附件瞧一眼。",
+          "ipa": "Shéi shuō búshì ne, shíyǒubājiǔ nàxiē chèhuí tíshì fǎn'ér huì ràng kèhù gèng hàoqí, rěnbuzhù diǎnkāi fùjiàn qiáo yì yǎn.",
+          "pr": "세이 수어 부스 너, 스여우바지우 나시에 처후이 티스 판얼 후이 랑 커후 껑 하오치, 런부주 띠엔카이 푸지엔 치아오 이 옌.",
+          "tip": "`谁说不是呢`는 '누가 아니래요(전적으로 동의)'라는 반어적 공감 표현이고, `十有八九`는 '십중팔구'입니다.",
+          "as": 120.146,
+          "ae": 127.391,
+          "blocks": [
+            {
+              "as": 120.156,
+              "ae": 121.171,
+              "en": "谁说不是呢，"
+            },
+            {
+              "as": 121.428,
+              "ae": 123.359,
+              "en": "十有八九那些撤回提示"
+            },
+            {
+              "as": 123.391,
+              "ae": 124.996,
+              "en": "反而会让客户更好奇，"
+            },
+            {
+              "as": 125.303,
+              "ae": 127.351,
+              "en": "忍不住点开附件瞧一眼。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 맞다, 아까 내 노트북이 먹통 된 이유도 알고 보니 탭 마흔 개랑 무거운 엑셀 두 개를 동시에 켜둬서였어요.",
+          "text": "对了，刚才我电脑死机估计也是因为浏览器开了四十个标签页，还同时挂着两个大表格。",
+          "ipa": "Duìle, gāngcái wǒ diànnǎo sǐjī gūjì yě shì yīnwèi liúlǎnqì kāi le sìshí gè biāoqiānyè, hái tóngshí guàzhe liǎng gè dà biǎogé.",
+          "pr": "뚜일러, 깡차이 워 띠엔나오 쓰지 구지 예 스 인웨이 리우란치 카이 러 쓰스 거 뱌오치엔예, 하이 통스 꽈저 량 거 따 뱌오거.",
+          "tip": "`挂着`는 프로그램을 닫지 않고 백그라운드에 '띄워 놓은 상태'를 묘사할 때 생생하게 쓰는 동사입니다.",
+          "as": 128.186,
+          "ae": 135.906,
+          "blocks": [
+            {
+              "as": 128.196,
+              "ae": 131.472,
+              "en": "对了，刚才我电脑死机估计也是因为"
+            },
+            {
+              "as": 131.475,
+              "ae": 133.599,
+              "en": "浏览器开了四十个标签页，"
+            },
+            {
+              "as": 133.831,
+              "ae": 135.866,
+              "en": "还同时挂着两个大表格。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "월요일 아침부터 탭 마흔 개면 컴퓨터가 파업할 만하죠, 그래도 다행히 클라이언트는 전혀 눈치채지 못했어요.",
+          "text": "周一大清早就开四十个标签页也太折腾电脑了，不过好在客户那边一点儿都没察觉出来。",
+          "ipa": "Zhōuyī dàqīngzǎo jiù kāi sìshí gè biāoqiānyè yě tài zhēteng diànnǎo le, búguò hǎozài kèhù nàbiān yìdiǎnr dōu méi chájué chūlái.",
+          "pr": "저우이 따칭자오 지우 카이 쓰스 거 뱌오치엔예 예 타이 저텅 띠엔나오 러, 부꿔 하오자이 커후 나비엔 이디엔얼 또우 메이 차쥐에 추라이.",
+          "tip": "`折腾`은 컴퓨터나 사람을 '괴롭히다·혹사하다'라는 뜻이고, `好在`는 '다행히도'라는 구어 접속사입니다.",
+          "as": 136.418,
+          "ae": 143.275,
+          "blocks": [
+            {
+              "as": 136.428,
+              "ae": 138.399,
+              "en": "周一大清早就开四十个"
+            },
+            {
+              "as": 138.4,
+              "ae": 140.243,
+              "en": "标签页也太折腾电脑了，"
+            },
+            {
+              "as": 140.563,
+              "ae": 141.975,
+              "en": "不过好在客户那边"
+            },
+            {
+              "as": 142.0,
+              "ae": 143.236,
+              "en": "一点儿都没察觉出来。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "그래도 혹시 모르니까 어느 쪽이 최신 파일인지 정중하게 안내하는 확인 메일을 하나 더 보내는 게 나을까요?",
+          "text": "不过稳妥起见，我要不要再补发一封简短的邮件，礼貌说明一下哪个附件才是最新的？",
+          "ipa": "Búguò wěntuǒ qǐjiàn, wǒ yàobuyào zài bǔfā yì fēng jiǎnduǎn de yóujiàn, lǐmào shuōmíng yíxià nǎge fùjiàn cái shì zuìxīn de?",
+          "pr": "부꿔 원투어 치지엔, 워 야오부야오 자이 부파 이 펑 지엔두안 더 여우지엔, 리마오 수어밍 이시아 나거 푸지엔 차이 스 쭈이신 더?",
+          "tip": "`稳妥起见`은 '안전을 기하기 위해'라는 격식 있는 관용 표현이고, `补发`는 '추가로 다시 발송하다'입니다.",
+          "as": 144.098,
+          "ae": 151.118,
+          "blocks": [
+            {
+              "as": 144.108,
+              "ae": 145.286,
+              "en": "不过稳妥起见，"
+            },
+            {
+              "as": 145.493,
+              "ae": 146.654,
+              "en": "我要不要再补发"
+            },
+            {
+              "as": 146.655,
+              "ae": 147.923,
+              "en": "一封简短的邮件，"
+            },
+            {
+              "as": 148.206,
+              "ae": 149.691,
+              "en": "礼貌说明一下哪个"
+            },
+            {
+              "as": 149.692,
+              "ae": 151.078,
+              "en": "附件才是最新的？"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋은 생각이에요, 제목을 분명하게 적고 이전 초안은 무시해 달라는 짧은 메모와 함께 올바른 PDF를 첨부하세요.",
+          "text": "这个主意不错，邮件标题写清楚，再附上一句请忽略之前那份草稿，把正确的PDF发过去就行。",
+          "ipa": "Zhège zhǔyi búcuò, yóujiàn biāotí xiě qīngchu, zài fùshàng yí jù qǐng hūlüè zhīqián nà fèn cǎogǎo, bǎ zhèngquè de PDF fā guòqù jiù xíng.",
+          "pr": "쩌거 주이 부추어, 여우지엔 뱌오티 시에 칭추, 자이 푸상 이 쥐 칭 후뤼에 즈치엔 나 펀 차오가오, 바 정취에 더 피디에프 파 꿔취 지우 싱.",
+          "tip": "`忽略`는 비즈니스 메일에서 잘못 보낸 이전 자료를 '무시·참고하지 말아 달라'고 정중히 요청할 때 씁니다.",
+          "as": 151.61,
+          "ae": 159.33,
+          "blocks": [
+            {
+              "as": 151.62,
+              "ae": 152.635,
+              "en": "这个主意不错，"
+            },
+            {
+              "as": 152.768,
+              "ae": 154.073,
+              "en": "邮件标题写清楚，"
+            },
+            {
+              "as": 154.18,
+              "ae": 155.703,
+              "en": "再附上一句请忽略"
+            },
+            {
+              "as": 155.704,
+              "ae": 156.71,
+              "en": "之前那份草稿，"
+            },
+            {
+              "as": 156.942,
+              "ae": 159.29,
+              "en": "把正确的PDF发过去就行。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "현명하네요, 그리고 이제부터는 메일이 나가기 전에 실수를 잡을 수 있게 30초 전송 취소 기능을 켜 둘 거예요.",
+          "text": "有道理，而且从今往后我要把三十秒延迟发送功能打开，这样邮件发出去前还能抢救一下。",
+          "ipa": "Yǒu dàolǐ, érqiě cóngjīn wǎnghòu wǒ yào bǎ sānshí miǎo yánchí fāsòng gōngnéng dǎkāi, zhèyàng yóujiàn fā chūqù qián hái néng qiǎngjiù yíxià.",
+          "pr": "여우 따오리, 얼치에 총진 왕허우 워 야오 바 싼스 미아오 옌츠 파송 공넝 다카이, 쩌양 여우지엔 파 추취 치엔 하이 넝 치앙지우 이시아.",
+          "tip": "`抢救`는 원래 응급 구조라는 뜻이지만 일상에서는 '아슬아슬하게 실수를 수습하다'라는 유머로 씁니다.",
+          "as": 160.13,
+          "ae": 168.275,
+          "blocks": [
+            {
+              "as": 160.14,
+              "ae": 162.929,
+              "en": "有道理，而且从今往后我要把"
+            },
+            {
+              "as": 162.931,
+              "ae": 165.155,
+              "en": "三十秒延迟发送功能打开，"
+            },
+            {
+              "as": 165.288,
+              "ae": 166.668,
+              "en": "这样邮件发出去"
+            },
+            {
+              "as": 166.668,
+              "ae": 168.235,
+              "en": "前还能抢救一下。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "그거 진짜 유용하죠, 저도 앱이 말썽 부릴 때를 대비해서 중요한 회의 전엔 항상 슬라이드를 PDF로 저장해 둬요.",
+          "text": "那功能太救命了，我每次重要会议前也都会把演示文稿导出一份PDF，免得软件掉链子。",
+          "ipa": "Nà gōngnéng tài jiùmìng le, wǒ měicì zhòngyào huìyì qián yě dōu huì bǎ yǎnshì wéngǎo dǎochū yí fèn PDF, miǎnde ruǎnjiàn diàoliànzi.",
+          "pr": "나 공넝 타이 지우밍 러, 워 메이지 종야오 후이이 치엔 예 또우 후이 바 옌스 원가오 다오추 이 펀 피디에프, 미엔더 루안지엔 땨오리엔쯔.",
+          "tip": "`掉链子`는 원래 자전거 체인이 빠진다는 뜻에서 유래해, 중요한 순간에 '말썽을 부리다·실수하다'를 뜻합니다.",
+          "as": 168.794,
+          "ae": 176.026,
+          "blocks": [
+            {
+              "as": 168.804,
+              "ae": 170.157,
+              "en": "那功能太救命了，"
+            },
+            {
+              "as": 170.452,
+              "ae": 172.343,
+              "en": "我每次重要会议前也都会把"
+            },
+            {
+              "as": 172.345,
+              "ae": 174.582,
+              "en": "演示文稿导出一份PDF，"
+            },
+            {
+              "as": 174.751,
+              "ae": 175.987,
+              "en": "免得软件掉链子。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "솔직히 오늘 모든 게 한꺼번에 꼬였을 때 샘이 바로 나서주지 않으셨으면 정말 어쩔 뻔했는지 몰라요.",
+          "text": "说实话，今天所有事赶一块儿出状况的时候，要是没有你及时顶上，我真不知道该怎么办了。",
+          "ipa": "Shuō shíhuà, jīntiān suǒyǒu shì gǎn yíkuàir chū zhuàngkuàng de shíhou, yàoshi méiyǒu nǐ jíshí dǐngshàng, wǒ zhēn bù zhīdào gāi zěnme bàn le.",
+          "pr": "수어 스화, 진티엔 수어여우 스 간 이콰이얼 추 주앙쾅 더 스허우, 야오스 메이여우 니 지스 딩상, 워 전 부 즈다오 가이 전머 반 러.",
+          "tip": "`赶一块儿`는 여러 일이 '한꺼번에 겹치다'라는 뜻이고, `顶上`은 빈자리를 '대신 메워주다'라는 구어입니다.",
+          "as": 176.834,
+          "ae": 183.941,
+          "blocks": [
+            {
+              "as": 176.844,
+              "ae": 179.27,
+              "en": "说实话，今天所有事赶一块儿"
+            },
+            {
+              "as": 179.273,
+              "ae": 180.397,
+              "en": "出状况的时候，"
+            },
+            {
+              "as": 180.529,
+              "ae": 182.121,
+              "en": "要是没有你及时顶上，"
+            },
+            {
+              "as": 182.279,
+              "ae": 183.901,
+              "en": "我真不知道该怎么办了。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "에이, 동료 좋다는 게 다 이런 거죠, 게다가 저도 지난주에 2분 내내 음소거도 안 풀고 혼자 떠들었는걸요.",
+          "text": "嗨，队友不就是干嘛使的嘛，再说我上周还忘开麦，自己一个人连着说了两分钟呢。",
+          "ipa": "Hāi, duìyǒu bú jiù shì gànmá shǐ de ma, zàishuō wǒ shàngzhōu hái wàng kāimài, zìjǐ yígèrén liánzhe shuō le liǎng fēnzhōng ne.",
+          "pr": "하이, 뚜이여우 부 지우 스 간마 스 더 마, 자이수어 워 상저우 하이 왕 카이마이, 쯔지 이거런 리엔저 수어 러 량 펀종 너.",
+          "tip": "`开麦`는 마이크를 켜다는 뜻의 줄임말이고, `不就是…嘛`는 당연한 일을 가볍게 강조하는 반어 구문입니다.",
+          "as": 184.442,
+          "ae": 191.437,
+          "blocks": [
+            {
+              "as": 184.452,
+              "ae": 187.03,
+              "en": "嗨，队友不就是干嘛使的嘛，"
+            },
+            {
+              "as": 187.312,
+              "ae": 189.23,
+              "en": "再说我上周还忘开麦，"
+            },
+            {
+              "as": 189.512,
+              "ae": 191.397,
+              "en": "自己一个人连着说了两分钟呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "아 정말요? 그 얘기 들으니 한결 마음이 놓이네요, 후속 메일만 얼른 보내고 제가 아이스 커피 한 잔 쏠게요!",
+          "text": "真的假的？听你这么一说我心里踏实多了，等我发完这封跟进邮件，请你喝杯冰美式！",
+          "ipa": "Zhēn de jiǎ de? Tīng nǐ zhème yì shuō wǒ xīnlǐ tāshi duō le, děng wǒ fāwán zhè fēng gēnjìn yóujiàn, qǐng nǐ hē bēi bīng měishì!",
+          "pr": "전 더 지아 더? 팅 니 쩌머 이 수어 워 신리 타스 뚜어 러, 덩 워 파완 쩌 펑 건진 여우지엔, 칭 니 허 베이 빙 메이스!",
+          "tip": "`踏实`은 불안이 가시고 마음이 놓여 '든든하고 편안하다'는 뜻이고, `跟进邮件`은 후속 확인 메일입니다.",
+          "as": 192.242,
+          "ae": 199.825,
+          "blocks": [
+            {
+              "as": 192.252,
+              "ae": 193.142,
+              "en": "真的假的？"
+            },
+            {
+              "as": 193.637,
+              "ae": 196.117,
+              "en": "听你这么一说我心里踏实多了，"
+            },
+            {
+              "as": 196.424,
+              "ae": 198.217,
+              "en": "等我发完这封跟进邮件，"
+            },
+            {
+              "as": 198.387,
+              "ae": 199.785,
+              "en": "请你喝杯冰美式！"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "와, 그 말 딱 제 취향이네요, 다만 노트북이 제트기처럼 이륙하기 전에 아까 그 탭 절반은 꼭 닫고 오세요.",
+          "text": "这才对嘛，不过在你的电脑像喷气式飞机一样起飞之前，记得先把一半的标签页关掉。",
+          "ipa": "Zhè cái duì ma, búguò zài nǐ de diànnǎo xiàng pēnqìshì fēijī yíyàng qǐfēi zhīqián, jìde xiān bǎ yíbàn de biāoqiānyè guāndiào.",
+          "pr": "쩌 차이 뚜이 마, 부꿔 자이 니 더 띠엔나오 시앙 펀치스 페이지 이양 치페이 즈치엔, 지더 시엔 바 이반 더 뱌오치엔예 꽌땨오.",
+          "tip": "`这才对嘛`는 상대의 제안을 반기며 '이제야 말이 통하네·바로 그거지'라고 호응하는 유쾌한 표현입니다.",
+          "as": 200.33,
+          "ae": 207.188,
+          "blocks": [
+            {
+              "as": 200.34,
+              "ae": 201.305,
+              "en": "这才对嘛，"
+            },
+            {
+              "as": 201.725,
+              "ae": 203.098,
+              "en": "不过在你的电脑像"
+            },
+            {
+              "as": 203.099,
+              "ae": 204.955,
+              "en": "喷气式飞机一样起飞之前，"
+            },
+            {
+              "as": 205.375,
+              "ae": 207.148,
+              "en": "记得先把一半的标签页关掉。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "마야",
+          "gender": "f",
+          "ko": "콜이에요, 지금 바로 재부팅하고 첨부파일도 두 번씩 꼼꼼히 확인한 뒤에 10분 후에 휴게실로 갈게요.",
+          "text": "一言为定，我现在就重启电脑，仔细核对两遍附件，十分钟后咱们茶水间见。",
+          "ipa": "Yìyánwéidìng, wǒ xiànzài jiù chóngqǐ diànnǎo, zǐxì héduì liǎng biàn fùjiàn, shí fēnzhōng hòu zánmen cháshuǐjiān jiàn.",
+          "pr": "이옌웨이딩, 워 시엔자이 지우 총치 띠엔나오, 쯔시 허뚜이 량 비엔 푸지엔, 스 펀종 허우 잔먼 차수이지엔 지엔.",
+          "tip": "`一言为定`은 '약속 확정(콜!)'이라는 성어이고, `茶水间`은 회사 내 커피와 물이 있는 휴게실입니다.",
+          "as": 207.986,
+          "ae": 215.319,
+          "blocks": [
+            {
+              "as": 207.996,
+              "ae": 208.849,
+              "en": "一言为定，"
+            },
+            {
+              "as": 209.081,
+              "ae": 210.899,
+              "en": "我现在就重启电脑，"
+            },
+            {
+              "as": 211.168,
+              "ae": 212.824,
+              "en": "仔细核对两遍附件，"
+            },
+            {
+              "as": 213.056,
+              "ae": 215.279,
+              "en": "十分钟后咱们茶水间见。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "샘",
+          "gender": "m",
+          "ko": "좋아요, 천천히 정리하고 오세요, 그나저나 월요일 대소동 속에서도 우리 이번 프레젠테이션 진짜 멋지게 해냈어요.",
+          "text": "没问题，你慢慢弄不着急，话说回来，周一早上这么一通鸡飞狗跳，咱们这场汇报还是拿捏得死死的。",
+          "ipa": "Méi wèntí, nǐ mànmàn nòng bù zháojí, huàshuō huílái, zhōuyī zǎoshang zhème yì tōng jīfēi-gǒutiào, zánmen zhè chǎng huìbào háishì nāniē de sǐsǐde.",
+          "pr": "메이 원티, 니 만만 농 부 자오지, 화수어 후이라이, 저우이 자오상 쩌머 이 통 지페이거우탸오, 잔먼 쩌 창 후이바오 하이스 나니에 더 쓰쓰더.",
+          "tip": "`鸡飞狗跳`는 아수라장 같은 소동을, `拿捏得死死的`는 상황을 완벽히 장악해 멋지게 해냈음을 유쾌하게 뜻합니다.",
+          "as": 215.834,
+          "ae": 224.354,
+          "blocks": [
+            {
+              "as": 215.844,
+              "ae": 218.034,
+              "en": "没问题，你慢慢弄不着急，"
+            },
+            {
+              "as": 218.279,
+              "ae": 219.059,
+              "en": "话说回来，"
+            },
+            {
+              "as": 219.392,
+              "ae": 221.434,
+              "en": "周一早上这么一通鸡飞狗跳，"
+            },
+            {
+              "as": 221.742,
+              "ae": 223.302,
+              "en": "咱们这场汇报还是"
+            },
+            {
+              "as": 223.303,
+              "ae": 224.314,
+              "en": "拿捏得死死的。"
             }
           ]
         }

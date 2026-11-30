@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/traveler_05_en.mp3",
-      "audioDuration": 49.97,
+      "audioDuration": 170.78,
       "lines": [
         {
           "ep": "#01",
@@ -324,12 +324,707 @@
               "en": "if you get worse."
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "그럴 일이 없길 바라지만, 혹시 모르니 근처에 예약 없이 갈 수 있는 클리닉도 있나요?",
+          "text": "Fingers crossed I won't need one, but is there a walk-in clinic nearby just in case?",
+          "ipa": "/ˈfɪŋɡərz ˈkrɔːst aɪ woʊnt ˈniːd wʌn bʌt ɪz ðɛr ə ˈwɔːk ɪn ˈklɪnɪk ˈnɪrbaɪ dʒʌst ɪn ˈkeɪs/",
+          "pr": "핑거즈 크로스트 아이 원트 니드 원, 버 디제어 러 워킨 클리닉 니어바이 저스틴 케이스?",
+          "tip": "'Fingers crossed'(행운을 빌며)와 'walk-in clinic'(예약 없는 병원) 표현이 자연스럽습니다.",
+          "as": 50.018,
+          "ae": 54.438,
+          "blocks": [
+            {
+              "as": 50.028,
+              "ae": 51.63,
+              "en": "Fingers crossed I won't need one,"
+            },
+            {
+              "as": 51.9,
+              "ae": 52.774,
+              "en": "but is there a walk-in"
+            },
+            {
+              "as": 52.775,
+              "ae": 54.398,
+              "en": "clinic nearby just in case?"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "네, 두 블록만 내려가시면 바로 나오는데, 점심시간만 피하면 금방 진료를 보실 수 있어요.",
+          "text": "Yes, there's one just two blocks down, and you'll get right in if you skip the lunch rush.",
+          "ipa": "/ˈjɛs ðɛrz ˈwʌn dʒʌst ˈtuː blɑːks ˈdaʊn ənd jʊl ˈɡɛt ˈraɪt ˈɪn ɪf jə ˈskɪp ðə ˈlʌntʃ rʌʃ/",
+          "pr": "예스, 데어즈 원 저스트 투 블락스 다운, 앤 율 겟 라이린 이퓨 스킵 더 런치 러쉬.",
+          "tip": "'get right in'(바로 진료받다)의 'right in'은 플랩T 연음 '라이린', 'if you'는 '이퓨'로 약화됩니다.",
+          "as": 54.746,
+          "ae": 59.791,
+          "blocks": [
+            {
+              "as": 54.756,
+              "ae": 57.158,
+              "en": "Yes, there's one just two blocks down,"
+            },
+            {
+              "as": 57.316,
+              "ae": 58.064,
+              "en": "and you'll get right"
+            },
+            {
+              "as": 58.065,
+              "ae": 59.751,
+              "en": "in if you skip the lunch rush."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "다행이네요. 그런데 오후 회의 때문에 커피를 마셔야 할 것 같은데, 이 약 먹고 마셔도 될까요?",
+          "text": "That's a relief, though I'll probably need coffee for my afternoon meetings—is it okay to have some?",
+          "ipa": "/ˈðæts ə rɪˈliːf ðoʊ aɪl ˈprɑːbəbli niːd ˈkɔːfi fər maɪ ˌæftərˈnuːn ˈmiːtɪŋz ɪz ɪt oʊˈkeɪ tə ˈhæv sʌm/",
+          "pr": "댓서 릴리프, 도우 아일 프라버블리 니드 커피 퍼 마이 애프터눈 미링즈, 이짓 오케이 러 해브 썸?",
+          "tip": "'That's a relief'(다행이다)로 안도감을 나타내고, 'to have'는 '러 해브'로 가볍게 약화됩니다.",
+          "as": 60.098,
+          "ae": 65.231,
+          "blocks": [
+            {
+              "as": 60.108,
+              "ae": 61.011,
+              "en": "That's a relief,"
+            },
+            {
+              "as": 61.218,
+              "ae": 62.616,
+              "en": "though I'll probably need coffee"
+            },
+            {
+              "as": 62.617,
+              "ae": 63.948,
+              "en": "for my afternoon meetings"
+            },
+            {
+              "as": 64.093,
+              "ae": 64.566,
+              "en": "is it okay"
+            },
+            {
+              "as": 64.567,
+              "ae": 65.191,
+              "en": "to have some?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "카페인이 위를 자극해서 속이 더 쓰릴 수 있으니, 오늘은 꼭 피하시고 따뜻한 물을 드세요.",
+          "text": "I'd definitely skip the caffeine today since it'll irritate your stomach and make the nausea act up again.",
+          "ipa": "/aɪd ˈdɛfɪnətli ˈskɪp ðə kæˈfiːn təˈdeɪ sɪns ɪtəl ˈɪrɪteɪt jər ˈstʌmək ənd ˈmeɪk ðə ˈnɔːziə ˈækt ʌp əˈɡɛn/",
+          "pr": "아잇 데피넛리 스킵 더 캐핀 투데이, 신시럴 이리테잇 여 스터먹 앤 메익 더 노지아 액텁 어겐.",
+          "tip": "'skip the caffeine'(카페인을 피하다)과 'act up'(증상이 도지다) 구동사가 핵심 표현입니다.",
+          "as": 65.522,
+          "ae": 71.442,
+          "blocks": [
+            {
+              "as": 65.532,
+              "ae": 67.353,
+              "en": "I'd definitely skip the caffeine"
+            },
+            {
+              "as": 67.354,
+              "ae": 69.568,
+              "en": "today since it'll irritate your stomach"
+            },
+            {
+              "as": 69.58,
+              "ae": 70.753,
+              "en": "and make the nausea act"
+            },
+            {
+              "as": 70.754,
+              "ae": 71.402,
+              "en": "up again."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 하마터면 회의실 가기 전에 아이스 아메리카노를 살 뻔했네요. 대신 전해질 음료나 생강차도 여기서 파나요?",
+          "text": "Whew, I almost grabbed an iced coffee on my way in—do you sell electrolyte packets or ginger tea here?",
+          "ipa": "/ˈhwuː aɪ ˈɔːlmoʊst ˈɡræbd ən ˈaɪst ˈkɔːfi ɑːn maɪ weɪ ˈɪn duː jə ˈsɛl ɪˈlɛktrəlaɪt ˈpækɪts ɔːr ˈdʒɪndʒər ˈtiː hɪr/",
+          "pr": "휴, 아이 올모스트 그랩던 아이스트 커피 온 마이 웨인, 두유 셀 일렉트롤라잇 패킷츠 오어 진저 티 히어?",
+          "tip": "'on my way in'(들어오는 길에)과 'grabbed an' 연음 '그랩던'에 유의하세요.",
+          "as": 71.738,
+          "ae": 77.346,
+          "blocks": [
+            {
+              "as": 71.748,
+              "ae": 73.669,
+              "en": "Whew, I almost grabbed an iced"
+            },
+            {
+              "as": 73.67,
+              "ae": 74.751,
+              "en": "coffee on my way in"
+            },
+            {
+              "as": 74.933,
+              "ae": 76.344,
+              "en": "do you sell electrolyte packets"
+            },
+            {
+              "as": 76.345,
+              "ae": 77.305,
+              "en": "or ginger tea here?"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "바로 저기 3번 통로에 포도당 전해질 가루가 있어요. 미지근한 물에 타서 천천히 조금씩 드시면 됩니다.",
+          "text": "Right over in aisle three, we carry oral rehydration salts—just stir a packet into warm water and sip slowly.",
+          "ipa": "/ˈraɪt ˈoʊvər ɪn ˈaɪl ˈθriː wiː ˈkæri ˈɔːrəl ˌriːhaɪˈdreɪʃən ˈsɔːlts dʒʌst ˈstɜːr ə ˈpækɪt ɪntə ˈwɔːrm ˈwɔːtər ənd ˈsɪp ˈsloʊli/",
+          "pr": "라이로버 린 아일 쓰리, 위 캐리 오럴 리하이드레이션 솔츠—저스 스터러 패킷 인투 웜 워러 앤 십 슬로울리.",
+          "tip": "'aisle'(통로)은 묵음 s 때문에 '아일'로 발음하며, 'carry'(구비해 팔다)와 'sip'(홀짝이다)을 익히세요.",
+          "as": 77.642,
+          "ae": 85.075,
+          "blocks": [
+            {
+              "as": 77.652,
+              "ae": 79.192,
+              "en": "Right over in aisle three,"
+            },
+            {
+              "as": 79.362,
+              "ae": 81.392,
+              "en": "we carry oral rehydration salts"
+            },
+            {
+              "as": 81.65,
+              "ae": 82.635,
+              "en": "just stir a packet"
+            },
+            {
+              "as": 82.636,
+              "ae": 83.794,
+              "en": "into warm water"
+            },
+            {
+              "as": 83.812,
+              "ae": 85.034,
+              "en": "and sip slowly."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 계산하기 전에 여쭤볼 게 있는데, 혹시 약물 알레르기나 지금 드시고 계신 다른 약은 없으신가요?",
+          "text": "Oh, before I ring you up, do you have any drug allergies or take any daily medications?",
+          "ipa": "/ˈoʊ bɪˈfɔːr aɪ ˈrɪŋ jʊ ˈʌp duː jə ˈhæv ˌɛni ˈdrʌɡ ˈælərdʒiz ɔːr ˈteɪk ˌɛni ˈdeɪli ˌmɛdɪˈkeɪʃənz/",
+          "pr": "오, 비포어 라이 링유업, 두유 해브 에니 드러그 알러지즈 오어 테익 에니 데일리 메디케이션즈?",
+          "tip": "'ring someone up'(계산해 주다)은 매장 필수 구동사이며, 'ring you up'은 '링유업'으로 연음됩니다.",
+          "as": 85.37,
+          "ae": 90.902,
+          "blocks": [
+            {
+              "as": 85.38,
+              "ae": 87.157,
+              "en": "Oh, before I ring you up,"
+            },
+            {
+              "as": 87.39,
+              "ae": 88.113,
+              "en": "do you have any drug"
+            },
+            {
+              "as": 88.114,
+              "ae": 90.862,
+              "en": "allergies or take any daily medications?"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알레르기는 없고 아침에 종합비타민만 먹었어요. 혹시 밤에 열이 더 오르면 해열제를 하나 더 먹어도 될까요?",
+          "text": "No allergies, just a multivitamin this morning—can I take an extra fever reducer tonight if my fever spikes?",
+          "ipa": "/ˈnoʊ ˈælərdʒiz dʒʌst ə ˌmʌltiˈvaɪtəmɪn ðɪs ˈmɔːrnɪŋ kæn aɪ ˈteɪk ən ˈɛkstrə ˈfiːvər rɪˈduːsər təˈnaɪt ɪf maɪ ˈfiːvər ˈspaɪks/",
+          "pr": "노 알러지즈, 저스터 멀티바이러민 디스 모닝—캐나이 테이컨 엑스트라 피버 리듀서 투나잇 이프 마이 피버 스파익스?",
+          "tip": "'fever spikes'(열이 치솟다)는 자주 쓰이는 표현이며, 'multivitamin'의 t는 약한 '러'처럼 발음됩니다.",
+          "as": 91.202,
+          "ae": 97.184,
+          "blocks": [
+            {
+              "as": 91.212,
+              "ae": 92.164,
+              "en": "No allergies,"
+            },
+            {
+              "as": 92.284,
+              "ae": 93.802,
+              "en": "just a multivitamin this morning"
+            },
+            {
+              "as": 93.997,
+              "ae": 94.908,
+              "en": "can I take an extra"
+            },
+            {
+              "as": 94.909,
+              "ae": 95.995,
+              "en": "fever reducer tonight"
+            },
+            {
+              "as": 95.996,
+              "ae": 97.144,
+              "en": "if my fever spikes?"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "절대 안 됩니다! 이 약에 이미 해열 성분이 들어 있어서, 다른 진통해열제를 겹쳐 드시면 과다 복용이 돼요.",
+          "text": "Definitely don't double up on those, because this already contains a pain reliever and you could accidentally overdose.",
+          "ipa": "/ˈdɛfɪnətli ˈdoʊnt ˈdʌbəl ˈʌp ɑːn ˈðoʊz bɪˈkɔːz ðɪs ɔːlˈrɛdi kənˈteɪnz ə ˈpeɪn rɪˈliːvər ənd jʊ kʊd ˌæksɪˈdɛntəli ˌoʊvərˈdoʊs/",
+          "pr": "데피넛리 돈트 더블업 온 도우즈, 비커즈 디스 올레디 컨테인저 페인 릴리버 앤 유 쿧 액시덴털리 오버도스.",
+          "tip": "'double up on'(중복 복용하다) 구동사는 '더블업 온'으로 연음하고, 'overdose'는 과다 복용입니다.",
+          "as": 97.49,
+          "ae": 104.085,
+          "blocks": [
+            {
+              "as": 97.5,
+              "ae": 99.215,
+              "en": "Definitely don't double up on those,"
+            },
+            {
+              "as": 99.422,
+              "ae": 101.283,
+              "en": "because this already contains a pain"
+            },
+            {
+              "as": 101.284,
+              "ae": 104.045,
+              "en": "reliever and you could accidentally overdose."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 안 여쭤봤으면 큰일 날 뻔했네요! 혹시 호텔에서 체온을 재볼 수 있게 디지털 체온계도 하나 주시겠어요?",
+          "text": "Good thing I asked before taking anything else—could I grab a digital thermometer to keep in my hotel room too?",
+          "ipa": "/ˈɡʊd ˈθɪŋ aɪ ˈæskt bɪˈfɔːr ˈteɪkɪŋ ˌɛniθɪŋ ˈɛls kʊd aɪ ˈɡræb ə ˈdɪdʒɪtəl θərˈmɑːmɪtər tə ˈkiːp ɪn maɪ hoʊˈtɛl ˈruːm tuː/",
+          "pr": "굿 띵 아이 애스크트 비포어 테이킹 에니띵 엘스—쿠다이 그래버 디지털 써마미러 투 키핀 마이 호우텔 룸 투?",
+          "tip": "'Good thing I asked'(물어보길 잘했다)는 회화 만능 문구이고, 'thermometer'의 th는 무성음입니다.",
+          "as": 104.378,
+          "ae": 109.948,
+          "blocks": [
+            {
+              "as": 104.388,
+              "ae": 105.271,
+              "en": "Good thing I asked"
+            },
+            {
+              "as": 105.272,
+              "ae": 106.69,
+              "en": "before taking anything else"
+            },
+            {
+              "as": 106.885,
+              "ae": 107.871,
+              "en": "could I grab a digital"
+            },
+            {
+              "as": 107.872,
+              "ae": 108.771,
+              "en": "thermometer to keep"
+            },
+            {
+              "as": 108.772,
+              "ae": 109.908,
+              "en": "in my hotel room too?"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "여기 있어요. 만약 클리닉에 가시게 되면 보험 청구할 때 진단서도 꼭 챙기셔야 서류가 통과됩니다.",
+          "text": "Here you go, and if you end up visiting the clinic, make sure you request a doctor's note for your claim.",
+          "ipa": "/ˈhɪr jə ˈɡoʊ ənd ɪf jʊ ˈɛnd ʌp ˈvɪzɪtɪŋ ðə ˈklɪnɪk ˈmeɪk ˈʃʊr jə rɪˈkwɛst ə ˈdɑːktərz ˈnoʊt fər jər ˈkleɪm/",
+          "pr": "히어 유 고우, 앤 디퓨 엔덥 비지링 더 클리닉, 메익 슈어 유 리퀘스터 닥터즈 노웃 퍼 여 클레임.",
+          "tip": "'end up -ing'(결국 ~하게 되다)과 'doctor's note'(진단서/소견서)를 함께 익히면 활용도가 높습니다.",
+          "as": 110.258,
+          "ae": 116.028,
+          "blocks": [
+            {
+              "as": 110.268,
+              "ae": 111.07,
+              "en": "Here you go,"
+            },
+            {
+              "as": 111.19,
+              "ae": 112.051,
+              "en": "and if you end up"
+            },
+            {
+              "as": 112.052,
+              "ae": 112.958,
+              "en": "visiting the clinic,"
+            },
+            {
+              "as": 113.29,
+              "ae": 114.901,
+              "en": "make sure you request a doctor's"
+            },
+            {
+              "as": 114.902,
+              "ae": 115.988,
+              "en": "note for your claim."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "정말 꿀팁이네요! 제 회의가 여섯 시쯤 끝나는데, 그 클리닉은 평일 저녁에도 늦게까지 문을 여나요?",
+          "text": "That's such a helpful tip—my meetings wrap up around six, so does that clinic stay open late on weekdays?",
+          "ipa": "/ˈðæts ˈsʌtʃ ə ˈhɛlpfəl ˈtɪp maɪ ˈmiːtɪŋz ˈræp ʌp əˈraʊnd ˈsɪks soʊ dəz ˈðæt ˈklɪnɪk ˈsteɪ ˈoʊpən ˈleɪt ɑːn ˈwiːkdeɪz/",
+          "pr": "댓츠 서처 헬프풀 팁—마이 미링즈 래펍 어라운드 식스, 소우 더즈 댓 클리닉 스테이 오픈 레잇 온 윅데이즈?",
+          "tip": "'wrap up'(마무리하다)과 'stay open late'(늦게까지 문을 열다)는 비즈니스·일상 모두에서 쓰입니다.",
+          "as": 116.33,
+          "ae": 122.5,
+          "blocks": [
+            {
+              "as": 116.34,
+              "ae": 117.617,
+              "en": "That's such a helpful tip"
+            },
+            {
+              "as": 117.937,
+              "ae": 119.755,
+              "en": "my meetings wrap up around six,"
+            },
+            {
+              "as": 120.0,
+              "ae": 121.098,
+              "en": "so does that clinic stay"
+            },
+            {
+              "as": 121.099,
+              "ae": 122.46,
+              "en": "open late on weekdays?"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "평일엔 아홉 시까지 진료해요. 몸이 안 좋으실 때 헤매지 않도록 약 봉투 뒤에 주소랑 번호를 적어 드릴게요.",
+          "text": "They're open until nine on weekdays, and I'll jot their address and number on your bag so you won't get lost.",
+          "ipa": "/ðɛr ˈoʊpən ənˈtɪl ˈnaɪn ɑːn ˈwiːkdeɪz ənd aɪl ˈdʒɑːt ðɛr ˈædrɛs ənd ˈnʌmbər ɑːn jər ˈbæɡ soʊ jʊ ˈwoʊnt ˈɡɛt ˈlɔːst/",
+          "pr": "데어 로픈 언틸 나인 온 윅데이즈, 앤 아일 잩 데어 래드레스 앤 넘버 온 여 백 소우 유 원트 겟 로스트.",
+          "tip": "'jot ~ on'(재빨리 메모하다)은 짧은 메모에 딱 맞으며, 'open until'은 '오프넌틸'로 연음됩니다.",
+          "as": 122.81,
+          "ae": 128.93,
+          "blocks": [
+            {
+              "as": 122.82,
+              "ae": 124.747,
+              "en": "They're open until nine on weekdays,"
+            },
+            {
+              "as": 124.955,
+              "ae": 126.253,
+              "en": "and I'll jot their address"
+            },
+            {
+              "as": 126.254,
+              "ae": 127.422,
+              "en": "and number on your bag"
+            },
+            {
+              "as": 127.53,
+              "ae": 128.89,
+              "en": "so you won't get lost."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "이렇게까지 신경 써 주셔서 벌써 좀 나아진 기분이에요. 솔직히 당장 호텔 침대로 기어들어가고 싶지만요.",
+          "text": "I already feel half-cured just from how kind you're being, even though I'd love to crawl straight back into bed.",
+          "ipa": "/aɪ ɔːlˈrɛdi ˈfiːl ˈhæf ˈkjʊrd dʒʌst frʌm haʊ ˈkaɪnd jʊr ˈbiːɪŋ ˈiːvən ðoʊ aɪd ˈlʌv tə ˈkrɔːl ˈstreɪt ˈbæk ɪntə ˈbɛd/",
+          "pr": "아이 올레디 필 해프 큐어드 저스트 프럼 하우 카인드 유어 비잉, 이븐 도우 아잇 러브 투 크롤 스트레이트 백 인투 베드.",
+          "tip": "'feel half-cured'(반쯤 나은 기분이다)와 'crawl back into bed'(침대로 기어들어가다)가 유머러스합니다.",
+          "as": 129.242,
+          "ae": 134.512,
+          "blocks": [
+            {
+              "as": 129.252,
+              "ae": 131.135,
+              "en": "I already feel half-cured just from how"
+            },
+            {
+              "as": 131.136,
+              "ae": 131.929,
+              "en": "kind you're being,"
+            },
+            {
+              "as": 132.124,
+              "ae": 132.923,
+              "en": "even though I'd love"
+            },
+            {
+              "as": 132.924,
+              "ae": 134.472,
+              "en": "to crawl straight back into bed."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "출장 오신 분들은 다들 끄떡없는 척 버티시죠. 오늘 밤에 푹 쉬셔야 내일 거뜬하게 회복되실 거예요.",
+          "text": "Business travelers always try to tough it out, but getting solid rest tonight will help you bounce back tomorrow.",
+          "ipa": "/ˈbɪznəs ˈtrævələrz ˈɔːlweɪz ˈtraɪ tə ˈtʌf ɪt ˈaʊt bʌt ˈɡɛtɪŋ ˈsɑːlɪd ˈrɛst təˈnaɪt wɪl ˈhɛlp jə ˈbaʊns ˈbæk təˈmɑːroʊ/",
+          "pr": "비즈니스 트래블러즈 올웨이즈 트라이 투 터피라우트, 벗 게링 솔리드 레스트 투나잇 윌 헬퓨 바운스 백 투마로우.",
+          "tip": "'tough it out'(버티다)은 '터피라우트'로 연음하고, 'bounce back'(거뜬히 회복하다)도 자주 쓰입니다.",
+          "as": 134.81,
+          "ae": 140.843,
+          "blocks": [
+            {
+              "as": 134.82,
+              "ae": 136.578,
+              "en": "Business travelers always try"
+            },
+            {
+              "as": 136.579,
+              "ae": 137.31,
+              "en": "to tough it out,"
+            },
+            {
+              "as": 137.53,
+              "ae": 139.078,
+              "en": "but getting solid rest tonight"
+            },
+            {
+              "as": 139.079,
+              "ae": 140.803,
+              "en": "will help you bounce back tomorrow."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "맞아요, 말씀대로 오늘 발표만 빠르게 마치고 바로 호텔로 돌아가서 수분 보충하고 푹 잘게요.",
+          "text": "You're completely right—I'll wrap up my presentation quickly and head straight back to rehydrate and crash early.",
+          "ipa": "/jʊr kəmˈpliːtli ˈraɪt aɪl ˈræp ʌp maɪ ˌprɛzənˈteɪʃən ˈkwɪkli ənd ˈhɛd ˈstreɪt ˈbæk tə ˌriːˈhaɪdreɪt ənd ˈkræʃ ˈɜːrli/",
+          "pr": "유어 컴플리틀리 라잇—아일 래펍 마이 프레젠테이션 퀵클리 앤 헤드 스트레이트 백 투 리하이드레잇 앤 크래쉬 얼리.",
+          "tip": "'head straight back'(곧장 돌아가다)과 'crash'(곯아떨어지다/자다)는 구어체에서 자주 쓰입니다.",
+          "as": 141.146,
+          "ae": 147.191,
+          "blocks": [
+            {
+              "as": 141.156,
+              "ae": 142.309,
+              "en": "You're completely right"
+            },
+            {
+              "as": 142.679,
+              "ae": 144.002,
+              "en": "I'll wrap up my presentation"
+            },
+            {
+              "as": 144.003,
+              "ae": 145.439,
+              "en": "quickly and head straight back"
+            },
+            {
+              "as": 145.44,
+              "ae": 147.151,
+              "en": "to rehydrate and crash early."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 첫 번째 약을 드시기 전에 바로 옆 빵집에서 담백한 크래커나 토스트라도 조금 드시고 복용하세요.",
+          "text": "Also, grab some plain crackers or toast from the bakery next door before taking your very first dose.",
+          "ipa": "/ˈɔːlsoʊ ˈɡræb sʌm ˈpleɪn ˈkrækərz ɔːr ˈtoʊst frʌm ðə ˈbeɪkəri ˈnɛkst ˈdɔːr bɪˈfɔːr ˈteɪkɪŋ jər ˈvɛri ˈfɜːrst ˈdoʊs/",
+          "pr": "올소우, 그랩 썸 플레인 크래커즈 오어 토우스트 프럼 더 베이커리 넥스트 도어 비포어 테이킹 여 베리 퍼스트 도우스.",
+          "tip": "'plain crackers'(담백한 크래커)와 'first dose'(첫 복용분)를 쓰며 앞서 안내한 식후 복용과 이어집니다.",
+          "as": 147.482,
+          "ae": 153.377,
+          "blocks": [
+            {
+              "as": 147.492,
+              "ae": 149.588,
+              "en": "Also, grab some plain crackers"
+            },
+            {
+              "as": 149.589,
+              "ae": 150.788,
+              "en": "or toast from the bakery"
+            },
+            {
+              "as": 150.789,
+              "ae": 153.337,
+              "en": "next door before taking your very first dose."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알겠습니다, 바로 들를게요! 발표하는 도중에 배에서 꼬르륵 소리가 나거나 속이 뒤틀리면 정말 민망하잖아요.",
+          "text": "Will do! The last thing I want is my stomach rumbling or cramping up right in the middle of my pitch.",
+          "ipa": "/ˈwɪl ˈduː ðə ˈlæst ˈθɪŋ aɪ ˈwɑːnt ɪz maɪ ˈstʌmək ˈrʌmblɪŋ ɔːr ˈkræmpɪŋ ˈʌp ˈraɪt ɪn ðə ˈmɪdəl əv maɪ ˈpɪtʃ/",
+          "pr": "윌 두! 더 라스트 띵 아이 원트 이즈 마이 스터먹 럼블링 오어 크램핑업 라이린 더 미들 러브 마이 피치.",
+          "tip": "'The last thing I want is~'(가장 피하고 싶은 일) 구문과 'rumble'(꼬르륵거리다)을 익히세요.",
+          "as": 153.674,
+          "ae": 158.957,
+          "blocks": [
+            {
+              "as": 153.684,
+              "ae": 154.262,
+              "en": "Will do!"
+            },
+            {
+              "as": 154.544,
+              "ae": 155.517,
+              "en": "The last thing I want"
+            },
+            {
+              "as": 155.518,
+              "ae": 156.653,
+              "en": "is my stomach rumbling"
+            },
+            {
+              "as": 156.657,
+              "ae": 157.742,
+              "en": "or cramping up right"
+            },
+            {
+              "as": 157.743,
+              "ae": 158.917,
+              "en": "in the middle of my pitch."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "오후 미팅 잘 마치시길 바랄게요. 내일 아침엔 창백한 얼굴로 다시 여기 오실 일 없기를 진심으로 바랍니다!",
+          "text": "Best of luck with your meetings this afternoon—I really hope I don't see you back here looking pale tomorrow morning!",
+          "ipa": "/ˈbɛst əv ˈlʌk wɪð jər ˈmiːtɪŋz ðɪs ˌæftərˈnuːn aɪ ˈrɪli ˈhoʊp aɪ ˈdoʊnt ˈsiː jə ˈbæk ˈhɪr ˈlʊkɪŋ ˈpeɪl təˈmɑːroʊ ˈmɔːrnɪŋ/",
+          "pr": "베스텁 럭 윗 여 미링즈 디스 애프터눈—아이 릴리 호우파이 돈트 시유 백 히어 루킹 페일 투마로우 모닝!",
+          "tip": "'Best of luck with~'(~에 행운을 빌어요)로 응원하고, 'looking pale'(창백해 보이며) 분사구문을 씁니다.",
+          "as": 159.266,
+          "ae": 165.136,
+          "blocks": [
+            {
+              "as": 159.276,
+              "ae": 159.934,
+              "en": "Best of luck"
+            },
+            {
+              "as": 159.935,
+              "ae": 161.391,
+              "en": "with your meetings this afternoon"
+            },
+            {
+              "as": 161.699,
+              "ae": 162.947,
+              "en": "I really hope I don't see"
+            },
+            {
+              "as": 162.948,
+              "ae": 164.147,
+              "en": "you back here looking pale"
+            },
+            {
+              "as": 164.148,
+              "ae": 165.096,
+              "en": "tomorrow morning!"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "타지에서 이렇게 따뜻하게 챙겨 주셔서 정말 감사해요. 귀국행 비행기 타기 전엔 꼭 말끔히 나아져 있을게요!",
+          "text": "Thank you so much for taking such good care of me far from home—I'll be back in top shape soon!",
+          "ipa": "/ˈθæŋk jə ˈsoʊ ˈmʌtʃ fər ˈteɪkɪŋ ˈsʌtʃ ˈɡʊd ˈkɛr əv miː ˈfɑːr frʌm ˈhoʊm aɪl bi ˈbæk ɪn ˈtɑːp ˈʃeɪp ˈsuːn/",
+          "pr": "땡큐 소우 머치 퍼 테이킹 서치 굿 케어러브 미 파 프럼 호움—아일 비 백 인 탑 셰입 순!",
+          "tip": "'take good care of'(잘 돌보다)는 '케어러브'로 이어지고, 'in top shape'(최상의 컨디션)로 마무리합니다.",
+          "as": 165.434,
+          "ae": 170.542,
+          "blocks": [
+            {
+              "as": 165.444,
+              "ae": 166.352,
+              "en": "Thank you so much"
+            },
+            {
+              "as": 166.353,
+              "ae": 167.452,
+              "en": "for taking such good care"
+            },
+            {
+              "as": 167.453,
+              "ae": 168.509,
+              "en": "of me far from home"
+            },
+            {
+              "as": 168.842,
+              "ae": 169.365,
+              "en": "I'll be back"
+            },
+            {
+              "as": 169.366,
+              "ae": 170.502,
+              "en": "in top shape soon!"
+            }
+          ]
         }
       ]
     },
     "ja": {
       "audio": "audio/traveler_05_ja.mp3",
-      "audioDuration": 66.86,
+      "audioDuration": 247.92,
       "lines": [
         {
           "ep": "#01",
@@ -620,12 +1315,727 @@
               "en": "受診してください。"
             }
           ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "그럴 일이 없길 바라지만, 혹시 모르니 근처에 예약 없이 갈 수 있는 클리닉도 있나요?",
+          "text": "そうならないのを祈りますが、念のため予約なしで診てもらえるクリニックも近くにありますか。",
+          "ipa": "そう ならない のを いのりますが、ねんのため よやく なしで みてもらえる クリニックも ちかくに ありますか。",
+          "pr": "소오 나라나이 노오 이노리마스가, 넨노타메 요야쿠 나시데 미테모라에루 쿠리닛쿠모 치카쿠니 아리마스카.",
+          "tip": "'念のため'(만약을 위해)와 '診てもらう'(진료받다) 조합으로 정중하게 묻는 실전 표현입니다.",
+          "as": 66.914,
+          "ae": 72.596,
+          "blocks": [
+            {
+              "as": 66.924,
+              "ae": 68.551,
+              "en": "そうならないのを祈りますが、"
+            },
+            {
+              "as": 68.959,
+              "ae": 70.776,
+              "en": "念のため予約なしで診てもらえる"
+            },
+            {
+              "as": 70.776,
+              "ae": 72.556,
+              "en": "クリニックも近くにありますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "네, 두 블록만 내려가시면 바로 나오는데, 점심시간만 피하면 금방 진료를 보실 수 있어요.",
+          "text": "はい、二ブロック先を曲がったところにあって、お昼休みの混雑さえ避ければすぐ診てもらえますよ。",
+          "ipa": "はい、にブロック さきを まがった ところに あって、おひるやすみの こんざつさえ さければ すぐ みてもらえますよ。",
+          "pr": "하이, 니부롯쿠 사키오 마갓타 토코로니 앗테, 오히루야스미노 콘자쓰사에 사케레바 스구 미테모라에마스요.",
+          "tip": "'～さえ～ば'(~만 하면) 구문으로 조건을 좁히고, 'すぐ'(금방)를 붙여 안심시키는 회화체입니다.",
+          "as": 73.347,
+          "ae": 80.404,
+          "blocks": [
+            {
+              "as": 73.357,
+              "ae": 75.015,
+              "en": "はい、二ブロック先を"
+            },
+            {
+              "as": 75.016,
+              "ae": 76.472,
+              "en": "曲がったところにあって、"
+            },
+            {
+              "as": 76.617,
+              "ae": 78.64,
+              "en": "お昼休みの混雑さえ避けれ"
+            },
+            {
+              "as": 78.641,
+              "ae": 80.364,
+              "en": "ばすぐ診てもらえますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "다행이네요. 그런데 오후 회의 때문에 커피를 마셔야 할 것 같은데, 이 약 먹고 마셔도 될까요?",
+          "text": "それは安心しました。ところで午後の会議のためにコーヒーを飲みたいんですが、この薬と一緒でも大丈夫ですか。",
+          "ipa": "それは あんしん しました。ところで ごごの かいぎの ために コーヒーを のみたいんですが、この くすりと いっしょでも だいじょうぶ ですか。",
+          "pr": "소레와 안신 시마시타. 토코로데 고고노 카이기노 타메니 코오히오 노미타인데스가, 코노 쿠스리토 잇쇼데모 다이조오부 데스카.",
+          "tip": "'～たいんですが'(~하고 싶은데요)로 조심스레 양해를 구하며 'ところで'(그런데)로 화제를 바꿉니다.",
+          "as": 81.218,
+          "ae": 89.263,
+          "blocks": [
+            {
+              "as": 81.228,
+              "ae": 82.693,
+              "en": "それは安心しました。"
+            },
+            {
+              "as": 83.413,
+              "ae": 85.068,
+              "en": "ところで午後の会議のために"
+            },
+            {
+              "as": 85.1,
+              "ae": 86.655,
+              "en": "コーヒーを飲みたいんですが、"
+            },
+            {
+              "as": 86.875,
+              "ae": 89.223,
+              "en": "この薬と一緒でも大丈夫ですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "카페인이 위를 자극해서 속이 더 쓰릴 수 있으니, 오늘은 꼭 피하시고 따뜻한 물을 드세요.",
+          "text": "カフェインが胃を刺激して吐き気がぶり返すかもしれないので、今日は控えて温かいお湯を飲んでくださいね。",
+          "ipa": "カフェインが いを しげきして はきけが ぶりかえす かもしれないので、きょうは ひかえて あたたかい おゆを のんで くださいね。",
+          "pr": "카훼인가 이오 시게키시테 하키케가 부리카에스 카모시레나이노데, 쿄오와 히카에테 아타타카이 오유오 논데 쿠다사이네.",
+          "tip": "'ぶり返す'(증상이 다시 도지다)와 '控える'(삼가다)는 약국 상담에서 자주 쓰이는 필수 동사입니다.",
+          "as": 90.077,
+          "ae": 97.297,
+          "blocks": [
+            {
+              "as": 90.087,
+              "ae": 92.308,
+              "en": "カフェインが胃を刺激して吐き気が"
+            },
+            {
+              "as": 92.309,
+              "ae": 94.027,
+              "en": "ぶり返すかもしれないので、"
+            },
+            {
+              "as": 94.172,
+              "ae": 96.12,
+              "en": "今日は控えて温かいお湯を"
+            },
+            {
+              "as": 96.121,
+              "ae": 97.257,
+              "en": "飲んでくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 하마터면 회의실 가기 전에 아이스 아메리카노를 살 뻔했네요. 대신 전해질 음료나 생강차도 여기서 파나요?",
+          "text": "あぶない、会議の前にアイスコーヒーを買うところでした。代わりに経口補水液か生姜湯はここで売っていますか。",
+          "ipa": "あぶない、かいぎの まえに アイスコーヒーを かう ところ でした。かわりに けいこうほすいえきか しょうがゆは ここで うっていますか。",
+          "pr": "아부나이, 카이기노 마에니 아이스코오히오 카우 토코로 데시타. 카와리니 케이코오호스이에키카 쇼오가유와 코코데 웃테이마스카.",
+          "tip": "'～するところでした'(하마터면 ~할 뻔했다)와 약국의 '経口補水液'(경구수액제) 어휘가 실용적입니다.",
+          "as": 98.09,
+          "ae": 105.722,
+          "blocks": [
+            {
+              "as": 98.1,
+              "ae": 98.802,
+              "en": "あぶない、"
+            },
+            {
+              "as": 99.06,
+              "ae": 100.665,
+              "en": "会議の前にアイスコーヒーを"
+            },
+            {
+              "as": 100.665,
+              "ae": 101.69,
+              "en": "買うところでした。"
+            },
+            {
+              "as": 102.385,
+              "ae": 104.427,
+              "en": "代わりに経口補水液か生姜湯は"
+            },
+            {
+              "as": 104.46,
+              "ae": 105.682,
+              "en": "ここで売っていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "바로 저기 3번 통로에 포도당 전해질 가루가 있어요. 미지근한 물에 타서 천천히 조금씩 드시면 됩니다.",
+          "text": "すぐそこの三番通路にパウダータイプがありますよ。ぬるま湯に溶かして、少しずつゆっくり飲んでみてくださいね。",
+          "ipa": "すぐ そこの さんばん つうろに パウダータイプが ありますよ。ぬるま湯に とかして、すこしずつ ゆっくり のんで みてくださいね。",
+          "pr": "스구 소코노 산반 츠우로니 파우다아타이푸가 아리마스요. 누루마유니 토카시테, 스코시즈쓰 윳쿠리 논데 미테 쿠다사이네.",
+          "tip": "'ぬるま湯'(미지근한 물)에 '溶かす'(녹이다/타다)와 '少しずつ'(조금씩)로 복용 팁을 안내합니다.",
+          "as": 106.491,
+          "ae": 115.261,
+          "blocks": [
+            {
+              "as": 106.501,
+              "ae": 108.425,
+              "en": "すぐそこの三番通路に"
+            },
+            {
+              "as": 108.436,
+              "ae": 110.153,
+              "en": "パウダータイプがありますよ。"
+            },
+            {
+              "as": 110.961,
+              "ae": 112.353,
+              "en": "ぬるま湯に溶かして、"
+            },
+            {
+              "as": 112.573,
+              "ae": 114.109,
+              "en": "少しずつゆっくり飲んで"
+            },
+            {
+              "as": 114.11,
+              "ae": 115.221,
+              "en": "みてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 계산하기 전에 여쭤볼 게 있는데, 혹시 약물 알레르기나 지금 드시고 계신 다른 약은 없으신가요?",
+          "text": "あ、お会計の前にお伺いしますが、薬のアレルギーや普段飲んでいるお薬などはございませんか。",
+          "ipa": "あ、おかいけいの まえに おうかがい しますが、くすりの アレルギーや ふだん のんでいる おくすりなどは ございませんか。",
+          "pr": "아, 오카이케이노 마에니 오우카가이 시마스가, 쿠스리노 아레루기이야 후단 논데이루 오쿠스리나도와 고자이마센카.",
+          "tip": "'お伺いしますが'(여쭙겠는데요)와 'ございませんか'(없으십니까)로 전문적인 복약 지도를 살립니다.",
+          "as": 116.128,
+          "ae": 123.398,
+          "blocks": [
+            {
+              "as": 116.138,
+              "ae": 118.966,
+              "en": "あ、お会計の前にお伺いしますが、"
+            },
+            {
+              "as": 119.073,
+              "ae": 121.122,
+              "en": "薬のアレルギーや普段飲んで"
+            },
+            {
+              "as": 121.123,
+              "ae": 123.358,
+              "en": "いるお薬などはございませんか。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알레르기는 없고 아침에 종합비타민만 먹었어요. 혹시 밤에 열이 더 오르면 해열제를 하나 더 먹어도 될까요?",
+          "text": "アレルギーはなくて、今朝マルチビタミンを飲んだだけです。もし夜に熱が上がったら、解熱剤を追加してもいいですか。",
+          "ipa": "アレルギーは なくて、けさ マルチビタミンを のんだ だけです。もし よるに ねつが あがったら、げねつざいを ついか しても いいですか。",
+          "pr": "아레루기와 나쿠테, 케사 마루치비타민오 논다 다케데스. 모시 요루니 네쓰가 아갓타라, 게네쓰자이오 츠이카 시테모 이이데스카.",
+          "tip": "'～しただけです'(그저 ~했을 뿐이다)로 간단히 답하고, '追加してもいいですか'(추가해도 될까요)로 묻습니다.",
+          "as": 124.202,
+          "ae": 132.559,
+          "blocks": [
+            {
+              "as": 124.212,
+              "ae": 125.352,
+              "en": "アレルギーはなくて、"
+            },
+            {
+              "as": 125.697,
+              "ae": 126.952,
+              "en": "今朝マルチビタミンを"
+            },
+            {
+              "as": 126.952,
+              "ae": 127.939,
+              "en": "飲んだだけです。"
+            },
+            {
+              "as": 128.634,
+              "ae": 130.202,
+              "en": "もし夜に熱が上がったら、"
+            },
+            {
+              "as": 130.534,
+              "ae": 132.519,
+              "en": "解熱剤を追加してもいいですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "절대 안 됩니다! 이 약에 이미 해열 성분이 들어 있어서, 다른 진통해열제를 겹쳐 드시면 과다 복용이 돼요.",
+          "text": "絶対にだめですよ！この薬にはすでに解熱成分が入っているので、別の薬と重ねて飲むと過剰摂取になります。",
+          "ipa": "ぜったいに だめ ですよ！この くすりには すでに げねつ せいぶんが はいっているので、べつの くすりと かさねて のむと かじょう せっしゅに なります。",
+          "pr": "젯타이니 다메 데스요! 코노 쿠스리니와 스데니 게네쓰 세이분가 하잇테이루노데, 베쓰노 쿠스리토 카사네테 노무토 카죠오 셋슈니 나리마스.",
+          "tip": "'重ねて飲む'(겹쳐 복용하다)와 '過剰摂取'(과다 섭취/복용)를 익혀 안전한 복약 경고를 알아듣습니다.",
+          "as": 133.323,
+          "ae": 142.98,
+          "blocks": [
+            {
+              "as": 133.333,
+              "ae": 134.81,
+              "en": "絶対にだめですよ！"
+            },
+            {
+              "as": 135.668,
+              "ae": 137.105,
+              "en": "この薬にはすでに"
+            },
+            {
+              "as": 137.13,
+              "ae": 139.185,
+              "en": "解熱成分が入っているので、"
+            },
+            {
+              "as": 139.293,
+              "ae": 140.791,
+              "en": "別の薬と重ねて"
+            },
+            {
+              "as": 140.792,
+              "ae": 142.941,
+              "en": "飲むと過剰摂取になります。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 안 여쭤봤으면 큰일 날 뻔했네요! 혹시 호텔에서 체온을 재볼 수 있게 디지털 체온계도 하나 주시겠어요?",
+          "text": "いやあ、聞いておいて本当によかったです。ホテルで熱を測れるように、デジタル体温計も一ついただけますか。",
+          "ipa": "いやあ、きいて おいて ほんとうに よかったです。ホテルで ねつを はかれる ように、デジタル たいおんけいも ひとつ いただけますか。",
+          "pr": "이야아, 키이테 오이테 혼토오니 요캇타데스. 호테루데 네쓰오 하카레루 요오니, 데지타루 타이온케이모 히토쓰 이타다케마스카.",
+          "tip": "'～ておいてよかった'(미리 ~해 두길 잘했다)로 안도감을 나타내고, '体温計'(체온계)를 요청합니다.",
+          "as": 143.786,
+          "ae": 152.006,
+          "blocks": [
+            {
+              "as": 143.796,
+              "ae": 146.749,
+              "en": "いやあ、聞いておいて本当によかったです。"
+            },
+            {
+              "as": 147.444,
+              "ae": 149.073,
+              "en": "ホテルで熱を測れるように、"
+            },
+            {
+              "as": 149.468,
+              "ae": 150.724,
+              "en": "デジタル体温計も"
+            },
+            {
+              "as": 150.724,
+              "ae": 151.966,
+              "en": "一ついただけますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "여기 있어요. 만약 클리닉에 가시게 되면 보험 청구할 때 진단서도 꼭 챙기셔야 서류가 통과됩니다.",
+          "text": "はい、どうぞ。もしクリニックへ行くことになったら、保険の申請には診断書も必要なので必ずもらってくださいね。",
+          "ipa": "はい、どうぞ。もし クリニックへ いく ことに なったら、ほけんの しんせいには しんだんしょも ひつようなので かならず もらって くださいね。",
+          "pr": "하이, 도오조. 모시 쿠리닛쿠에 이쿠 코토니 낫타라, 호켄노 신세이니와 신단쇼모 히쓰요오나노데 카나라즈 모랏테 쿠다사이네.",
+          "tip": "'～ことになる'(~하게 되다)로 가정 상황을 열고, '診断書'(진단서)와 '申請'(청구)을 함께 짚어 줍니다.",
+          "as": 152.763,
+          "ae": 162.045,
+          "blocks": [
+            {
+              "as": 152.773,
+              "ae": 153.875,
+              "en": "はい、どうぞ。"
+            },
+            {
+              "as": 154.683,
+              "ae": 156.394,
+              "en": "もしクリニックへ行くことに"
+            },
+            {
+              "as": 156.395,
+              "ae": 157.013,
+              "en": "なったら、"
+            },
+            {
+              "as": 157.12,
+              "ae": 160.222,
+              "en": "保険の申請には診断書も必要なので"
+            },
+            {
+              "as": 160.233,
+              "ae": 162.006,
+              "en": "必ずもらってくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "정말 꿀팁이네요! 제 회의가 여섯 시쯤 끝나는데, 그 클리닉은 평일 저녁에도 늦게까지 문을 여나요?",
+          "text": "それは助かります！打ち合わせが六時ごろ終わるんですが、そのクリニックは平日の夜も遅くまで開いていますか。",
+          "ipa": "それは たすかります！うちあわせが ろくじ ごろ おわるんですが、その クリニックは へいじつの よるも おそくまで あいていますか。",
+          "pr": "소레와 타스카리마스! 우치아와세가 로쿠지 고로 오와룬데스가, 소노 쿠리닛쿠와 헤이지쓰노 요루모 오소쿠마데 아이테이마스카.",
+          "tip": "'それは助かります'(큰 도움이 됩니다)로 감사 인사를 전하고, 영업 중일 때는 '開く(あく)'를 씁니다.",
+          "as": 162.842,
+          "ae": 170.687,
+          "blocks": [
+            {
+              "as": 162.852,
+              "ae": 164.154,
+              "en": "それは助かります！"
+            },
+            {
+              "as": 164.887,
+              "ae": 165.604,
+              "en": "打ち合わせが"
+            },
+            {
+              "as": 165.604,
+              "ae": 166.967,
+              "en": "六時ごろ終わるんですが、"
+            },
+            {
+              "as": 167.337,
+              "ae": 169.092,
+              "en": "そのクリニックは平日の夜も"
+            },
+            {
+              "as": 169.092,
+              "ae": 170.647,
+              "en": "遅くまで開いていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "평일엔 아홉 시까지 진료해요. 몸이 안 좋으실 때 헤매지 않도록 약 봉투 뒤에 주소랑 번호를 적어 드릴게요.",
+          "text": "平日は夜九時までやっていますよ。つらい時に迷わないよう、薬袋の裏に住所と電話番号を書いておきますね。",
+          "ipa": "へいじつは よる くじまで やっていますよ。つらい ときに まよわない よう、くすりぶくろの うらに じゅうしょと でんわばんごうを かいて おきますね。",
+          "pr": "헤이지쓰와 요루 쿠지마데 얏테이마스요. 츠라이 토키니 마요와나이 요오, 쿠스리부쿠로노 우라니 쥬우쇼토 덴와방고오오 카이테 오키마스네.",
+          "tip": "영업 중이라는 'やっています'와 미리 대비해 준다는 '～ておきます'(~해 두다)가 아주 자연스럽습니다.",
+          "as": 171.435,
+          "ae": 180.53,
+          "blocks": [
+            {
+              "as": 171.445,
+              "ae": 174.035,
+              "en": "平日は夜九時までやっていますよ。"
+            },
+            {
+              "as": 174.842,
+              "ae": 176.672,
+              "en": "つらい時に迷わないよう、"
+            },
+            {
+              "as": 176.955,
+              "ae": 179.291,
+              "en": "薬袋の裏に住所と電話番号を"
+            },
+            {
+              "as": 179.292,
+              "ae": 180.49,
+              "en": "書いておきますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "이렇게까지 신경 써 주셔서 벌써 좀 나아진 기분이에요. 솔직히 당장 호텔 침대로 기어들어가고 싶지만요.",
+          "text": "そこまで親切にしていただいて、もう半分治った気分です。本音を言えば、今すぐホテルのベッドに潜り込みたいんですけどね。",
+          "ipa": "そこまで しんせつに して いただいて、もう はんぶん なおった きぶんです。ほんねを いえば、いますぐ ホテルの ベッドに もぐりこみたいんですけどね。",
+          "pr": "소코마데 신세쓰니 시테 이타다이테, 모오 한분 나옷타 키분데스. 혼네오 이에바, 이마스구 호테루노 벳도니 모구리코미타인데스케도네.",
+          "tip": "'本音を言えば'(솔직한 속마음으로는)와 '潜り込む'(침대 속으로 기어들어가다)로 생동감을 높입니다.",
+          "as": 181.322,
+          "ae": 190.492,
+          "blocks": [
+            {
+              "as": 181.332,
+              "ae": 183.297,
+              "en": "そこまで親切にしていただいて、"
+            },
+            {
+              "as": 183.704,
+              "ae": 185.635,
+              "en": "もう半分治った気分です。"
+            },
+            {
+              "as": 186.317,
+              "ae": 187.135,
+              "en": "本音を言えば、"
+            },
+            {
+              "as": 187.504,
+              "ae": 188.947,
+              "en": "今すぐホテルのベッドに"
+            },
+            {
+              "as": 188.947,
+              "ae": 190.452,
+              "en": "潜り込みたいんですけどね。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "출장 오신 분들은 다들 끄떡없는 척 버티시죠. 오늘 밤에 푹 쉬셔야 내일 거뜬하게 회복되실 거예요.",
+          "text": "出張中の方は皆さん無理をして踏ん張りますよね。今夜はしっかり休んでこそ、明日すっきり回復できますよ。",
+          "ipa": "しゅっちょうちゅうの かたは みなさん むりを して ふんばりますよね。こんやは しっかり やすんで こそ、あした すっきり かいふく できますよ。",
+          "pr": "슛쵸오츄우노 카타와 미나상 무리오 시테 훈바리마스요네. 콘야와 식카리 야순데 코소, 아시타 숙키리 카이후쿠 데키마스요.",
+          "tip": "'踏ん張る'(악착같이 버티다)와 강조 구문 '～てこそ'(~해야 비로소)로 약사의 따뜻한 조언을 전합니다.",
+          "as": 191.235,
+          "ae": 200.405,
+          "blocks": [
+            {
+              "as": 191.245,
+              "ae": 193.628,
+              "en": "出張中の方は皆さん無理を"
+            },
+            {
+              "as": 193.629,
+              "ae": 195.123,
+              "en": "して踏ん張りますよね。"
+            },
+            {
+              "as": 195.968,
+              "ae": 197.798,
+              "en": "今夜はしっかり休んでこそ、"
+            },
+            {
+              "as": 198.042,
+              "ae": 200.365,
+              "en": "明日すっきり回復できますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "맞아요, 말씀대로 오늘 발표만 빠르게 마치고 바로 호텔로 돌아가서 수분 보충하고 푹 잘게요.",
+          "text": "本当におっしゃる通りです。今日のプレゼンだけ手早く済ませて、すぐホテルに戻って水分をとって寝ます。",
+          "ipa": "ほんとうに おっしゃる とおり です。きょうの プレゼンだけ てばやく すませて、すぐ ホテルに もどって すいぶんを とって ねます。",
+          "pr": "혼토오니 옷샤루 토오리 데스. 쿄오노 푸레젠다케 테바야쿠 스마세테, 스구 호테루니 모돗테 스이분오 톳테 네마스.",
+          "tip": "'おっしゃる通りです'(말씀하신 대로입니다)와 '手早く済ませる'(재빨리 끝내다)로 다짐을 표현합니다.",
+          "as": 201.218,
+          "ae": 208.813,
+          "blocks": [
+            {
+              "as": 201.228,
+              "ae": 203.006,
+              "en": "本当におっしゃる通りです。"
+            },
+            {
+              "as": 203.713,
+              "ae": 205.718,
+              "en": "今日のプレゼンだけ手早く済ませて、"
+            },
+            {
+              "as": 206.113,
+              "ae": 207.286,
+              "en": "すぐホテルに戻って"
+            },
+            {
+              "as": 207.287,
+              "ae": 208.773,
+              "en": "水分をとって寝ます。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 첫 번째 약을 드시기 전에 바로 옆 빵집에서 담백한 크래커나 토스트라도 조금 드시고 복용하세요.",
+          "text": "あ、最初の一回分を飲む前に、すぐ隣のパン屋さんでシンプルなクラッカーかトーストを少し食べてからにしてくださいね。",
+          "ipa": "あ、さいしょの いっかいぶんを のむ まえに、すぐ となりの パンやさんで シンプルな クラッカーか トーストを すこし たべてからに してくださいね。",
+          "pr": "아, 사이쇼노 잇카이분오 노무 마에니, 스구 토나리노 판야산데 심푸루나 쿠락카아카 토오스토오 스코시 타베테카라니 시테 쿠다사이네.",
+          "tip": "'～てからにする'(~한 뒤에 하기로 하다)로 빈속을 피하라는 약사의 세심한 당부를 다시 짚어 줍니다.",
+          "as": 209.597,
+          "ae": 218.392,
+          "blocks": [
+            {
+              "as": 209.607,
+              "ae": 212.185,
+              "en": "あ、最初の一回分を飲む前に、"
+            },
+            {
+              "as": 212.292,
+              "ae": 215.403,
+              "en": "すぐ隣のパン屋さんでシンプルなクラッカーか"
+            },
+            {
+              "as": 215.404,
+              "ae": 218.352,
+              "en": "トーストを少し食べてからにしてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알겠습니다, 바로 들를게요! 발표하는 도중에 배에서 꼬르륵 소리가 나거나 속이 뒤틀리면 정말 민망하잖아요.",
+          "text": "わかりました、すぐ寄ってきます！プレゼンの最中にお腹が鳴ったり痛くなったりしたら、目も当てられませんからね。",
+          "ipa": "わかりました、すぐ よって きます！プレゼンの さいちゅうに おなかが なったり いたくなったり したら、めも あてられません からね。",
+          "pr": "와카리마시타, 스구 욧테 키마스! 푸레젠노 사이츄우니 오나카가 낫타리 이타쿠낫타리 시타라, 메모 아테라레마센 카라네.",
+          "tip": "'寄ってくる'(들렀다 오다)와 '目も当てられない'(차마 볼 수 없이 민망하다) 관용구가 돋보입니다.",
+          "as": 219.194,
+          "ae": 227.089,
+          "blocks": [
+            {
+              "as": 219.204,
+              "ae": 220.057,
+              "en": "わかりました、"
+            },
+            {
+              "as": 220.339,
+              "ae": 221.444,
+              "en": "すぐ寄ってきます！"
+            },
+            {
+              "as": 222.189,
+              "ae": 223.694,
+              "en": "プレゼンの最中にお腹が"
+            },
+            {
+              "as": 223.694,
+              "ae": 225.207,
+              "en": "鳴ったり痛くなったりしたら、"
+            },
+            {
+              "as": 225.514,
+              "ae": 227.049,
+              "en": "目も当てられませんからね。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "오후 미팅 잘 마치시길 바랄게요. 내일 아침엔 창백한 얼굴로 다시 여기 오실 일 없기를 진심으로 바랍니다!",
+          "text": "午後の打ち合わせ、うまくいくといいですね。明日の朝、青白い顔をしてまたここへ来ることにならないよう願っていますよ！",
+          "ipa": "ごごの うちあわせ、うまく いくと いいですね。あしたの あさ、あおじろい かおを して また ここへ くる ことに ならない よう ねがっていますよ！",
+          "pr": "고고노 우치아와세, 우마쿠 이쿠토 이이데스네. 아시타노 아사, 아오지로이 카오오 시테 마타 코코에 쿠루 코토니 나라나이 요오 네갓테이마스요!",
+          "tip": "'うまくいくといいですね'(잘 풀리면 좋겠네요)로 응원하고 '青白い顔'(창백한 얼굴)로 유쾌하게 닫습니다.",
+          "as": 227.835,
+          "ae": 237.105,
+          "blocks": [
+            {
+              "as": 227.845,
+              "ae": 229.048,
+              "en": "午後の打ち合わせ、"
+            },
+            {
+              "as": 229.305,
+              "ae": 230.835,
+              "en": "うまくいくといいですね。"
+            },
+            {
+              "as": 231.68,
+              "ae": 232.523,
+              "en": "明日の朝、"
+            },
+            {
+              "as": 232.692,
+              "ae": 235.266,
+              "en": "青白い顔をしてまたここへ来ることに"
+            },
+            {
+              "as": 235.267,
+              "ae": 237.065,
+              "en": "ならないよう願っていますよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "타지에서 이렇게 따뜻하게 챙겨 주셔서 정말 감사해요. 귀국행 비행기 타기 전엔 꼭 말끔히 나아져 있을게요!",
+          "text": "異国の地でこんなに温かく面倒を見ていただき感謝します。帰りの飛行機に乗る頃には、きっと万全の体調に戻ってみせますね！",
+          "ipa": "いこくの ちで こんなに あたたかく めんどうを みて いただき かんしゃ します。かえりの ひこうきに のる ころには、きっと ばんぜんの たいちょうに もどって みせますね！",
+          "pr": "이코쿠노 치데 콘나니 아타타카쿠 멘도오오 미테 이타다키 칸샤 시마스. 카에리노 히코오키니 노루 코로니와, 킷토 반젠노 타이쵸오니 모돗테 미세마스네!",
+          "tip": "'面倒を見ていただき'(돌봐 주셔서)와 '～てみせます'(꼭 ~해 보이겠다)로 여운 있는 인사를 남깁니다.",
+          "as": 237.914,
+          "ae": 247.209,
+          "blocks": [
+            {
+              "as": 237.924,
+              "ae": 240.151,
+              "en": "異国の地でこんなに温かく面倒を"
+            },
+            {
+              "as": 240.151,
+              "ae": 241.751,
+              "en": "見ていただき感謝します。"
+            },
+            {
+              "as": 242.434,
+              "ae": 244.176,
+              "en": "帰りの飛行機に乗る頃には、"
+            },
+            {
+              "as": 244.559,
+              "ae": 246.014,
+              "en": "きっと万全の体調に"
+            },
+            {
+              "as": 246.014,
+              "ae": 247.169,
+              "en": "戻ってみせますね！"
+            }
+          ]
         }
       ]
     },
     "zh": {
       "audio": "audio/traveler_05_zh.mp3",
-      "audioDuration": 58.8,
+      "audioDuration": 212.09,
       "lines": [
         {
           "ep": "#01",
@@ -894,6 +2304,661 @@
               "as": 56.008,
               "ae": 58.305,
               "en": "请一定要去附近的诊所看看。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "그럴 일이 없길 바라지만, 혹시 모르니 근처에 예약 없이 갈 수 있는 클리닉도 있나요?",
+          "text": "希望用不上，不过以防万一，请问附近有不用预约就能直接去看的诊所吗？",
+          "ipa": "Xīwàng yòng bu shàng, búguò yǐfáng wànyī, qǐngwèn fùjìn yǒu búyòng yùyuē jiù néng zhíjiē qù kàn de zhěnsuǒ ma?",
+          "pr": "시왕 용부샹, 부궈 이팡 완이, 칭원 푸진 여우 부용 위웨 지우 넝 즈제 취 칸 더 전숴 마?",
+          "tip": "'用不上'(쓸 일이 없다)와 사자성어 '以防万一'(만약에 대비해)를 묶어 질문하는 구어체입니다.",
+          "as": 58.85,
+          "ae": 64.795,
+          "blocks": [
+            {
+              "as": 58.86,
+              "ae": 59.825,
+              "en": "希望用不上，"
+            },
+            {
+              "as": 60.083,
+              "ae": 60.975,
+              "en": "不过以防万一，"
+            },
+            {
+              "as": 61.32,
+              "ae": 63.363,
+              "en": "请问附近有不用预约就"
+            },
+            {
+              "as": 63.363,
+              "ae": 64.755,
+              "en": "能直接去看的诊所吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "네, 두 블록만 내려가시면 바로 나오는데, 점심시간만 피하면 금방 진료를 보실 수 있어요.",
+          "text": "有的，往前走两个街区就到了，只要避开午休高峰期，很快就能挂上号。",
+          "ipa": "Yǒu de, wǎng qián zǒu liǎng gè jiēqū jiù dào le, zhǐyào bìkāi wǔxiū gāofēngqī, hěn kuài jiù néng guà shàng hào.",
+          "pr": "여우 더, 왕 치엔 저우 량 거 제취 지우 따오 러, 즈야오 비카이 우시우 가오펑치, 헌 콰이 지우 넝 꽈 샹 하오.",
+          "tip": "'只要…就…'(~하기만 하면 …하다) 조건문과 병원 접수 표현 '挂上号'(접수하다)를 익히세요.",
+          "as": 65.594,
+          "ae": 71.702,
+          "blocks": [
+            {
+              "as": 65.604,
+              "ae": 68.244,
+              "en": "有的，往前走两个街区就到了，"
+            },
+            {
+              "as": 68.477,
+              "ae": 70.132,
+              "en": "只要避开午休高峰期，"
+            },
+            {
+              "as": 70.277,
+              "ae": 71.662,
+              "en": "很快就能挂上号。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "다행이네요. 그런데 오후 회의 때문에 커피를 마셔야 할 것 같은데, 이 약 먹고 마셔도 될까요?",
+          "text": "那就放心了。不过下午开会我估计得喝点咖啡提神，请问吃这个药能喝咖啡吗？",
+          "ipa": "Nà jiù fàngxīn le. Búguò xiàwǔ kāihuì wǒ gūjì děi hē diǎn kāfēi tíshén, qǐngwèn chī zhège yào néng hē kāfēi ma?",
+          "pr": "나 지우 팡신 러. 부궈 샤우 카이훼이 워 구지 데이 허 디엔 카페이 티션, 칭원 치 저거 야오 넝 허 카페이 마?",
+          "tip": "'估计得…'(아마 ~해야겠다)에서 '得'는 의무의 'děi'로 읽고, '提神'(정신을 맑게 하다)을 씁니다.",
+          "as": 72.194,
+          "ae": 79.039,
+          "blocks": [
+            {
+              "as": 72.204,
+              "ae": 73.306,
+              "en": "那就放心了。"
+            },
+            {
+              "as": 73.789,
+              "ae": 74.687,
+              "en": "不过下午开会我"
+            },
+            {
+              "as": 74.688,
+              "ae": 76.044,
+              "en": "估计得喝点咖啡提神，"
+            },
+            {
+              "as": 76.427,
+              "ae": 78.999,
+              "en": "请问吃这个药能喝咖啡吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "카페인이 위를 자극해서 속이 더 쓰릴 수 있으니, 오늘은 꼭 피하시고 따뜻한 물을 드세요.",
+          "text": "咖啡因会刺激胃部，很容易让恶心反胃卷土重来，今天还是忍一忍，多喝温开水吧。",
+          "ipa": "Kāfēiyīn huì cìjī wèibù, hěn róngyì ràng ěxin fǎnwèi juǎntǔ-chónglái, jīntiān háishi rěn yi rěn, duō hē wēnkāishuǐ ba.",
+          "pr": "카페이인 훼이 츠지 웨이부, 헌 롱이 랑 어신 판웨이 쥐안투총라이, 진티엔 하이스 런이런, 둬 허 원카이쉐이 바.",
+          "tip": "'忍一忍'(잠깐 참다)으로 부드럽게 권유하고, '卷土重来'(다시 되살아나다)로 재발을 표현합니다.",
+          "as": 79.85,
+          "ae": 87.383,
+          "blocks": [
+            {
+              "as": 79.86,
+              "ae": 81.588,
+              "en": "咖啡因会刺激胃部，"
+            },
+            {
+              "as": 81.82,
+              "ae": 84.375,
+              "en": "很容易让恶心反胃卷土重来，"
+            },
+            {
+              "as": 84.608,
+              "ae": 85.888,
+              "en": "今天还是忍一忍，"
+            },
+            {
+              "as": 86.033,
+              "ae": 87.343,
+              "en": "多喝温开水吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 하마터면 회의실 가기 전에 아이스 아메리카노를 살 뻔했네요. 대신 전해질 음료나 생강차도 여기서 파나요?",
+          "text": "好险，我差点就在去会议室的路上买冰美式了。那您这儿卖补液盐或者生姜茶吗？",
+          "ipa": "Hǎoxiǎn, wǒ chàdiǎn jiù zài qù huìyìshì de lùshang mǎi bīng Měishì le. Nà nín zhèr mài bǔyèyán huòzhě shēngjiāngchá ma?",
+          "pr": "하오시엔, 워 차디엔 지우 자이 취 훼이이스 더 루샹 마이 빙 메이스 러. 나 닌 절 마이 부예옌 훠저 셩지앙차 마?",
+          "tip": "'好险'(큰일 날 뻔했다)과 '差点就…了'(하마터면 ~할 뻔했다)로 아찔한 순간을 생생히 살립니다.",
+          "as": 87.89,
+          "ae": 94.847,
+          "blocks": [
+            {
+              "as": 87.9,
+              "ae": 90.096,
+              "en": "好险，我差点就在去会议室的"
+            },
+            {
+              "as": 90.097,
+              "ae": 91.515,
+              "en": "路上买冰美式了。"
+            },
+            {
+              "as": 91.998,
+              "ae": 93.49,
+              "en": "那您这儿卖补液盐"
+            },
+            {
+              "as": 93.523,
+              "ae": 94.808,
+              "en": "或者生姜茶吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "바로 저기 3번 통로에 포도당 전해질 가루가 있어요. 미지근한 물에 타서 천천히 조금씩 드시면 됩니다.",
+          "text": "就在那边三号货架有口服补液粉，用温水冲开以后，小口慢咽地喝下去就可以了。",
+          "ipa": "Jiù zài nàbiān sān hào huòjià yǒu kǒufú bǔyèfěn, yòng wēnshuǐ chōngkāi yǐhòu, xiǎokǒu mànyàn de hē xiàqù jiù kěyǐ le.",
+          "pr": "지우 자이 나비엔 산 하오 훠지아 여우 커우푸 부예펀, 용 원쉐이 총카이 이후우, 샤오커우 만옌 더 허 샤취 지우 커이 러.",
+          "tip": "가루약을 물에 타는 '冲开'(물로 풀다)와 '小口慢咽'(조금씩 천천히 삼키다)은 고급 관용 표현입니다.",
+          "as": 95.642,
+          "ae": 102.662,
+          "blocks": [
+            {
+              "as": 95.652,
+              "ae": 97.325,
+              "en": "就在那边三号货架"
+            },
+            {
+              "as": 97.349,
+              "ae": 98.654,
+              "en": "有口服补液粉，"
+            },
+            {
+              "as": 98.9,
+              "ae": 100.292,
+              "en": "用温水冲开以后，"
+            },
+            {
+              "as": 100.45,
+              "ae": 102.622,
+              "en": "小口慢咽地喝下去就可以了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 계산하기 전에 여쭤볼 게 있는데, 혹시 약물 알레르기나 지금 드시고 계신 다른 약은 없으신가요?",
+          "text": "对了，结账前我得确认一下，请问您有药物过敏史，或者平时在吃别的药吗？",
+          "ipa": "Duìle, jiézhàng qián wǒ děi quèrèn yíxià, qǐngwèn nín yǒu yàowù guòmǐnshǐ, huòzhě píngshí zài chī biéde yào ma?",
+          "pr": "뒈이러, 제장 치엔 워 데이 취에런 이샤, 칭원 닌 여우 야오우 궈민스, 훠저 핑스 자이 치 비에더 야오 마?",
+          "tip": "'结账'(계산하다) 전 '确认一下'(확인하다)와 '药物过敏史'(약물 알레르기 병력)는 필수 어휘입니다.",
+          "as": 103.154,
+          "ae": 109.974,
+          "blocks": [
+            {
+              "as": 103.164,
+              "ae": 105.704,
+              "en": "对了，结账前我得确认一下，"
+            },
+            {
+              "as": 105.924,
+              "ae": 107.604,
+              "en": "请问您有药物过敏史，"
+            },
+            {
+              "as": 107.811,
+              "ae": 109.934,
+              "en": "或者平时在吃别的药吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알레르기는 없고 아침에 종합비타민만 먹었어요. 혹시 밤에 열이 더 오르면 해열제를 하나 더 먹어도 될까요?",
+          "text": "我没有过敏，今早只吃了复合维生素。要是晚上烧得厉害，我能再加吃一片退烧药吗？",
+          "ipa": "Wǒ méiyǒu guòmǐn, jīnzǎo zhǐ chī le fùhé wéishēngsù. Yàoshi wǎnshang shāo de lìhai, wǒ néng zài jiāchī yí piàn tuìshāoyào ma?",
+          "pr": "워 메이여우 궈민, 진자오 즈 치 러 푸허 웨이셩수. 야오스 완샹 샤오 더 리하이, 워 넝 자이 지아치 이 피엔 퉤이샤오야오 마?",
+          "tip": "'烧得厉害'(열이 심하게 나다)에 정도 보어 '得厉害'를 쓰고, 추가 복용은 '加吃'(더 먹다)라 합니다.",
+          "as": 110.474,
+          "ae": 117.681,
+          "blocks": [
+            {
+              "as": 110.484,
+              "ae": 111.449,
+              "en": "我没有过敏，"
+            },
+            {
+              "as": 111.757,
+              "ae": 113.511,
+              "en": "今早只吃了复合维生素。"
+            },
+            {
+              "as": 114.007,
+              "ae": 115.511,
+              "en": "要是晚上烧得厉害，"
+            },
+            {
+              "as": 115.894,
+              "ae": 117.642,
+              "en": "我能再加吃一片退烧药吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "절대 안 됩니다! 이 약에 이미 해열 성분이 들어 있어서, 다른 진통해열제를 겹쳐 드시면 과다 복용이 돼요.",
+          "text": "千万不能那样！这药里已经含有退烧成分了，再叠吃别的止痛退烧药会造成过量服用的。",
+          "ipa": "Qiānwàn bù néng nàyàng! Zhè yào lǐ yǐjīng hányǒu tuìshāo chéngfèn le, zài diéchī biéde zhǐtòng tuìshāoyào huì zàochéng guòliàng fúyòng de.",
+          "pr": "치엔완 부 넝 나양! 저 야오 리 이징 한여우 퉤이샤오 청펀 러, 자이 디에치 비에더 즈통 퉤이샤오야오 훼이 자오청 궈량 푸용 더.",
+          "tip": "'千万不能'(절대 안 된다)으로 강하게 말리고, '叠吃'(겹쳐 먹다)와 '过量服用'(과다 복용)을 익히세요.",
+          "as": 118.49,
+          "ae": 126.535,
+          "blocks": [
+            {
+              "as": 118.5,
+              "ae": 119.69,
+              "en": "千万不能那样！"
+            },
+            {
+              "as": 120.185,
+              "ae": 122.54,
+              "en": "这药里已经含有退烧成分了，"
+            },
+            {
+              "as": 122.81,
+              "ae": 124.503,
+              "en": "再叠吃别的止痛退烧"
+            },
+            {
+              "as": 124.503,
+              "ae": 126.495,
+              "en": "药会造成过量服用的。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "아, 안 여쭤봤으면 큰일 날 뻔했네요! 혹시 호텔에서 체온을 재볼 수 있게 디지털 체온계도 하나 주시겠어요?",
+          "text": "幸好我多问了一嘴！能再给我拿一支电子体温计吗？回酒店我也好随时量一下体温。",
+          "ipa": "Xìnghǎo wǒ duō wèn le yì zuǐ! Néng zài gěi wǒ ná yì zhī diànzǐ tǐwēnjì ma? Huí jiǔdiàn wǒ yě hǎo suíshí liáng yíxià tǐwēn.",
+          "pr": "싱하오 워 둬 원 러 이 줴이! 넝 자이 게이 워 나 이 즈 디엔즈 티원지 마? 훼이 지우디엔 워 예 하오 쉐이스 량 이샤 티원.",
+          "tip": "'多问了一嘴'(한마디 더 물어보다)는 생생한 구어 관용구이며, 체온계의 양사는 '支'(zhī)를 씁니다.",
+          "as": 127.034,
+          "ae": 134.054,
+          "blocks": [
+            {
+              "as": 127.044,
+              "ae": 128.397,
+              "en": "幸好我多问了一嘴！"
+            },
+            {
+              "as": 128.879,
+              "ae": 130.972,
+              "en": "能再给我拿一支电子体温计吗？"
+            },
+            {
+              "as": 131.454,
+              "ae": 134.014,
+              "en": "回酒店我也好随时量一下体温。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "여기 있어요. 만약 클리닉에 가시게 되면 보험 청구할 때 진단서도 꼭 챙기셔야 서류가 통과됩니다.",
+          "text": "给您拿好了。万一真要去诊所，记得顺便开一张诊断证明，报销的时候材料才会齐全。",
+          "ipa": "Gěi nín ná hǎo le. Wànyī zhēn yào qù zhěnsuǒ, jìde shùnbiàn kāi yì zhāng zhěnduàn zhèngmíng, bàoxiāo de shíhou cáiliào cái huì qíquán.",
+          "pr": "게이 닌 나 하오 러. 완이 전 야오 취 전숴, 지더 슌비엔 카이 이 장 전돤 정밍, 바오샤오 더 스허우 차이랴오 차이 훼이 치취엔.",
+          "tip": "'顺便'(겸사겸사)과 '诊断证明'(진단서), '齐全'(서류가 모두 갖추어지다)은 출장자 필수 표현입니다.",
+          "as": 134.858,
+          "ae": 143.053,
+          "blocks": [
+            {
+              "as": 134.868,
+              "ae": 135.946,
+              "en": "给您拿好了。"
+            },
+            {
+              "as": 136.428,
+              "ae": 137.921,
+              "en": "万一真要去诊所，"
+            },
+            {
+              "as": 138.178,
+              "ae": 140.271,
+              "en": "记得顺便开一张诊断证明，"
+            },
+            {
+              "as": 140.528,
+              "ae": 143.013,
+              "en": "报销的时候材料才会齐全。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "정말 꿀팁이네요! 제 회의가 여섯 시쯤 끝나는데, 그 클리닉은 평일 저녁에도 늦게까지 문을 여나요?",
+          "text": "这提醒太及时了！我会议大概六点结束，请问那家诊所工作日晚上也开到很晚吗？",
+          "ipa": "Zhè tíxǐng tài jíshí le! Wǒ huìyì dàgài liù diǎn jiéshù, qǐngwèn nà jiā zhěnsuǒ gōngzuòrì wǎnshang yě kāi dào hěn wǎn ma?",
+          "pr": "저 티싱 타이 지스 러! 워 훼이이 다까이 리우 디엔 제슈, 칭원 나 지아 전숴 공줘르 완샹 예 카이 따오 헌 완 마?",
+          "tip": "'太及时了'(정말 시의적절하다)와 '开到很晚'(늦게까지 영업하다)에서 결과 보어 '到'를 익히세요.",
+          "as": 143.57,
+          "ae": 150.078,
+          "blocks": [
+            {
+              "as": 143.58,
+              "ae": 144.995,
+              "en": "这提醒太及时了！"
+            },
+            {
+              "as": 145.49,
+              "ae": 147.058,
+              "en": "我会议大概六点结束，"
+            },
+            {
+              "as": 147.34,
+              "ae": 148.676,
+              "en": "请问那家诊所工作日"
+            },
+            {
+              "as": 148.677,
+              "ae": 150.038,
+              "en": "晚上也开到很晚吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "평일엔 아홉 시까지 진료해요. 몸이 안 좋으실 때 헤매지 않도록 약 봉투 뒤에 주소랑 번호를 적어 드릴게요.",
+          "text": "工作日一直开到晚上九点。我把地址和电话写在药袋背面吧，免得您不舒服的时候找不到路。",
+          "ipa": "Gōngzuòrì yìzhí kāi dào wǎnshang jiǔ diǎn. Wǒ bǎ dìzhǐ hé diànhuà xiě zài yàodài bèimiàn ba, miǎnde nín bù shūfu de shíhou zhǎo bu dào lù.",
+          "pr": "공줘르 이즈 카이 따오 완샹 지우 디엔. 워 바 디즈 허 디엔화 시에 자이 야오다이 베이미엔 바, 미엔더 닌 부 슈푸 더 스허우 자오부따오 루.",
+          "tip": "'把'자문으로 주소 적기를 명확히 하고, '免得…'(~하지 않도록) 접속사로 배려하는 마음을 전합니다.",
+          "as": 150.89,
+          "ae": 159.335,
+          "blocks": [
+            {
+              "as": 150.9,
+              "ae": 153.24,
+              "en": "工作日一直开到晚上九点。"
+            },
+            {
+              "as": 153.735,
+              "ae": 155.123,
+              "en": "我把地址和电话"
+            },
+            {
+              "as": 155.148,
+              "ae": 156.515,
+              "en": "写在药袋背面吧，"
+            },
+            {
+              "as": 156.822,
+              "ae": 159.295,
+              "en": "免得您不舒服的时候找不到路。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "이렇게까지 신경 써 주셔서 벌써 좀 나아진 기분이에요. 솔직히 당장 호텔 침대로 기어들어가고 싶지만요.",
+          "text": "您这么细心照顾，我都觉得病好一半了。不过说实话，我现在真恨不得马上钻回酒店被窝里。",
+          "ipa": "Nín zhème xìxīn zhàogù, wǒ dōu juéde bìng hǎo yíbàn le. Búguò shuō shíhuà, wǒ xiànzài zhēn hèn bu de mǎshàng zuān huí jiǔdiàn bèiwō lǐ.",
+          "pr": "닌 저머 시신 자오구, 워 더우 쥐에더 빙 하오 이반 러. 부궈 숴 스화, 워 시엔자이 전 헌부더 마샹 좐 훼이 지우디엔 베이워 리.",
+          "tip": "'恨不得'(~하고 싶어 죽겠다)와 '钻回被窝里'(이불 속으로 쏙 들어가다)로 속마음을 유쾌하게 담았습니다.",
+          "as": 159.818,
+          "ae": 166.888,
+          "blocks": [
+            {
+              "as": 159.828,
+              "ae": 161.181,
+              "en": "您这么细心照顾，"
+            },
+            {
+              "as": 161.413,
+              "ae": 162.556,
+              "en": "我都觉得病好一半了。"
+            },
+            {
+              "as": 163.038,
+              "ae": 164.043,
+              "en": "不过说实话，"
+            },
+            {
+              "as": 164.4,
+              "ae": 165.761,
+              "en": "我现在真恨不得马上"
+            },
+            {
+              "as": 165.762,
+              "ae": 166.848,
+              "en": "钻回酒店被窝里。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "출장 오신 분들은 다들 끄떡없는 척 버티시죠. 오늘 밤에 푹 쉬셔야 내일 거뜬하게 회복되실 거예요.",
+          "text": "出差的人总爱硬撑着，可只有今晚踏踏实实睡一觉，明天才能彻底缓过劲儿来。",
+          "ipa": "Chūchāi de rén zǒng ài yìngchēng zhe, kě zhǐyǒu jīnwǎn tāta-shíshí shuì yí jiào, míngtiān cái néng chèdǐ huǎn guò jìnr lái.",
+          "pr": "추차이 더 런 종 아이 잉청 저, 커 즈여우 진완 타타스스 쉐이 이 지아오, 밍티엔 차이 넝 처디 환 궈 지얼 라이.",
+          "tip": "'硬撑'(무리해서 버티다)과 북방 구어 '缓过劲儿来'(기력을 회복하다)로 생생한 격려를 완성합니다.",
+          "as": 167.69,
+          "ae": 174.447,
+          "blocks": [
+            {
+              "as": 167.7,
+              "ae": 169.49,
+              "en": "出差的人总爱硬撑着，"
+            },
+            {
+              "as": 169.697,
+              "ae": 171.865,
+              "en": "可只有今晚踏踏实实睡一觉，"
+            },
+            {
+              "as": 172.172,
+              "ae": 174.407,
+              "en": "明天才能彻底缓过劲儿来。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "맞아요, 말씀대로 오늘 발표만 빠르게 마치고 바로 호텔로 돌아가서 수분 보충하고 푹 잘게요.",
+          "text": "您说得太对了，我这就赶紧把今天的汇报收个尾，一结束就回酒店补水睡觉。",
+          "ipa": "Nín shuō de tài duì le, wǒ zhè jiù gǎnjǐn bǎ jīntiān de huìbào shōu ge wěi, yì jiéshù jiù huí jiǔdiàn bǔshuǐ shuìjiào.",
+          "pr": "닌 숴 더 타이 뒈이 러, 워 저 지우 간진 바 진티엔 더 훼이바오 셔우 거 웨이, 이 제슈 지우 훼이 지우디엔 부쉐이 쉐이지아오.",
+          "tip": "'我这就…'(당장 ~하겠다)으로 즉각적인 실행 의지를 보이고, '收个尾'(마무리 짓다)를 씁니다.",
+          "as": 174.938,
+          "ae": 180.195,
+          "blocks": [
+            {
+              "as": 174.948,
+              "ae": 176.113,
+              "en": "您说得太对了，"
+            },
+            {
+              "as": 176.145,
+              "ae": 176.887,
+              "en": "我这就赶紧把"
+            },
+            {
+              "as": 176.889,
+              "ae": 177.95,
+              "en": "今天的汇报收个尾，"
+            },
+            {
+              "as": 178.22,
+              "ae": 180.155,
+              "en": "一结束就回酒店补水睡觉。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "아, 첫 번째 약을 드시기 전에 바로 옆 빵집에서 담백한 크래커나 토스트라도 조금 드시고 복용하세요.",
+          "text": "对了，吃第一顿药之前，去隔壁面包店买点原味饼干或者烤吐司垫垫肚子再吃吧。",
+          "ipa": "Duìle, chī dì yī dùn yào zhīqián, qù gébì miànbāodiàn mǎi diǎn yuánwèi bǐnggān huòzhě kǎotǔsī diàndian dùzi zài chī ba.",
+          "pr": "뒈이러, 치 디 이 둔 야오 즈치엔, 취 거비 미엔바오디엔 마이 디엔 위엔웨이 빙간 훠저 카오투스 디엔디엔 두즈 자이 치 바.",
+          "tip": "약 복용 횟수의 양사 '顿'(dùn)과 간단히 배를 채운다는 '垫垫肚子'(요기하다)는 유용한 구어입니다.",
+          "as": 181.01,
+          "ae": 188.13,
+          "blocks": [
+            {
+              "as": 181.02,
+              "ae": 183.185,
+              "en": "对了，吃第一顿药之前，"
+            },
+            {
+              "as": 183.342,
+              "ae": 185.874,
+              "en": "去隔壁面包店买点原味饼干"
+            },
+            {
+              "as": 185.892,
+              "ae": 188.09,
+              "en": "或者烤吐司垫垫肚子再吃吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "알겠습니다, 바로 들를게요! 발표하는 도중에 배에서 꼬르륵 소리가 나거나 속이 뒤틀리면 정말 민망하잖아요.",
+          "text": "好的，我马上过去买！要是讲到一半肚子咕噜叫或者绞痛起来，那可就太尴尬了。",
+          "ipa": "Hǎo de, wǒ mǎshàng guòqù mǎi! Yàoshi jiǎng dào yíbàn dùzi gūlū jiào huòzhě jiǎotòng qǐlái, nà kě jiù tài gāngà le.",
+          "pr": "하오 더, 워 마샹 궈취 마이! 야오스 지앙 따오 이반 두즈 구루 지아오 훠저 지아오통 치라이, 나 커 지우 타이 강가 러.",
+          "tip": "배 소리를 의성어 '咕噜叫'(꼬르륵 소리 내다)로, 쥐어짜듯 아픈 복통을 '绞痛'으로 생생히 살립니다.",
+          "as": 188.642,
+          "ae": 195.999,
+          "blocks": [
+            {
+              "as": 188.652,
+              "ae": 190.442,
+              "en": "好的，我马上过去买！"
+            },
+            {
+              "as": 190.924,
+              "ae": 192.503,
+              "en": "要是讲到一半肚子"
+            },
+            {
+              "as": 192.506,
+              "ae": 194.417,
+              "en": "咕噜叫或者绞痛起来，"
+            },
+            {
+              "as": 194.737,
+              "ae": 195.959,
+              "en": "那可就太尴尬了。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "약사",
+          "gender": "f",
+          "ko": "오후 미팅 잘 마치시길 바랄게요. 내일 아침엔 창백한 얼굴로 다시 여기 오실 일 없기를 진심으로 바랍니다!",
+          "text": "祝您下午会议一切顺利！真心希望明天早上不用再看到您脸色发白地回来找我了。",
+          "ipa": "Zhù nín xiàwǔ huìyì yíqiè shùnlì! Zhēnxīn xīwàng míngtiān zǎoshang búyòng zài kàndào nín liǎnsè fābái de huílái zhǎo wǒ le.",
+          "pr": "주 닌 샤우 훼이이 이치에 슌리! 전신 시왕 밍티엔 자오샹 부용 자이 칸따오 닌 리엔써 파바이 더 훼이라이 자오 워 러.",
+          "tip": "'祝您一切顺利'(모든 일이 순조롭길 바랍니다)로 배웅하며 '脸色发白'(안색이 하얗게 질리다)을 씁니다.",
+          "as": 196.802,
+          "ae": 204.372,
+          "blocks": [
+            {
+              "as": 196.812,
+              "ae": 198.802,
+              "en": "祝您下午会议一切顺利！"
+            },
+            {
+              "as": 199.297,
+              "ae": 201.858,
+              "en": "真心希望明天早上不用再看到"
+            },
+            {
+              "as": 201.859,
+              "ae": 204.332,
+              "en": "您脸色发白地回来找我了。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "민준",
+          "gender": "m",
+          "ko": "타지에서 이렇게 따뜻하게 챙겨 주셔서 정말 감사해요. 귀국행 비행기 타기 전엔 꼭 말끔히 나아져 있을게요!",
+          "text": "在异国他乡能遇到您这么热心的照料真是太暖心了，回国登机前我一定会彻底好起来的！",
+          "ipa": "Zài yìguó-tāxiāng néng yùdào nín zhème rèxīn de zhàoliào zhēn shì tài nuǎnxīn le, huíguó dēngjī qián wǒ yídìng huì chèdǐ hǎo qǐlái de!",
+          "pr": "자이 이궈타샹 넝 위따오 닌 저머 러신 더 자오리아오 전 스 타이 놘신 러, 훼이궈 덩지 치엔 워 이딩 훼이 처디 하오 치라이 더!",
+          "tip": "'异国他乡'(이국타향)과 '暖心'(마음이 따뜻해지다), '好起来'(건강이 좋아지다)로 여운을 남깁니다.",
+          "as": 204.866,
+          "ae": 211.336,
+          "blocks": [
+            {
+              "as": 204.876,
+              "ae": 206.659,
+              "en": "在异国他乡能遇到您这么"
+            },
+            {
+              "as": 206.66,
+              "ae": 208.566,
+              "en": "热心的照料真是太暖心了，"
+            },
+            {
+              "as": 208.936,
+              "ae": 210.241,
+              "en": "回国登机前我一定"
+            },
+            {
+              "as": 210.241,
+              "ae": 211.296,
+              "en": "会彻底好起来的！"
             }
           ]
         }
