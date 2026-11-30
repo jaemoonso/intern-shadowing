@@ -30,7 +30,8 @@
   let showPr = get('lb_pr', 'on') === 'on';
   let showTip = get('lb_tip', 'on') === 'on';
   let showBlks = get('lb_blks', 'on') === 'on';
-  let loopAll = false;
+  let loopMode = get('lb_loop', 'off'); // 'off' | 'all' | 'one'
+  if (!['off', 'all', 'one'].includes(loopMode)) loopMode = 'off';
   let sec = +get('lb_sec', 3) || 3;
   let preset = get('lb_preset', 'std'); // 'std' | 'fast' | 'blk'
   let slowConfirm = get('lb_slow', 'on') === 'on';
@@ -185,6 +186,7 @@
     const steps = [];
     const [rStart, rEnd] = getRange();
     const from = Math.max(rStart, Math.min(rEnd, startLineIdx));
+    const to = (loopMode === 'one' && ab.length < 2) ? from : rEnd;
     const slowSpd = Math.min(0.75, baseRate);
 
     if (singleBlockTarget) {
@@ -211,7 +213,7 @@
 
     if (mode === 'block') {
       const cfg = PRESETS[preset] || PRESETS.std;
-      for (let i = from; i <= rEnd; i++) {
+      for (let i = from; i <= to; i++) {
         const ln = lines[i];
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
         const rawBlks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: ln.en }];
@@ -277,7 +279,7 @@
     }
 
     if (mode === 'shadow') {
-      for (let i = from; i <= rEnd; i++) {
+      for (let i = from; i <= to; i++) {
         const ln = lines[i];
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
         for (let r = 1; r <= shadowReps; r++) {
@@ -341,7 +343,7 @@
   function startDrillStep(idx, autoPlay = true) {
     if (!drillSteps.length) return;
     if (idx >= drillSteps.length) {
-      if (loopAll || ab.length === 2 || singleBlockTarget) {
+      if (loopMode !== 'off' || ab.length === 2 || singleBlockTarget) {
         idx = 0;
       } else {
         stopAllTimers();
@@ -404,6 +406,11 @@
     }
 
     // Standard 'scene' continuous mode
+    if (loopMode === 'one' && ab.length < 2 && now >= 0 && lines[now] && t >= lines[now].ae - 0.02) {
+      playAudioSegment(lines[now].as, lines[now].ae, baseRate);
+      return;
+    }
+
     const idx = findLineAt(t);
     highlightActive(idx, -1, true);
     put(`lb_pos_${scene.id}`, t.toFixed(1));
@@ -451,7 +458,9 @@
     }
     if (ab.length === 2) {
       playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
-    } else if (loopAll) {
+    } else if (loopMode === 'one' && now >= 0 && lines[now]) {
+      playAudioSegment(lines[now].as, lines[now].ae, baseRate);
+    } else if (loopMode === 'all') {
       playAudioSegment(0, au.duration || 9999, baseRate);
     } else {
       setPlayUI(false);
@@ -796,10 +805,21 @@
     highlightActive(findLineAt(au.currentTime), -1, true);
   };
 
+  function renderLoopBtn() {
+    const b = $('loop');
+    b.textContent = loopMode === 'all' ? '전체 ↻' : (loopMode === 'one' ? '1문장 ↻' : '반복');
+    b.setAttribute('aria-pressed', String(loopMode !== 'off'));
+    put('lb_loop', loopMode);
+  }
   $('loop').onclick = () => {
-    loopAll = !loopAll;
-    $('loop').setAttribute('aria-pressed', String(loopAll));
+    loopMode = loopMode === 'off' ? 'all' : (loopMode === 'all' ? 'one' : 'off');
+    renderLoopBtn();
+    if (mode !== 'scene' && !singleBlockTarget && lines.length) {
+      const wasActive = !au.paused || !!pauseTimer;
+      resetDrillForCurrentLine(wasActive);
+    }
   };
+  renderLoopBtn();
 
   $('rate').value = String(baseRate);
   $('rate').onchange = () => {
