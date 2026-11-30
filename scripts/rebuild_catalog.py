@@ -60,13 +60,21 @@ def main():
             "durationText": f"{len(lines)}문장 · {ep_str}"
         })
 
+    movies = [
+        {
+            "id": "intern",
+            "icon": "映",
+            "name": "인턴 (The Intern)",
+            "desc": "오피스 영어 · 자연스러운 일상 회화 (100LS 시리즈)"
+        }
+    ]
     groups = [
-        {"id": gid, "icon": icon, "name": name, "desc": desc}
+        {"id": gid, "movie": "intern", "icon": icon, "name": name, "desc": desc}
         for gid, icon, name, desc in PART_META
         if gid in used_parts
     ]
 
-    catalog = {"groups": groups, "lessons": lessons}
+    catalog = {"movies": movies, "groups": groups, "lessons": lessons}
     LESSONS_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Update sw.js: bump shell version & keep core app shell in precache (lesson JSONs cached dynamically on fetch)

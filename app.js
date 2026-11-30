@@ -17,7 +17,8 @@
   };
 
   // App state
-  let catalog = { groups: [], lessons: [] };
+  let catalog = { movies: [], groups: [], lessons: [] };
+  let movie = null;
   let group = null;
   let lesson = null;
   let scene = null;
@@ -740,7 +741,7 @@
     setPlayUI(false);
     $('player').hidden = true;
     $('home').hidden = false;
-    renderHome(group);
+    renderHome(movie, group);
   };
 
   $('doneBtn').onclick = () => {
@@ -939,34 +940,59 @@
     $('resumeBtn').onclick = () => openLesson(found);
   }
 
-  function renderHome(g) {
-    group = g;
+  function renderHome(m, g) {
+    movie = m || null;
+    group = g || null;
     updateResumeBanner();
     $('list').innerHTML = '';
-    $('list').dataset.level = g ? 'in' : 'top';
-    $('crumb').hidden = !g;
+    $('list').dataset.level = (movie || group) ? 'in' : 'top';
+    $('crumb').hidden = !(movie || group);
     scrollTo(0, 0);
 
-    if (g) {
-      const grp = catalog.groups.find(x => x.id === g);
-      $('gname').textContent = grp ? grp.name : g;
-      catalog.lessons.filter(l => l.group === g).forEach(l =>
+    // Level 3: Part 안의 Scene 목록
+    if (group) {
+      const grp = catalog.groups.find(x => x.id === group);
+      $('gname').textContent = grp ? grp.name : group;
+      catalog.lessons.filter(l => l.group === group).forEach(l =>
         card('', l.title, l.desc, l.durationText, isDone(l.id) ? '✓ 완료' : '', () => openLesson(l))
       );
       return;
     }
 
-    catalog.groups.forEach(grp => {
-      const items = catalog.lessons.filter(l => l.group === grp.id);
+    // Level 2: 영화 안의 Part 목록
+    if (movie) {
+      const mv = (catalog.movies || []).find(x => x.id === movie);
+      $('gname').textContent = mv ? mv.name : movie;
+      catalog.groups.filter(x => !x.movie || x.movie === movie).forEach(grp => {
+        const items = catalog.lessons.filter(l => l.group === grp.id);
+        if (items.length) {
+          const doneCount = items.filter(l => isDone(l.id)).length;
+          const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
+          card(grp.icon, grp.name, grp.desc, `${items.length}개 장면`, doneLabel, () => renderHome(movie, grp.id));
+        }
+      });
+      return;
+    }
+
+    // Level 1: 최상위 영화 목록
+    const movies = (catalog.movies && catalog.movies.length)
+      ? catalog.movies
+      : [{ id: 'intern', icon: '映', name: '인턴 (The Intern)', desc: '영화 쉐도잉' }];
+    movies.forEach(mv => {
+      const grpIds = new Set(catalog.groups.filter(x => !x.movie || x.movie === mv.id).map(x => x.id));
+      const items = catalog.lessons.filter(l => grpIds.has(l.group));
       if (items.length) {
         const doneCount = items.filter(l => isDone(l.id)).length;
         const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
-        card(grp.icon, grp.name, grp.desc, `${items.length}개 장면`, doneLabel, () => renderHome(grp.id));
+        card(mv.icon || '映', mv.name, mv.desc, `${grpIds.size}개 Part · ${items.length}개 장면`, doneLabel, () => renderHome(mv.id, null));
       }
     });
   }
 
-  $('up').onclick = () => renderHome(null);
+  $('up').onclick = () => {
+    if (group) renderHome(movie, null);
+    else renderHome(null, null);
+  };
 
   $('reload').onclick = async () => {
     $('reload').textContent = '불러오는 중';
@@ -990,7 +1016,7 @@
 
   fetch('data/lessons.json')
     .then(r => r.json())
-    .then(data => { catalog = data; renderHome(null); })
+    .then(data => { catalog = data; renderHome(null, null); })
     .catch(() => { $('list').textContent = '레슨 목록을 불러오지 못했습니다.'; });
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
