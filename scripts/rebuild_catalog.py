@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-data/intern_*.json 전체를 스캔해 data/lessons.json (Part 1 ~ Part 10 계층) 및 sw.js를 자동 갱신합니다.
+data/*.json 전체를 스캔해 4개 오리지널 3개국어 시리즈(startup/soho/soundlab/traveler)와
+기존 인턴(intern) 시리즈를 통합한 data/lessons.json 및 sw.js를 자동 갱신합니다.
 """
 import json
 import re
@@ -11,7 +12,54 @@ DATA_DIR = ROOT / "data"
 LESSONS_PATH = DATA_DIR / "lessons.json"
 SW_PATH = ROOT / "sw.js"
 
-PART_META = [
+SERIES_META = [
+    {
+        "id": "startup",
+        "icon": "社",
+        "name": "브루클린 스타트업 (Brooklyn Startup)",
+        "desc": "《인턴》 감성 오피스 드라마 · cover for you, heads up, touch base 등 살아있는 직장 구어체",
+        "badge": "EN·日·中",
+        "parts": {
+            "startup_s1": ("S1", "Season 1 · 첫 출근부터 프로젝트 성공까지", "1~5화 · 오피스 투어, 커피챗, 회의 의견, 이메일·Zoom 수습, 야근과 회식"),
+            "startup_s2": ("S2", "Season 2 · 글로벌 확장과 출장", "6~10화 · 클라이언트 미팅, 피칭, 출장 에피소드"),
+        },
+    },
+    {
+        "id": "soho",
+        "icon": "雨",
+        "name": "소호의 비 오는 날 (Rainy Day in Soho)",
+        "desc": "《어바웃 타임·노팅 힐》 감성 일상 로맨스 · 카페·서점·공원의 따뜻한 감정 표현과 리액션",
+        "badge": "EN·日·中",
+        "parts": {
+            "soho_s1": ("S1", "Season 1 · 우연한 만남과 진심", "1~5화 · 카페 주문 해프닝, 독립 서점 재회, 주말 산책, 오해와 사과, 공항 배웅"),
+            "soho_s2": ("S2", "Season 2 · 계절이 바뀌는 동안", "6~10화 · 다시 시작되는 계절의 대화"),
+        },
+    },
+    {
+        "id": "soundlab",
+        "icon": "音",
+        "name": "원어민 연음 마스터 극장 (Native Sound Lab)",
+        "desc": "리스닝 귀 뚫기 집중 2인 상황극 · gonna/could've/didja 연음·구동사 + 日·中 구어 축약",
+        "badge": "EN·日·中",
+        "parts": {
+            "soundlab_s1": ("S1", "Season 1 · 핵심 연음·축약·구동사 5대 공식", "1~5화 · gonna/wanna/gotta, could've/should've, didja/whatcha, get/take/run, kind of/out of"),
+            "soundlab_s2": ("S2", "Season 2 · 실전 속도 리듬 마스터", "6~10화 · 빠른 리듬과 감탄사·축약어 심화"),
+        },
+    },
+    {
+        "id": "traveler",
+        "icon": "旅",
+        "name": "해외 출장 & 여행 돌발상황 (Global Traveler)",
+        "desc": "실전 서바이벌 상황극 · 공항 수하물 분실, 호텔 방 교체, 식당 알레르기, 렌터카·약국 대응",
+        "badge": "EN·日·中",
+        "parts": {
+            "traveler_s1": ("S1", "Season 1 · 공항부터 병원까지 필수 5대 돌발상황", "1~5화 · 입국·수하물 분실, 호텔 객실 교체, 식당 컴플레인, 렌터카 긴급지원, 현지 약국·병원"),
+            "traveler_s2": ("S2", "Season 2 · 비즈니스 출장 & 장기 체류", "6~10화 · 환승 지연, 현지 교통, 업무 네트워킹"),
+        },
+    },
+]
+
+INTERN_PART_META = [
     ("part1",  "01", "Part 1 · 오프닝과 시니어 인턴 지원", "#001~#100 · 은퇴 생활, 전단지, 영상 자소서, 줄스 첫 등장"),
     ("part2",  "02", "Part 2 · 면접과 첫 출근",             "#101~#200 · 면접 통과, ATF 오피스 투어, 줄스와의 첫 면담"),
     ("part3",  "03", "Part 3 · 인턴 적응기와 동료들",       "#201~#300 · 베키·데이비스·제이슨, 첫 업무와 운전기사 교체"),
@@ -25,31 +73,76 @@ PART_META = [
 ]
 
 
-def part_for_ep(ep_num: int) -> str:
+def intern_part_for_ep(ep_num: int) -> str:
     idx = min(9, max(0, (ep_num - 1) // 100))
-    return PART_META[idx][0]
+    return INTERN_PART_META[idx][0]
+
+
+def ep_sort_key(path: Path):
+    m = re.search(r"(\d+)$", path.stem)
+    return int(m.group(1)) if m else 0
 
 
 def main():
-    files = sorted(DATA_DIR.glob("intern_*.json"), key=lambda x: int(re.search(r"(\d+)", x.stem).group(1)))
+    movies = []
+    groups = []
     lessons = []
-    used_parts = set()
 
-    for f in files:
+    # 1) 4개 오리지널 3개국어 시리즈
+    for s in SERIES_META:
+        sid = s["id"]
+        files = sorted(DATA_DIR.glob(f"{sid}_*.json"), key=ep_sort_key)
+        if not files:
+            continue
+        used_parts = {}
+        for f in files:
+            sc = json.loads(f.read_text(encoding="utf-8"))
+            langs = sc.get("langs") or {}
+            if not langs:
+                continue
+            first_lang = next(iter(langs.values()))
+            lines = first_lang.get("lines") or []
+            if not lines:
+                continue
+            part_id = sc.get("part") or f"{sid}_s1"
+            used_parts[part_id] = True
+            lang_tags = [lbl for k, lbl in (("en", "EN"), ("ja", "日"), ("zh", "中")) if k in langs]
+            lessons.append({
+                "id": sc["id"],
+                "group": part_id,
+                "movie": s["name"],
+                "title": sc["title"],
+                "desc": sc.get("desc") or lines[0].get("ko", "")[:55],
+                "durationText": f"{len(lines)}문장 · {'·'.join(lang_tags)}",
+            })
+        if used_parts:
+            movies.append({
+                "id": sid,
+                "icon": s["icon"],
+                "name": s["name"],
+                "desc": s["desc"],
+                "badge": s["badge"],
+            })
+            for pid, (icon, pname, pdesc) in s["parts"].items():
+                if pid in used_parts:
+                    groups.append({"id": pid, "movie": sid, "icon": icon, "name": pname, "desc": pdesc})
+            for pid in used_parts:
+                if pid not in s["parts"]:
+                    groups.append({"id": pid, "movie": sid, "icon": "S", "name": pid, "desc": ""})
+
+    # 2) 기존 인턴(The Intern) 시리즈
+    intern_files = sorted(DATA_DIR.glob("intern_*.json"), key=ep_sort_key)
+    used_intern_parts = set()
+    for f in intern_files:
         sc = json.loads(f.read_text(encoding="utf-8"))
         lines = sc.get("lines", [])
         if not lines:
             continue
-        eps = []
-        for ln in lines:
-            m = re.search(r"(\d+)", str(ln.get("ep", "")))
-            if m:
-                eps.append(int(m.group(1)))
+        eps = [int(m.group(1)) for ln in lines for m in [re.search(r"(\d+)", str(ln.get("ep", "")))] if m]
         first_ep = min(eps) if eps else 1
         last_ep = max(eps) if eps else first_ep
-        grp = part_for_ep(first_ep)
-        used_parts.add(grp)
-
+        grp = intern_part_for_ep(first_ep)
+        used_intern_parts.add(grp)
         ep_str = f"#{first_ep:03d}~#{last_ep:03d}" if last_ep >= 100 else f"#{first_ep:02d}~#{last_ep:02d}"
         lessons.append({
             "id": sc["id"],
@@ -57,40 +150,37 @@ def main():
             "movie": sc.get("movie", "인턴 (The Intern)"),
             "title": sc["title"],
             "desc": sc.get("desc") or f"{lines[0]['ko'][:48]}",
-            "durationText": f"{len(lines)}문장 · {ep_str}"
+            "durationText": f"{len(lines)}문장 · {ep_str}",
         })
 
-    movies = [
-        {
+    if used_intern_parts:
+        movies.append({
             "id": "intern",
             "icon": "映",
             "name": "인턴 (The Intern)",
-            "desc": "오피스 영어 · 자연스러운 일상 회화 (100LS 시리즈)"
-        }
-    ]
-    groups = [
-        {"id": gid, "movie": "intern", "icon": icon, "name": name, "desc": desc}
-        for gid, icon, name, desc in PART_META
-        if gid in used_parts
-    ]
+            "desc": "오피스 영어 · 자연스러운 일상 회화 (100LS 시리즈 #001~#370)",
+            "badge": "EN",
+        })
+        for gid, icon, name, desc in INTERN_PART_META:
+            if gid in used_intern_parts:
+                groups.append({"id": gid, "movie": "intern", "icon": icon, "name": name, "desc": desc})
 
     catalog = {"movies": movies, "groups": groups, "lessons": lessons}
     LESSONS_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # Update sw.js: bump shell version & keep core app shell in precache (lesson JSONs cached dynamically on fetch)
+    # Update sw.js: bump shell version & keep core app shell lean
     if SW_PATH.exists():
         sw = SW_PATH.read_text(encoding="utf-8")
         sw = re.sub(r"lb-shell-v(\d+)", lambda m: f"lb-shell-v{int(m.group(1)) + 1}", sw, count=1)
-        # Keep FILES lean (app shell + lessons.json) so installing 100 scenes doesn't stall SW install!
         sw = re.sub(
             r"const FILES = \[.*?\];",
             "const FILES = [\n  './',\n  'index.html',\n  'app.js',\n  'manifest.json',\n  'icon-192.png',\n  'icon-512.png',\n  'apple-touch-icon.png',\n  'data/lessons.json'\n];",
             sw,
-            flags=re.S
+            flags=re.S,
         )
         SW_PATH.write_text(sw, encoding="utf-8")
 
-    print(f"Rebuilt catalog: {len(groups)} parts, {len(lessons)} scenes.")
+    print(f"Rebuilt catalog: {len(movies)} series, {len(groups)} parts/seasons, {len(lessons)} scenes.")
 
 
 if __name__ == "__main__":

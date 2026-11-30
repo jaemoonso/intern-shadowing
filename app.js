@@ -16,15 +16,25 @@
     return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   };
 
+  const CODE = { en: 'en-US', ja: 'ja-JP', zh: 'zh-CN' };
+  const SHORT = { en: '영', ja: '일', zh: '중' };
+  const IPA_LABEL = { en: 'IPA', ja: '읽기', zh: '병음' };
+  const LANG_NAME = { en: '영어', ja: '일본어', zh: '중국어' };
+
   // App state
   let catalog = { movies: [], groups: [], lessons: [] };
   let movie = null;
   let group = null;
   let lesson = null;
   let scene = null;
+  let tracks = {};
+  let availLangs = [];
+  let activeTrack = null;
   let lines = [];
 
   // Preferences
+  let lang = get('lb_lang', 'en');
+  if (!['en', 'ja', 'zh'].includes(lang)) lang = 'en';
   let mode = get('lb_mode', 'block'); // 'scene' | 'block' | 'shadow'
   let view = get('lb_view', 'both');  // 'both' | 'en' | 'ko' | 'hide'
   let showIpa = get('lb_ipa', 'on') === 'on';
@@ -55,15 +65,18 @@
   let singleBlockTarget = null;
   let activeStepEnd = 0;
 
-  // Optional on-demand YouTube original clip drawer (fresh iframe per click -> always exact video & timestamp!)
+  const lineText = ln => (ln && (ln.text || ln.en)) || '';
   const wordCount = s => (s || '').trim().split(/\s+/).filter(Boolean).length;
+  const cjkLen = s => (s || '').replace(/[。！？!?、，,.\s「」『』“”"'—…・]/g, '').length;
+  const isShortBlock = s => (lang === 'en' ? wordCount(s) <= 2 : cjkLen(s) <= 4);
 
   function buildDrillGroups(blks) {
+    const joiner = lang === 'en' ? ' ' : '';
     const groups = blks.map((b, bi) => ({
       indices: [bi],
       as: b.as,
       ae: b.ae,
-      en: b.en,
+      en: b.text || b.en || '',
       ko: b.ko || ''
     }));
 
@@ -71,24 +84,24 @@
     while (changed && groups.length > 1) {
       changed = false;
       for (let i = 0; i < groups.length; i++) {
-        if (wordCount(groups[i].en) <= 2) {
+        if (isShortBlock(groups[i].en)) {
           const isLast = i === groups.length - 1;
-          const prevOpen = i > 0 && !/[.!?]["']?$/.test(groups[i - 1].en.trim());
-          const endsSentence = /[.!?]["']?$/.test(groups[i].en.trim());
+          const prevOpen = i > 0 && !/[.!?。！？]["'」』]?$/.test(groups[i - 1].en.trim());
+          const endsSentence = /[.!?。！？]["'」』]?$/.test(groups[i].en.trim());
           const mergeWithPrev = isLast || (i > 0 && prevOpen && endsSentence);
 
           if (mergeWithPrev) {
             const prev = groups[i - 1];
             prev.indices = prev.indices.concat(groups[i].indices);
             prev.ae = groups[i].ae;
-            prev.en = prev.en + ' ' + groups[i].en;
+            prev.en = prev.en + joiner + groups[i].en;
             if (groups[i].ko) prev.ko = prev.ko ? (prev.ko + ' ' + groups[i].ko) : groups[i].ko;
             groups.splice(i, 1);
           } else {
             const next = groups[i + 1];
             groups[i].indices = groups[i].indices.concat(next.indices);
             groups[i].ae = next.ae;
-            groups[i].en = groups[i].en + ' ' + next.en;
+            groups[i].en = groups[i].en + joiner + next.en;
             if (next.ko) groups[i].ko = groups[i].ko ? (groups[i].ko + ' ' + next.ko) : next.ko;
             groups.splice(i + 1, 1);
           }
@@ -149,28 +162,34 @@
     }).catch(() => {});
   }
 
-  // --- Offline Audio Cache (trilingual_study style) ---
+  // --- Offline Audio Cache (caches all available language tracks for this scene) ---
+  function allTrackAudioUrls() {
+    return Object.values(tracks).map(t => t && t.audio).filter(Boolean);
+  }
+
   async function updateSaveBtn() {
-    if (!('caches' in window) || !scene || !scene.audio) {
+    const urls = allTrackAudioUrls();
+    if (!('caches' in window) || !scene || !urls.length) {
       $('save').hidden = true;
       return;
     }
     $('save').hidden = false;
     try {
       const c = await caches.open('audio');
-      const hit = await c.match(scene.audio);
-      $('save').textContent = hit ? '저장 ✓' : '저장';
+      const hits = await Promise.all(urls.map(u => c.match(u)));
+      $('save').textContent = hits.every(Boolean) ? '저장 ✓' : '저장';
     } catch {
       $('save').textContent = '저장';
     }
   }
 
   $('save').onclick = async () => {
-    if (!scene || !scene.audio) return;
+    const urls = allTrackAudioUrls();
+    if (!scene || !urls.length) return;
     $('save').textContent = '저장 중…';
     try {
       const c = await caches.open('audio');
-      await c.add(scene.audio);
+      await Promise.all(urls.map(u => c.add(u)));
       updateSaveBtn();
     } catch {
       $('save').textContent = '저장 실패';
@@ -216,8 +235,9 @@
       const cfg = PRESETS[preset] || PRESETS.std;
       for (let i = from; i <= to; i++) {
         const ln = lines[i];
+        const txt = lineText(ln);
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
-        const rawBlks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: ln.en }];
+        const rawBlks = (Array.isArray(ln.blocks) && ln.blocks.length) ? ln.blocks : [{ as: ln.as, ae: ln.ae, en: txt }];
         const groups = buildDrillGroups(rawBlks);
 
         if (groups.length === 1) {
@@ -232,7 +252,7 @@
               phase: `${tag} · 짧은 통문장 (${isSlow ? '저속 확인' : '원속도'})`,
               label: `${idx + 1}/${seq.length} · ${spd}×`,
               s: ln.as, e: ln.ae, rate: spd,
-              en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+              en: txt, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
             });
           });
           continue;
@@ -245,11 +265,11 @@
             phase: `${tag} · 1단계 문장 전체`,
             label: `${r}/${cfg.full1} · ${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
-            en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+            en: txt, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
           });
         }
 
-        // 2단계: 소리블록별 쪼개기 (2단어 이하 짧은 블록은 앞/뒤와 합쳐 자연스럽게 재생)
+        // 2단계: 소리블록별 쪼개기 (짧은 블록은 앞/뒤와 합쳐 자연스럽게 재생)
         groups.forEach((g, gi) => {
           const half = Math.ceil(cfg.block / 2);
           for (let r = 1; r <= cfg.block; r++) {
@@ -272,7 +292,7 @@
             phase: `${tag} · 3단계 문장 조립`,
             label: `마무리 · ${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
-            en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+            en: txt, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
           });
         }
       }
@@ -282,6 +302,7 @@
     if (mode === 'shadow') {
       for (let i = from; i <= to; i++) {
         const ln = lines[i];
+        const txt = lineText(ln);
         const tag = ln.ep ? `${ln.ep} (${i + 1}/${lines.length})` : `문장 ${i + 1}/${lines.length}`;
         for (let r = 1; r <= shadowReps; r++) {
           steps.push({
@@ -289,7 +310,7 @@
             phase: `쉐도잉 · ${tag}`,
             label: shadowReps > 1 ? `${r}/${shadowReps} · ${baseRate}×` : `${baseRate}×`,
             s: ln.as, e: ln.ae, rate: baseRate,
-            en: ln.en, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
+            en: txt, ipa: ln.ipa || '', pr: ln.pr || '', ko: ln.ko || ''
           });
         }
       }
@@ -414,7 +435,7 @@
 
     const idx = findLineAt(t);
     highlightActive(idx, -1, true);
-    put(`lb_pos_${scene.id}`, t.toFixed(1));
+    put(`lb_pos_${scene.id}_${lang}`, t.toFixed(1));
 
     if (ab.length === 2 && t >= lines[ab[1]].ae - 0.02) {
       playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
@@ -431,7 +452,7 @@
   }
 
   function updateSeekBar() {
-    const dur = isFinite(au.duration) ? au.duration : (scene && scene.audioDuration) || 0;
+    const dur = isFinite(au.duration) ? au.duration : ((activeTrack && activeTrack.audioDuration) || (scene && scene.audioDuration) || 0);
     const cur = ready ? au.currentTime : 0;
     $('seek').max = dur.toFixed(2);
     $('dur').textContent = clock(dur);
@@ -465,7 +486,7 @@
       playAudioSegment(0, au.duration || 9999, baseRate);
     } else {
       setPlayUI(false);
-      put(`lb_pos_${scene.id}`, 0);
+      put(`lb_pos_${scene.id}_${lang}`, 0);
     }
   };
   au.ontimeupdate = updateSeekBar;
@@ -540,8 +561,8 @@
       }
       card.appendChild(meta);
 
-      const tx = el('span', 'tx', ln.en);
-      tx.lang = 'en-US';
+      const tx = el('span', 'tx', lineText(ln));
+      tx.lang = CODE[lang] || 'en-US';
       card.appendChild(tx);
       if (ln.ipa) card.appendChild(el('span', 'ipa', ln.ipa));
       if (ln.pr) card.appendChild(el('span', 'pr', ln.pr));
@@ -552,7 +573,7 @@
         const bw = el('div', 'blks');
         ln.blocks.forEach((b, bi) => {
           const btn = el('button', 'blk');
-          btn.append(el('b', '', b.en));
+          btn.append(el('b', '', b.text || b.en || ''));
           if (b.ko) btn.append(el('em', '', b.ko));
           btn.onclick = e => {
             e.stopPropagation();
@@ -686,21 +707,90 @@
     }
   }
 
-  // --- Open Scene ---
-  async function openLesson(l) {
-    lesson = l;
-    put('lb_last_lesson', l.id);
+  // --- Activate Language Track & Open Scene ---
+  function updateLangLabels() {
+    $('vboth').textContent = `한/${SHORT[lang] || '영'}`;
+    $('vtl').textContent = SHORT[lang] || '영';
+    $('ipab').textContent = IPA_LABEL[lang] || 'IPA';
+    document.querySelectorAll('[data-l]').forEach(b => {
+      const k = b.dataset.l;
+      b.hidden = !tracks[k];
+      b.setAttribute('aria-pressed', String(k === lang));
+    });
+  }
+
+  function activateLang(nextLang, preserveLine = false) {
+    const prevIdx = preserveLine ? Math.max(0, now) : 0;
+    lang = tracks[nextLang] ? nextLang : (availLangs[0] || 'en');
+    if (availLangs.length > 1) put('lb_lang', lang);
+
     stopAllTimers();
     closeYouTube(true);
     au.pause();
+    setPlayUI(false);
     ready = false;
     held = false;
     ab = [];
     now = -1;
     singleBlockTarget = null;
 
+    activeTrack = tracks[lang] || { audio: '', audioDuration: 0, lines: [] };
+    lines = activeTrack.lines || [];
+
+    au.src = activeTrack.audio || '';
+    au.playbackRate = au.defaultPlaybackRate = baseRate;
+
+    updateLangLabels();
+    renderLines();
+    applyOpts();
+    updateSeekBar();
+
+    const startIdx = Math.min(prevIdx, Math.max(0, lines.length - 1));
+    highlightActive(startIdx, -1, preserveLine);
+    if (mode !== 'scene') {
+      drillSteps = buildDrillSteps(startIdx);
+      stepIdx = 0;
+      renderDrillBanner(drillSteps[0]);
+    } else {
+      renderDrillBanner(null);
+    }
+
+    if ('mediaSession' in navigator && scene) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: `${scene.title} (${LANG_NAME[lang] || lang})`,
+        artist: '한 장면, 세 언어 · 리스닝 블록',
+        artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }]
+      });
+    }
+  }
+
+  async function openLesson(l) {
+    lesson = l;
+    if (!group && l.group) {
+      group = l.group;
+      const grpObj = (catalog.groups || []).find(g => g.id === group);
+      if (grpObj && grpObj.movie) movie = grpObj.movie;
+    }
+    put('lb_last_lesson', l.id);
+    stopAllTimers();
+    closeYouTube(true);
+    au.pause();
+    setPlayUI(false);
+
     scene = await (await fetch(`data/${l.id}.json`)).json();
-    lines = scene.lines || [];
+    if (scene.langs && typeof scene.langs === 'object') {
+      tracks = scene.langs;
+    } else {
+      tracks = {
+        en: {
+          audio: scene.audio || '',
+          audioDuration: scene.audioDuration || 0,
+          lines: scene.lines || []
+        }
+      };
+    }
+    availLangs = ['en', 'ja', 'zh'].filter(k => tracks[k] && Array.isArray(tracks[k].lines) && tracks[k].lines.length);
+    $('langs').hidden = availLangs.length <= 1;
 
     $('title').textContent = scene.title;
     $('doneBtn').setAttribute('aria-pressed', String(isDone(l.id)));
@@ -708,28 +798,10 @@
     $('player').hidden = false;
     scrollTo(0, 0);
 
-    au.src = scene.audio || '';
-    au.playbackRate = au.defaultPlaybackRate = baseRate;
-
-    renderLines();
-    applyOpts();
+    const savedLang = get('lb_lang', 'en');
+    const pick = availLangs.includes(savedLang) ? savedLang : (availLangs[0] || 'en');
+    activateLang(pick, false);
     updateSaveBtn();
-    updateSeekBar();
-
-    highlightActive(0, -1, false);
-    if (mode !== 'scene') {
-      drillSteps = buildDrillSteps(0);
-      stepIdx = 0;
-      renderDrillBanner(drillSteps[0]);
-    }
-
-    if ('mediaSession' in navigator) {
-      navigator.mediaSession.metadata = new MediaMetadata({
-        title: scene.title,
-        artist: '한 장면, 리스닝 블록 · 인턴',
-        artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }]
-      });
-    }
   }
 
   // --- Controls ---
@@ -848,6 +920,12 @@
       startDrillStep(0, true);
     }
   };
+
+  document.querySelectorAll('[data-l]').forEach(b => b.onclick = () => {
+    const next = b.dataset.l;
+    if (!scene || !tracks[next] || next === lang) return;
+    activateLang(next, true);
+  });
 
   document.querySelectorAll('[data-m]').forEach(b => b.onclick = () => {
     if (mode === b.dataset.m) return;
@@ -984,7 +1062,11 @@
       if (items.length) {
         const doneCount = items.filter(l => isDone(l.id)).length;
         const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
-        card(mv.icon || '映', mv.name, mv.desc, `${grpIds.size}개 Part · ${items.length}개 장면`, doneLabel, () => renderHome(mv.id, null));
+        const metaParts = [];
+        if (mv.badge) metaParts.push(mv.badge);
+        if (grpIds.size > 1) metaParts.push(`${grpIds.size}개 Part`);
+        metaParts.push(`${items.length}개 장면`);
+        card(mv.icon || '映', mv.name, mv.desc, metaParts.join(' · '), doneLabel, () => renderHome(mv.id, null));
       }
     });
   }

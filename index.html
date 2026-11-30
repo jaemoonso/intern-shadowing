@@ -69,6 +69,7 @@ h1,h2{margin:0;font-family:"Iowan Old Style","AppleMyungjo","Batang",Georgia,ser
 .seg button{min-height:28px;min-width:32px;padding:0 7px;border-radius:7px;color:var(--mut);font-size:12.5px;font-weight:600;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--card);color:var(--ac);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .tools{display:flex;gap:5px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.tools-sub{display:flex;gap:4px;justify-content:space-between;align-items:center;margin-top:5px}
 .tools-r{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
 .chip{min-height:29px;padding:0 8px;border-radius:8px;background:var(--card);border:1px solid var(--line);font-size:12px;font-weight:600;color:var(--mut);white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--on)}
@@ -160,8 +161,8 @@ select.side{-webkit-appearance:none;appearance:none;text-align:center;text-align
       <button id="install" hidden>홈 화면에 추가</button>
       <button id="reload">새로고침</button>
     </div>
-    <h1>한 장면, 리스닝 블록</h1>
-    <p class="sub">광고 없는 원어민 Neural 음성 · 소리블록 정밀 훈련 · 영화 원음 확인</p>
+    <h1>한 장면, 세 언어 · 리스닝 블록</h1>
+    <p class="sub">광고 없는 원어민 Neural 음성 · 영어·일본어·중국어 소리블록 훈련</p>
     <div id="resumeWrap" hidden>
       <button id="resumeBtn">
         <span><small>최근 학습 이어하기</small><span id="resumeTitle"></span></span>
@@ -188,20 +189,29 @@ select.side{-webkit-appearance:none;appearance:none;text-align:center;text-align
         <button id="back" aria-label="목록">‹</button>
         <h1 id="title"></h1>
         <button id="doneBtn" aria-label="학습 완료 체크" aria-pressed="false" title="학습 완료">✓</button>
-        <button class="fs" id="fsm" aria-label="글씨 작게">가−</button>
-        <button class="fs" id="fsp" aria-label="글씨 크게">가+</button>
+        <div class="seg" id="langs" hidden>
+          <button data-l="en">EN</button>
+          <button data-l="ja">日</button>
+          <button data-l="zh">中</button>
+        </div>
+      </div>
+      <div class="tools">
         <div class="seg" id="modes">
           <button data-m="scene">장면</button>
           <button data-m="block">블록</button>
           <button data-m="shadow">쉐도잉</button>
         </div>
-      </div>
-      <div class="tools">
         <div class="seg" id="views">
-          <button data-v="both">한/영</button>
-          <button data-v="en">영</button>
+          <button data-v="both" id="vboth">한/영</button>
+          <button data-v="en" id="vtl">영</button>
           <button data-v="ko">한</button>
           <button data-v="hide">숨김</button>
+        </div>
+      </div>
+      <div class="tools-sub">
+        <div class="tools-r">
+          <button class="fs" id="fsm" aria-label="글씨 작게">가−</button>
+          <button class="fs" id="fsp" aria-label="글씨 크게">가+</button>
         </div>
         <div class="tools-r">
           <button class="chip" id="ipab">IPA</button>
