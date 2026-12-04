@@ -1,0 +1,4151 @@
+{
+  "id": "kelly_38",
+  "series": "kelly",
+  "part": "kelly_p10",
+  "title": "부산 뉴 저녁루틴 (3/4)",
+  "desc": "저녁 식사 후 산책부터 세안, 나이트 스킨케어까지 이어지는 부산에서의 저녁 루틴입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly_38_en.mp3",
+      "audioDuration": 170.78,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 분리수거할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8478.26,
+          "e": 8484.2,
+          "text": "It's time to sort the recycling.",
+          "ipa": "/ɪts taɪm tə sɔːrt ðə rɪˈsaɪklɪŋ/",
+          "pr": "이츠 타임 터 소트 더 리사이클링",
+          "tip": "It's time to ~는 '~할 시간이다'라는 뜻이고, sort the recycling은 분리수거하다예요.",
+          "as": 0.05,
+          "ae": 1.995,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.955,
+              "en": "It's time to sort the recycling."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저녁 식사 후에는 소화를 돕기 위해 가볍게 산책하는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8484.34,
+          "e": 8491.91,
+          "text": "After dinner, I like to take a short walk to help with digestion.",
+          "ipa": "/ˈæftər ˈdɪnər aɪ laɪk tə teɪk ə ʃɔːrt wɔːk tə help wɪð daɪˈdʒestʃən/",
+          "pr": "애프터 디너 아이 라익 터 테이커 쇼엍 웤 터 헬프 윋 다이제스천",
+          "tip": "take a short walk는 '가볍게 산책하다', help with digestion은 '소화를 돕다'예요.",
+          "as": 2.306,
+          "ae": 5.788,
+          "blocks": [
+            {
+              "as": 2.316,
+              "ae": 3.181,
+              "en": "After dinner,"
+            },
+            {
+              "as": 3.214,
+              "ae": 4.187,
+              "en": "I like to take a short"
+            },
+            {
+              "as": 4.188,
+              "ae": 5.748,
+              "en": "walk to help with digestion."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아침에 걸을 때는 보통 음악을 듣거나 가족들과 통화하는데, 밤에는 그냥 생각하며 하루를 되돌아보는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8491.21,
+          "e": 8506.96,
+          "text": "When I walk in the morning, I usually listen to music or talk to my family on the phone, but at night, I like to just think and reflect on my day.",
+          "ipa": "/wen aɪ wɔːk ɪn ðə ˈmɔːrnɪŋ aɪ ˈjuːʒuəli ˈlɪsən tə ˈmjuːzɪk ɔːr tɔːk tə maɪ ˈfæmli ɑːn ðə foʊn bət æt naɪt aɪ laɪk tə dʒʌst θɪŋk ænd rɪˈflekt ɑːn maɪ deɪ/",
+          "pr": "웨나이 워킨 더 모닝 아이 유주얼리 리슨 터 뮤직 오어 톡 터 마이 패밀리 온 더 폰 버랫 나잇 아이 라익 터 저스트 띵캔 리플렉톤 마이 데이",
+          "tip": "talk on the phone은 '통화하다', reflect on my day는 '하루를 되돌아보다'란 표현이에요.",
+          "as": 6.098,
+          "ae": 14.418,
+          "blocks": [
+            {
+              "as": 6.108,
+              "ae": 6.691,
+              "en": "When I walk"
+            },
+            {
+              "as": 6.692,
+              "ae": 7.369,
+              "en": "in the morning,"
+            },
+            {
+              "as": 7.38,
+              "ae": 8.279,
+              "en": "I usually listen"
+            },
+            {
+              "as": 8.28,
+              "ae": 9.504,
+              "en": "to music or talk"
+            },
+            {
+              "as": 9.505,
+              "ae": 10.216,
+              "en": "to my family"
+            },
+            {
+              "as": 10.217,
+              "ae": 10.886,
+              "en": "on the phone,"
+            },
+            {
+              "as": 11.056,
+              "ae": 11.798,
+              "en": "but at night,"
+            },
+            {
+              "as": 12.068,
+              "ae": 13.039,
+              "en": "I like to just think"
+            },
+            {
+              "as": 13.045,
+              "ae": 14.378,
+              "en": "and reflect on my day."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 그렇게 걷는 거야? 누구한테 배웠다고 생각해?",
+          "vid": "VxeHfel7hgw",
+          "s": 8504.42,
+          "e": 8512.24,
+          "text": "Why you walking like a...? Who do you think I learned it from?",
+          "ipa": "/waɪ jə ˈwɔːkɪŋ laɪk ə huː djuː θɪŋk aɪ ˈlɜːrnd ɪt frʌm/",
+          "pr": "와이 여 워킹 라이커 후 두 유 띵카이 런딧 프럼",
+          "tip": "Why you walking은 구어체에서 are가 생략된 표현이고, Who do you think ~는 '누구한테 배웠겠어?'예요.",
+          "as": 14.714,
+          "ae": 17.922,
+          "blocks": [
+            {
+              "as": 14.724,
+              "ae": 16.164,
+              "en": "Why you walking like a...?"
+            },
+            {
+              "as": 16.459,
+              "ae": 17.357,
+              "en": "Who do you think I learned"
+            },
+            {
+              "as": 17.358,
+              "ae": 17.881,
+              "en": "it from?"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "게다가 자세에도 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8508.26,
+          "e": 8514.1,
+          "text": "Besides, it's good for my posture.",
+          "ipa": "/bɪˈsaɪdz ɪts ɡʊd fər maɪ ˈpɑːstʃər/",
+          "pr": "비사이즈 이츠 굿 퍼 마이 파스처",
+          "tip": "Besides는 '게다가', be good for my posture는 '자세에 좋다'라는 실생활 표현이에요.",
+          "as": 18.218,
+          "ae": 20.413,
+          "blocks": [
+            {
+              "as": 18.228,
+              "ae": 18.956,
+              "en": "Besides,"
+            },
+            {
+              "as": 19.05,
+              "ae": 20.373,
+              "en": "it's good for my posture."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "산책 후에는 잠옷으로 갈아입었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8513.4,
+          "e": 8516.91,
+          "text": "After my walk, I changed into my PJs.",
+          "ipa": "/ˈæftər maɪ wɔːk aɪ tʃeɪndʒd ˈɪntuː maɪ ˈpiːdʒeɪz/",
+          "pr": "애프터 마이 웤 아이 체인지드 인투 마이 피제이즈",
+          "tip": "change into ~는 '~로 갈아입다'라는 구동사이고, PJs는 pajamas의 일상 줄임말이에요.",
+          "as": 20.714,
+          "ae": 23.521,
+          "blocks": [
+            {
+              "as": 20.724,
+              "ae": 21.771,
+              "en": "After my walk,"
+            },
+            {
+              "as": 21.796,
+              "ae": 23.481,
+              "en": "I changed into my PJs."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 스킨케어 루틴을 할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8516.21,
+          "e": 8522.0,
+          "text": "And now it's time to do my skincare routine.",
+          "ipa": "/ənd naʊ ɪts taɪm tə duː maɪ ˈskɪnker ruːˈtiːn/",
+          "pr": "앤 나우 이츠 타임 터 두 마이 스킨케어 루틴",
+          "tip": "do my skincare routine은 '스킨케어 루틴을 하다'로, 뷰티 브이로그에서 정말 자주 써요.",
+          "as": 23.834,
+          "ae": 26.229,
+          "blocks": [
+            {
+              "as": 23.844,
+              "ae": 24.69,
+              "en": "And now it's time"
+            },
+            {
+              "as": 24.691,
+              "ae": 26.189,
+              "en": "to do my skincare routine."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 화장솜과 아이 메이크업 리무버를 사용해서 눈 화장을 지워줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8518.82,
+          "e": 8528.1,
+          "text": "First, I use a cotton pad and eye makeup remover to remove my eye makeup.",
+          "ipa": "/fɜːrst aɪ juːz ə ˈkɑːtən pæd ənd aɪ ˈmeɪkʌp rɪˈmuːvər tə rɪˈmuːv maɪ aɪ ˈmeɪkʌp/",
+          "pr": "퍼스트 아이 유저 카튼 패댄 아이 메이크업 리무버 터 리무브 마이 아이 메이크업",
+          "tip": "cotton pad는 '화장솜', remove는 '(화장을) 지우다'라는 뜻으로 클렌징 표현의 기본이에요.",
+          "as": 26.522,
+          "ae": 31.054,
+          "blocks": [
+            {
+              "as": 26.532,
+              "ae": 27.079,
+              "en": "First,"
+            },
+            {
+              "as": 27.104,
+              "ae": 28.279,
+              "en": "I use a cotton pad"
+            },
+            {
+              "as": 28.304,
+              "ae": 29.49,
+              "en": "and eye makeup remover"
+            },
+            {
+              "as": 29.491,
+              "ae": 31.014,
+              "en": "to remove my eye makeup."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마스카라를 완전히 지우는 게 너무 어렵지만, 아주 부드럽게 계속 닦아내다 보면 결국 지워져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8527.4,
+          "e": 8541.68,
+          "text": "It's so hard getting all the mascara off, but I just keep wiping it very gently and eventually it comes off.",
+          "ipa": "/ɪts soʊ hɑːrd ˈɡetɪŋ ɔːl ðə mæˈskærə ɔːf bət aɪ dʒʌst kiːp ˈwaɪpɪŋ ɪt ˈveri ˈdʒentli ənd ɪˈventʃuəli ɪt kʌmz ɔːf/",
+          "pr": "이츠 소 하드 게링 올 더 마스카라 오프 버타이 저스트 킵 와이핑잇 베리 젠틀리 앤 이벤추얼리 잇 컴조프",
+          "tip": "keep -ing는 '계속 ~하다', come off는 '(얼룩·화장이) 지워지다'라는 핵심 구동사예요.",
+          "as": 31.346,
+          "ae": 38.078,
+          "blocks": [
+            {
+              "as": 31.356,
+              "ae": 32.852,
+              "en": "It's so hard getting all"
+            },
+            {
+              "as": 32.853,
+              "ae": 33.921,
+              "en": "the mascara off,"
+            },
+            {
+              "as": 34.141,
+              "ae": 35.327,
+              "en": "but I just keep wiping"
+            },
+            {
+              "as": 35.328,
+              "ae": 36.307,
+              "en": "it very gently"
+            },
+            {
+              "as": 36.31,
+              "ae": 38.038,
+              "en": "and eventually it comes off."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 세안할 시간이라 머리를 올려 묶고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8538.1,
+          "e": 8545.67,
+          "text": "I'm putting my hair up because it's time to cleanse my face.",
+          "ipa": "/aɪm ˈpʊtɪŋ maɪ her ʌp bɪˈkɑːz ɪts taɪm tə klenz maɪ feɪs/",
+          "pr": "아임 푸링 마이 헤업 비커즈 이츠 타임 터 클렌즈 마이 페이스",
+          "tip": "put my hair up은 '머리를 올려 묶다', cleanse my face는 '세안하다'라는 표현이에요.",
+          "as": 38.378,
+          "ae": 41.586,
+          "blocks": [
+            {
+              "as": 38.388,
+              "ae": 39.57,
+              "en": "I'm putting my hair up"
+            },
+            {
+              "as": 39.574,
+              "ae": 40.359,
+              "en": "because it's time"
+            },
+            {
+              "as": 40.36,
+              "ae": 41.546,
+              "en": "to cleanse my face."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 클렌저는 마녀공장 클렌징 폼이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8544.97,
+          "e": 8550.29,
+          "text": "My favorite cleanser is the Manyo cleansing foam.",
+          "ipa": "/maɪ ˈfeɪvərɪt ˈklenzər ɪz ðə ˈmɑːnjoʊ ˈklenzɪŋ foʊm/",
+          "pr": "마이 페이버릿 클렌저 이즈 더 마뇨 클렌징 폼",
+          "tip": "한국 브랜드 '마녀공장(Manyo)' 제품명으로, favorite는 '가장 좋아하는 최애'란 뜻이에요.",
+          "as": 41.882,
+          "ae": 44.889,
+          "blocks": [
+            {
+              "as": 41.892,
+              "ae": 43.9,
+              "en": "My favorite cleanser is the Manyo"
+            },
+            {
+              "as": 43.901,
+              "ae": 44.849,
+              "en": "cleansing foam."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 얼굴에 물을 살짝 적셔줘야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8549.59,
+          "e": 8555.2,
+          "text": "First, I need to get my face a little bit wet.",
+          "ipa": "/fɜːrst aɪ niːd tə ɡet maɪ feɪs ə ˈlɪtəl bɪt wet/",
+          "pr": "퍼스트 아이 닏 터 겟 마이 페이스 어 리를 빗 왯",
+          "tip": "get ~ wet은 '~를 적시다', a little bit은 '조금, 살짝'이라는 자연스러운 부사구예요.",
+          "as": 45.194,
+          "ae": 47.814,
+          "blocks": [
+            {
+              "as": 45.204,
+              "ae": 45.781,
+              "en": "First,"
+            },
+            {
+              "as": 45.814,
+              "ae": 46.812,
+              "en": "I need to get my face"
+            },
+            {
+              "as": 46.813,
+              "ae": 47.774,
+              "en": "a little bit wet."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그다음 클렌저를 손끝에 조금 짜서 손으로 거품을 낸 뒤, 얼굴 전체에 펴 발라줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8553.06,
+          "e": 8568.92,
+          "text": "Then, I squeeze a bit of the cleanser onto my fingertips and lather it in my hands before spreading it all over my face.",
+          "ipa": "/ðen aɪ skwiːz ə bɪt əv ðə ˈklenzər ˈɑːntuː maɪ ˈfɪŋɡərtɪps ənd ˈlæðər ɪt ɪn maɪ hændz bɪˈfɔːr ˈspredɪŋ ɪt ɔːl ˈoʊvər maɪ feɪs/",
+          "pr": "덴 아이 스퀴즈 어 비러브 더 클렌저 온투 마이 핑거팁스 앤 래더릿 인 마이 핸즈 비포어 스프레딩잇 올 오버 마이 페이스",
+          "tip": "squeeze는 '(튜브를) 짜다', lather는 '거품을 내다'로 세안 루틴 묘사에 필수 동사예요.",
+          "as": 48.122,
+          "ae": 54.704,
+          "blocks": [
+            {
+              "as": 48.132,
+              "ae": 50.115,
+              "en": "Then, I squeeze a bit of the cleanser"
+            },
+            {
+              "as": 50.116,
+              "ae": 51.196,
+              "en": "onto my fingertips"
+            },
+            {
+              "as": 51.198,
+              "ae": 51.89,
+              "en": "and lather it"
+            },
+            {
+              "as": 51.891,
+              "ae": 52.565,
+              "en": "in my hands"
+            },
+            {
+              "as": 52.566,
+              "ae": 53.903,
+              "en": "before spreading it all over"
+            },
+            {
+              "as": 53.904,
+              "ae": 54.664,
+              "en": "my face."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "목까지도 정말 꼼꼼하게 씻어줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8569.06,
+          "e": 8573.98,
+          "text": "I also make sure to get my neck really well.",
+          "ipa": "/aɪ ˈɔːlsoʊ meɪk ʃʊr tə ɡet maɪ nek ˈrɪəli wel/",
+          "pr": "아이 올소 메익 슈어 터 겟 마이 넥 리얼리 웰",
+          "tip": "make sure to ~는 '반드시 ~하다, 잊지 않고 ~하다'라는 뜻으로 루틴 설명에 자주 쓰여요.",
+          "as": 55.01,
+          "ae": 57.48,
+          "blocks": [
+            {
+              "as": 55.02,
+              "ae": 56.103,
+              "en": "I also make sure"
+            },
+            {
+              "as": 56.104,
+              "ae": 57.44,
+              "en": "to get my neck really well."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그런 다음 물로 깨끗이 헹궈내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8573.28,
+          "e": 8579.12,
+          "text": "Then I rinse it all off.",
+          "ipa": "/ðen aɪ rɪns ɪt ɔːl ɔːf/",
+          "pr": "덴 아이 린싯 올 오프",
+          "tip": "rinse ~ off는 '(물로) 헹궈 내다'라는 뜻이며, it all off처럼 대명사를 중간에 넣어요.",
+          "as": 57.794,
+          "ae": 59.301,
+          "blocks": [
+            {
+              "as": 57.804,
+              "ae": 59.261,
+              "en": "Then I rinse it all off."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얼굴을 헹군 뒤에는 수건으로 톡톡 두드려 물기를 닦아내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8578.5,
+          "e": 8586.76,
+          "text": "After rinsing my face, I pat it down with a towel to dry it off.",
+          "ipa": "/ˈæftər ˈrɪnsɪŋ maɪ feɪs aɪ pæt ɪt daʊn wɪð ə ˈtaʊəl tə draɪ ɪt ɔːf/",
+          "pr": "애프터 린싱 마이 페이스 아이 패릿 다운 위더 타월 터 드라이잇 오프",
+          "tip": "pat ~ down은 '(문지르지 않고) 톡톡 두드리다', dry ~ off는 '물기를 말리다'예요.",
+          "as": 59.666,
+          "ae": 64.098,
+          "blocks": [
+            {
+              "as": 59.676,
+              "ae": 61.216,
+              "en": "After rinsing my face,"
+            },
+            {
+              "as": 61.611,
+              "ae": 62.509,
+              "en": "I pat it down"
+            },
+            {
+              "as": 62.51,
+              "ae": 62.734,
+              "en": "with a towel"
+            },
+            {
+              "as": 62.735,
+              "ae": 64.058,
+              "en": "to dry it off."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로는 아비브 다크 스팟 패드를 하나 꺼내서 써줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8586.06,
+          "e": 8591.97,
+          "text": "Next, I use one of these dark spot pads from Abib.",
+          "ipa": "/nekst aɪ juːz wʌn əv ðiːz dɑːrk spɑːt pædz frʌm ˈɑːbiːb/",
+          "pr": "넥스트 아이 유즈 워너브 디즈 다크 스팟 패즈 프럼 아비브",
+          "tip": "one of these ~는 '이 ~ 중 하나', dark spot은 '기미·잡티·색소침착'을 뜻해요.",
+          "as": 64.394,
+          "ae": 67.351,
+          "blocks": [
+            {
+              "as": 64.404,
+              "ae": 65.975,
+              "en": "Next, I use one of these dark"
+            },
+            {
+              "as": 65.976,
+              "ae": 67.311,
+              "en": "spot pads from Abib."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 햇볕 아래에서 시간 보내는 걸 정말 좋아해서, 얼굴에 잡티가 확실히 좀 보이더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8591.27,
+          "e": 8598.22,
+          "text": "I love spending time out in the sun, so I definitely see some dark spots on my face.",
+          "ipa": "/aɪ lʌv ˈspendɪŋ taɪm aʊt ɪn ðə sʌn soʊ aɪ ˈdefɪnətli siː sʌm dɑːrk spɑːts ɑːn maɪ feɪs/",
+          "pr": "아이 러브 스펜딩 타임 아우린 더 선 소우 아이 데피니틀리 시 섬 다크 스팟츠 온 마이 페이스",
+          "tip": "out in the sun은 '햇볕 아래에서', definitely는 '확실히, 분명히'라는 강조 부사예요.",
+          "as": 67.658,
+          "ae": 72.578,
+          "blocks": [
+            {
+              "as": 67.668,
+              "ae": 69.014,
+              "en": "I love spending time out"
+            },
+            {
+              "as": 69.015,
+              "ae": 69.633,
+              "en": "in the sun,"
+            },
+            {
+              "as": 69.69,
+              "ae": 71.389,
+              "en": "so I definitely see some dark"
+            },
+            {
+              "as": 71.39,
+              "ae": 72.538,
+              "en": "spots on my face."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 피부 트러블도 조금씩 올라오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8597.52,
+          "e": 8602.56,
+          "text": "I've also been breaking out a little bit lately.",
+          "ipa": "/aɪv ˈɔːlsoʊ bɪn ˈbreɪkɪŋ aʊt ə ˈlɪtəl bɪt ˈleɪtli/",
+          "pr": "아이브 올소 빈 브레이킹 아우러 리를 빗 레이틀리",
+          "tip": "break out은 '피부 트러블(여드름)이 올라오다'란 뜻으로 현재완료진행형과 잘 어울려요.",
+          "as": 72.89,
+          "ae": 75.385,
+          "blocks": [
+            {
+              "as": 72.9,
+              "ae": 74.271,
+              "en": "I've also been breaking out"
+            },
+            {
+              "as": 74.272,
+              "ae": 75.345,
+              "en": "a little bit lately."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자고 일어났더니 코에 큰 뾰루지가 하나 났더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8601.86,
+          "e": 8606.99,
+          "text": "I woke up with a big pimple on my nose.",
+          "ipa": "/aɪ woʊk ʌp wɪð ə bɪɡ ˈpɪmpəl ɑːn maɪ noʊz/",
+          "pr": "아이 워컵 위더 빅 핌플 온 마이 노즈",
+          "tip": "wake up with ~는 '자고 일어났더니 ~가 생겨 있다'라는 아주 유용한 패턴이에요.",
+          "as": 75.698,
+          "ae": 77.98,
+          "blocks": [
+            {
+              "as": 75.708,
+              "ae": 76.316,
+              "en": "I woke up"
+            },
+            {
+              "as": 76.317,
+              "ae": 77.129,
+              "en": "with a big pimple"
+            },
+            {
+              "as": 77.13,
+              "ae": 77.941,
+              "en": "on my nose."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아직 화면에 보이는지 모르겠지만, 진짜 신경 쓰여 미치겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8606.29,
+          "e": 8611.31,
+          "text": "I don't know if you can still see it, but it's driving me crazy.",
+          "ipa": "/aɪ doʊnt noʊ ɪf jə kən stɪl siː ɪt bət ɪts ˈdraɪvɪŋ miː ˈkreɪzi/",
+          "pr": "아이 도노 이퓨 캔 스틸 시잇 버리츠 드라이빙 미 크레이지",
+          "tip": "I don't know if ~는 '~인지 모르겠지만', drive me crazy는 '정말 미치게 만들다'예요.",
+          "as": 78.29,
+          "ae": 81.797,
+          "blocks": [
+            {
+              "as": 78.3,
+              "ae": 78.946,
+              "en": "I don't know"
+            },
+            {
+              "as": 78.947,
+              "ae": 80.015,
+              "en": "if you can still see it,"
+            },
+            {
+              "as": 80.06,
+              "ae": 81.757,
+              "en": "but it's driving me crazy."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로 이 리쥬올 PDRN 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8610.61,
+          "e": 8616.22,
+          "text": "Next, I go in with this Rejuall PDRN cream.",
+          "ipa": "/nekst aɪ ɡoʊ ɪn wɪð ðɪs rɪˈdʒuːɔːl piː diː ɑːr en kriːm/",
+          "pr": "넥스트 아이 고인 윋 디스 리쥬올 피디알엔 크림",
+          "tip": "go in with ~는 화장·스킨케어 영상에서 '다음으로 ~를 발라주다'라는 뜻으로 아주 많이 써요.",
+          "as": 82.106,
+          "ae": 85.163,
+          "blocks": [
+            {
+              "as": 82.116,
+              "ae": 83.962,
+              "en": "Next, I go in with this Rejuall"
+            },
+            {
+              "as": 83.963,
+              "ae": 85.123,
+              "en": "PDRN cream."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "틱톡에서 이 제품 영상을 정말 많이 보고 한국 약국에서 사 왔어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8615.52,
+          "e": 8623.87,
+          "text": "I bought this at the Korean pharmacy after seeing a lot of TikToks about it.",
+          "ipa": "/aɪ bɔːt ðɪs æt ðə kəˈriːən ˈfɑːrməsi ˈæftər ˈsiːɪŋ ə lɑːt əv ˈtɪktɑːks əˈbaʊt ɪt/",
+          "pr": "아이 봍 디스 앳 더 코리언 파머시 애프터 싱 어 라럽 틱톡스 어바우릿",
+          "tip": "pharmacy는 '약국', after seeing ~는 '~를 본 뒤에'라는 분사 구문 형태의 연결 표현이에요.",
+          "as": 85.466,
+          "ae": 89.461,
+          "blocks": [
+            {
+              "as": 85.476,
+              "ae": 86.822,
+              "en": "I bought this at the Korean"
+            },
+            {
+              "as": 86.823,
+              "ae": 88.322,
+              "en": "pharmacy after seeing a lot"
+            },
+            {
+              "as": 88.323,
+              "ae": 89.421,
+              "en": "of TikToks about it."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안티에이징에 기적의 크림이라고들 하더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8623.17,
+          "e": 8627.53,
+          "text": "They say it's the miracle cream for anti-aging.",
+          "ipa": "/ðeɪ seɪ ɪts ðə ˈmɪrəkəl kriːm fɔːr ˌænti ˈeɪdʒɪŋ/",
+          "pr": "데이 세이 이츠 더 미러클 크림 포어 앤티 에이징",
+          "tip": "They say ~는 '사람들이 ~라고 하더라', miracle cream은 '기적의 크림'이란 뜻이에요.",
+          "as": 89.762,
+          "ae": 92.745,
+          "blocks": [
+            {
+              "as": 89.772,
+              "ae": 91.205,
+              "en": "They say it's the miracle"
+            },
+            {
+              "as": 91.206,
+              "ae": 92.704,
+              "en": "cream for anti-aging."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜인지는 모르겠지만, 이왕 하는 김에 한 번 써보려고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8626.83,
+          "e": 8634.16,
+          "text": "I don't know if it's true, but I might as well try it.",
+          "ipa": "/aɪ doʊnt noʊ ɪf ɪts truː bʌt aɪ maɪt æz wɛl traɪ ɪt/",
+          "pr": "아이 도운 노우 이핏츠 트루, 버라이 마이래즈웰 트라이잇.",
+          "tip": "'might as well ~'은 '어차피 ~하는 김에 해보자/밑져야 본전' 뜻의 실용 표현이에요.",
+          "as": 93.05,
+          "ae": 96.27,
+          "blocks": [
+            {
+              "as": 93.06,
+              "ae": 93.693,
+              "en": "I don't know"
+            },
+            {
+              "as": 93.694,
+              "ae": 94.462,
+              "en": "if it's true,"
+            },
+            {
+              "as": 94.52,
+              "ae": 95.606,
+              "en": "but I might as well"
+            },
+            {
+              "as": 95.607,
+              "ae": 96.23,
+              "en": "try it."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마무리 단계로 이 아스트라 수분 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8630.9,
+          "e": 8640.16,
+          "text": "To finish up, I use this Astra moisturizing cream.",
+          "ipa": "/tə ˈfɪnɪʃ ʌp aɪ juːz ðɪs ˈæstrə ˈmɔɪstʃəˌraɪzɪŋ kriːm/",
+          "pr": "터 피니셥, 아이 유즈 디스 애스트라 모이스처라이징 크림.",
+          "tip": "'To finish up'은 '마무리로'라는 뜻이며, 'finish up'을 '피니셥'으로 연음해요.",
+          "as": 96.578,
+          "ae": 100.273,
+          "blocks": [
+            {
+              "as": 96.588,
+              "ae": 97.541,
+              "en": "To finish up,"
+            },
+            {
+              "as": 97.836,
+              "ae": 100.233,
+              "en": "I use this Astra moisturizing cream."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 스킨케어 제품 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8636.42,
+          "e": 8640.91,
+          "text": "This is one of my favorite skin care products.",
+          "ipa": "/ðɪs ɪz wʌn əv maɪ ˈfeɪvərɪt ˈskɪn ˌkɛr ˈprɑːdʌkts/",
+          "pr": "디씨즈 워너브 마이 페이버릿 스킨 케어 프라덕츠.",
+          "tip": "'one of my favorite + 복수명사'는 '내가 가장 좋아하는 ~ 중 하나'의 필수 패턴이에요.",
+          "as": 100.586,
+          "ae": 103.219,
+          "blocks": [
+            {
+              "as": 100.596,
+              "ae": 101.992,
+              "en": "This is one of my favorite"
+            },
+            {
+              "as": 101.993,
+              "ae": 103.178,
+              "en": "skin care products."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 피부가 꽤 건조한 편인데 이게 정말 도움이 많이 되는 것 같아요. 이제 끝났어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 8640.21,
+          "e": 8650.72,
+          "text": "I have pretty dry skin and I feel like this helps a lot. We are done.",
+          "ipa": "/aɪ hæv ˈprɪti draɪ skɪn ænd aɪ fiːl laɪk ðɪs hɛlps ə lɑːt wiː ɑːr dʌn/",
+          "pr": "아이 해브 프리리 드라이 스키낸 아이 필라익 디스 헬프설랏. 위 알 던.",
+          "tip": "'pretty'는 부사로 '꽤/상당히'라는 뜻이며, 'helps a lot'은 '헬프설랏'처럼 이어져요.",
+          "as": 103.514,
+          "ae": 107.921,
+          "blocks": [
+            {
+              "as": 103.524,
+              "ae": 104.906,
+              "en": "I have pretty dry skin"
+            },
+            {
+              "as": 104.91,
+              "ae": 105.47,
+              "en": "and I feel"
+            },
+            {
+              "as": 105.471,
+              "ae": 106.664,
+              "en": "like this helps a lot."
+            },
+            {
+              "as": 106.947,
+              "ae": 107.882,
+              "en": "We are done."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "피부에 광이 반짝반짝 나네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8648.98,
+          "e": 8653.43,
+          "text": "My skin is super glowy.",
+          "ipa": "/maɪ skɪn ɪz ˈsuːpər ˈɡloʊi/",
+          "pr": "마이 스키니즈 수퍼 글로우이.",
+          "tip": "'glowy'는 피부가 윤기 나고 광채가 도는 상태를 말할 때 쓰는 트렌디한 형용사예요.",
+          "as": 108.218,
+          "ae": 110.088,
+          "blocks": [
+            {
+              "as": 108.228,
+              "ae": 110.048,
+              "en": "My skin is super glowy."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 무슨 시간인지 아시죠? 티타임이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8652.73,
+          "e": 8658.13,
+          "text": "Now, you know what time it is? It's tea time.",
+          "ipa": "/naʊ jə noʊ wʌt taɪm ɪt ɪz ɪts ˈtiː taɪm/",
+          "pr": "나우, 유 노우 왓 타이미리즈? 잇츠 티 타임.",
+          "tip": "'what time it is'는 간접의문문 어순(의문사+주어+동사)이며 '타이미리즈'로 연음돼요.",
+          "as": 110.402,
+          "ae": 113.359,
+          "blocks": [
+            {
+              "as": 110.412,
+              "ae": 111.989,
+              "en": "Now, you know what time it is?"
+            },
+            {
+              "as": 112.272,
+              "ae": 113.319,
+              "en": "It's tea time."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "밤에는 카페인이 들어 있어서 녹차나 홍차 마시는 걸 별로 안 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8657.43,
+          "e": 8663.47,
+          "text": "At night, I don't like to drink green tea or black tea because they contain caffeine.",
+          "ipa": "/æt naɪt aɪ doʊnt laɪk tə drɪŋk ˈɡriːn tiː ɔːr ˈblæk tiː bɪˈkɔːz ðeɪ kənˈteɪn kæˈfiːn/",
+          "pr": "앳 나잇, 아이 도운 라익 터 드링크 그린 티 오어 블랙 티 비커즈 데이 컨테인 캐핀.",
+          "tip": "'black tea'는 한국어의 '홍차'를 뜻하며, 'caffeine'은 뒷음절에 강세가 와요.",
+          "as": 113.666,
+          "ae": 118.398,
+          "blocks": [
+            {
+              "as": 113.676,
+              "ae": 114.416,
+              "en": "At night,"
+            },
+            {
+              "as": 114.473,
+              "ae": 114.959,
+              "en": "I don't like"
+            },
+            {
+              "as": 114.96,
+              "ae": 115.859,
+              "en": "to drink green tea"
+            },
+            {
+              "as": 115.86,
+              "ae": 116.677,
+              "en": "or black tea"
+            },
+            {
+              "as": 116.68,
+              "ae": 118.358,
+              "en": "because they contain caffeine."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이런 페퍼민트나 스피어민트 같은 허브티만 마셔요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8662.77,
+          "e": 8673.44,
+          "text": "So, I stick to herbal tea such as this peppermint and spearmint tea.",
+          "ipa": "/soʊ aɪ stɪk tuː ˈɜːrbəl tiː sʌtʃ æz ðɪs ˈpɛpərmɪnt ænd ˈspɪrmɪnt tiː/",
+          "pr": "소우, 아이 스틱 투 어벌 티 서채즈 디스 페퍼민앤 스피어민 티.",
+          "tip": "'stick to ~'는 '(다른 걸 고르지 않고) ~만 고수하다/쭉 마시다'라는 유용한 구동사예요.",
+          "as": 118.706,
+          "ae": 122.476,
+          "blocks": [
+            {
+              "as": 118.716,
+              "ae": 120.412,
+              "en": "So, I stick to herbal tea"
+            },
+            {
+              "as": 120.413,
+              "ae": 121.474,
+              "en": "such as this peppermint"
+            },
+            {
+              "as": 121.475,
+              "ae": 122.436,
+              "en": "and spearmint tea."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "찬장에서 머그컵을 꺼내서 컵 안에 티백을 넣어줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8669.86,
+          "e": 8680.0,
+          "text": "I'm grabbing a mug out of the cupboard and putting the tea bag into the mug.",
+          "ipa": "/aɪm ˈɡræbɪŋ ə mʌɡ aʊt əv ðə ˈkʌbərd ænd ˈpʊtɪŋ ðə ˈtiː bæɡ ˈɪntuː ðə mʌɡ/",
+          "pr": "아임 그래빙 어 머그 아우러브 더 커버댄 푸링 더 티백 인투 더 머그.",
+          "tip": "'cupboard'는 p가 묵음이라 '커버드'로 읽고, 'out of'는 '아우러브'로 약화돼요.",
+          "as": 122.786,
+          "ae": 126.456,
+          "blocks": [
+            {
+              "as": 122.796,
+              "ae": 123.929,
+              "en": "I'm grabbing a mug out"
+            },
+            {
+              "as": 123.93,
+              "ae": 124.535,
+              "en": "of the cupboard"
+            },
+            {
+              "as": 124.537,
+              "ae": 125.629,
+              "en": "and putting the tea bag"
+            },
+            {
+              "as": 125.63,
+              "ae": 126.416,
+              "en": "into the mug."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "주전자에 물을 채우려고 수도꼭지를 틀었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8676.34,
+          "e": 8686.0,
+          "text": "I'm turning on the faucet to fill up the kettle.",
+          "ipa": "/aɪm ˈtɜːrnɪŋ ɑːn ðə ˈfɔːsɪt tə fɪl ʌp ðə ˈkɛtəl/",
+          "pr": "아임 터닝 온 더 포싯 터 필럽 더 케를.",
+          "tip": "'faucet'은 수도꼭지를 뜻하고, 'fill up'은 '가득 채우다'라는 뜻으로 '필럽'으로 연음해요.",
+          "as": 126.77,
+          "ae": 129.315,
+          "blocks": [
+            {
+              "as": 126.78,
+              "ae": 128.113,
+              "en": "I'm turning on the faucet"
+            },
+            {
+              "as": 128.114,
+              "ae": 129.275,
+              "en": "to fill up the kettle."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "물이 끓을 때까지 기다려 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8682.26,
+          "e": 8687.96,
+          "text": "Let's wait for the water to boil.",
+          "ipa": "/lɛts weɪt fɔːr ðə ˈwɔːtər tə bɔɪl/",
+          "pr": "렛츠 웨잇 포어 더 워러 터 보일.",
+          "tip": "'wait for A to V'는 'A가 V하기를 기다리다'라는 뜻으로 'water'는 플랩T로 발음해요.",
+          "as": 129.626,
+          "ae": 131.371,
+          "blocks": [
+            {
+              "as": 129.636,
+              "ae": 130.669,
+              "en": "Let's wait for the water"
+            },
+            {
+              "as": 130.67,
+              "ae": 131.331,
+              "en": "to boil."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밤에 항상 캔들을 켜두는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8688.42,
+          "e": 8693.63,
+          "text": "I always like to have a candle lit at night.",
+          "ipa": "/aɪ ˈɔːlweɪz laɪk tə hæv ə ˈkændəl lɪt æt naɪt/",
+          "pr": "아이 올웨이즈 라익 터 해버 캔들 릿 앳 나잇.",
+          "tip": "'have + 사물 + 과거분사(lit)'는 '~가 켜진 상태로 두다'라는 감각적인 사역 구문이에요.",
+          "as": 131.666,
+          "ae": 133.923,
+          "blocks": [
+            {
+              "as": 131.676,
+              "ae": 132.559,
+              "en": "I always like"
+            },
+            {
+              "as": 132.56,
+              "ae": 133.384,
+              "en": "to have a candle lit"
+            },
+            {
+              "as": 133.385,
+              "ae": 133.883,
+              "en": "at night."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 제 취향 하나가 있는데, 저는 종이 성냥 덕후예요. 성냥갑 모으는 걸 너무 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8692.93,
+          "e": 8701.8,
+          "text": "And one thing about me is I'm a matchbook girl. I love matchbooks.",
+          "ipa": "/ænd wʌn θɪŋ əˈbaʊt miː ɪz aɪm ə ˈmætʃbʊk ɡɜːrl aɪ lʌv ˈmætʃbʊks/",
+          "pr": "앤 원 씽 어바웃 미 이즈 아임 어 매치북 걸. 아이 러브 매치북스.",
+          "tip": "'one thing about me is ~'는 '나에 대해 하나 말하자면/내 취향은 ~다'라는 자기소개 패턴이에요.",
+          "as": 134.234,
+          "ae": 138.779,
+          "blocks": [
+            {
+              "as": 134.244,
+              "ae": 134.965,
+              "en": "And one thing"
+            },
+            {
+              "as": 134.966,
+              "ae": 136.884,
+              "en": "about me is I'm a matchbook girl."
+            },
+            {
+              "as": 137.166,
+              "ae": 138.739,
+              "en": "I love matchbooks."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 디자인도 귀엽고, 성냥에 불을 붙이는 데는 뭔가 낭만적인 느낌이 있잖아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8701.1,
+          "e": 8709.56,
+          "text": "They always have cute designs on them, and there's something romantic about lighting a match.",
+          "ipa": "/ðeɪ ˈɔːlweɪz hæv kjuːt dɪˈzaɪnz ɑːn ðɛm ænd ðɛrz ˈsʌmθɪŋ roʊˈmæntɪk əˈbaʊt ˈlaɪtɪŋ ə mætʃ/",
+          "pr": "데이 올웨이즈 해브 큐트 디자인존뎀, 앤 데어즈 썸씽 로맨릭 어바웃 라이링 어 매치.",
+          "tip": "'there's something + 형용사 + about ~'는 '~에는 어딘가 ~한 매력이 있다'는 표현이에요.",
+          "as": 139.082,
+          "ae": 143.815,
+          "blocks": [
+            {
+              "as": 139.092,
+              "ae": 140.513,
+              "en": "They always have cute designs"
+            },
+            {
+              "as": 140.514,
+              "ae": 140.995,
+              "en": "on them,"
+            },
+            {
+              "as": 141.202,
+              "ae": 142.556,
+              "en": "and there's something romantic"
+            },
+            {
+              "as": 142.558,
+              "ae": 143.775,
+              "en": "about lighting a match."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 캔들 향은 신선한 허브랑 레몬 제스트 향이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8710.34,
+          "e": 8717.05,
+          "text": "The scent of this candle is fresh herbs and lemon zest.",
+          "ipa": "/ðə sɛnt əv ðɪs ˈkændəl ɪz frɛʃ ɜːrbz ænd ˈlɛmən zɛst/",
+          "pr": "더 센터브 디스 캔들이즈 프레시 허브잰 레먼 제스트.",
+          "tip": "'scent'는 기분 좋은 향기를 뜻하며, 'herbs'는 미국식 발음에서 h가 묵음으로 '어브즈'예요.",
+          "as": 144.122,
+          "ae": 147.204,
+          "blocks": [
+            {
+              "as": 144.132,
+              "ae": 145.203,
+              "en": "The scent of this candle"
+            },
+            {
+              "as": 145.204,
+              "ae": 146.165,
+              "en": "is fresh herbs"
+            },
+            {
+              "as": 146.166,
+              "ae": 147.165,
+              "en": "and lemon zest."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "향이 정말 상쾌하고 마음이 차분해져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8716.35,
+          "e": 8719.95,
+          "text": "It smells very fresh and calming.",
+          "ipa": "/ɪt smɛlz ˈvɛri frɛʃ ænd ˈkɑːmɪŋ/",
+          "pr": "잇 스멜즈 베리 프레시 앤 카밍.",
+          "tip": "'smell + 형용사'는 '~한 냄새가 나다'라는 감각동사 구문이고, 'calming'은 l이 묵음이에요.",
+          "as": 147.506,
+          "ae": 150.038,
+          "blocks": [
+            {
+              "as": 147.516,
+              "ae": 149.999,
+              "en": "It smells very fresh and calming."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 분위기 정말 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8719.25,
+          "e": 8722.95,
+          "text": "I love this vibe.",
+          "ipa": "/aɪ lʌv ðɪs vaɪb/",
+          "pr": "아이 러브 디스 바이브.",
+          "tip": "'vibe'는 어떤 장소나 순간의 전체적인 '분위기/감성'을 말할 때 원어민이 가장 즐겨 써요.",
+          "as": 150.338,
+          "ae": 151.745,
+          "blocks": [
+            {
+              "as": 150.348,
+              "ae": 151.706,
+              "en": "I love this vibe."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밝고 하얀 천장 조명을 정말 싫어해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8722.25,
+          "e": 8727.89,
+          "text": "I really hate the bright white overhead lights.",
+          "ipa": "/aɪ ˈrɪli heɪt ðə braɪt waɪt ˈoʊvərhɛd laɪts/",
+          "pr": "아이 릴리 헤잇 더 브라잇 와잇 오우버헤드 라이츠.",
+          "tip": "'overhead lights'는 천장에 달린 주조명(형광등·직부등)을 뜻하는 일상 어휘예요.",
+          "as": 152.21,
+          "ae": 154.755,
+          "blocks": [
+            {
+              "as": 152.22,
+              "ae": 153.503,
+              "en": "I really hate the bright"
+            },
+            {
+              "as": 153.504,
+              "ae": 154.715,
+              "en": "white overhead lights."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작고 따뜻한 색감의 조명이 좋더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8727.19,
+          "e": 8730.84,
+          "text": "I like small, warmer lights.",
+          "ipa": "/aɪ laɪk smɔːl ˈwɔːrmər laɪts/",
+          "pr": "아이 라익 스몰, 워머 라이츠.",
+          "tip": "영어에서는 색상·빛의 온도를 말할 때 'warmer lights(전구색 간접조명)'처럼 비교급을 써요.",
+          "as": 155.066,
+          "ae": 157.061,
+          "blocks": [
+            {
+              "as": 155.076,
+              "ae": 157.021,
+              "en": "I like small, warmer lights."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "집이 훨씬 더 아늑하게 느껴지거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8730.14,
+          "e": 8734.23,
+          "text": "It makes your house feel more cozy.",
+          "ipa": "/ɪt meɪks jʊr haʊs fiːl mɔːr ˈkoʊzi/",
+          "pr": "잇 메익스 유어 하우스 필 모어 코우지.",
+          "tip": "'make + 목적어 + 동사원형(feel)' 사역동사와 '아늑한' 뜻의 'cozy' 조합이 핵심이에요.",
+          "as": 157.37,
+          "ae": 159.315,
+          "blocks": [
+            {
+              "as": 157.38,
+              "ae": 158.488,
+              "en": "It makes your house feel"
+            },
+            {
+              "as": 158.489,
+              "ae": 159.275,
+              "en": "more cozy."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여름에도 밤에는 담요를 덮고 포근하게 웅크려 있는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8733.53,
+          "e": 8739.28,
+          "text": "Even in the summer, I like to cuddle up with a blanket at night.",
+          "ipa": "/ˈiːvən ɪn ðə ˈsʌmər aɪ laɪk tə ˈkʌdəl ʌp wɪð ə ˈblæŋkɪt æt naɪt/",
+          "pr": "이븐 인 더 써머, 아이 라익 터 커들럽 위더 블랭킷 앳 나잇.",
+          "tip": "'cuddle up with ~'는 담요 등을 덮고 웅크려 포근하게 쉬는 모습을 뜻하며 '커들럽'으로 연음해요.",
+          "as": 159.626,
+          "ae": 162.708,
+          "blocks": [
+            {
+              "as": 159.636,
+              "ae": 160.671,
+              "en": "Even in the summer,"
+            },
+            {
+              "as": 160.696,
+              "ae": 161.582,
+              "en": "I like to cuddle up"
+            },
+            {
+              "as": 161.583,
+              "ae": 162.668,
+              "en": "with a blanket at night."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "차가 너무 뜨거워서 호호 불어서 식혀 마셔야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8738.58,
+          "e": 8744.05,
+          "text": "I have to blow on my tea because it's so hot.",
+          "ipa": "/aɪ hæv tə bloʊ ɑːn maɪ tiː bɪˈkɔːz ɪts soʊ hɑːt/",
+          "pr": "아이 해프터 블로우 온 마이 티 비커짓츠 소우 핫.",
+          "tip": "'have to'는 f에 가까운 무성음으로 '해프터'처럼 발음하고, 'blow on ~'은 '~에 입김을 불다'예요.",
+          "as": 163.01,
+          "ae": 165.63,
+          "blocks": [
+            {
+              "as": 163.02,
+              "ae": 163.803,
+              "en": "I have to blow"
+            },
+            {
+              "as": 163.804,
+              "ae": 164.316,
+              "en": "on my tea"
+            },
+            {
+              "as": 164.317,
+              "ae": 165.59,
+              "en": "because it's so hot."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혀를 데고 싶지는 않으니까요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8743.35,
+          "e": 8746.25,
+          "text": "I don't want to burn my tongue.",
+          "ipa": "/aɪ doʊnt wɑːnt tə bɜːrn maɪ tʌŋ/",
+          "pr": "아이 도운 워너 번 마이 텅.",
+          "tip": "'want to'는 일상 회화에서 '워너'로 축약되고, 'burn my tongue'은 '혀를 데다'예요.",
+          "as": 165.938,
+          "ae": 167.508,
+          "blocks": [
+            {
+              "as": 165.948,
+              "ae": 166.481,
+              "en": "I don't want"
+            },
+            {
+              "as": 166.482,
+              "ae": 167.468,
+              "en": "to burn my tongue."
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "몸속 깊은 곳부터 치유되는 기분이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8745.55,
+          "e": 8751.46,
+          "text": "I feel like this is healing me from the inside out.",
+          "ipa": "/aɪ fiːl laɪk ðɪs ɪz ˈhiːlɪŋ miː frʌm ðə ˌɪnˈsaɪd ˈaʊt/",
+          "pr": "아이 필라익 디씨즈 힐링 미 프럼 디 인사이드 아웃.",
+          "tip": "'from the inside out'은 '속에서부터 겉까지/내면부터 차근차근'이라는 관용 표현이에요.",
+          "as": 167.81,
+          "ae": 170.542,
+          "blocks": [
+            {
+              "as": 167.82,
+              "ae": 169.241,
+              "en": "I feel like this is healing"
+            },
+            {
+              "as": 169.242,
+              "ae": 170.502,
+              "en": "me from the inside out."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly_38_ja.mp3",
+      "audioDuration": 252.14,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 분리수거할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8478.26,
+          "e": 8484.2,
+          "text": "そろそろゴミの分別をする時間ですね。",
+          "ipa": "そろそろ ごみ の ぶんべつ を する じかん です ね。",
+          "pr": "소로소로 고미노 분베츠오 스루 지칸데스네",
+          "tip": "「分別をする」는 '분리수거하다'란 뜻이고, 「そろそろ」를 붙이면 '슬슬 ~할 때'라는 뉘앙스가 돼요.",
+          "as": 0.075,
+          "ae": 3.008,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 1.768,
+              "en": "そろそろゴミの分別を"
+            },
+            {
+              "as": 1.769,
+              "ae": 2.968,
+              "en": "する時間ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저녁 식사 후에는 소화를 돕기 위해 가볍게 산책하는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8484.34,
+          "e": 8491.91,
+          "text": "夕食の後は、消化を助けるために軽く散歩するのが好きです。",
+          "ipa": "ゆうしょく の あと は、しょうか を たすける ため に かるく さんぽ する の が すき です。",
+          "pr": "유쇼쿠노 아토와 쇼카오 타스케루 타메니 카루쿠 산포 스루노가 스키데스",
+          "tip": "「消化を助ける」는 '소화를 돕다'란 뜻이고, 「軽く散歩する」는 '가볍게 산책하다'라는 표현이에요.",
+          "as": 3.843,
+          "ae": 8.963,
+          "blocks": [
+            {
+              "as": 3.853,
+              "ae": 5.106,
+              "en": "夕食の後は、"
+            },
+            {
+              "as": 5.288,
+              "ae": 6.895,
+              "en": "消化を助けるために"
+            },
+            {
+              "as": 6.913,
+              "ae": 8.923,
+              "en": "軽く散歩するのが好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아침에 걸을 때는 보통 음악을 듣거나 가족들과 통화하는데, 밤에는 그냥 생각하며 하루를 되돌아보는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8491.21,
+          "e": 8506.96,
+          "text": "朝歩くときは普段音楽を聴いたり家族と電話したりしますが、夜はただ考え事をしながら一日を振り返るのが好きです。",
+          "ipa": "あさ あるく とき は ふだん おんがく を きいたり かぞく と でんわ したり します が、よる は ただ かんがえごと を しながら いちにち を ふりかえる の が すき です。",
+          "pr": "아사 아루쿠 토키와 후단 온가쿠오 키이타리 카조쿠토 덴와 시타리 시마스가 요루와 타다 캉가에고토오 시나가라 이치니치오 후리카에루노가 스키데스",
+          "tip": "「〜たり〜たりする」로 여러 행동을 나열하고, 「一日を振り返る」는 '하루를 되돌아보다'라는 뜻이에요.",
+          "as": 9.832,
+          "ae": 18.94,
+          "blocks": [
+            {
+              "as": 9.842,
+              "ae": 11.951,
+              "en": "朝歩くときは普段音楽を"
+            },
+            {
+              "as": 11.952,
+              "ae": 14.457,
+              "en": "聴いたり家族と電話したりしますが、"
+            },
+            {
+              "as": 14.565,
+              "ae": 17.426,
+              "en": "夜はただ考え事をしながら一日を"
+            },
+            {
+              "as": 17.427,
+              "ae": 18.9,
+              "en": "振り返るのが好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 그렇게 걷는 거야? 누구한테 배웠다고 생각해?",
+          "vid": "VxeHfel7hgw",
+          "s": 8504.42,
+          "e": 8512.24,
+          "text": "なんでそんな歩き方してるの？誰から教わったと思ってるんですか？",
+          "ipa": "なんで そんな あるきかた してる の？ だれ から おそわった と おもってる ん です か？",
+          "pr": "난데 손나 아루키카타 시테루노 다레카라 오소왓타토 오못테룬데스카",
+          "tip": "「歩き方」는 '걸음걸이'를 뜻하고, 「誰から教わったと〜」는 장난스럽게 '누구한테 배웠겠어요?'라는 뉘앙스예요.",
+          "as": 19.779,
+          "ae": 25.124,
+          "blocks": [
+            {
+              "as": 19.789,
+              "ae": 21.841,
+              "en": "なんでそんな歩き方してるの？"
+            },
+            {
+              "as": 22.649,
+              "ae": 25.084,
+              "en": "誰から教わったと思ってるんですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "게다가 자세에도 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8508.26,
+          "e": 8514.1,
+          "text": "それに、姿勢にもいいんですよ。",
+          "ipa": "それ に、しせい に も いい ん です よ。",
+          "pr": "소레니 시세이니모 이인데스요",
+          "tip": "「それに」는 '게다가'라는 접속사이고, 「姿勢にいい」는 '자세에 좋다'라는 뜻으로 자주 쓰여요.",
+          "as": 25.947,
+          "ae": 28.505,
+          "blocks": [
+            {
+              "as": 25.947,
+              "ae": 28.505,
+              "en": "それに、姿勢にもいいんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "산책 후에는 잠옷으로 갈아입었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8513.4,
+          "e": 8516.91,
+          "text": "散歩の後は、パジャマに着替えました。",
+          "ipa": "さんぽ の あと は、パジャマ に きがえました。",
+          "pr": "산포노 아토와 파자마니 키가에마시타",
+          "tip": "「〜に着替える」는 '~로 갈아입다'라는 뜻이며 조사 「に」를 쓰는 것이 핵심 포인트예요.",
+          "as": 29.331,
+          "ae": 32.301,
+          "blocks": [
+            {
+              "as": 29.341,
+              "ae": 30.494,
+              "en": "散歩の後は、"
+            },
+            {
+              "as": 30.701,
+              "ae": 32.261,
+              "en": "パジャマに着替えました。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 스킨케어 루틴을 할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8516.21,
+          "e": 8522.0,
+          "text": "そして今からスキンケアルーティンをする時間です。",
+          "ipa": "そして いま から スキンケア ルーティン を する じかん です。",
+          "pr": "소시테 이마카라 스킨케아 루틴오 스루 지칸데스",
+          "tip": "「今から〜する時間です」는 '이제 ~할 시간이에요'로 브이로그 장면 전환에 자주 쓰여요.",
+          "as": 33.123,
+          "ae": 36.531,
+          "blocks": [
+            {
+              "as": 33.133,
+              "ae": 35.391,
+              "en": "そして今からスキンケアルーティンを"
+            },
+            {
+              "as": 35.392,
+              "ae": 36.49,
+              "en": "する時間です。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 화장솜과 아이 메이크업 리무버를 사용해서 눈 화장을 지워줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8518.82,
+          "e": 8528.1,
+          "text": "まずはコットンとアイメイクリムーバーを使って、アイメイクを落としていきます。",
+          "ipa": "まず は コットン と アイメイクリムーバー を つかって、アイメイク を おとして いきます。",
+          "pr": "마즈와 콧톤토 아이메이쿠리무바오 츠캇테 아이메이쿠오 오토시테 이키마스",
+          "tip": "화장을 지울 때는 「メイクを落とす」라고 하며, 「〜ていく」를 붙이면 동작을 진행하는 느낌이에요.",
+          "as": 37.347,
+          "ae": 42.542,
+          "blocks": [
+            {
+              "as": 37.357,
+              "ae": 39.103,
+              "en": "まずはコットンとアイメイク"
+            },
+            {
+              "as": 39.104,
+              "ae": 40.385,
+              "en": "リムーバーを使って、"
+            },
+            {
+              "as": 40.567,
+              "ae": 42.502,
+              "en": "アイメイクを落としていきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마스카라를 완전히 지우는 게 너무 어렵지만, 아주 부드럽게 계속 닦아내다 보면 결국 지워져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8527.4,
+          "e": 8541.68,
+          "text": "マスカラを全部落とすのは大変なんですが、とても優しく拭き取り続けると、だんだん落ちてきます。",
+          "ipa": "マスカラ を ぜんぶ おとす の は たいへん なんです が、とても やさしく ふきとり つづける と、だんだん おちて きます。",
+          "pr": "마스카라오 젠부 오토스노와 타이헨난데스가 토테모 야사시쿠 후키토리 츠즈케루토 단단 오치테 키마스",
+          "tip": "「拭き取る」는 '닦아내다', 「〜続ける」는 '계속 ~하다', 「落ちてくる」는 '지워져 나오다'예요.",
+          "as": 43.371,
+          "ae": 50.404,
+          "blocks": [
+            {
+              "as": 43.381,
+              "ae": 45.027,
+              "en": "マスカラを全部落とすのは"
+            },
+            {
+              "as": 45.028,
+              "ae": 46.246,
+              "en": "大変なんですが、"
+            },
+            {
+              "as": 46.466,
+              "ae": 48.671,
+              "en": "とても優しく拭き取り続けると、"
+            },
+            {
+              "as": 48.929,
+              "ae": 50.364,
+              "en": "だんだん落ちてきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 세안할 시간이라 머리를 올려 묶고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8538.1,
+          "e": 8545.67,
+          "text": "これから洗顔する時間なので、髪をまとめています。",
+          "ipa": "これから せんがん する じかん なので、かみ を まとめて います。",
+          "pr": "코레카라 센간 스루 지칸나노데 카미오 마토메테 이마스",
+          "tip": "「髪をまとめる」는 '머리를 묶어 정리하다'라는 뜻으로 세안·메이크업 전에 자주 쓰는 말이에요.",
+          "as": 51.269,
+          "ae": 55.127,
+          "blocks": [
+            {
+              "as": 51.279,
+              "ae": 53.357,
+              "en": "これから洗顔する時間なので、"
+            },
+            {
+              "as": 53.552,
+              "ae": 55.087,
+              "en": "髪をまとめています。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 클렌저는 마녀공장 클렌징 폼이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8544.97,
+          "e": 8550.29,
+          "text": "私のお気に入りの洗顔料は、魔女工場（ma:nyo）のクレンジングフォームです。",
+          "ipa": "わたし の おきにいり の せんがんりょう は、まじょこうじょう の クレンジングフォーム です。",
+          "pr": "와타시노 오키니이리노 센간료와 마조코조노 쿠렌진구포무데스",
+          "tip": "「お気に入り」는 '가장 좋아하는 것(최애)', 「洗顔料」는 '세안제·클렌징 폼'이라는 뜻이에요.",
+          "as": 55.947,
+          "ae": 62.33,
+          "blocks": [
+            {
+              "as": 55.957,
+              "ae": 58.322,
+              "en": "私のお気に入りの洗顔料は、"
+            },
+            {
+              "as": 58.58,
+              "ae": 60.765,
+              "en": "魔女工場（ma:nyo）の"
+            },
+            {
+              "as": 60.766,
+              "ae": 62.29,
+              "en": "クレンジングフォームです。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 얼굴에 물을 살짝 적셔줘야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8549.59,
+          "e": 8555.2,
+          "text": "まず、顔を少し濡らす必要があります。",
+          "ipa": "まず、かお を すこし ぬらす ひつよう が あります。",
+          "pr": "마즈 카오오 스코시 누라스 히츠요가 아리마스",
+          "tip": "「顔を濡らす」는 '얼굴을 적시다'라는 타동사 표현이고, 「〜必要がある」는 '~할 필요가 있다'예요.",
+          "as": 63.147,
+          "ae": 66.367,
+          "blocks": [
+            {
+              "as": 63.147,
+              "ae": 66.367,
+              "en": "まず、顔を少し濡らす必要があります。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그다음 클렌저를 손끝에 조금 짜서 손으로 거품을 낸 뒤, 얼굴 전체에 펴 발라줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8553.06,
+          "e": 8568.92,
+          "text": "それから、洗顔料を少し指先に出して手で泡立ててから、顔全体に広げていきます。",
+          "ipa": "それ から、せんがんりょう を すこし ゆびさき に だして て で あわだてて から、かお ぜんたい に ひろげて いきます。",
+          "pr": "소레카라 센간료오 스코시 유비사키니 다시테 테데 아와다테테카라 카오 젠타이니 히로게테 이키마스",
+          "tip": "「泡立てる」는 '거품을 내다', 「広げる」는 '펴 바르다·펼치다'라는 뜻의 스킨케어 필수 동사예요.",
+          "as": 67.203,
+          "ae": 74.086,
+          "blocks": [
+            {
+              "as": 67.213,
+              "ae": 67.891,
+              "en": "それから、"
+            },
+            {
+              "as": 68.023,
+              "ae": 70.059,
+              "en": "洗顔料を少し指先に"
+            },
+            {
+              "as": 70.06,
+              "ae": 71.778,
+              "en": "出して手で泡立ててから、"
+            },
+            {
+              "as": 72.011,
+              "ae": 74.046,
+              "en": "顔全体に広げていきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "목까지도 정말 꼼꼼하게 씻어줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8569.06,
+          "e": 8573.98,
+          "text": "首までしっかり洗うのも忘れません。",
+          "ipa": "くび まで しっかり あらう の も わすれません。",
+          "pr": "쿠비마데 싯카리 아라우노모 와스레마센",
+          "tip": "「しっかり〜する」는 '꼼꼼히·확실히 ~하다'라는 부사로, 세안이나 청소할 때 자주 써요.",
+          "as": 74.945,
+          "ae": 77.452,
+          "blocks": [
+            {
+              "as": 74.945,
+              "ae": 77.452,
+              "en": "首までしっかり洗うのも忘れません。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그런 다음 물로 깨끗이 헹궈내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8573.28,
+          "e": 8579.12,
+          "text": "それからきれいに洗い流します。",
+          "ipa": "それ から きれい に あらいながします。",
+          "pr": "소레카라 키레이니 아라이나가시마스",
+          "tip": "「洗い流す」는 '물로 씻어 내리다(헹구다)'라는 복합동사로, 거품이나 샴푸를 헹굴 때 써요.",
+          "as": 78.291,
+          "ae": 80.636,
+          "blocks": [
+            {
+              "as": 78.291,
+              "ae": 80.636,
+              "en": "それからきれいに洗い流します。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얼굴을 헹군 뒤에는 수건으로 톡톡 두드려 물기를 닦아내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8578.5,
+          "e": 8586.76,
+          "text": "顔を洗い流した後は、タオルで優しく押さえて水気を拭き取ります。",
+          "ipa": "かお を あらいながした あと は、タオル で やさしく おさえて みずけ を ふきとります。",
+          "pr": "카오오 아라이나가시타 아토와 타오루데 야사시쿠 오사에테 미즈케오 후키토리마스",
+          "tip": "「押さえる」는 수건으로 '톡톡 누르다'라는 뜻이고, 「水気」는 '물기·수분'을 가리키는 단어예요.",
+          "as": 81.459,
+          "ae": 86.542,
+          "blocks": [
+            {
+              "as": 81.469,
+              "ae": 83.222,
+              "en": "顔を洗い流した後は、"
+            },
+            {
+              "as": 83.479,
+              "ae": 85.052,
+              "en": "タオルで優しく押さえて"
+            },
+            {
+              "as": 85.053,
+              "ae": 86.502,
+              "en": "水気を拭き取ります。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로는 아비브 다크 스팟 패드를 하나 꺼내서 써줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8586.06,
+          "e": 8591.97,
+          "text": "次は、このAbib（アビブ）のダークスポットパッドを1枚使います。",
+          "ipa": "つぎ は、この アビブ の ダークスポットパッド を いちまい つかいます。",
+          "pr": "츠기와 코노 아비부노 다쿠스폿토팟도오 이치마이 츠카이마스",
+          "tip": "패드나 시트 마스크 같은 얇고 납작한 물건을 셀 때는 조수사 「枚(まい)」를 사용해요.",
+          "as": 87.363,
+          "ae": 92.433,
+          "blocks": [
+            {
+              "as": 87.373,
+              "ae": 89.819,
+              "en": "次は、このAbib（アビブ）の"
+            },
+            {
+              "as": 89.82,
+              "ae": 92.393,
+              "en": "ダークスポットパッドを1枚使います。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 햇볕 아래에서 시간 보내는 걸 정말 좋아해서, 얼굴에 잡티가 확실히 좀 보이더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8591.27,
+          "e": 8598.22,
+          "text": "外で日差しを浴びながら過ごすのが大好きなので、顔にシミがちらほら見られますね。",
+          "ipa": "そと で ひざし を あびながら すごす の が だいすき な ので、かお に シミ が ちらほら みられます ね。",
+          "pr": "소토데 히자시오 아비나가라 스고스노가 다이스키나노데 카오니 시미가 치라호라 미라레마스네",
+          "tip": "「日差しを浴びる」는 '햇볕을 쬐다', 「シミ」는 얼굴에 생기는 '기미·잡티'를 뜻해요.",
+          "as": 93.267,
+          "ae": 99.175,
+          "blocks": [
+            {
+              "as": 93.277,
+              "ae": 94.898,
+              "en": "外で日差しを浴びながら"
+            },
+            {
+              "as": 94.899,
+              "ae": 96.517,
+              "en": "過ごすのが大好きなので、"
+            },
+            {
+              "as": 96.775,
+              "ae": 99.135,
+              "en": "顔にシミがちらほら見られますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 피부 트러블도 조금씩 올라오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8597.52,
+          "e": 8602.56,
+          "text": "最近、少し肌荒れもしてきているんですよね。",
+          "ipa": "さいきん、すこし はだあれ も して きている ん です よ ね。",
+          "pr": "사이킨 스코시 하다아레모 시테 키테이룬데스요네",
+          "tip": "「肌荒れする」는 '피부가 뒤집어지다·트러블이 나다'라는 뜻으로 스킨케어 대화의 핵심 표현이에요.",
+          "as": 100.011,
+          "ae": 103.456,
+          "blocks": [
+            {
+              "as": 100.021,
+              "ae": 102.179,
+              "en": "最近、少し肌荒れもして"
+            },
+            {
+              "as": 102.18,
+              "ae": 103.416,
+              "en": "きているんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자고 일어났더니 코에 큰 뾰루지가 하나 났더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8601.86,
+          "e": 8606.99,
+          "text": "朝起きたら、鼻に大きなニキビができていました。",
+          "ipa": "あさ おきたら、はな に おおきな ニキビ が できて いました。",
+          "pr": "아사 오키타라 하나니 오키나 니키비가 데키테 이마시타",
+          "tip": "「ニキビができる」는 '여드름·뾰루지가 나다'라는 뜻으로 동사 「できる(생기다)」와 짝을 이뤄요.",
+          "as": 104.321,
+          "ae": 107.966,
+          "blocks": [
+            {
+              "as": 104.331,
+              "ae": 105.308,
+              "en": "朝起きたら、"
+            },
+            {
+              "as": 105.516,
+              "ae": 107.926,
+              "en": "鼻に大きなニキビができていました。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아직 화면에 보이는지 모르겠지만, 진짜 신경 쓰여 미치겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8606.29,
+          "e": 8611.31,
+          "text": "まだ画面に映っているかわかりませんが、本当に気になって仕方ないです。",
+          "ipa": "まだ がめん に うつって いる か わかりません が、ほんとう に き に なって しかたない です。",
+          "pr": "마다 가멘니 우츳테 이루카 와카리마센가 혼토니 키니낫테 시카타나이데스",
+          "tip": "「気になって仕方ない」는 '신경 쓰여서 어쩔 줄 모르겠다(미치겠다)'라는 자연스러운 강조 표현이에요.",
+          "as": 108.795,
+          "ae": 114.09,
+          "blocks": [
+            {
+              "as": 108.805,
+              "ae": 110.088,
+              "en": "まだ画面に映って"
+            },
+            {
+              "as": 110.089,
+              "ae": 111.52,
+              "en": "いるかわかりませんが、"
+            },
+            {
+              "as": 111.715,
+              "ae": 114.05,
+              "en": "本当に気になって仕方ないです。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로 이 리쥬올 PDRN 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8610.61,
+          "e": 8616.22,
+          "text": "次は、こちらのリジュオール（Rejuall）PDRNクリームを塗っていきます。",
+          "ipa": "つぎ は、こちら の リジュオール ピーディーアールエヌ クリーム を ぬって いきます。",
+          "pr": "츠기와 코치라노 리쥬오루 피디아루에누 쿠리무오 눗테 이키마스",
+          "tip": "크림이나 로션을 바를 때는 동사 「塗る(ぬる)」를 쓰며, 「こちら」는 정중하게 '이것'을 가리켜요.",
+          "as": 114.915,
+          "ae": 120.61,
+          "blocks": [
+            {
+              "as": 114.925,
+              "ae": 117.853,
+              "en": "次は、こちらのリジュオール（Rejuall）"
+            },
+            {
+              "as": 117.923,
+              "ae": 120.57,
+              "en": "PDRNクリームを塗っていきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "틱톡에서 이 제품 영상을 정말 많이 보고 한국 약국에서 사 왔어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8615.52,
+          "e": 8623.87,
+          "text": "TikTokでたくさん紹介されているのを見て、韓国の薬局で買ってきました。",
+          "ipa": "ティックトック で たくさん しょうかい されて いる の を みて、かんこく の やっきょく で かって きました。",
+          "pr": "틱토쿠데 탁상 쇼카이 사레테 이루노오 미테 칸코쿠노 얏쿄쿠데 캇테 키마시타",
+          "tip": "「買ってくる」는 '사 오다', 「薬局(やっきょく)」는 '약국'이라는 실생활 필수 단어예요.",
+          "as": 121.443,
+          "ae": 127.026,
+          "blocks": [
+            {
+              "as": 121.453,
+              "ae": 122.824,
+              "en": "TikTokでたくさん"
+            },
+            {
+              "as": 122.825,
+              "ae": 124.493,
+              "en": "紹介されているのを見て、"
+            },
+            {
+              "as": 124.726,
+              "ae": 126.986,
+              "en": "韓国の薬局で買ってきました。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안티에이징에 기적의 크림이라고들 하더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8623.17,
+          "e": 8627.53,
+          "text": "アンチエイジングに奇跡のクリームと言われているそうですよ。",
+          "ipa": "アンチエイジング に きせき の クリーム と いわれて いる そう です よ。",
+          "pr": "안치에이진구니 키세키노 쿠리무토 이와레테 이루 소데스요",
+          "tip": "「〜と言われているそうです」는 '사람들이 ~라고 말한대요(불리곤 해요)'라는 전문 표현이에요.",
+          "as": 127.889,
+          "ae": 131.709,
+          "blocks": [
+            {
+              "as": 127.899,
+              "ae": 129.05,
+              "en": "アンチエイジングに"
+            },
+            {
+              "as": 129.052,
+              "ae": 131.669,
+              "en": "奇跡のクリームと言われているそうですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜인지는 모르겠지만, 이왕 하는 김에 한 번 써보려고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8626.83,
+          "e": 8634.16,
+          "text": "本当かどうかは分かりませんが、せっかくなので試してみますね。",
+          "ipa": "ほんとう か どうか は わかりません が、 せっかく なので ためして みます ね。",
+          "pr": "혼토우 카 도우카 와 와카리마센 가, 셋카쿠 나노데 타메시테 미마스 네.",
+          "tip": "'〜てみる'는 '한번 ~해보다'라는 뜻으로 브이로그에서 시도할 때 자주 써요.",
+          "as": 132.531,
+          "ae": 137.026,
+          "blocks": [
+            {
+              "as": 132.541,
+              "ae": 134.644,
+              "en": "本当かどうかは分かりませんが、"
+            },
+            {
+              "as": 134.839,
+              "ae": 136.986,
+              "en": "せっかくなので試してみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마무리 단계로 이 아스트라 수분 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8630.9,
+          "e": 8640.16,
+          "text": "仕上げに、このアストラの保湿クリームを使います。",
+          "ipa": "しあげ に、 この あすとら の ほしつ くりーむ を つかいます。",
+          "pr": "시아게 니, 코노 아스토라 노 호시츠 크리-무 오 츠카이마스.",
+          "tip": "'仕上げに(시아게니)'는 메이크업이나 스킨케어의 '마지막 마무리로'라는 핵심 표현이에요.",
+          "as": 137.859,
+          "ae": 141.804,
+          "blocks": [
+            {
+              "as": 137.869,
+              "ae": 138.722,
+              "en": "仕上げに、"
+            },
+            {
+              "as": 138.979,
+              "ae": 140.44,
+              "en": "このアストラの保湿"
+            },
+            {
+              "as": 140.441,
+              "ae": 141.764,
+              "en": "クリームを使います。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 스킨케어 제품 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8636.42,
+          "e": 8640.91,
+          "text": "これ、私のお気に入りのスキンケアアイテムの一つなんです。",
+          "ipa": "これ、 わたし の おきにいり の すきんけあ あいてむ の ひとつ なんです。",
+          "pr": "코레, 와타시 노 오키니이리 노 스킨케아 아이테무 노 히토츠 난데스.",
+          "tip": "'お気に入り(오키니이리)'는 '최애/애정템'이라는 뜻으로 리뷰·브이로그 단골 어휘예요.",
+          "as": 142.673,
+          "ae": 146.805,
+          "blocks": [
+            {
+              "as": 142.683,
+              "ae": 145.103,
+              "en": "これ、私のお気に入りのスキンケア"
+            },
+            {
+              "as": 145.104,
+              "ae": 146.765,
+              "en": "アイテムの一つなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 피부가 꽤 건조한 편인데 이게 정말 도움이 많이 되는 것 같아요. 이제 끝났어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 8640.21,
+          "e": 8650.72,
+          "text": "私、かなりの乾燥肌なんですが、これを使うとすごく潤う気がします。これで完了です。",
+          "ipa": "わたし、 かなり の かんそうはだ なんです が、 これ を つかう と すごく うるおう き が します。 これ で かんりょう です。",
+          "pr": "와타시, 카나리 노 칸소우하다 난데스 가, 코레 오 츠카우 토 스고쿠 우루오우 키 가 시마스. 코레 데 칸료우 데스.",
+          "tip": "'〜気がします'는 '~인 것 같아요/느낌이 들어요'라는 부드러운 개인 소감 표현이에요.",
+          "as": 147.627,
+          "ae": 155.71,
+          "blocks": [
+            {
+              "as": 147.637,
+              "ae": 150.652,
+              "en": "私、かなりの乾燥肌なんですが、"
+            },
+            {
+              "as": 150.897,
+              "ae": 153.527,
+              "en": "これを使うとすごく潤う気がします。"
+            },
+            {
+              "as": 154.372,
+              "ae": 155.67,
+              "en": "これで完了です。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "피부에 광이 반짝반짝 나네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8648.98,
+          "e": 8653.43,
+          "text": "お肌がすごくツヤツヤになりました。",
+          "ipa": "おはだ が すごく つやつや に なりました。",
+          "pr": "오하다 가 스고쿠 츠야츠야 니 나리마시타.",
+          "tip": "'ツヤツヤ'는 피부나 머릿결에 '윤기가 반짝반짝 도는' 모양을 나타내는 의태어예요.",
+          "as": 156.569,
+          "ae": 159.114,
+          "blocks": [
+            {
+              "as": 156.569,
+              "ae": 159.114,
+              "en": "お肌がすごくツヤツヤになりました。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 무슨 시간인지 아시죠? 티타임이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8652.73,
+          "e": 8658.13,
+          "text": "さて、何の時間か分かりますか？ティータイムですよ。",
+          "ipa": "さて、 なん の じかん か わかります か？ てぃーたいむ です よ。",
+          "pr": "사테, 난 노 지칸 카 와카리마스 카? 티-타이무 데스 요.",
+          "tip": "'さて'는 화제를 자연스럽게 전환하며 '자, 그럼 이제'라고 시작할 때 쓰는 접속사예요.",
+          "as": 159.939,
+          "ae": 164.447,
+          "blocks": [
+            {
+              "as": 159.949,
+              "ae": 162.414,
+              "en": "さて、何の時間か分かりますか？"
+            },
+            {
+              "as": 163.221,
+              "ae": 164.407,
+              "en": "ティータイムですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "밤에는 카페인이 들어 있어서 녹차나 홍차 마시는 걸 별로 안 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8657.43,
+          "e": 8663.47,
+          "text": "夜はカフェインが入っているので、緑茶や紅茶はあまり飲まないようにしています。",
+          "ipa": "よる は かふぇいん が はいっている ので、 りょくちゃ や こうちゃ は あまり のまない よう に しています。",
+          "pr": "요루 와 카페인 가 하잇테이루 노데, 료쿠차 야 코우차 와 아마리 노마나이 요우 니 시테이마스.",
+          "tip": "'〜ないようにしています'는 '되도록 ~하지 않으려고 한다'는 습관·주의 표현이에요.",
+          "as": 165.267,
+          "ae": 171.012,
+          "blocks": [
+            {
+              "as": 165.277,
+              "ae": 167.355,
+              "en": "夜はカフェインが入っているので、"
+            },
+            {
+              "as": 167.662,
+              "ae": 169.648,
+              "en": "緑茶や紅茶はあまり飲ま"
+            },
+            {
+              "as": 169.649,
+              "ae": 170.972,
+              "en": "ないようにしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이런 페퍼민트나 스피어민트 같은 허브티만 마셔요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8662.77,
+          "e": 8673.44,
+          "text": "なので、このペパーミントやスペアミントみたいなハーブティー一筋なんです。",
+          "ipa": "なので、 この ぺぱーみんと や すぺあみんと みたいな はーぶてぃー ひとすじ なんです。",
+          "pr": "나노데, 코노 페파-민토 야 스페아민토 미타이나 하-부티- 히토스지 난데스.",
+          "tip": "'〜一筋(ひとすじ)'는 '한 우물만 판다/오로지 이것만 고집한다'는 재치 있는 표현이에요.",
+          "as": 171.843,
+          "ae": 177.063,
+          "blocks": [
+            {
+              "as": 171.853,
+              "ae": 174.749,
+              "en": "なので、このペパーミントやスペアミント"
+            },
+            {
+              "as": 174.75,
+              "ae": 177.023,
+              "en": "みたいなハーブティー一筋なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "찬장에서 머그컵을 꺼내서 컵 안에 티백을 넣어줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8669.86,
+          "e": 8680.0,
+          "text": "戸棚からマグカップを取り出して、中にティーバッグを入れますね。",
+          "ipa": "とだな から まぐかっぷ を とりだして、 なか に てぃーばっぐ を いれます ね。",
+          "pr": "토다나 카라 마구캅푸 오 토리다시테, 나카 니 티-밧구 오 이레마스 네.",
+          "tip": "'取り出す(とりだす)'는 찬장·가방 등에서 물건을 '꺼내다'라고 할 때 쓰는 복합동사예요.",
+          "as": 177.891,
+          "ae": 182.286,
+          "blocks": [
+            {
+              "as": 177.901,
+              "ae": 180.104,
+              "en": "戸棚からマグカップを取り出して、"
+            },
+            {
+              "as": 180.349,
+              "ae": 182.246,
+              "en": "中にティーバッグを入れますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "주전자에 물을 채우려고 수도꼭지를 틀었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8676.34,
+          "e": 8686.0,
+          "text": "ケトルに水を入れるために蛇口をひねります。",
+          "ipa": "けとる に みず を いれる ため に じゃぐち を ひねります。",
+          "pr": "케토루 니 미즈 오 이레루 타메 니 자구치 오 히네리마스.",
+          "tip": "'蛇口をひねる(자구치오 히네루)'는 '수도꼭지를 틀다'에 해당하는 관용적 동사 짝이에요.",
+          "as": 183.161,
+          "ae": 186.256,
+          "blocks": [
+            {
+              "as": 183.171,
+              "ae": 184.814,
+              "en": "ケトルに水を入れるために"
+            },
+            {
+              "as": 184.82,
+              "ae": 186.216,
+              "en": "蛇口をひねります。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "물이 끓을 때까지 기다려 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8682.26,
+          "e": 8687.96,
+          "text": "お湯が沸くのを待ちましょう。",
+          "ipa": "おゆ が わく の を まちましょう。",
+          "pr": "오유 가 와쿠 노 오 마치마쇼우.",
+          "tip": "물이 끓다는 'お湯が沸く(오유가 와쿠)'라고 하며, '沸かす'는 타동사로 '물을 끓이다'예요.",
+          "as": 187.121,
+          "ae": 188.953,
+          "blocks": [
+            {
+              "as": 187.121,
+              "ae": 188.953,
+              "en": "お湯が沸くのを待ちましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밤에 항상 캔들을 켜두는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8688.42,
+          "e": 8693.63,
+          "text": "夜はいつもキャンドルを灯しておくのが好きなんです。",
+          "ipa": "よる は いつも きゃんどる を ともして おく の が すき なんです。",
+          "pr": "요루 와 이츠모 캰도루 오 토모시테 오쿠 노 가 스키 난데스.",
+          "tip": "'〜ておく'는 '~한 상태로 해두다'라는 뜻으로 촛불이나 조명을 켜둘 때 딱 맞아요.",
+          "as": 189.771,
+          "ae": 193.303,
+          "blocks": [
+            {
+              "as": 189.781,
+              "ae": 191.327,
+              "en": "夜はいつもキャンドルを"
+            },
+            {
+              "as": 191.328,
+              "ae": 193.264,
+              "en": "灯しておくのが好きなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 제 취향 하나가 있는데, 저는 종이 성냥 덕후예요. 성냥갑 모으는 걸 너무 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8692.93,
+          "e": 8701.8,
+          "text": "あと私のこだわりなんですが、ブックマッチ派なんです。ブックマッチが大好きで。",
+          "ipa": "あと わたし の こだわり なんです が、 ぶっくまっち は なんです。 ぶっくまっち が だいすき で。",
+          "pr": "아토 와타시 노 코다와리 난데스 가, 붓쿠맛치 하 난데스. 붓쿠맛치 가 다이스키 데.",
+          "tip": "'〜派(は)'는 '~파/~쪽을 선호하는 사람'이라는 뜻으로 취향을 가볍게 어필할 때 써요.",
+          "as": 194.139,
+          "ae": 200.571,
+          "blocks": [
+            {
+              "as": 194.149,
+              "ae": 196.251,
+              "en": "あと私のこだわりなんですが、"
+            },
+            {
+              "as": 196.459,
+              "ae": 197.989,
+              "en": "ブックマッチ派なんです。"
+            },
+            {
+              "as": 198.796,
+              "ae": 200.531,
+              "en": "ブックマッチが大好きで。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 디자인도 귀엽고, 성냥에 불을 붙이는 데는 뭔가 낭만적인 느낌이 있잖아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8701.1,
+          "e": 8709.56,
+          "text": "どれもデザインが可愛いし、マッチを擦る瞬間ってなんだかロマンチックですよね。",
+          "ipa": "どれ も でざいん が かわいい し、 まっち を する しゅんかん って なんだか ろまんちっく です よ ね。",
+          "pr": "도레 모 디자인 가 카와이이 시, 맛치 오 스루 슌칸 떼 난다카 로만칫쿠 데스 요 네.",
+          "tip": "'〜し'로 이유를 나열하고, 성냥을 긋다는 동사 '擦る(스루)'를 쓰는 게 포인트예요.",
+          "as": 201.387,
+          "ae": 206.982,
+          "blocks": [
+            {
+              "as": 201.397,
+              "ae": 203.174,
+              "en": "どれもデザインが可愛いし、"
+            },
+            {
+              "as": 203.469,
+              "ae": 205.493,
+              "en": "マッチを擦る瞬間ってなんだか"
+            },
+            {
+              "as": 205.494,
+              "ae": 206.942,
+              "en": "ロマンチックですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 캔들 향은 신선한 허브랑 레몬 제스트 향이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8710.34,
+          "e": 8717.05,
+          "text": "このキャンドルの香りは、フレッシュハーブとレモンゼストです。",
+          "ipa": "この きゃんどる の かおり は、 ふれっしゅ はーぶ と れもん ぜすと です。",
+          "pr": "코노 캰도루 노 카오리 와, 후렛슈 하-부 토 레몬 제스토 데스.",
+          "tip": "'香り(카오리)'는 은은하고 좋은 향기를 말할 때 쓰며 냄새(匂い)보다 고급스러운 어감이에요.",
+          "as": 207.856,
+          "ae": 211.876,
+          "blocks": [
+            {
+              "as": 207.866,
+              "ae": 209.444,
+              "en": "このキャンドルの香りは、"
+            },
+            {
+              "as": 209.614,
+              "ae": 210.648,
+              "en": "フレッシュハーブと"
+            },
+            {
+              "as": 210.652,
+              "ae": 211.836,
+              "en": "レモンゼストです。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "향이 정말 상쾌하고 마음이 차분해져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8716.35,
+          "e": 8719.95,
+          "text": "すごく爽やかで、心が落ち着く香りです。",
+          "ipa": "すごく さわやか で、 こころ が おちつく かおり です。",
+          "pr": "스고쿠 사와야카 데, 코코로 가 오치츠쿠 카오리 데스.",
+          "tip": "'心が落ち着く(코코로가 오치츠쿠)'는 '마음이 진정되고 평온해진다'는 필수 일상 표현이에요.",
+          "as": 212.715,
+          "ae": 216.147,
+          "blocks": [
+            {
+              "as": 212.725,
+              "ae": 214.027,
+              "en": "すごく爽やかで、"
+            },
+            {
+              "as": 214.222,
+              "ae": 216.107,
+              "en": "心が落ち着く香りです。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 분위기 정말 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8719.25,
+          "e": 8722.95,
+          "text": "この雰囲気、すごく好きです。",
+          "ipa": "この ふんいき、 すごく すき です。",
+          "pr": "코노 훈이키, 스고쿠 스키 데스.",
+          "tip": "'雰囲気'는 'ふんいき(훈이키)'로 읽으며 'ふいんき'로 잘못 읽지 않도록 주의하세요.",
+          "as": 217.013,
+          "ae": 219.395,
+          "blocks": [
+            {
+              "as": 217.023,
+              "ae": 217.95,
+              "en": "この雰囲気、"
+            },
+            {
+              "as": 218.17,
+              "ae": 219.355,
+              "en": "すごく好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밝고 하얀 천장 조명을 정말 싫어해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8722.25,
+          "e": 8727.89,
+          "text": "私、真っ白で明るい天井の照明が本当に苦手なんです。",
+          "ipa": "わたし、 まっしろ で あかるい てんじょう の しょうめい が ほんとう に にがて なんです。",
+          "pr": "와타시, 맛시로 데 아카루이 텐죠우 노 쇼우메이 가 혼토우 니 니가테 난데스.",
+          "tip": "직접적으로 '嫌い(싫다)' 대신 '苦手(서툴다/별로다)'를 쓰면 훨씬 부드러운 어감이 돼요.",
+          "as": 220.227,
+          "ae": 225.222,
+          "blocks": [
+            {
+              "as": 220.237,
+              "ae": 223.458,
+              "en": "私、真っ白で明るい天井の照明が"
+            },
+            {
+              "as": 223.459,
+              "ae": 225.182,
+              "en": "本当に苦手なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작고 따뜻한 색감의 조명이 좋더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8727.19,
+          "e": 8730.84,
+          "text": "小さくて、暖色系の明かりが好きです。",
+          "ipa": "ちいさくて、 だんしょくけい の あかり が すき です。",
+          "pr": "치이사쿠테, 단쇼쿠케이 노 아카리 가 스키 데스.",
+          "tip": "'暖色系(だんしょくけい)'는 따뜻한 느낌의 전구색 조명을 설명할 때 유용한 어휘예요.",
+          "as": 226.059,
+          "ae": 229.191,
+          "blocks": [
+            {
+              "as": 226.069,
+              "ae": 226.884,
+              "en": "小さくて、"
+            },
+            {
+              "as": 227.141,
+              "ae": 229.151,
+              "en": "暖色系の明かりが好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "집이 훨씬 더 아늑하게 느껴지거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8730.14,
+          "e": 8734.23,
+          "text": "その方がお家がぐっと居心地よくなりますよね。",
+          "ipa": "その ほう が おうち が ぐっと いごこち よく なります よ ね。",
+          "pr": "소노 호우 가 오우치 가 굿토 이고코치 요쿠 나리마스 요 네.",
+          "tip": "'居心地がいい(이고코치가 이이)'는 공간이 '아늑하고 편안하다'는 일본어 대표 표현이에요.",
+          "as": 230.019,
+          "ae": 233.539,
+          "blocks": [
+            {
+              "as": 230.029,
+              "ae": 231.372,
+              "en": "その方がお家が"
+            },
+            {
+              "as": 231.378,
+              "ae": 233.499,
+              "en": "ぐっと居心地よくなりますよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여름에도 밤에는 담요를 덮고 포근하게 웅크려 있는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8733.53,
+          "e": 8739.28,
+          "text": "夏でも、夜はブランケットにくるまって過ごすのが好きなんです。",
+          "ipa": "なつ でも、 よる は ぶらんけっと に くるまって すごす の が すき なんです。",
+          "pr": "나츠 데모, 요루 와 부란켓토 니 쿠루맛테 스고스 노 가 스키 난데스.",
+          "tip": "'くるまる(쿠루마루)'는 이불이나 담요에 '폭 감싸다/둘둘 말다'라는 뜻의 아기자기한 동사예요.",
+          "as": 234.363,
+          "ae": 238.895,
+          "blocks": [
+            {
+              "as": 234.373,
+              "ae": 237.294,
+              "en": "夏でも、夜はブランケットにくるまって"
+            },
+            {
+              "as": 237.295,
+              "ae": 238.855,
+              "en": "過ごすのが好きなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "차가 너무 뜨거워서 호호 불어서 식혀 마셔야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8738.58,
+          "e": 8744.05,
+          "text": "お茶がすごく熱いので、ふーふー冷まさないといけませんね。",
+          "ipa": "おちゃ が すごく あつい ので、 ふーふー さまさない と いけません ね。",
+          "pr": "오차 가 스고쿠 아츠이 노데, 후-후- 사마사나이 토 이케마센 네.",
+          "tip": "'ふーふー(후-후-)'는 뜨거운 음식을 입으로 '호호' 부는 의성어고, '冷ます'는 '식히다'예요.",
+          "as": 239.752,
+          "ae": 243.885,
+          "blocks": [
+            {
+              "as": 239.762,
+              "ae": 241.44,
+              "en": "お茶がすごく熱いので、"
+            },
+            {
+              "as": 241.647,
+              "ae": 243.845,
+              "en": "ふーふー冷まさないといけませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혀를 데고 싶지는 않으니까요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8743.35,
+          "e": 8746.25,
+          "text": "舌をやけどしたくないですからね。",
+          "ipa": "した を やけど したくない です から ね。",
+          "pr": "시타 오 야케도 시타쿠나이 데스 카라 네.",
+          "tip": "'やけどする'는 불이나 뜨거운 것에 '화상을 입다/데다'라는 뜻의 필수 일상 동사예요.",
+          "as": 244.707,
+          "ae": 246.989,
+          "blocks": [
+            {
+              "as": 244.707,
+              "ae": 246.989,
+              "en": "舌をやけどしたくないですからね。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "몸속 깊은 곳부터 치유되는 기분이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8745.55,
+          "e": 8751.46,
+          "text": "体の内側からじんわり癒やされている気がします。",
+          "ipa": "からだ の うちがわ から じんわり いやされて いる き が します。",
+          "pr": "카라다 노 우치가와 카라 진와리 이야사레테 이루 키 가 시마스.",
+          "tip": "'癒やされる(이야사레루)'는 피로나 마음이 '치유되고 힐링되다'라는 브이로그 단골 수동태예요.",
+          "as": 247.827,
+          "ae": 251.384,
+          "blocks": [
+            {
+              "as": 247.837,
+              "ae": 250.233,
+              "en": "体の内側からじんわり癒やされて"
+            },
+            {
+              "as": 250.234,
+              "ae": 251.344,
+              "en": "いる気がします。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly_38_zh.mp3",
+      "audioDuration": 200.98,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 분리수거할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8478.26,
+          "e": 8484.2,
+          "text": "该把垃圾分类整理一下了。",
+          "ipa": "gāi bǎ lājī fēnlèi zhěnglǐ yíxià le.",
+          "pr": "가이 바 라지 펀레이 정리 이샤 러",
+          "tip": "「该…了」는 '이제 ~할 때가 됐다'는 표현이고, 「垃圾分类」는 '쓰레기 분리수거'를 뜻해요.",
+          "as": 0.05,
+          "ae": 2.107,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 2.107,
+              "en": "该把垃圾分类整理一下了。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저녁 식사 후에는 소화를 돕기 위해 가볍게 산책하는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8484.34,
+          "e": 8491.91,
+          "text": "晚饭后，我喜欢散散步，帮助消化。",
+          "ipa": "wǎnfàn hòu, wǒ xǐhuan sànsan bù, bāngzhù xiāohuà.",
+          "pr": "완판 허우 워 시환 산산 부 방주 샤오화",
+          "tip": "「散散步」처럼 동사를 중첩하면 '가볍게 산책하다'라는 뜻이 되고, 「帮助消化」는 '소화를 돕다'예요.",
+          "as": 2.618,
+          "ae": 5.938,
+          "blocks": [
+            {
+              "as": 2.628,
+              "ae": 4.805,
+              "en": "晚饭后，我喜欢散散步，"
+            },
+            {
+              "as": 4.95,
+              "ae": 5.898,
+              "en": "帮助消化。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아침에 걸을 때는 보통 음악을 듣거나 가족들과 통화하는데, 밤에는 그냥 생각하며 하루를 되돌아보는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8491.21,
+          "e": 8506.96,
+          "text": "早上散步时我通常会听听音乐或和家人通电话，但晚上我喜欢静静地思考，回顾一下这一天。",
+          "ipa": "zǎoshang sànbù shí wǒ tōngcháng huì tīngting yīnyuè huò hé jiārén tōng diànhuà, dàn wǎnshang wǒ xǐhuan jìngjìng de sīkǎo, huígù yíxià zhè yì tiān.",
+          "pr": "자오상 산부 스 워 통창 후이 팅팅 인웨 후어 허 자런 통 뎬화 단 완상 워 시환 징징더 스카오 후이구 이샤 저 이 톈",
+          "tip": "「通电话」는 '전화 통화를 하다'란 뜻이고, 「回顾一下这一天」는 '오늘 하루를 되돌아보다'라는 표현이에요.",
+          "as": 6.458,
+          "ae": 14.928,
+          "blocks": [
+            {
+              "as": 6.468,
+              "ae": 8.714,
+              "en": "早上散步时我通常会听听"
+            },
+            {
+              "as": 8.715,
+              "ae": 10.733,
+              "en": "音乐或和家人通电话，"
+            },
+            {
+              "as": 11.04,
+              "ae": 13.283,
+              "en": "但晚上我喜欢静静地思考，"
+            },
+            {
+              "as": 13.441,
+              "ae": 14.888,
+              "en": "回顾一下这一天。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 그렇게 걷는 거야? 누구한테 배웠다고 생각해?",
+          "vid": "VxeHfel7hgw",
+          "s": 8504.42,
+          "e": 8512.24,
+          "text": "你干嘛这么走路啊？你以为我是跟谁学的？",
+          "ipa": "nǐ gànmá zhème zǒulù a? nǐ yǐwéi wǒ shì gēn shéi xué de?",
+          "pr": "니 간마 저머 저우루 아 니 이웨이 워 스 건 셰이 쉬에 더",
+          "tip": "「你以为我是跟谁学的」는 '내가 누구한테 배웠다고 생각해?'라는 뜻으로 「跟…学」는 '~에게 배우다'예요.",
+          "as": 15.434,
+          "ae": 19.392,
+          "blocks": [
+            {
+              "as": 15.444,
+              "ae": 16.922,
+              "en": "你干嘛这么走路啊？"
+            },
+            {
+              "as": 17.392,
+              "ae": 19.351,
+              "en": "你以为我是跟谁学的？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "게다가 자세에도 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8508.26,
+          "e": 8514.1,
+          "text": "而且，这对我的体态也很好。",
+          "ipa": "érqiě, zhè duì wǒ de tǐtài yě hěn hǎo.",
+          "pr": "얼치에 저 두이 워 더 티타이 예 헌 하오",
+          "tip": "「而且」는 '게다가'라는 접속사이고, 「对…很好」는 '~에 좋다', 「体态」는 '자세·체형'을 뜻해요.",
+          "as": 19.898,
+          "ae": 22.518,
+          "blocks": [
+            {
+              "as": 19.898,
+              "ae": 22.518,
+              "en": "而且，这对我的体态也很好。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "산책 후에는 잠옷으로 갈아입었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8513.4,
+          "e": 8516.91,
+          "text": "散步回来后，我换上了睡衣。",
+          "ipa": "sànbù huílái hòu, wǒ huànshàng le shuìyī.",
+          "pr": "산부 후이라이 허우 워 환상 러 수이이",
+          "tip": "「换上」은 옷을 '갈아입다'라는 결과보어 표현이고, 「睡衣」는 '잠옷'을 뜻하는 필수 단어예요.",
+          "as": 23.018,
+          "ae": 25.488,
+          "blocks": [
+            {
+              "as": 23.028,
+              "ae": 24.168,
+              "en": "散步回来后，"
+            },
+            {
+              "as": 24.288,
+              "ae": 25.448,
+              "en": "我换上了睡衣。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 스킨케어 루틴을 할 시간이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8516.21,
+          "e": 8522.0,
+          "text": "现在该来做我的护肤流程了。",
+          "ipa": "xiànzài gāi lái zuò wǒ de hùfū liúchéng le.",
+          "pr": "셴자이 가이 라이 줘 워 더 후푸 류청 러",
+          "tip": "「护肤」는 '스킨케어(피부 관리)'를 뜻하고, 「流程」은 순서대로 하는 '루틴·절차'를 말해요.",
+          "as": 25.994,
+          "ae": 28.351,
+          "blocks": [
+            {
+              "as": 25.994,
+              "ae": 28.351,
+              "en": "现在该来做我的护肤流程了。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 화장솜과 아이 메이크업 리무버를 사용해서 눈 화장을 지워줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8518.82,
+          "e": 8528.1,
+          "text": "首先，我用化妆棉和眼部卸妆液来卸掉眼妆。",
+          "ipa": "shǒuxiān, wǒ yòng huàzhuāngmián hé yǎnbù xièzhuāngyè lái xièdiào yǎnzhuāng.",
+          "pr": "서우셴 워 용 화장몐 허 옌부 셰좡예 라이 셰댜오 옌좡",
+          "tip": "「用A来B」는 'A를 써서 B하다'라는 구문이고, 「卸掉眼妆」은 '눈 화장을 지우다'라는 표현이에요.",
+          "as": 28.85,
+          "ae": 33.27,
+          "blocks": [
+            {
+              "as": 28.86,
+              "ae": 31.268,
+              "en": "首先，我用化妆棉和眼部"
+            },
+            {
+              "as": 31.269,
+              "ae": 33.23,
+              "en": "卸妆液来卸掉眼妆。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마스카라를 완전히 지우는 게 너무 어렵지만, 아주 부드럽게 계속 닦아내다 보면 결국 지워져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8527.4,
+          "e": 8541.68,
+          "text": "把睫毛膏完全卸干净真的很难，不过只要一直轻轻擦拭，最后还是能卸掉的。",
+          "ipa": "bǎ jiémáogāo wánquán xiègānjìng zhēn de hěn nán, búguò zhǐyào yìzhí qīngqīng cāshì, zuìhòu háishì néng xièdiào de.",
+          "pr": "바 제마오가오 완취엔 셰간징 전더 헌 난 부궈 즈야오 이즈 칭칭 차스 즈이허우 하이스 넝 셰댜오 더",
+          "tip": "「睫毛膏」는 '마스카라'이고, 「轻轻擦拭」는 '살살 닦아내다'라는 뷰티 영상 필수 표현이에요.",
+          "as": 33.794,
+          "ae": 40.577,
+          "blocks": [
+            {
+              "as": 33.804,
+              "ae": 36.519,
+              "en": "把睫毛膏完全卸干净真的很难，"
+            },
+            {
+              "as": 36.801,
+              "ae": 38.619,
+              "en": "不过只要一直轻轻擦拭，"
+            },
+            {
+              "as": 38.814,
+              "ae": 40.536,
+              "en": "最后还是能卸掉的。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 세안할 시간이라 머리를 올려 묶고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8538.1,
+          "e": 8545.67,
+          "text": "现在要洗脸了，所以我先把头发扎起来。",
+          "ipa": "xiànzài yào xǐliǎn le, suǒyǐ wǒ xiān bǎ tóufa zhā qǐlái.",
+          "pr": "셴자이 야오 시롄 러 수어이 워 셴 바 터우파 자 치라이",
+          "tip": "「把头发扎起来」는 '머리를 올려 묶다'라는 뜻으로 「扎(zhā)」는 머리를 묶을 때 쓰는 동사예요.",
+          "as": 41.09,
+          "ae": 44.572,
+          "blocks": [
+            {
+              "as": 41.1,
+              "ae": 42.415,
+              "en": "现在要洗脸了，"
+            },
+            {
+              "as": 42.697,
+              "ae": 44.532,
+              "en": "所以我先把头发扎起来。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 클렌저는 마녀공장 클렌징 폼이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8544.97,
+          "e": 8550.29,
+          "text": "我最喜欢的洁面产品是魔女工厂的洁面乳。",
+          "ipa": "wǒ zuì xǐhuan de jiémiàn chǎnpǐn shì Mónǚgōngchǎng de jiémiànrǔ.",
+          "pr": "워 즈이 시환 더 제몐 찬핀 스 모뉘공창 더 제몐루",
+          "tip": "「洁面乳」는 '클렌징 폼'을 뜻하고, 한국 브랜드 마녀공장은 중국어로 「魔女工厂」라고 부릅니다.",
+          "as": 45.098,
+          "ae": 48.768,
+          "blocks": [
+            {
+              "as": 45.108,
+              "ae": 46.9,
+              "en": "我最喜欢的洁面产品"
+            },
+            {
+              "as": 46.918,
+              "ae": 48.728,
+              "en": "是魔女工厂的洁面乳。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "먼저 얼굴에 물을 살짝 적셔줘야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8549.59,
+          "e": 8555.2,
+          "text": "首先，我需要把脸稍微打湿一下。",
+          "ipa": "shǒuxiān, wǒ xūyào bǎ liǎn shāowēi dǎshī yíxià.",
+          "pr": "서우셴 워 쉬야오 바 롄 사오웨이 다스 이샤",
+          "tip": "「把脸打湿」는 '얼굴에 물을 적시다'라는 뜻으로 「把」자 구문을 사용해 대상을 강조했어요.",
+          "as": 49.274,
+          "ae": 52.144,
+          "blocks": [
+            {
+              "as": 49.274,
+              "ae": 52.144,
+              "en": "首先，我需要把脸稍微打湿一下。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그다음 클렌저를 손끝에 조금 짜서 손으로 거품을 낸 뒤, 얼굴 전체에 펴 발라줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8553.06,
+          "e": 8568.92,
+          "text": "然后挤一点洁面乳在指尖，在手里搓出泡沫后，再均匀涂满全脸。",
+          "ipa": "ránhòu jǐ yìdiǎn jiémiànrǔ zài zhǐjiān, zài shǒulǐ cuōchū pàomò hòu, zài jūnyún túmǎn quánliǎn.",
+          "pr": "란허우 지 이뎬 제몐루 자이 즈젠 자이 서우리 추어추 파오모 허우 자이 쥔윈 투만 취엔롄",
+          "tip": "「挤一点」은 '조금 짜다', 「搓出泡沫」는 '비벼서 거품을 내다'라는 생생한 일상 표현이에요.",
+          "as": 52.658,
+          "ae": 58.578,
+          "blocks": [
+            {
+              "as": 52.668,
+              "ae": 54.808,
+              "en": "然后挤一点洁面乳在指尖，"
+            },
+            {
+              "as": 55.003,
+              "ae": 56.708,
+              "en": "在手里搓出泡沫后，"
+            },
+            {
+              "as": 56.853,
+              "ae": 58.538,
+              "en": "再均匀涂满全脸。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "목까지도 정말 꼼꼼하게 씻어줘요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8569.06,
+          "e": 8573.98,
+          "text": "脖子这里我也一定会仔细洗到。",
+          "ipa": "bózi zhèlǐ wǒ yě yídìng huì zǐxì xǐdào.",
+          "pr": "보즈 저리 워 예 이딩 후이 즈시 시다오",
+          "tip": "「仔细洗到」는 '꼼꼼하게 구석구석 씻다'란 뜻이고, 「一定会」로 '반드시 ~한다'는 습관을 표현해요.",
+          "as": 59.09,
+          "ae": 61.823,
+          "blocks": [
+            {
+              "as": 59.09,
+              "ae": 61.823,
+              "en": "脖子这里我也一定会仔细洗到。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그런 다음 물로 깨끗이 헹궈내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8573.28,
+          "e": 8579.12,
+          "text": "接着用清水把泡沫全部冲掉。",
+          "ipa": "jiēzhe yòng qīngshuǐ bǎ pàomò quánbù chōngdiào.",
+          "pr": "제저 용 칭수이 바 파오모 취엔부 총댜오",
+          "tip": "「冲掉」는 물로 '헹궈 내다'라는 결과보어 표현으로, 「接着」와 함께 순서를 자연스럽게 이어줘요.",
+          "as": 62.33,
+          "ae": 65.075,
+          "blocks": [
+            {
+              "as": 62.33,
+              "ae": 65.075,
+              "en": "接着用清水把泡沫全部冲掉。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얼굴을 헹군 뒤에는 수건으로 톡톡 두드려 물기를 닦아내요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8578.5,
+          "e": 8586.76,
+          "text": "洗完脸后，我用毛巾轻轻按压，把脸擦干。",
+          "ipa": "xǐwán liǎn hòu, wǒ yòng máojīn qīngqīng ànyā, bǎ liǎn cāgān.",
+          "pr": "시완 롄 허우 워 용 마오진 칭칭 안야 바 롄 차간",
+          "tip": "「轻轻按压」는 '살살 톡톡 두드리며 누르다'란 뜻이고, 「擦干」은 물기를 '닦아 말리다'예요.",
+          "as": 65.57,
+          "ae": 69.465,
+          "blocks": [
+            {
+              "as": 65.58,
+              "ae": 66.545,
+              "en": "洗完脸后，"
+            },
+            {
+              "as": 66.69,
+              "ae": 68.308,
+              "en": "我用毛巾轻轻按压，"
+            },
+            {
+              "as": 68.478,
+              "ae": 69.425,
+              "en": "把脸擦干。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로는 아비브 다크 스팟 패드를 하나 꺼내서 써줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8586.06,
+          "e": 8591.97,
+          "text": "接下来，我用一片这个Abib的淡斑棉片。",
+          "ipa": "jiēxiàlái, wǒ yòng yípiàn zhège Abib de dànbān miánpiàn.",
+          "pr": "제샤라이 워 용 이피엔 저거 아비브 더 단반 몐피엔",
+          "tip": "토너 패드는 중국어로 「棉片」, 잡티·기미 개선은 「淡斑」이라고 하며 양사 「片」으로 셉니다.",
+          "as": 69.962,
+          "ae": 73.457,
+          "blocks": [
+            {
+              "as": 69.972,
+              "ae": 71.948,
+              "en": "接下来，我用一片这个"
+            },
+            {
+              "as": 71.951,
+              "ae": 73.417,
+              "en": "Abib的淡斑棉片。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 햇볕 아래에서 시간 보내는 걸 정말 좋아해서, 얼굴에 잡티가 확실히 좀 보이더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8591.27,
+          "e": 8598.22,
+          "text": "我很喜欢在户外晒太阳，所以脸上确实能看到一些晒斑。",
+          "ipa": "wǒ hěn xǐhuan zài hùwài shài tàiyáng, suǒyǐ liǎnshàng quèshí néng kàndào yìxiē shàibān.",
+          "pr": "워 헌 시환 자이 후와이 샤이 타이양 수어이 롄상 취에스 넝 칸다오 이시에 샤이반",
+          "tip": "「晒太阳」는 '햇볕을 쬐다'라는 일상 표현이고, 「晒斑」은 자외선으로 생긴 '기미·잡티'예요.",
+          "as": 73.97,
+          "ae": 79.14,
+          "blocks": [
+            {
+              "as": 73.98,
+              "ae": 75.907,
+              "en": "我很喜欢在户外晒太阳，"
+            },
+            {
+              "as": 76.19,
+              "ae": 79.1,
+              "en": "所以脸上确实能看到一些晒斑。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 피부 트러블도 조금씩 올라오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8597.52,
+          "e": 8602.56,
+          "text": "最近我也有点长痘了。",
+          "ipa": "zuìjìn wǒ yě yǒudiǎn zhǎngdòu le.",
+          "pr": "즈이진 워 예 여우뎬 장더우 러",
+          "tip": "「长痘」는 '여드름·뾰루지가 나다'라는 뜻이고, 「有点」을 앞에 붙이면 '조금 ~하다'가 돼요.",
+          "as": 79.634,
+          "ae": 81.454,
+          "blocks": [
+            {
+              "as": 79.634,
+              "ae": 81.454,
+              "en": "最近我也有点长痘了。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자고 일어났더니 코에 큰 뾰루지가 하나 났더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8601.86,
+          "e": 8606.99,
+          "text": "今天早上一醒来，鼻子上就长了一颗大痘痘。",
+          "ipa": "jīntiān zǎoshang yì xǐnglái, bízi shàng jiù zhǎng le yì kē dà dòudou.",
+          "pr": "진톈 자오상 이 싱라이 비즈 상 지우 장 러 이 커 다 더우더우",
+          "tip": "「一…就…」는 '~하자마자 바로 …하다'라는 구문이고, 여드름·뾰루지는 양사 「颗」로 셉니다.",
+          "as": 81.938,
+          "ae": 85.796,
+          "blocks": [
+            {
+              "as": 81.948,
+              "ae": 83.376,
+              "en": "今天早上一醒来，"
+            },
+            {
+              "as": 83.558,
+              "ae": 85.755,
+              "en": "鼻子上就长了一颗大痘痘。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아직 화면에 보이는지 모르겠지만, 진짜 신경 쓰여 미치겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8606.29,
+          "e": 8611.31,
+          "text": "不知道你们现在还能不能看出来，但真的快把我逼疯了。",
+          "ipa": "bù zhīdào nǐmen xiànzài hái néng bù néng kànchūlái, dàn zhēn de kuài bǎ wǒ bīfēng le.",
+          "pr": "부 즈다오 니먼 셴자이 하이 넝 부 넝 칸추라이 단 전더 콰이 바 워 비펑 러",
+          "tip": "「看出来」는 '알아보다·보이다'라는 방향보어이고, 「把我逼疯了」는 '나를 미치게 만든다'예요.",
+          "as": 86.306,
+          "ae": 90.963,
+          "blocks": [
+            {
+              "as": 86.316,
+              "ae": 87.43,
+              "en": "不知道你们现在"
+            },
+            {
+              "as": 87.432,
+              "ae": 88.606,
+              "en": "还能不能看出来，"
+            },
+            {
+              "as": 88.888,
+              "ae": 90.924,
+              "en": "但真的快把我逼疯了。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음으로 이 리쥬올 PDRN 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8610.61,
+          "e": 8616.22,
+          "text": "下一步，我来涂这个Rejuall的PDRN面霜。",
+          "ipa": "xià yíbù, wǒ lái tú zhège Rejuall de PDRN miànshuāng.",
+          "pr": "샤 이부 워 라이 투 저거 리쥬올 더 피디알엔 몐솽",
+          "tip": "「涂」는 크림을 '바르다'라는 동사이고, 얼굴에 바르는 크림은 중국어로 「面霜」이라고 해요.",
+          "as": 91.442,
+          "ae": 95.637,
+          "blocks": [
+            {
+              "as": 91.452,
+              "ae": 94.187,
+              "en": "下一步，我来涂这个Rejuall的"
+            },
+            {
+              "as": 94.212,
+              "ae": 95.597,
+              "en": "PDRN面霜。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "틱톡에서 이 제품 영상을 정말 많이 보고 한국 약국에서 사 왔어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8615.52,
+          "e": 8623.87,
+          "text": "我在TikTok上刷到很多关于它的视频后，就去韩国药店买了这个。",
+          "ipa": "wǒ zài TikTok shàng shuādào hěnduō guānyú tā de shìpín hòu, jiù qù Hánguó yàodiàn mǎi le zhège.",
+          "pr": "워 자이 틱톡 상 솨다오 헌둬 관위 타 더 스핀 허우 지우 취 한궈 야오뎬 마이 러 저거",
+          "tip": "SNS 피드에서 영상을 '보다·접하다'라고 할 때는 「刷到」를 쓰면 훨씬 현지인스러워요.",
+          "as": 96.146,
+          "ae": 101.628,
+          "blocks": [
+            {
+              "as": 96.156,
+              "ae": 97.683,
+              "en": "我在TikTok上刷"
+            },
+            {
+              "as": 97.683,
+              "ae": 99.571,
+              "en": "到很多关于它的视频后，"
+            },
+            {
+              "as": 99.728,
+              "ae": 101.588,
+              "en": "就去韩国药店买了这个。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안티에이징에 기적의 크림이라고들 하더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8623.17,
+          "e": 8627.53,
+          "text": "大家都说它是抗衰老的神奇面霜。",
+          "ipa": "dàjiā dōu shuō tā shì kàngshuāilǎo de shénqí miànshuāng.",
+          "pr": "다자 더우 숴 타 스 캉솨이라오 더 선치 몐솽",
+          "tip": "「大家都说」는 '다들 ~라고 하더라'라는 구어체 표현이고, 「抗衰老」는 '안티에이징(항노화)'이에요.",
+          "as": 102.146,
+          "ae": 105.178,
+          "blocks": [
+            {
+              "as": 102.156,
+              "ae": 103.464,
+              "en": "大家都说它是"
+            },
+            {
+              "as": 103.465,
+              "ae": 105.138,
+              "en": "抗衰老的神奇面霜。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜인지는 모르겠지만, 이왕 하는 김에 한 번 써보려고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8626.83,
+          "e": 8634.16,
+          "text": "不知道是不是真的，不过不妨试试看吧。",
+          "ipa": "Bù zhīdào shì bu shì zhēn de, búguò bùfáng shìshi kàn ba.",
+          "pr": "부 즈다오 스 부 스 쩐 더, 부궈 부팡 스스 칸 바.",
+          "tip": "'不妨(bùfáng) ~一下/看看'는 '한번 ~해보는 것도 괜찮다'는 자연스러운 권유·시도 표현이에요.",
+          "as": 105.698,
+          "ae": 109.018,
+          "blocks": [
+            {
+              "as": 105.708,
+              "ae": 107.185,
+              "en": "不知道是不是真的，"
+            },
+            {
+              "as": 107.393,
+              "ae": 108.978,
+              "en": "不过不妨试试看吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "마무리 단계로 이 아스트라 수분 크림을 발라줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8630.9,
+          "e": 8640.16,
+          "text": "最后一步，我用这款Astra保湿面霜。",
+          "ipa": "Zuìhòu yí bù, wǒ yòng zhè kuǎn Astra bǎoshī miànshuāng.",
+          "pr": "쮀이허우 이 부, 워 융 저 콴 아스트라 바오스 미엔솽.",
+          "tip": "화장품·스킨케어 제품을 셀 때 양사 '款(kuǎn)'을 쓰면 '이 제품/모델' 느낌으로 자연스러워요.",
+          "as": 109.514,
+          "ae": 112.871,
+          "blocks": [
+            {
+              "as": 109.524,
+              "ae": 110.414,
+              "en": "最后一步，"
+            },
+            {
+              "as": 110.584,
+              "ae": 112.831,
+              "en": "我用这款Astra保湿面霜。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 제일 좋아하는 스킨케어 제품 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8636.42,
+          "e": 8640.91,
+          "text": "这是我最喜欢的护肤品之一。",
+          "ipa": "Zhè shì wǒ zuì xǐhuan de hùfūpǐn zhī yī.",
+          "pr": "저 스 워 쮀이 시환 더 후푸핀 즈 이.",
+          "tip": "'~之一(zhī yī)'는 문장 끝에 붙여 '가장 ~한 것 중 하나'를 나타내는 깔끔한 어순이에요.",
+          "as": 113.378,
+          "ae": 115.673,
+          "blocks": [
+            {
+              "as": 113.378,
+              "ae": 115.673,
+              "en": "这是我最喜欢的护肤品之一。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 피부가 꽤 건조한 편인데 이게 정말 도움이 많이 되는 것 같아요. 이제 끝났어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 8640.21,
+          "e": 8650.72,
+          "text": "我皮肤还挺干的，觉得这个特别管用。大功告成！",
+          "ipa": "Wǒ pífū hái tǐng gān de, juéde zhège tèbié guǎnyòng. Dàgōng gàochéng!",
+          "pr": "워 피푸 하이 팅 간 더, 줴더 저거 터비에 관융. 다궁 가오청!",
+          "tip": "'管用(guǎnyòng)'은 '효과가 좋다/잘 듣는다'는 뜻의 생생한 일상 구어 표현이에요.",
+          "as": 116.186,
+          "ae": 120.956,
+          "blocks": [
+            {
+              "as": 116.196,
+              "ae": 117.686,
+              "en": "我皮肤还挺干的，"
+            },
+            {
+              "as": 117.931,
+              "ae": 119.361,
+              "en": "觉得这个特别管用。"
+            },
+            {
+              "as": 119.856,
+              "ae": 120.916,
+              "en": "大功告成！"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "피부에 광이 반짝반짝 나네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8648.98,
+          "e": 8653.43,
+          "text": "我的皮肤变得特别有光泽。",
+          "ipa": "Wǒ de pífū biànde tèbié yǒu guāngzé.",
+          "pr": "워 더 피푸 비엔더 터비에 여우 광저.",
+          "tip": "'有光泽(yǒu guāngzé)'는 피부가 촉촉하고 광채가 돈다고 말할 때 자주 쓰는 표현이에요.",
+          "as": 121.466,
+          "ae": 123.873,
+          "blocks": [
+            {
+              "as": 121.466,
+              "ae": 123.873,
+              "en": "我的皮肤变得特别有光泽。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 무슨 시간인지 아시죠? 티타임이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8652.73,
+          "e": 8658.13,
+          "text": "好啦，你们知道现在是什么时间吗？是喝茶时间啦。",
+          "ipa": "Hǎo la, nǐmen zhīdào xiànzài shì shénme shíjiān ma? Shì hēchá shíjiān la.",
+          "pr": "하오 라, 니먼 즈다오 시엔짜이 스 선머 스지엔 마? 스 허차 스지엔 라.",
+          "tip": "문장 끝 '啦(la)'를 붙이면 '了+啊'가 합쳐져 경쾌하고 친근한 브이로그 말투가 돼요.",
+          "as": 124.37,
+          "ae": 129.365,
+          "blocks": [
+            {
+              "as": 124.38,
+              "ae": 127.37,
+              "en": "好啦，你们知道现在是什么时间吗？"
+            },
+            {
+              "as": 127.852,
+              "ae": 129.325,
+              "en": "是喝茶时间啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "밤에는 카페인이 들어 있어서 녹차나 홍차 마시는 걸 별로 안 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8657.43,
+          "e": 8663.47,
+          "text": "晚上我不太喜欢喝绿茶或红茶，因为它们含有咖啡因。",
+          "ipa": "Wǎnshang wǒ bú tài xǐhuan hē lǜchá huò hóngchá, yīnwèi tāmen hányǒu kāfēiyīn.",
+          "pr": "완상 워 부 타이 시환 허 뤼차 훠 훙차, 인웨이 타먼 한여우 카페이인.",
+          "tip": "'不太(bú tài) + 형용사/심리동사'는 '그다지 ~하지 않다'로 완곡하게 부정할 때 써요.",
+          "as": 129.866,
+          "ae": 134.298,
+          "blocks": [
+            {
+              "as": 129.876,
+              "ae": 132.416,
+              "en": "晚上我不太喜欢喝绿茶或红茶，"
+            },
+            {
+              "as": 132.649,
+              "ae": 134.259,
+              "en": "因为它们含有咖啡因。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이런 페퍼민트나 스피어민트 같은 허브티만 마셔요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8662.77,
+          "e": 8673.44,
+          "text": "所以我一般只喝花草茶，比如这种薄荷茶和留兰香茶。",
+          "ipa": "Suǒyǐ wǒ yìbān zhǐ hē huācǎochá, bǐrú zhè zhǒng bòhechá hé liúlánxiāngchá.",
+          "pr": "숴이 워 이반 즈 허 화차오차, 비루 저 중 버허차 허 류란샹차.",
+          "tip": "'比如(bǐrú)'는 '예를 들면'이라는 뜻으로 구체적인 예시를 들 때 바로 이어 붙여서 써요.",
+          "as": 134.81,
+          "ae": 140.08,
+          "blocks": [
+            {
+              "as": 134.82,
+              "ae": 137.285,
+              "en": "所以我一般只喝花草茶，"
+            },
+            {
+              "as": 137.492,
+              "ae": 140.04,
+              "en": "比如这种薄荷茶和留兰香茶。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "찬장에서 머그컵을 꺼내서 컵 안에 티백을 넣어줄게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8669.86,
+          "e": 8680.0,
+          "text": "我从橱柜里拿出一个马克杯，把茶包放进杯子里。",
+          "ipa": "Wǒ cóng chúguì lǐ náchū yí gè mǎkèbēi, bǎ chábāo fàngjìn bēizi lǐ.",
+          "pr": "워 충 추궤이 리 나추 이 거 마커베이, 바 차바오 팡진 베이즈 리.",
+          "tip": "'把(bǎ) + 목적어 + 동사 + 결과보어' 어순으로 대상을 어디에 넣는지 명확히 표현해요.",
+          "as": 140.594,
+          "ae": 144.801,
+          "blocks": [
+            {
+              "as": 140.604,
+              "ae": 142.969,
+              "en": "我从橱柜里拿出一个马克杯，"
+            },
+            {
+              "as": 143.176,
+              "ae": 144.761,
+              "en": "把茶包放进杯子里。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "주전자에 물을 채우려고 수도꼭지를 틀었어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8676.34,
+          "e": 8686.0,
+          "text": "我打开水龙头，把水壶接满水。",
+          "ipa": "Wǒ dǎkāi shuǐlóngtóu, bǎ shuǐhú jiēmǎn shuǐ.",
+          "pr": "워 다카이 쉐이룽터우, 바 쉐이후 지에만 쉐이.",
+          "tip": "수도꼭지 물을 받다 할 때는 '接水(jiē shuǐ)'를 쓰며, '满(mǎn)'으로 가득 채움을 나타내요.",
+          "as": 145.298,
+          "ae": 148.155,
+          "blocks": [
+            {
+              "as": 145.308,
+              "ae": 146.585,
+              "en": "我打开水龙头，"
+            },
+            {
+              "as": 146.693,
+              "ae": 148.115,
+              "en": "把水壶接满水。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "물이 끓을 때까지 기다려 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8682.26,
+          "e": 8687.96,
+          "text": "我们等水烧开吧。",
+          "ipa": "Wǒmen děng shuǐ shāokāi ba.",
+          "pr": "워먼 덩 쉐이 사오카이 바.",
+          "tip": "'烧开(shāokāi)'는 물이 팔팔 끓어오른다는 뜻의 결과보어 결합 동사예요.",
+          "as": 148.634,
+          "ae": 150.154,
+          "blocks": [
+            {
+              "as": 148.634,
+              "ae": 150.154,
+              "en": "我们等水烧开吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밤에 항상 캔들을 켜두는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8688.42,
+          "e": 8693.63,
+          "text": "我晚上一直很喜欢点上一支香薰蜡烛。",
+          "ipa": "Wǒ wǎnshang yìzhí hěn xǐhuan diǎnshàng yì zhī xiāngxūn làzhú.",
+          "pr": "워 완상 이즈 헌 시환 디엔상 이 즈 샹쉰 라주.",
+          "tip": "가느다란 막대·초 형태를 셀 때는 양사 '支(zhī)'를 쓰고, 켜다는 '点上'으로 표현해요.",
+          "as": 150.65,
+          "ae": 153.957,
+          "blocks": [
+            {
+              "as": 150.66,
+              "ae": 152.125,
+              "en": "我晚上一直很喜欢"
+            },
+            {
+              "as": 152.125,
+              "ae": 153.918,
+              "en": "点上一支香薰蜡烛。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 제 취향 하나가 있는데, 저는 종이 성냥 덕후예요. 성냥갑 모으는 걸 너무 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8692.93,
+          "e": 8701.8,
+          "text": "还有关于我的一个小特点，我是个火柴本控，超级喜欢收集火柴盒。",
+          "ipa": "Háiyǒu guānyú wǒ de yí gè xiǎo tèdiǎn, wǒ shì gè huǒcháiběn kòng, chāojí xǐhuan shōují huǒcháihé.",
+          "pr": "하이여우 관위 워 더 이 거 샤오 터디엔, 워 스 거 훠차이번 쿵, 차오지 시환 서우지 훠차이허.",
+          "tip": "명사 뒤에 '控(kòng)'을 붙이면 '~마니아/~덕후'라는 뜻의 유행 구어 표현이 돼요.",
+          "as": 154.466,
+          "ae": 160.099,
+          "blocks": [
+            {
+              "as": 154.476,
+              "ae": 156.416,
+              "en": "还有关于我的一个小特点，"
+            },
+            {
+              "as": 156.636,
+              "ae": 157.929,
+              "en": "我是个火柴本控，"
+            },
+            {
+              "as": 158.099,
+              "ae": 160.059,
+              "en": "超级喜欢收集火柴盒。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 디자인도 귀엽고, 성냥에 불을 붙이는 데는 뭔가 낭만적인 느낌이 있잖아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8701.1,
+          "e": 8709.56,
+          "text": "它们上面的图案总是很可爱，而且划火柴这件事总觉得特别浪漫。",
+          "ipa": "Tāmen shàngmiàn de tú'àn zǒngshì hěn kě'ài, érqiě huá huǒchái zhè jiàn shì zǒng juéde tèbié làngmàn.",
+          "pr": "타먼 상미엔 더 투안 중스 헌 커아이, 얼치에 화 훠차이 저 지엔 스 중 줴더 터비에 랑만.",
+          "tip": "성냥을 그어 불을 붙이다는 동사 '划(huá)'를 쓰며, '这件事'로 앞 구를 명사화해요.",
+          "as": 160.61,
+          "ae": 166.405,
+          "blocks": [
+            {
+              "as": 160.62,
+              "ae": 162.973,
+              "en": "它们上面的图案总是很可爱，"
+            },
+            {
+              "as": 163.28,
+              "ae": 164.892,
+              "en": "而且划火柴这件事"
+            },
+            {
+              "as": 164.917,
+              "ae": 166.365,
+              "en": "总觉得特别浪漫。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 캔들 향은 신선한 허브랑 레몬 제스트 향이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8710.34,
+          "e": 8717.05,
+          "text": "这款蜡烛的香味是清新草本和柠檬皮碎。",
+          "ipa": "Zhè kuǎn làzhú de xiāngwèi shì qīngxīn cǎoběn hé níngméngpí suì.",
+          "pr": "저 콴 라주 더 샹웨이 스 칭신 차오번 허 닝멍피 쉐이.",
+          "tip": "'香味(xiāngwèi)'는 기분 좋은 향기를 가리키며, 'lemon zest'는 '柠檬皮碎'로 옮겨요.",
+          "as": 166.922,
+          "ae": 170.842,
+          "blocks": [
+            {
+              "as": 166.932,
+              "ae": 168.565,
+              "en": "这款蜡烛的香味是"
+            },
+            {
+              "as": 168.566,
+              "ae": 170.802,
+              "en": "清新草本和柠檬皮碎。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "향이 정말 상쾌하고 마음이 차분해져요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8716.35,
+          "e": 8719.95,
+          "text": "闻起来非常清新，特别让人放松。",
+          "ipa": "Wén qǐlái fēicháng qīngxīn, tèbié ràng rén fàngsōng.",
+          "pr": "원 치라이 페이창 칭신, 터비에 랑 런 팡숭.",
+          "tip": "'闻起来(wén qǐlái)'는 '냄새를 맡아보니 ~하다'라는 감각 평가 필수 구어 패턴이에요.",
+          "as": 171.338,
+          "ae": 174.183,
+          "blocks": [
+            {
+              "as": 171.348,
+              "ae": 172.776,
+              "en": "闻起来非常清新，"
+            },
+            {
+              "as": 172.958,
+              "ae": 174.143,
+              "en": "特别让人放松。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 분위기 정말 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8719.25,
+          "e": 8722.95,
+          "text": "我太爱这种氛围了。",
+          "ipa": "Wǒ tài ài zhè zhǒng fēnwéi le.",
+          "pr": "워 타이 아이 저 중 펀웨이 러.",
+          "tip": "'太 + 동사/형용사 + 了'는 '정말 너무 ~하다'라며 감탄을 강조하는 핵심 구문이에요.",
+          "as": 174.674,
+          "ae": 176.294,
+          "blocks": [
+            {
+              "as": 174.674,
+              "ae": 176.294,
+              "en": "我太爱这种氛围了。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 밝고 하얀 천장 조명을 정말 싫어해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8722.25,
+          "e": 8727.89,
+          "text": "我真的很不喜欢头顶那种刺眼的白光灯。",
+          "ipa": "Wǒ zhēnde hěn bù xǐhuan tóudǐng nà zhǒng cìyǎn de báiguāng dēng.",
+          "pr": "워 전더 헌 부 시환 터우딩 나 중 츠옌 더 바이광 덩.",
+          "tip": "'刺眼(cìyǎn)'은 불빛이 '눈부시다/눈이 따갑다'를 뜻해 밝은 조명을 싫어할 때 딱이에요.",
+          "as": 176.786,
+          "ae": 180.169,
+          "blocks": [
+            {
+              "as": 176.796,
+              "ae": 178.642,
+              "en": "我真的很不喜欢头顶"
+            },
+            {
+              "as": 178.643,
+              "ae": 180.129,
+              "en": "那种刺眼的白光灯。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작고 따뜻한 색감의 조명이 좋더라고요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8727.19,
+          "e": 8730.84,
+          "text": "我更喜欢小小盏、暖色调的灯光。",
+          "ipa": "Wǒ gèng xǐhuan xiǎoxiǎo zhǎn, nuǎnsèdiào de dēngguāng.",
+          "pr": "워 겅 시환 샤오샤오 잔, 놘서디아오 더 덩광.",
+          "tip": "등불이나 램프를 셀 때는 양사 '盏(zhǎn)'을 쓰며, '暖色调'는 따뜻한 색감을 뜻해요.",
+          "as": 180.674,
+          "ae": 183.594,
+          "blocks": [
+            {
+              "as": 180.684,
+              "ae": 182.149,
+              "en": "我更喜欢小小盏、"
+            },
+            {
+              "as": 182.294,
+              "ae": 183.554,
+              "en": "暖色调的灯光。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "집이 훨씬 더 아늑하게 느껴지거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8730.14,
+          "e": 8734.23,
+          "text": "这样会让家里感觉更温馨舒适。",
+          "ipa": "Zhèyàng huì ràng jiālǐ gǎnjué gèng wēnxīn shūshì.",
+          "pr": "저양 후이 랑 지아리 간줴 겅 원신 수스.",
+          "tip": "'让(ràng) + 대상 + 동사' 사역 구문과 '温馨(wēnxīn, 아늑하다)'이 잘 어울리는 문장이에요.",
+          "as": 184.106,
+          "ae": 186.764,
+          "blocks": [
+            {
+              "as": 184.106,
+              "ae": 186.764,
+              "en": "这样会让家里感觉更温馨舒适。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여름에도 밤에는 담요를 덮고 포근하게 웅크려 있는 걸 좋아해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8733.53,
+          "e": 8739.28,
+          "text": "就算是在夏天，晚上我也喜欢窝在毯子里。",
+          "ipa": "Jiùsuàn shì zài xiàtiān, wǎnshang wǒ yě xǐhuan wō zài tǎnzi lǐ.",
+          "pr": "지우선 스 짜이 시아티엔, 완상 워 예 시환 워 짜이 탄즈 리.",
+          "tip": "'就算(jiùsuàn) ~ 也 ~'는 '설령 ~일지라도 ~하다'라는 양보 구문이고, '窝'는 웅크리다예요.",
+          "as": 187.274,
+          "ae": 190.894,
+          "blocks": [
+            {
+              "as": 187.284,
+              "ae": 188.624,
+              "en": "就算是在夏天，"
+            },
+            {
+              "as": 188.807,
+              "ae": 190.854,
+              "en": "晚上我也喜欢窝在毯子里。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "차가 너무 뜨거워서 호호 불어서 식혀 마셔야 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8738.58,
+          "e": 8744.05,
+          "text": "茶太烫了，得先吹一吹才能喝。",
+          "ipa": "Chá tài tàng le, děi xiān chuī yi chuī cái néng hē.",
+          "pr": "차 타이 탕 러, 데이 시엔 추이 이 추이 차이 넝 허.",
+          "tip": "뜨거운 액체나 음식을 말할 때는 '热(rè)'보다 '烫(tàng, 데일 듯이 뜨겁다)'를 써요.",
+          "as": 191.402,
+          "ae": 194.235,
+          "blocks": [
+            {
+              "as": 191.412,
+              "ae": 192.377,
+              "en": "茶太烫了，"
+            },
+            {
+              "as": 192.61,
+              "ae": 194.195,
+              "en": "得先吹一吹才能喝。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혀를 데고 싶지는 않으니까요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8743.35,
+          "e": 8746.25,
+          "text": "我可不想烫到舌头。",
+          "ipa": "Wǒ kě bù xiǎng tàngdào shétou.",
+          "pr": "워 커 부 샹 탕다오 서터우.",
+          "tip": "'可(kě)'를 부정어 앞에 넣으면 '~하고 싶지 않단 말이야'처럼 화자의 어조를 강조해요.",
+          "as": 194.738,
+          "ae": 196.458,
+          "blocks": [
+            {
+              "as": 194.738,
+              "ae": 196.458,
+              "en": "我可不想烫到舌头。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "몸속 깊은 곳부터 치유되는 기분이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 8745.55,
+          "e": 8751.46,
+          "text": "感觉这杯茶正在由内而外地治愈我。",
+          "ipa": "Gǎnjué zhè bēi chá zhèngzài yóu nèi ér wài de zhìyù wǒ.",
+          "pr": "간줴 저 베이 차 정짜이 여우 네이 얼 와이 더 즈위 워.",
+          "tip": "'由内而外(yóu nèi ér wài)'는 '안에서 밖으로/속에서부터'를 뜻하는 세련된 사자성어예요.",
+          "as": 196.97,
+          "ae": 200.528,
+          "blocks": [
+            {
+              "as": 196.98,
+              "ae": 198.77,
+              "en": "感觉这杯茶正在由"
+            },
+            {
+              "as": 198.77,
+              "ae": 200.488,
+              "en": "内而外地治愈我。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

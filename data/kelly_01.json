@@ -1,0 +1,3375 @@
+{
+  "id": "kelly_01",
+  "series": "kelly",
+  "part": "kelly_p01",
+  "title": "주말 한강 브이로그 (1/4)",
+  "desc": "주말 아침 느긋하게 준비해 직행버스를 타고 한강 피크닉을 떠나는 브이로그",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly_01_en.mp3",
+      "audioDuration": 150.29,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분 좋은 아침이에요. 오늘 제가 하루를 어떻게 보내는지 보여드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 0.0,
+          "e": 8.03,
+          "text": "Good morning, everybody. I'm going to show you how I spend my day.",
+          "ipa": "/ɡʊd ˈmɔːrnɪŋ ˈɛvribɑːdi | aɪm ˈɡʌnə ʃoʊ juː haʊ aɪ spɛnd maɪ deɪ/",
+          "pr": "굳 모닝 에브리바디. 암 거너 쇼 유 하우 아이 스펜드 마이 데이.",
+          "tip": "'going to'는 회화에서 '거너(gonna)'로 줄여 발음하면 훨씬 자연스럽습니다.",
+          "as": 0.05,
+          "ae": 3.857,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.375,
+              "en": "Good morning, everybody."
+            },
+            {
+              "as": 1.657,
+              "ae": 2.768,
+              "en": "I'm going to show you how"
+            },
+            {
+              "as": 2.769,
+              "ae": 3.817,
+              "en": "I spend my day."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 영상에서는 자연스러운 영어 표현과 새 어휘를 배우고, 보시는 동안 저를 따라 쉐도잉하면서 발음 연습도 하고 스피킹 실력도 키워보실 수 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 7.33,
+          "e": 25.12,
+          "text": "In this video, you'll learn natural English expressions, new vocabulary, and while you watch, maybe you can try shadowing me to practice your pronunciation and improve your speaking.",
+          "ipa": "/ɪn ðɪs ˈvɪdioʊ | jʊl lɜːrn ˈnætʃrəl ˈɪŋɡlɪʃ ɪkˈsprɛʃənz | nuː voʊˈkæbjəˌlɛri | ænd waɪl juː wɑːtʃ | ˈmeɪbi juː kæn traɪ ˈʃædoʊɪŋ miː tə ˈpræktɪs jʊr prəˌnʌnsiˈeɪʃən ænd ɪmˈpruːv jʊr ˈspiːkɪŋ/",
+          "pr": "인 디스 비디오, 율 런 내추럴 잉글리쉬 익스프레션즈, 뉴 보캐뷸러리, 앤 와일 유 왓치, 메이비 유 캔 트라이 섀도잉 미 투 프랙티스 유어 프로넌시에이션 앤 임프루브 유어 스피킹.",
+          "tip": "'try + -ing'는 '시험 삼아 ~해 보다'라는 뜻으로 부담 없이 권할 때 자주 씁니다.",
+          "as": 4.154,
+          "ae": 15.024,
+          "blocks": [
+            {
+              "as": 4.164,
+              "ae": 5.141,
+              "en": "In this video,"
+            },
+            {
+              "as": 5.436,
+              "ae": 7.417,
+              "en": "you'll learn natural English expressions,"
+            },
+            {
+              "as": 7.574,
+              "ae": 8.733,
+              "en": "new vocabulary,"
+            },
+            {
+              "as": 8.737,
+              "ae": 9.942,
+              "en": "and while you watch,"
+            },
+            {
+              "as": 10.287,
+              "ae": 11.56,
+              "en": "maybe you can try shadowing"
+            },
+            {
+              "as": 11.561,
+              "ae": 13.46,
+              "en": "me to practice your pronunciation"
+            },
+            {
+              "as": 13.461,
+              "ae": 14.984,
+              "en": "and improve your speaking."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 늦잠을 자서 조금 느긋한 아침을 보냈는데, 날씨를 확인해 보니 오늘 날씨가 정말 화창할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 22.02,
+          "e": 34.78,
+          "text": "I slept in today and had kind of a slow morning, but I checked the weather and it looks like it's going to be a gorgeous day.",
+          "ipa": "/aɪ slɛpt ɪn təˈdeɪ ænd hæd ˈkaɪndə ə sloʊ ˈmɔːrnɪŋ | bʌt aɪ tʃɛkt ðə ˈwɛðər ænd ɪt lʊks laɪk ɪts ˈɡʌnə biː ə ˈɡɔːrdʒəs deɪ/",
+          "pr": "아이 슬렙틴 투데이 앤 햇 카인다버 슬로우 모닝, 벗 아이 첵트 더 웨더 앤 잇 룩스 라익 잇츠 거너 비 어 고져스 데이.",
+          "tip": "'sleep in'은 '늦잠 자다', 'kind of a'는 연음으로 '카인다버'처럼 부드럽게 이어집니다.",
+          "as": 15.338,
+          "ae": 22.12,
+          "blocks": [
+            {
+              "as": 15.348,
+              "ae": 16.526,
+              "en": "I slept in today"
+            },
+            {
+              "as": 16.57,
+              "ae": 18.213,
+              "en": "and had kind of a slow morning,"
+            },
+            {
+              "as": 18.421,
+              "ae": 19.676,
+              "en": "but I checked the weather"
+            },
+            {
+              "as": 19.858,
+              "ae": 20.406,
+              "en": "and it looks"
+            },
+            {
+              "as": 20.407,
+              "ae": 20.919,
+              "en": "like it's going"
+            },
+            {
+              "as": 20.92,
+              "ae": 22.081,
+              "en": "to be a gorgeous day."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 마저 다 마시고 피크닉하러 한강으로 출발하려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 34.08,
+          "e": 41.5,
+          "text": "So, I'm going to finish up my coffee and head to the Han River for a picnic.",
+          "ipa": "/soʊ | aɪm ˈɡʌnə ˈfɪnɪʃ ʌp maɪ ˈkɔːfi ænd hɛd tə ðə hɑːn ˈrɪvər fɔːr ə ˈpɪknɪk/",
+          "pr": "소우, 암 거너 피니셥 마이 커피 앤 헷 투 더 한 리버 포러 피크닉.",
+          "tip": "'finish up'은 '마저 다 끝내다'란 뜻이고, 'for a'는 약화되어 '포러'로 발음됩니다.",
+          "as": 22.418,
+          "ae": 26.701,
+          "blocks": [
+            {
+              "as": 22.428,
+              "ae": 24.049,
+              "en": "So, I'm going to finish up"
+            },
+            {
+              "as": 24.05,
+              "ae": 25.099,
+              "en": "my coffee and head"
+            },
+            {
+              "as": 25.1,
+              "ae": 25.836,
+              "en": "to the Han River"
+            },
+            {
+              "as": 25.837,
+              "ae": 26.66,
+              "en": "for a picnic."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 출발해요. 방금 경로를 확인했는데 집 바로 앞에서 버스를 타고 중간에 환승하거나, 아니면 조금만 더 걸어가면",
+          "vid": "VxeHfel7hgw",
+          "s": 40.8,
+          "e": 57.47,
+          "text": "Let's go. I just checked the route and I can either hop on a bus right in front of my house, but then I have to transfer, or I can walk a little bit further",
+          "ipa": "/lɛts ɡoʊ | aɪ dʒʌst tʃɛkt ðə ruːt ænd aɪ kæn ˈiːðər hɑːp ɑːn ə bʌs raɪt ɪn frʌnt əv maɪ haʊs | bʌt ðɛn aɪ hæv tə ˈtrænsfɜːr | ɔːr aɪ kæn wɔːk ə ˈlɪtəl bɪt ˈfɜːrðər/",
+          "pr": "렛츠 고. 아이 저스트 첵트 더 루트 앤 아이 캔 이더 합 온 어 버스 라잇 인 프런텁 마이 하우스, 벗 덴 아이 해프 투 트랜스퍼, 오어 아이 캔 워크 어 리를 빗 퍼더",
+          "tip": "'hop on a bus'는 '버스에 훌쩍 올라타다'라는 자연스러운 구어체 표현입니다.",
+          "as": 27.002,
+          "ae": 36.01,
+          "blocks": [
+            {
+              "as": 27.012,
+              "ae": 27.752,
+              "en": "Let's go."
+            },
+            {
+              "as": 28.035,
+              "ae": 29.094,
+              "en": "I just checked the route"
+            },
+            {
+              "as": 29.098,
+              "ae": 30.108,
+              "en": "and I can either hop"
+            },
+            {
+              "as": 30.109,
+              "ae": 30.858,
+              "en": "on a bus right"
+            },
+            {
+              "as": 30.859,
+              "ae": 31.927,
+              "en": "in front of my house,"
+            },
+            {
+              "as": 32.16,
+              "ae": 33.702,
+              "en": "but then I have to transfer,"
+            },
+            {
+              "as": 33.859,
+              "ae": 35.233,
+              "en": "or I can walk a little"
+            },
+            {
+              "as": 35.234,
+              "ae": 35.969,
+              "en": "bit further"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한강까지 한 번에 바로 가는 직행 버스가 있더라고요. 저는 환승하는 게 정말 싫거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 56.77,
+          "e": 64.64,
+          "text": "and there's a direct bus that will take me straight to the Han. I hate transferring.",
+          "ipa": "/ænd ðɛrz ə dɪˈrɛkt bʌs ðæt wɪl teɪk miː streɪt tə ðə hɑːn | aɪ heɪt ˈtrænsfɜːrɪŋ/",
+          "pr": "앤 데어즈 어 디렉트 버스 댓 윌 테이크 미 스트레이트 투 더 한. 아이 헤이트 트랜스퍼링.",
+          "tip": "'direct bus'는 '직행 버스', 'take A straight to B'는 'A를 B까지 바로 데려다주다'입니다.",
+          "as": 36.314,
+          "ae": 41.034,
+          "blocks": [
+            {
+              "as": 36.324,
+              "ae": 37.55,
+              "en": "and there's a direct bus"
+            },
+            {
+              "as": 37.553,
+              "ae": 38.557,
+              "en": "that will take me straight"
+            },
+            {
+              "as": 38.558,
+              "ae": 39.214,
+              "en": "to the Han."
+            },
+            {
+              "as": 39.497,
+              "ae": 40.994,
+              "en": "I hate transferring."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 조금 걸어가서 직행 버스를 타려고 합니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 63.94,
+          "e": 71.01,
+          "text": "So, we're walking and we're going to take the direct bus.",
+          "ipa": "/soʊ | wɪr ˈwɔːkɪŋ ænd wɪr ˈɡʌnə teɪk ðə dɪˈrɛkt bʌs/",
+          "pr": "소우, 위어 워킹 앤 위어 거너 테이크 더 디렉트 버스.",
+          "tip": "가까운 미래 계획을 말할 때 현재진행형 'we're walking'과 'going to'를 자연스럽게 씁니다.",
+          "as": 41.33,
+          "ae": 44.538,
+          "blocks": [
+            {
+              "as": 41.34,
+              "ae": 43.286,
+              "en": "So, we're walking and we're going"
+            },
+            {
+              "as": 43.287,
+              "ae": 44.498,
+              "en": "to take the direct bus."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 버스 정류장에 도착해서 탈 버스가 오기를 기다리고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 70.31,
+          "e": 76.23,
+          "text": "I just got to the bus stop and am waiting for my bus to arrive.",
+          "ipa": "/aɪ dʒʌst ɡɑːt tə ðə bʌs stɑːp ænd æm ˈweɪtɪŋ fɔːr maɪ bʌs tuː əˈraɪv/",
+          "pr": "아이 저스트 갓 투 더 버스 스탑 앤 앰 웨이팅 포어 마이 버스 투 어라이브.",
+          "tip": "'get to + 장소'는 '~에 도착하다'라는 뜻이고, 'got to'는 '갓 투'처럼 연결해 발음합니다.",
+          "as": 44.834,
+          "ae": 48.554,
+          "blocks": [
+            {
+              "as": 44.844,
+              "ae": 45.49,
+              "en": "I just got"
+            },
+            {
+              "as": 45.491,
+              "ae": 46.371,
+              "en": "to the bus stop"
+            },
+            {
+              "as": 46.429,
+              "ae": 47.14,
+              "en": "and am waiting"
+            },
+            {
+              "as": 47.141,
+              "ae": 48.514,
+              "en": "for my bus to arrive."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전광판을 확인해 보니 한 3분 정도 뒤에 도착할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 75.53,
+          "e": 85.6,
+          "text": "I checked the screen and it should arrive in about 3 minutes.",
+          "ipa": "/aɪ tʃɛkt ðə skriːn ænd ɪt ʃʊd əˈraɪv ɪn əˈbaʊt θriː ˈmɪnɪts/",
+          "pr": "아이 첵트 더 스크린 앤 잇 슈드 어라이브 인 어바웃 쓰리 미니츠.",
+          "tip": "'in + 시간'은 '앞으로 ~후에'라는 뜻이고, 'should'는 높은 확률의 추측을 나타냅니다.",
+          "as": 48.866,
+          "ae": 52.074,
+          "blocks": [
+            {
+              "as": 48.876,
+              "ae": 50.015,
+              "en": "I checked the screen"
+            },
+            {
+              "as": 50.017,
+              "ae": 50.809,
+              "en": "and it should arrive"
+            },
+            {
+              "as": 50.81,
+              "ae": 52.034,
+              "en": "in about 3 minutes."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 지금 막 정류장으로 들어오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 81.14,
+          "e": 87.08,
+          "text": "The bus is pulling up right now.",
+          "ipa": "/ðə bʌs ɪz ˈpʊlɪŋ ʌp raɪt naʊ/",
+          "pr": "더 버스 이즈 풀링 업 라잇 나우.",
+          "tip": "'pull up'은 차량이 정류장이나 목적지 앞에 '다가와 멈춰 서다'라는 핵심 구동사입니다.",
+          "as": 52.37,
+          "ae": 54.403,
+          "blocks": [
+            {
+              "as": 52.38,
+              "ae": 53.713,
+              "en": "The bus is pulling up"
+            },
+            {
+              "as": 53.714,
+              "ae": 54.362,
+              "en": "right now."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여덟 정거장만 가면 돼서 금방 도착할 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 87.78,
+          "e": 97.4,
+          "text": "We're only on the bus for eight stops, so it's a pretty quick ride.",
+          "ipa": "/wɪr ˈoʊnli ɑːn ðə bʌs fɔːr eɪt stɑːps | soʊ ɪts ə ˈprɪti kwɪk raɪd/",
+          "pr": "위어 온리 온 더 버스 포어 에잇 스탑스, 소우 잇츠 어 프리티 퀵 라읻.",
+          "tip": "'be on the bus'는 버스에 타고 있는 상태, 'a quick ride'는 금방 가는 이동을 말합니다.",
+          "as": 54.698,
+          "ae": 58.343,
+          "blocks": [
+            {
+              "as": 54.708,
+              "ae": 55.779,
+              "en": "We're only on the bus"
+            },
+            {
+              "as": 55.78,
+              "ae": 56.698,
+              "en": "for eight stops,"
+            },
+            {
+              "as": 56.743,
+              "ae": 58.303,
+              "en": "so it's a pretty quick ride."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 있지… 아, 여기 손잡이 있네!",
+          "vid": "VxeHfel7hgw",
+          "s": 99.14,
+          "e": 105.68,
+          "text": "Where's the... Oh, handle here!",
+          "ipa": "/wɛrz ði | oʊ | ˈhændəl hɪr/",
+          "pr": "웨어즈 디… 오, 핸들 히어!",
+          "tip": "버스 손잡이를 찾다 발견했을 때 내뱉는 짧은 감탄사로 '핸들'은 '핸덜'처럼 발음합니다.",
+          "as": 58.634,
+          "ae": 61.167,
+          "blocks": [
+            {
+              "as": 58.644,
+              "ae": 59.471,
+              "en": "Where's the..."
+            },
+            {
+              "as": 59.767,
+              "ae": 61.127,
+              "en": "Oh, handle here!"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 정거장에서 내릴 거라서 하차 벨을 누를게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 101.62,
+          "e": 111.68,
+          "text": "I'm going to hit the stop button because I'm getting off at the next stop.",
+          "ipa": "/aɪm ˈɡʌnə hɪt ðə stɑːp ˈbʌtən bɪˈkɔːz aɪm ˈɡɛtɪŋ ɔːf æt ðə nɛkst stɑːp/",
+          "pr": "암 거너 힛 더 스탑 버른 비커즈 암 게링 오팻 더 넥스트 스탑.",
+          "tip": "'getting off at'은 플랩T와 연음이 겹쳐 '게링 오팻'처럼 매끄럽게 이어집니다.",
+          "as": 61.466,
+          "ae": 65.011,
+          "blocks": [
+            {
+              "as": 61.476,
+              "ae": 62.709,
+              "en": "I'm going to hit the stop"
+            },
+            {
+              "as": 62.71,
+              "ae": 64.072,
+              "en": "button because I'm getting off"
+            },
+            {
+              "as": 64.073,
+              "ae": 64.971,
+              "en": "at the next stop."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 한강에 오는 게 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 112.34,
+          "e": 117.71,
+          "text": "I love coming to the Han River.",
+          "ipa": "/aɪ lʌv ˈkʌmɪŋ tə ðə hɑːn ˈrɪvər/",
+          "pr": "아이 러브 커밍 투 더 한 리버.",
+          "tip": "'love + -ing'는 '~하는 걸 정말 좋아한다'는 감정 표현으로 회화에서 자주 쓰입니다.",
+          "as": 65.306,
+          "ae": 67.176,
+          "blocks": [
+            {
+              "as": 65.316,
+              "ae": 66.212,
+              "en": "I love coming"
+            },
+            {
+              "as": 66.213,
+              "ae": 67.136,
+              "en": "to the Han River."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여름에 가장 좋아하는 활동 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 117.01,
+          "e": 121.88,
+          "text": "It's one of my favorite summer activities.",
+          "ipa": "/ɪts wʌn əv maɪ ˈfeɪvərɪt ˈsʌmər ækˈtɪvətiz/",
+          "pr": "잇츠 워너브 마이 페이버릿 서머 액티비티즈.",
+          "tip": "'one of my favorite + 복수명사'는 '내가 가장 좋아하는 ~ 중 하나'라는 필수 패턴입니다.",
+          "as": 67.49,
+          "ae": 69.86,
+          "blocks": [
+            {
+              "as": 67.5,
+              "ae": 68.696,
+              "en": "It's one of my favorite"
+            },
+            {
+              "as": 68.697,
+              "ae": 69.82,
+              "en": "summer activities."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번에는 제 돗자리를 따로 챙겨 오지 않았어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 121.18,
+          "e": 125.84,
+          "text": "This time I didn't bring my own mat with me.",
+          "ipa": "/ðɪs taɪm aɪ ˈdɪdnt brɪŋ maɪ oʊn mæt wɪð miː/",
+          "pr": "디스 타임 아이 디든 브링 마이 온 맷 윋 미.",
+          "tip": "'bring ~ with me'는 '~을 챙겨 오다'란 뜻이고, 'didn't'의 끝 't'는 거의 들리지 않습니다.",
+          "as": 70.154,
+          "ae": 72.399,
+          "blocks": [
+            {
+              "as": 70.164,
+              "ae": 71.285,
+              "en": "This time I didn't bring"
+            },
+            {
+              "as": 71.286,
+              "ae": 72.359,
+              "en": "my own mat with me."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 돗자리를 빌릴 수 있는 곳을 찾아보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 122.66,
+          "e": 127.34,
+          "text": "So, we're trying to find somewhere to rent one.",
+          "ipa": "/soʊ | wɪr ˈtraɪɪŋ tə faɪnd ˈsʌmwɛr tə rɛnt wʌn/",
+          "pr": "소우, 위어 트라잉 투 파인드 썸웨어 투 렌트 원.",
+          "tip": "'try to + 동사'는 '~하려고 애쓰다'이며, 'one'은 앞에서 말한 'mat'을 대신 받습니다.",
+          "as": 72.698,
+          "ae": 75.468,
+          "blocks": [
+            {
+              "as": 72.708,
+              "ae": 74.716,
+              "en": "So, we're trying to find somewhere"
+            },
+            {
+              "as": 74.717,
+              "ae": 75.428,
+              "en": "to rent one."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "대여점을 찾으면서 동시에 우리가 자리 잡을 만한 곳도 둘러보고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 126.64,
+          "e": 136.71,
+          "text": "As I'm looking for the rental place, I'm also scoping out some places where we can set up.",
+          "ipa": "/æz aɪm ˈlʊkɪŋ fɔːr ðə ˈrɛntəl pleɪs | aɪm ˈɔːlsoʊ ˈskoʊpɪŋ aʊt sʌm ˈpleɪsɪz wɛr wiː kæn sɛt ʌp/",
+          "pr": "애즈 암 루킹 포어 더 렌털 플레이스, 암 올소 스코핑 아웃 썸 플레이시즈 웨어 위 캔 셋업.",
+          "tip": "'scope out'은 좋은 장소가 있는지 '미리 둘러보며 물색하다', 'set up'은 '자리 잡다'입니다.",
+          "as": 75.77,
+          "ae": 80.74,
+          "blocks": [
+            {
+              "as": 75.78,
+              "ae": 76.513,
+              "en": "As I'm looking"
+            },
+            {
+              "as": 76.514,
+              "ae": 77.532,
+              "en": "for the rental place,"
+            },
+            {
+              "as": 77.69,
+              "ae": 79.613,
+              "en": "I'm also scoping out some places"
+            },
+            {
+              "as": 79.614,
+              "ae": 80.7,
+              "en": "where we can set up."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 여기 분들 진짜 친절하시네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.01,
+          "e": 137.23,
+          "text": "Wow, they're so nice.",
+          "ipa": "/waʊ ðɛr soʊ naɪs/",
+          "pr": "와우 데얼 쏘 나이스",
+          "tip": "친절함에 감탄할 때 'they're so nice'를 쓰며 'they're'는 짧게 '데얼'로 발음해요.",
+          "as": 81.05,
+          "ae": 82.92,
+          "blocks": [
+            {
+              "as": 81.06,
+              "ae": 82.88,
+              "en": "Wow, they're so nice."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서 일하시는 아주머니께서 아이스크림을 공짜로 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.53,
+          "e": 143.96,
+          "text": "The lady working here gave us a popsicle for free.",
+          "ipa": "/ðə ˈleɪdi ˈwɜrkɪŋ hɪr ɡeɪv əs ə ˈpɑpsɪkəl fər fri/",
+          "pr": "더 레이디 워킹 히얼 게이버써 팝시컬 퍼 프리",
+          "tip": "'gave us a'가 연음돼 '게이버써'처럼 들리고 'for free'는 '공짜로'라는 필수 표현이에요.",
+          "as": 83.234,
+          "ae": 86.117,
+          "blocks": [
+            {
+              "as": 83.244,
+              "ae": 84.677,
+              "en": "The lady working here gave"
+            },
+            {
+              "as": 84.678,
+              "ae": 86.076,
+              "en": "us a popsicle for free."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비 완료! 여기서 바로 다 빌릴 수 있어서 정말 편해서 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 143.86,
+          "e": 156.66,
+          "text": "I'm ready. I love how convenient it is being able to rent everything on the spot.",
+          "ipa": "/aɪm ˈrɛdi | aɪ lʌv haʊ kənˈvinjənt ɪt ɪz ˈbiɪŋ ˈeɪbəl tə rɛnt ˈɛvriθɪŋ ɑn ðə spɑt/",
+          "pr": "아임 레디. 아이 러브 하우 컨비니언티리즈 비잉 에이블 터 렌테브리씽 언 더 스팟",
+          "tip": "'convenient it is'가 연음과 플랩T로 '컨비니언티리즈'로 이어지고 'on the spot'은 '현장에서'예요.",
+          "as": 86.426,
+          "ae": 91.471,
+          "blocks": [
+            {
+              "as": 86.436,
+              "ae": 87.201,
+              "en": "I'm ready."
+            },
+            {
+              "as": 87.484,
+              "ae": 88.894,
+              "en": "I love how convenient it"
+            },
+            {
+              "as": 88.895,
+              "ae": 89.657,
+              "en": "is being able"
+            },
+            {
+              "as": 89.658,
+              "ae": 90.682,
+              "en": "to rent everything"
+            },
+            {
+              "as": 90.683,
+              "ae": 91.431,
+              "en": "on the spot."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 웨건 안에 텐트랑 조명, 보드게임까지 필요할 만한 걸 다 챙겨 넣어 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 155.96,
+          "e": 166.32,
+          "text": "They put a tent, a light, some games, everything we could possibly need in this wagon.",
+          "ipa": "/ðeɪ pʊt ə tɛnt ə laɪt səm ɡeɪmz ˈɛvriθɪŋ wi kʊd ˈpɑsəbli nid ɪn ðɪs ˈwæɡən/",
+          "pr": "데이 푸러 텐트 어 라잇 썸 게임즈 에브리씽 위 쿠드 파써블리 니딘 디스 왜건",
+          "tip": "'put a'는 플랩T로 '푸러', 'need in'은 '니딘'으로 연결되며 'possibly'는 '아마도/혹시'로 강조해요.",
+          "as": 91.778,
+          "ae": 96.848,
+          "blocks": [
+            {
+              "as": 91.788,
+              "ae": 93.331,
+              "en": "They put a tent, a light,"
+            },
+            {
+              "as": 93.337,
+              "ae": 94.128,
+              "en": "some games,"
+            },
+            {
+              "as": 94.423,
+              "ae": 95.984,
+              "en": "everything we could possibly need"
+            },
+            {
+              "as": 95.985,
+              "ae": 96.808,
+              "en": "in this wagon."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 이걸 설치할 자리만 찾으면 돼요.",
+          "vid": "VxeHfel7hgw",
+          "s": 163.06,
+          "e": 167.81,
+          "text": "Now, we just have to find a spot to set it up.",
+          "ipa": "/naʊ wi dʒʌst hæv tə faɪnd ə spɑt tə sɛt ɪt ʌp/",
+          "pr": "나우 위 저스트 해프터 파인더 스팟 터 세리럽",
+          "tip": "'have to'는 '해프터', 'set it up'은 플랩T가 두 번 겹쳐 '세리럽'처럼 매끄럽게 이어져요.",
+          "as": 97.154,
+          "ae": 99.849,
+          "blocks": [
+            {
+              "as": 97.164,
+              "ae": 98.622,
+              "en": "Now, we just have to find"
+            },
+            {
+              "as": 98.623,
+              "ae": 99.809,
+              "en": "a spot to set it up."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "나무 아래에 딱 좋은 명당을 찾았어요. 그래서 그늘도 조금 있답니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 167.11,
+          "e": 177.04,
+          "text": "We found the perfect spot under a tree, so we have a little bit of shade.",
+          "ipa": "/wi faʊnd ðə ˈpɜrfɪkt spɑt ˈʌndər ə tri soʊ wi hæv ə ˈlɪtəl bɪt əv ʃeɪd/",
+          "pr": "위 파운드 더 퍼펙트 스팟 언더러 트리 쏘 위 해버 리를 비럽 셰이드",
+          "tip": "'a little bit of'는 연음과 플랩T로 '어 리를 비럽'처럼 굴려 발음하면 원어민 느낌이 살아요.",
+          "as": 100.154,
+          "ae": 104.037,
+          "blocks": [
+            {
+              "as": 100.164,
+              "ae": 101.485,
+              "en": "We found the perfect spot"
+            },
+            {
+              "as": 101.486,
+              "ae": 102.217,
+              "en": "under a tree,"
+            },
+            {
+              "as": 102.274,
+              "ae": 103.197,
+              "en": "so we have a little"
+            },
+            {
+              "as": 103.198,
+              "ae": 103.997,
+              "en": "bit of shade."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 이 뷰 좀 보세요.",
+          "vid": "VxeHfel7hgw",
+          "s": 173.86,
+          "e": 178.31,
+          "text": "And look at this view.",
+          "ipa": "/ænd lʊk ət ðɪs vju/",
+          "pr": "앤 루껫 디스 뷰",
+          "tip": "'look at'은 연음되어 '루껫'으로 발음하고 'And'의 /d/는 뒤 자음 앞에서 약하게 흘려요.",
+          "as": 104.33,
+          "ae": 105.663,
+          "blocks": [
+            {
+              "as": 104.34,
+              "ae": 105.623,
+              "en": "And look at this view."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "남산타워가 완벽하게 보이는 뷰예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 177.61,
+          "e": 183.32,
+          "text": "We have the perfect view of Namsan Tower.",
+          "ipa": "/wi hæv ðə ˈpɜrfɪkt vju əv ˈnɑmsɑn ˈtaʊər/",
+          "pr": "위 해브 더 퍼펙트 뷰 어브 남산 타워",
+          "tip": "'have a/the view of ~'는 '~가 보이는 전망을 갖추고 있다'라는 여행 영어 핵심 패턴이에요.",
+          "as": 106.202,
+          "ae": 108.585,
+          "blocks": [
+            {
+              "as": 106.212,
+              "ae": 107.395,
+              "en": "We have the perfect view"
+            },
+            {
+              "as": 107.396,
+              "ae": 108.545,
+              "en": "of Namsan Tower."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 멋지네요. 우선 제일 먼저 텐트부터 쳐 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 182.62,
+          "e": 188.52,
+          "text": "It's stunning. First things first, let's pitch the tent.",
+          "ipa": "/ɪts ˈstʌnɪŋ | fɜrst θɪŋz fɜrst lɛts pɪtʃ ðə tɛnt/",
+          "pr": "잇츠 스터닝. 퍼스트 씽즈 퍼스트, 렛츠 피치 더 텐트",
+          "tip": "'First things first'는 '일단 급한 것부터/우선은', 'pitch the tent'는 '텐트를 치다'예요.",
+          "as": 108.89,
+          "ae": 112.498,
+          "blocks": [
+            {
+              "as": 108.9,
+              "ae": 109.728,
+              "en": "It's stunning."
+            },
+            {
+              "as": 110.01,
+              "ae": 111.165,
+              "en": "First things first,"
+            },
+            {
+              "as": 111.285,
+              "ae": 112.458,
+              "en": "let's pitch the tent."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여태 쳐 본 텐트 중에 제일 쉬웠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 189.54,
+          "e": 194.88,
+          "text": "That was the easiest tent I've ever had to set up.",
+          "ipa": "/ðæt wəz ði ˈiziəst tɛnt aɪv ˈɛvər hæd tə sɛt ʌp/",
+          "pr": "댓 워즈 디 이지스트 텐트 아이브 에버 해드 터 세럽",
+          "tip": "'the + 최상급 + I've ever ~'는 '내가 여태 해본 것 중 가장 ~한'이라는 실용 문형이에요.",
+          "as": 112.802,
+          "ae": 115.41,
+          "blocks": [
+            {
+              "as": 112.812,
+              "ae": 114.058,
+              "en": "That was the easiest tent"
+            },
+            {
+              "as": 114.059,
+              "ae": 115.37,
+              "en": "I've ever had to set up."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완성! 제가 처음 한국에 와서 한강에 갔을 때, 텐트 안에서 시간을 보내는 사람이 너무 많아서 깜짝 놀랐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 194.18,
+          "e": 207.96,
+          "text": "Done. When I first came to Korea and went to the Han River, I was so shocked when I saw so many people hanging out in tents.",
+          "ipa": "/dʌn | wɛn aɪ fɜrst keɪm tə kəˈriə ænd wɛnt tə ðə hɑn ˈrɪvər aɪ wəz soʊ ʃɑkt wɛn aɪ sɔ soʊ ˈmɛni ˈpipəl ˈhæŋɪŋ aʊt ɪn tɛnts/",
+          "pr": "던. 웬 아이 퍼스트 케임 터 코리아 앤 웬트 터 더 한 리버, 아이 워즈 쏘 샥트 웬 아이 쏘 쏘 메니 피플 행잉 아우린 텐츠",
+          "tip": "'hang out'은 '어울려 시간을 보내다'라는 뜻이고 'out in'이 연음돼 '아우린'처럼 발음돼요.",
+          "as": 115.706,
+          "ae": 123.351,
+          "blocks": [
+            {
+              "as": 115.716,
+              "ae": 116.294,
+              "en": "Done."
+            },
+            {
+              "as": 116.576,
+              "ae": 117.499,
+              "en": "When I first came"
+            },
+            {
+              "as": 117.5,
+              "ae": 118.524,
+              "en": "to Korea and went"
+            },
+            {
+              "as": 118.525,
+              "ae": 119.344,
+              "en": "to the Han River,"
+            },
+            {
+              "as": 119.701,
+              "ae": 120.774,
+              "en": "I was so shocked"
+            },
+            {
+              "as": 120.775,
+              "ae": 121.299,
+              "en": "when I saw"
+            },
+            {
+              "as": 121.3,
+              "ae": 122.674,
+              "en": "so many people hanging out"
+            },
+            {
+              "as": 122.675,
+              "ae": 123.311,
+              "en": "in tents."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 피크닉을 갈 때 텐트를 딱히 쓰지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 207.26,
+          "e": 213.8,
+          "text": "In the US, when you're going on a picnic, you don't really use a tent.",
+          "ipa": "/ɪn ðə ju ˈɛs wɛn jʊr ˈɡoʊɪŋ ɑn ə ˈpɪknɪk jə doʊnt ˈrɪli juz ə tɛnt/",
+          "pr": "인 더 유에스, 웬 유얼 고잉 어너 피크닉, 유 돈트 릴리 유저 텐트",
+          "tip": "'go on a picnic'은 '소풍을 가다'이며 'don't really'는 '딱히 ~하지 않는다'로 어감을 부드럽게 해요.",
+          "as": 123.65,
+          "ae": 127.545,
+          "blocks": [
+            {
+              "as": 123.66,
+              "ae": 124.535,
+              "en": "In the US,"
+            },
+            {
+              "as": 124.54,
+              "ae": 125.118,
+              "en": "when you're going"
+            },
+            {
+              "as": 125.119,
+              "ae": 125.863,
+              "en": "on a picnic,"
+            },
+            {
+              "as": 125.97,
+              "ae": 127.505,
+              "en": "you don't really use a tent."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "텐트는 정말 캠핑할 때만 써요.",
+          "vid": "VxeHfel7hgw",
+          "s": 213.1,
+          "e": 216.33,
+          "text": "We really only use tents for camping.",
+          "ipa": "/wi ˈrɪli ˈoʊnli juz tɛnts fər ˈkæmpɪŋ/",
+          "pr": "위 릴리 온리 유즈 텐츠 퍼 캠핑",
+          "tip": "'really only'는 '정말이지 오직 ~에만'이라는 강조이며 'for camping'으로 용도를 분명히 밝혀요.",
+          "as": 127.85,
+          "ae": 130.033,
+          "blocks": [
+            {
+              "as": 127.86,
+              "ae": 129.206,
+              "en": "We really only use tents"
+            },
+            {
+              "as": 129.207,
+              "ae": 129.993,
+              "en": "for camping."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 예쁜 피크닉 매트도 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 215.63,
+          "e": 219.93,
+          "text": "They also gave us a nice picnic mat.",
+          "ipa": "/ðeɪ ˈɔlsoʊ ɡeɪv əs ə naɪs ˈpɪknɪk mæt/",
+          "pr": "데이 올쏘 게이버써 나이스 피크닉 맷",
+          "tip": "'gave us a'가 자연스럽게 '게이버써'로 이어지고 'nice'는 '멋진/괜찮은' 뜻으로 두루 쓰여요.",
+          "as": 130.346,
+          "ae": 132.541,
+          "blocks": [
+            {
+              "as": 130.356,
+              "ae": 131.727,
+              "en": "They also gave us a nice"
+            },
+            {
+              "as": 131.728,
+              "ae": 132.501,
+              "en": "picnic mat."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 텐트 앞 바닥에 펼쳐 보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 219.23,
+          "e": 227.32,
+          "text": "So, I'm going to spread it out on the ground in front of the tent.",
+          "ipa": "/soʊ aɪm ˈɡoʊɪŋ tə sprɛd ɪt aʊt ɑn ðə ɡraʊnd ɪn frʌnt əv ðə tɛnt/",
+          "pr": "쏘, 아임 거너 스프레리라웃 언 더 그라운드 인 프런터브 더 텐트",
+          "tip": "'going to'는 '거너', 'spread it out'은 플랩T가 이어져 '스프레리라웃'으로 부드럽게 발음해요.",
+          "as": 132.842,
+          "ae": 136.487,
+          "blocks": [
+            {
+              "as": 132.852,
+              "ae": 134.573,
+              "en": "So, I'm going to spread it"
+            },
+            {
+              "as": 134.574,
+              "ae": 135.285,
+              "en": "out on the ground"
+            },
+            {
+              "as": 135.286,
+              "ae": 136.447,
+              "en": "in front of the tent."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌레가 들어오는 걸 원치 않으니까 이건 지퍼로 닫아 둘게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 227.06,
+          "e": 237.12,
+          "text": "I'm going to zip this up because I don't want bugs to get inside.",
+          "ipa": "/aɪm ˈɡoʊɪŋ tə zɪp ðɪs ʌp bɪˈkəz aɪ doʊnt wɑnt bʌɡz tə ɡɛt ɪnˈsaɪd/",
+          "pr": "아임 거너 지피썹 비커즈 아이 돈트 원트 벅즈 터 게린사이드",
+          "tip": "'zip this up'은 '지퍼를 닫아 올리다'이고 'get inside'는 플랩T로 '게린사이드'로 연결돼요.",
+          "as": 136.778,
+          "ae": 140.186,
+          "blocks": [
+            {
+              "as": 136.788,
+              "ae": 137.946,
+              "en": "I'm going to zip this up"
+            },
+            {
+              "as": 137.947,
+              "ae": 139.234,
+              "en": "because I don't want bugs"
+            },
+            {
+              "as": 139.235,
+              "ae": 140.146,
+              "en": "to get inside."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작은 테이블이랑, 어두워졌을 때 쓸 귀여운 달 조명, 그리고 선풍기도 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 234.58,
+          "e": 243.5,
+          "text": "We've got a small table, a cute moonlight for when it gets dark out, a fan.",
+          "ipa": "/wiv ɡɑt ə smɔl ˈteɪbəl ə kjut ˈmunlaɪt fər wɛn ɪt ɡɛts dɑrk aʊt ə fæn/",
+          "pr": "위브 가러 스몰 테이블, 어 큐트 문라잇 퍼 웨닛 겟츠 다카웃, 어 팬",
+          "tip": "'We've got'은 '위브 가러'로 이어지고 'for when ~'은 '~할 때를 대비한'이라는 유용한 연결이에요.",
+          "as": 140.498,
+          "ae": 144.931,
+          "blocks": [
+            {
+              "as": 140.508,
+              "ae": 141.911,
+              "en": "We've got a small table,"
+            },
+            {
+              "as": 142.043,
+              "ae": 142.941,
+              "en": "a cute moonlight"
+            },
+            {
+              "as": 142.942,
+              "ae": 144.169,
+              "en": "for when it gets dark out,"
+            },
+            {
+              "as": 144.181,
+              "ae": 144.891,
+              "en": "a fan."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 한번 작동시켜 볼까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 242.8,
+          "e": 246.93,
+          "text": "Let's test this out.",
+          "ipa": "/lɛts tɛst ðɪs aʊt/",
+          "pr": "렛츠 테스띠싸웃",
+          "tip": "'test this out'은 '한번 시험 삼아 써 보다'라는 뜻이며 'this out'이 연음돼 '띠싸웃'처럼 들려요.",
+          "as": 145.226,
+          "ae": 146.446,
+          "blocks": [
+            {
+              "as": 145.236,
+              "ae": 146.406,
+              "en": "Let's test this out."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얘들아, 내 비욘세 '어라운드 더 월드' 장면 기억나?",
+          "vid": "VxeHfel7hgw",
+          "s": 246.23,
+          "e": 251.68,
+          "text": "Remember my Beyoncé scene around the world, girls?",
+          "ipa": "/rɪˈmɛmbər maɪ biˈɑnseɪ sin əˈraʊnd ðə wɜrld ɡɜrlz/",
+          "pr": "리멤버 마이 비욘세 씬 어라운드 더 월드, 걸즈?",
+          "tip": "앞의 'Do you'를 생략한 구어체 의문문으로 'Remember ~?'만으로도 '기억나?'가 돼요.",
+          "as": 147.098,
+          "ae": 150.031,
+          "blocks": [
+            {
+              "as": 147.108,
+              "ae": 148.866,
+              "en": "Remember my Beyoncé scene around"
+            },
+            {
+              "as": 148.867,
+              "ae": 149.991,
+              "en": "the world, girls?"
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly_01_ja.mp3",
+      "audioDuration": 204.5,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분 좋은 아침이에요. 오늘 제가 하루를 어떻게 보내는지 보여드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 0.0,
+          "e": 8.03,
+          "text": "みなさん、おはようございます。今日は私の1日の過ごし方をお見せしますね。",
+          "ipa": "みなさん、 おはよう ございます。 きょうは わたしの いちにちの すごしかたを おみせ しますね。",
+          "pr": "미나상, 오하요 고자이마스. 쿄와 와타시노 이치니치노 스고시카타오 오미세 시마스네.",
+          "tip": "'〜の過ごし方'는 '〜을 보내는 방법'이라는 뜻으로 일상 브이로그에서 자주 쓰입니다.",
+          "as": 0.075,
+          "ae": 6.383,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 0.688,
+              "en": "みなさん、"
+            },
+            {
+              "as": 0.77,
+              "ae": 2.012,
+              "en": "おはようございます。"
+            },
+            {
+              "as": 2.87,
+              "ae": 5.131,
+              "en": "今日は私の1日の過ごし方を"
+            },
+            {
+              "as": 5.132,
+              "ae": 6.343,
+              "en": "お見せしますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 영상에서는 자연스러운 영어 표현과 새 어휘를 배우고, 보시는 동안 저를 따라 쉐도잉하면서 발음 연습도 하고 스피킹 실력도 키워보실 수 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 7.33,
+          "e": 25.12,
+          "text": "この動画では自然な英語表現や新しい単語を学べますし、見ながらシャドーイングをして発音練習やスピーキング力アップも目指せますよ。",
+          "ipa": "この どうがでは しぜんな えいご ひょうげんや あたらしい たんごを まなべますし、 みながら シャドーイングを して はつおん れんしゅうや スピーキングりょく アップも めざせますよ。",
+          "pr": "코노 도가데와 시젠나 에이고 효겐야 아타라시이 탄고오 마나베마스시, 미나가라 샤도잉구오 시테 하츠온 렌슈야 스피킹구료쿠 압푸모 메자세마스요.",
+          "tip": "동사 ます형에 '〜ながら'를 붙이면 '~하면서'라는 동시 동작을 자연스럽게 나타냅니다.",
+          "as": 7.253,
+          "ae": 17.611,
+          "blocks": [
+            {
+              "as": 7.263,
+              "ae": 9.496,
+              "en": "この動画では自然な英語表現"
+            },
+            {
+              "as": 9.497,
+              "ae": 11.891,
+              "en": "や新しい単語を学べますし、"
+            },
+            {
+              "as": 11.998,
+              "ae": 14.696,
+              "en": "見ながらシャドーイングをして発音練習"
+            },
+            {
+              "as": 14.697,
+              "ae": 17.57,
+              "en": "やスピーキング力アップも目指せますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 늦잠을 자서 조금 느긋한 아침을 보냈는데, 날씨를 확인해 보니 오늘 날씨가 정말 화창할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 22.02,
+          "e": 34.78,
+          "text": "今日は寝坊してちょっとのんびりした朝でしたが、天気を確認したらすごくいい天気になりそうです。",
+          "ipa": "きょうは ねぼうして ちょっと のんびりした あさでしたが、 てんきを かくにんしたら すごく いい てんきに なりそうです。",
+          "pr": "쿄와 네보시테 촛토 논비리시타 아사데시타가, 텐키오 카쿠닌시타라 스고쿠 이이 텐키니 나리소데스.",
+          "tip": "'のんびりする'는 '여유롭게 느긋하게 보내다'라는 뜻으로 주말 일상 묘사에 딱 맞습니다.",
+          "as": 18.485,
+          "ae": 25.218,
+          "blocks": [
+            {
+              "as": 18.495,
+              "ae": 19.916,
+              "en": "今日は寝坊してちょっと"
+            },
+            {
+              "as": 19.917,
+              "ae": 21.51,
+              "en": "のんびりした朝でしたが、"
+            },
+            {
+              "as": 21.617,
+              "ae": 23.591,
+              "en": "天気を確認したらすごく"
+            },
+            {
+              "as": 23.592,
+              "ae": 25.177,
+              "en": "いい天気になりそうです。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 마저 다 마시고 피크닉하러 한강으로 출발하려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 34.08,
+          "e": 41.5,
+          "text": "なので、コーヒーを飲み終えてから、ピクニックをしに漢江へ向かおうと思います。",
+          "ipa": "なので、 コーヒーを のみおえてから、 ピクニックを しに ハンガンへ むかおうと おもいます。",
+          "pr": "나노데, 코히오 노미오에테카라, 피쿠닛쿠오 시니 한간에 무카오토 오모이마스.",
+          "tip": "'〜てから'는 '~하고 나서'라는 순서 표현이고, '〜ようと思う'는 가벼운 의지를 나타냅니다.",
+          "as": 26.043,
+          "ae": 31.838,
+          "blocks": [
+            {
+              "as": 26.053,
+              "ae": 28.493,
+              "en": "なので、コーヒーを飲み終えてから、"
+            },
+            {
+              "as": 28.726,
+              "ae": 29.874,
+              "en": "ピクニックをしに"
+            },
+            {
+              "as": 29.875,
+              "ae": 31.798,
+              "en": "漢江へ向かおうと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 출발해요. 방금 경로를 확인했는데 집 바로 앞에서 버스를 타고 중간에 환승하거나, 아니면 조금만 더 걸어가면",
+          "vid": "VxeHfel7hgw",
+          "s": 40.8,
+          "e": 57.47,
+          "text": "さあ、行きましょう。さっきルートを調べたんですが、家のすぐ前でバスに乗って乗り換えるか、もう少し歩いて",
+          "ipa": "さあ、 いきましょう。 さっき ルートを しらべたんですが、 いえの すぐ まえで バスに のって のりかえるか、 もう すこし あるいて",
+          "pr": "사아, 이키마쇼. 삿키 루토오 시라베탄데스가, 이에노 스구 마에데 바스니 놋테 노리카에루카, 모 스코시 아루이테",
+          "tip": "'乗り換える'는 교통수단을 '갈아타다(환승하다)'라는 뜻의 필수 여행·일상 동사입니다.",
+          "as": 32.667,
+          "ae": 41.462,
+          "blocks": [
+            {
+              "as": 32.677,
+              "ae": 34.029,
+              "en": "さあ、行きましょう。"
+            },
+            {
+              "as": 34.837,
+              "ae": 36.867,
+              "en": "さっきルートを調べたんですが、"
+            },
+            {
+              "as": 37.124,
+              "ae": 38.573,
+              "en": "家のすぐ前でバスに"
+            },
+            {
+              "as": 38.574,
+              "ae": 39.792,
+              "en": "乗って乗り換えるか、"
+            },
+            {
+              "as": 40.062,
+              "ae": 41.422,
+              "en": "もう少し歩いて"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한강까지 한 번에 바로 가는 직행 버스가 있더라고요. 저는 환승하는 게 정말 싫거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 56.77,
+          "e": 64.64,
+          "text": "漢江まで一本で行ける直行バスがあるんです。私、乗り換えが大嫌いなんですよね。",
+          "ipa": "ハンガンまで いっぽんで いける ちょっこう バスが あるんです。 わたし、 のりかえが だいきらい なんですよね。",
+          "pr": "한간마데 잇폰데 이케루 촛코 바스가 아룬데스. 와타시, 노리카에가 다이키라이 난데스요네.",
+          "tip": "'一本で行ける'는 환승 없이 '한 번에(직행으로) 갈 수 있다'는 아주 자연스러운 표현입니다.",
+          "as": 42.328,
+          "ae": 49.486,
+          "blocks": [
+            {
+              "as": 42.339,
+              "ae": 43.609,
+              "en": "漢江まで一本で"
+            },
+            {
+              "as": 43.61,
+              "ae": 47.078,
+              "en": "行ける直行バスがあるんです。私、"
+            },
+            {
+              "as": 47.336,
+              "ae": 49.446,
+              "en": "乗り換えが大嫌いなんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 조금 걸어가서 직행 버스를 타려고 합니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 63.94,
+          "e": 71.01,
+          "text": "というわけで、少し歩いて直行バスに乗ることにします。",
+          "ipa": "というわけで、 すこし あるいて ちょっこう バスに のる ことに します。",
+          "pr": "토유와케데, 스코시 아루이테 촛코 바스니 노루 코토니 시마스.",
+          "tip": "'〜ことにする'는 화자가 스스로 결정해서 '~하기로 하다'라고 말할 때 쓰입니다.",
+          "as": 50.307,
+          "ae": 54.565,
+          "blocks": [
+            {
+              "as": 50.317,
+              "ae": 51.269,
+              "en": "というわけで、"
+            },
+            {
+              "as": 51.452,
+              "ae": 53.338,
+              "en": "少し歩いて直行バスに"
+            },
+            {
+              "as": 53.339,
+              "ae": 54.524,
+              "en": "乗ることにします。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 버스 정류장에 도착해서 탈 버스가 오기를 기다리고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 70.31,
+          "e": 76.23,
+          "text": "ちょうどバス停に着いて、バスが来るのを待っているところです。",
+          "ipa": "ちょうど バスていに ついて、 バスが くるのを まっている ところです。",
+          "pr": "초도 바스테이니 츠이테, 바스가 쿠루노오 맛테이루 토코로데스.",
+          "tip": "'〜ているところです'는 지금 막 '~하고 있는 중이에요'라며 현장감을 살려 줍니다.",
+          "as": 55.395,
+          "ae": 59.565,
+          "blocks": [
+            {
+              "as": 55.405,
+              "ae": 56.97,
+              "en": "ちょうどバス停に着いて、"
+            },
+            {
+              "as": 57.265,
+              "ae": 58.501,
+              "en": "バスが来るのを待って"
+            },
+            {
+              "as": 58.502,
+              "ae": 59.525,
+              "en": "いるところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전광판을 확인해 보니 한 3분 정도 뒤에 도착할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 75.53,
+          "e": 85.6,
+          "text": "案内表示を見たら、あと3分ほどで到着するようです。",
+          "ipa": "あんない ひょうじを みたら、 あと さんぷん ほどで とうちゃく するようです。",
+          "pr": "안나이 효지오 미타라, 아토 산푼 호도데 토차쿠 스루요데스.",
+          "tip": "'あと〜ほどで'는 '앞으로 ~쯤 뒤에'라는 뜻으로 남은 시간을 부드럽게 말해 줍니다.",
+          "as": 60.424,
+          "ae": 64.757,
+          "blocks": [
+            {
+              "as": 60.434,
+              "ae": 61.849,
+              "en": "案内表示を見たら、"
+            },
+            {
+              "as": 62.132,
+              "ae": 64.717,
+              "en": "あと3分ほどで到着するようです。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 지금 막 정류장으로 들어오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 81.14,
+          "e": 87.08,
+          "text": "今ちょうどバスが近づいてきています。",
+          "ipa": "いま ちょうど バスが ちかづいて きています。",
+          "pr": "이마 초도 바스가 치카즈이테 키테이마스.",
+          "tip": "'近づいてくる'는 '다가오다'라는 뜻으로 버스가 정류장으로 들어오는 장면에 어울립니다.",
+          "as": 65.632,
+          "ae": 68.19,
+          "blocks": [
+            {
+              "as": 65.642,
+              "ae": 66.713,
+              "en": "今ちょうどバスが"
+            },
+            {
+              "as": 66.714,
+              "ae": 68.15,
+              "en": "近づいてきています。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여덟 정거장만 가면 돼서 금방 도착할 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 87.78,
+          "e": 97.4,
+          "text": "バスに乗るのは8駅だけなので、あっという間に着きますよ。",
+          "ipa": "バスに のるのは はちえき だけなので、 あっという まに つきますよ。",
+          "pr": "바스니 노루노와 하치에키 다케나노데, 앗토 유 마니 츠키마스요.",
+          "tip": "'あっという間に'는 '눈 깜짝할 사이에, 금방'이라는 생생한 관용 표현입니다.",
+          "as": 69.027,
+          "ae": 73.222,
+          "blocks": [
+            {
+              "as": 69.037,
+              "ae": 71.289,
+              "en": "バスに乗るのは8駅だけなので、"
+            },
+            {
+              "as": 71.484,
+              "ae": 73.182,
+              "en": "あっという間に着きますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 있지… 아, 여기 손잡이 있네!",
+          "vid": "VxeHfel7hgw",
+          "s": 99.14,
+          "e": 105.68,
+          "text": "あれ、どこかな…あ、つり革ありました！",
+          "ipa": "あれ、 どこかな… あ、 つりかわ ありました！",
+          "pr": "아레, 도코카나… 아, 츠리카와 아리마시타!",
+          "tip": "'つり革(つりかわ)'는 버스나 전철 천장에 매달린 '손잡이'를 뜻하는 일본어 단어입니다.",
+          "as": 74.081,
+          "ae": 77.163,
+          "blocks": [
+            {
+              "as": 74.09,
+              "ae": 75.668,
+              "en": "あれ、どこかな…あ、"
+            },
+            {
+              "as": 75.813,
+              "ae": 77.123,
+              "en": "つり革ありました！"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 정거장에서 내릴 거라서 하차 벨을 누를게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 101.62,
+          "e": 111.68,
+          "text": "次の停留所で降りるので、降車ボタンを押しますね。",
+          "ipa": "つぎの ていりゅうじょで おりるので、 こうしゃ ボタンを おしますね。",
+          "pr": "츠기노 테이류조데 오리루노데, 코샤 보탄오 오시마스네.",
+          "tip": "교통수단에서 내릴 때는 '〜で降りる'를 쓰며, 하차 벨은 '降車ボタン'이라고 합니다.",
+          "as": 77.979,
+          "ae": 81.824,
+          "blocks": [
+            {
+              "as": 77.989,
+              "ae": 79.866,
+              "en": "次の停留所で降りるので、"
+            },
+            {
+              "as": 80.099,
+              "ae": 81.784,
+              "en": "降車ボタンを押しますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 한강에 오는 게 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 112.34,
+          "e": 117.71,
+          "text": "漢江に来るのが大好きなんです。",
+          "ipa": "ハンガンに くるのが だいすき なんです。",
+          "pr": "한간니 쿠루노가 다이스키 난데스.",
+          "tip": "동사 기본형 뒤에 '〜のが大好き'를 붙이면 '~하는 것을 정말 좋아한다'가 됩니다.",
+          "as": 82.659,
+          "ae": 84.954,
+          "blocks": [
+            {
+              "as": 82.659,
+              "ae": 84.954,
+              "en": "漢江に来るのが大好きなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여름에 가장 좋아하는 활동 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 117.01,
+          "e": 121.88,
+          "text": "私のお気に入りの夏のアクティビティのひとつなんです。",
+          "ipa": "わたしの おきにいりの なつの アクティビティの ひとつ なんです。",
+          "pr": "와타시노 오키니이리노 나츠노 아쿠티비티노 히토츠 난데스.",
+          "tip": "'お気に入り'는 '마음에 드는 것, 최애'라는 뜻으로 좋아하는 걸 소개할 때 자주 씁니다.",
+          "as": 85.779,
+          "ae": 89.637,
+          "blocks": [
+            {
+              "as": 85.789,
+              "ae": 87.547,
+              "en": "私のお気に入りの夏の"
+            },
+            {
+              "as": 87.548,
+              "ae": 89.597,
+              "en": "アクティビティのひとつなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번에는 제 돗자리를 따로 챙겨 오지 않았어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 121.18,
+          "e": 125.84,
+          "text": "今回は自分のレジャーシートを持ってきていません。",
+          "ipa": "こんかいは じぶんの レジャーシートを もってきて いません。",
+          "pr": "콘카이와 지분노 레자시토오 못테키테 이마센.",
+          "tip": "피크닉용 돗자리는 일본어로 'レジャーシート(레저 시트)'라고 부르는 점을 꼭 기억하세요.",
+          "as": 90.509,
+          "ae": 93.742,
+          "blocks": [
+            {
+              "as": 90.519,
+              "ae": 92.452,
+              "en": "今回は自分のレジャーシートを"
+            },
+            {
+              "as": 92.453,
+              "ae": 93.702,
+              "en": "持ってきていません。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 돗자리를 빌릴 수 있는 곳을 찾아보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 122.66,
+          "e": 127.34,
+          "text": "なので、レンタルできる場所を探しているところです。",
+          "ipa": "なので、 レンタル できる ばしょを さがしている ところです。",
+          "pr": "나노데, 렌타루 데키루 바쇼오 사가시테이루 토코로데스.",
+          "tip": "'〜できる場所'는 '~할 수 있는 곳'이라는 수식 구조로 대여점 등을 찾을 때 유용합니다.",
+          "as": 94.563,
+          "ae": 98.196,
+          "blocks": [
+            {
+              "as": 94.573,
+              "ae": 96.644,
+              "en": "なので、レンタルできる場所を"
+            },
+            {
+              "as": 96.645,
+              "ae": 98.156,
+              "en": "探しているところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "대여점을 찾으면서 동시에 우리가 자리 잡을 만한 곳도 둘러보고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 126.64,
+          "e": 136.71,
+          "text": "レンタル場所を探しながら、シートを広げられそうな場所もチェックしています。",
+          "ipa": "レンタル ばしょを さがしながら、 シートを ひろげられそうな ばしょも チェック しています。",
+          "pr": "렌타루 바쇼오 사가시나가라, 시토오 히로게라레소나 바쇼모 첵쿠 시테이마스.",
+          "tip": "'広げられる(펼칠 수 있다)'에 '〜そう'가 붙어 '펼칠 수 있을 법한'이라는 뉘앙스를 줍니다.",
+          "as": 99.027,
+          "ae": 104.335,
+          "blocks": [
+            {
+              "as": 99.037,
+              "ae": 100.79,
+              "en": "レンタル場所を探しながら、"
+            },
+            {
+              "as": 100.997,
+              "ae": 102.483,
+              "en": "シートを広げられそうな"
+            },
+            {
+              "as": 102.484,
+              "ae": 104.295,
+              "en": "場所もチェックしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 여기 분들 진짜 친절하시네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.01,
+          "e": 137.23,
+          "text": "わあ、すごく親切ですね。",
+          "ipa": "わあ すごく しんせつ ですね",
+          "pr": "와아 스고쿠 신세쓰 데스네",
+          "tip": "'親切(しんせつ)ですね'는 상대의 친절함에 고마움과 감탄을 표할 때 자주 쓰는 표현이에요.",
+          "as": 105.171,
+          "ae": 107.354,
+          "blocks": [
+            {
+              "as": 105.171,
+              "ae": 107.354,
+              "en": "わあ、すごく親切ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서 일하시는 아주머니께서 아이스크림을 공짜로 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.53,
+          "e": 143.96,
+          "text": "ここで働いている店員さんが、アイスをサービスでくれました。",
+          "ipa": "ここで はたらいて いる てんいんさん が あいす を さーびす で くれました",
+          "pr": "코코데 하타라이테 이루 텐인상가 아이스오 사비스데 쿠레마시타",
+          "tip": "'〜てくれました'는 남이 나에게 고맙게 무엇을 해줬을 때 쓰는 수혜 표현이에요.",
+          "as": 108.171,
+          "ae": 112.579,
+          "blocks": [
+            {
+              "as": 108.181,
+              "ae": 110.334,
+              "en": "ここで働いている店員さんが、"
+            },
+            {
+              "as": 110.554,
+              "ae": 112.539,
+              "en": "アイスをサービスでくれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비 완료! 여기서 바로 다 빌릴 수 있어서 정말 편해서 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 143.86,
+          "e": 156.66,
+          "text": "準備完了です。その場で全部レンタルできるのが本当に便利でいいですね。",
+          "ipa": "じゅんび かんりょう です そのば で ぜんぶ れんたる できる の が ほんとうに べんり で いい です ね",
+          "pr": "준비 칸료 데스. 소노바데 젬부 렌타루 데키루노가 혼토니 벤리데 이이데스네.",
+          "tip": "'その場で'는 '그 자리에서, 현장에서 바로'라는 뜻으로 여행이나 대여 상황에서 유용해요.",
+          "as": 113.403,
+          "ae": 119.486,
+          "blocks": [
+            {
+              "as": 113.413,
+              "ae": 114.766,
+              "en": "準備完了です。"
+            },
+            {
+              "as": 115.573,
+              "ae": 117.621,
+              "en": "その場で全部レンタルできるのが"
+            },
+            {
+              "as": 117.622,
+              "ae": 119.446,
+              "en": "本当に便利でいいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 웨건 안에 텐트랑 조명, 보드게임까지 필요할 만한 걸 다 챙겨 넣어 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 155.96,
+          "e": 166.32,
+          "text": "このワゴンの中に、テントにライト、ゲームまで必要なものを全部入れてくれました。",
+          "ipa": "この わごん の なか に てんと に らいと げーむ まで ひつよう な もの を ぜんぶ いれて くれました",
+          "pr": "코노 와곤노 나카니 텐토니 라이토, 게무마데 히쓰요나 모노오 젬부 이레테 쿠레마시타",
+          "tip": "물건을 나열할 때 '〜に〜、〜まで'를 쓰면 '~에 ~, ~까지'라며 꼼꼼히 챙긴 느낌을 줘요.",
+          "as": 120.365,
+          "ae": 126.21,
+          "blocks": [
+            {
+              "as": 120.375,
+              "ae": 121.665,
+              "en": "このワゴンの中に、"
+            },
+            {
+              "as": 121.873,
+              "ae": 122.878,
+              "en": "テントにライト、"
+            },
+            {
+              "as": 123.123,
+              "ae": 124.683,
+              "en": "ゲームまで必要なものを"
+            },
+            {
+              "as": 124.684,
+              "ae": 126.17,
+              "en": "全部入れてくれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 이걸 설치할 자리만 찾으면 돼요.",
+          "vid": "VxeHfel7hgw",
+          "s": 163.06,
+          "e": 167.81,
+          "text": "あとは設置する場所を見つけるだけですね。",
+          "ipa": "あと は せっち する ばしょ を みつける だけ です ね",
+          "pr": "아토와 셋치스루 바쇼오 미쓰케루 다케데스네",
+          "tip": "'〜だけですね'는 '이제 ~하기만 하면 되네요'라는 뜻으로 다음 단계를 가볍게 말할 때 좋아요.",
+          "as": 127.073,
+          "ae": 129.855,
+          "blocks": [
+            {
+              "as": 127.083,
+              "ae": 128.528,
+              "en": "あとは設置する場所を"
+            },
+            {
+              "as": 128.529,
+              "ae": 129.815,
+              "en": "見つけるだけですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "나무 아래에 딱 좋은 명당을 찾았어요. 그래서 그늘도 조금 있답니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 167.11,
+          "e": 177.04,
+          "text": "木の下にぴったりの場所を見つけました。日陰も少しあって良さそうです。",
+          "ipa": "き の した に ぴったり の ばしょ を みつけました ひかげ も すこし あって よさそう です",
+          "pr": "키노 시타니 핏타리노 바쇼오 미쓰케마시타. 히카게모 스코시 앗테 요사소데스.",
+          "tip": "'ぴったり'는 '딱 맞는, 안성맞춤인'이라는 뜻의 부사로 명당이나 취향을 말할 때 자주 쓰여요.",
+          "as": 130.721,
+          "ae": 136.453,
+          "blocks": [
+            {
+              "as": 130.731,
+              "ae": 132.464,
+              "en": "木の下にぴったりの場所を"
+            },
+            {
+              "as": 132.465,
+              "ae": 133.333,
+              "en": "見つけました。"
+            },
+            {
+              "as": 134.141,
+              "ae": 136.413,
+              "en": "日陰も少しあって良さそうです。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 이 뷰 좀 보세요.",
+          "vid": "VxeHfel7hgw",
+          "s": 173.86,
+          "e": 178.31,
+          "text": "そして、この景色を見てください。",
+          "ipa": "そして この けしき を みて ください",
+          "pr": "소시테, 코노 케시키오 미테 쿠다사이",
+          "tip": "'〜を見てください'는 브이로그에서 시청자에게 풍경이나 물건을 보여줄 때 가장 기본적인 표현이에요.",
+          "as": 137.283,
+          "ae": 139.978,
+          "blocks": [
+            {
+              "as": 137.283,
+              "ae": 139.978,
+              "en": "そして、この景色を見てください。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "남산타워가 완벽하게 보이는 뷰예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 177.61,
+          "e": 183.32,
+          "text": "南山タワーがきれいに見える最高の眺めです。",
+          "ipa": "なむさんたわー が きれい に みえる さいこう の ながめ です",
+          "pr": "남산타와가 키레이니 미에루 사이코노 나가메데스",
+          "tip": "'眺め(ながめ)'는 '전망, 바라보는 경치'를 뜻해 '最高の眺め'처럼 감탄할 때 쓰기 좋아요.",
+          "as": 140.811,
+          "ae": 144.269,
+          "blocks": [
+            {
+              "as": 140.821,
+              "ae": 142.392,
+              "en": "南山タワーがきれいに"
+            },
+            {
+              "as": 142.393,
+              "ae": 144.229,
+              "en": "見える最高の眺めです。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 멋지네요. 우선 제일 먼저 텐트부터 쳐 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 182.62,
+          "e": 188.52,
+          "text": "本当に素敵ですね。まずはテントを張っていきます。",
+          "ipa": "ほんとうに すてき です ね まず は てんと を はって いきます",
+          "pr": "혼토니 스테키데스네. 마즈와 텐토오 핫테 이키마스.",
+          "tip": "텐트를 치다는 일본어로 'テントを張る(はる)'라고 하며 '〜ていきます'는 동작의 시작을 나타내요.",
+          "as": 145.107,
+          "ae": 149.565,
+          "blocks": [
+            {
+              "as": 145.117,
+              "ae": 146.682,
+              "en": "本当に素敵ですね。"
+            },
+            {
+              "as": 147.49,
+              "ae": 149.525,
+              "en": "まずはテントを張っていきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여태 쳐 본 텐트 중에 제일 쉬웠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 189.54,
+          "e": 194.88,
+          "text": "今まで張った中で一番簡単なテントでした。",
+          "ipa": "いま まで はった なか で いちばん かんたん な てんと でした",
+          "pr": "이마마데 핫타 나카데 이치방 칸탄나 텐토데시타",
+          "tip": "'今まで〜た中で一番'은 '지금까지 해본 것 중 가장'이라는 뜻으로 경험의 최상급 표현이에요.",
+          "as": 150.387,
+          "ae": 153.907,
+          "blocks": [
+            {
+              "as": 150.397,
+              "ae": 151.797,
+              "en": "今まで張った中で"
+            },
+            {
+              "as": 151.802,
+              "ae": 153.867,
+              "en": "一番簡単なテントでした。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완성! 제가 처음 한국에 와서 한강에 갔을 때, 텐트 안에서 시간을 보내는 사람이 너무 많아서 깜짝 놀랐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 194.18,
+          "e": 207.96,
+          "text": "完成です。初めて韓国に来て漢江に行ったとき、たくさんの人がテントの中でくつろいでいてすごく驚きました。",
+          "ipa": "かんせい です はじめて かんこく に きて はんがん に いった とき たくさん の ひと が てんと の なか で くつろいで いて すごく おどろきました",
+          "pr": "칸세이데스. 하지메테 칸코쿠니 키테 한간니 잇타 토키, 타쿠산노 히토가 텐토노 나카데 쿠쓰로이데이테 스고쿠 오도로키마시타.",
+          "tip": "'くつろぐ'는 '편하게 쉬며 시간을 보내다'라는 동사로 피크닉이나 카페 장면에 잘 어울려요.",
+          "as": 154.781,
+          "ae": 164.051,
+          "blocks": [
+            {
+              "as": 154.791,
+              "ae": 155.719,
+              "en": "完成です。"
+            },
+            {
+              "as": 156.526,
+              "ae": 159.444,
+              "en": "初めて韓国に来て漢江に行ったとき、"
+            },
+            {
+              "as": 159.601,
+              "ae": 161.48,
+              "en": "たくさんの人がテントの中で"
+            },
+            {
+              "as": 161.482,
+              "ae": 164.011,
+              "en": "くつろいでいてすごく驚きました。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 피크닉을 갈 때 텐트를 딱히 쓰지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 207.26,
+          "e": 213.8,
+          "text": "アメリカではピクニックに行くとき、あまりテントは使わないんですよね。",
+          "ipa": "あめりか で は ぴくにっく に いく とき あまり てんと は つかわない ん です よ ね",
+          "pr": "아메리카데와 피쿠닉쿠니 이쿠 토키, 아마리 텐토와 쓰카와나인데스요네",
+          "tip": "'あまり〜ない'는 '그다지/딱히 ~하지 않는다'라는 뜻으로 문화 차이를 부드럽게 설명할 때 좋아요.",
+          "as": 164.921,
+          "ae": 169.753,
+          "blocks": [
+            {
+              "as": 164.93,
+              "ae": 167.12,
+              "en": "アメリカではピクニックに行くとき、"
+            },
+            {
+              "as": 167.378,
+              "ae": 169.713,
+              "en": "あまりテントは使わないんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "텐트는 정말 캠핑할 때만 써요.",
+          "vid": "VxeHfel7hgw",
+          "s": 213.1,
+          "e": 216.33,
+          "text": "テントは本当にキャンプのときくらいしか使わないですね。",
+          "ipa": "てんと は ほんとうに きゃんぷ の とき くらい しか つかわない です ね",
+          "pr": "텐토와 혼토니 캰푸노 토키 쿠라이시카 쓰카와나이데스네",
+          "tip": "'〜くらいしか〜ない'는 '~정도밖에 ~하지 않는다'라는 뜻으로 범위를 좁혀 말할 때 유용해요.",
+          "as": 170.571,
+          "ae": 174.391,
+          "blocks": [
+            {
+              "as": 170.581,
+              "ae": 172.577,
+              "en": "テントは本当にキャンプのとき"
+            },
+            {
+              "as": 172.578,
+              "ae": 174.351,
+              "en": "くらいしか使わないですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 예쁜 피크닉 매트도 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 215.63,
+          "e": 219.93,
+          "text": "素敵なピクニックマットも貸してくれました。",
+          "ipa": "すてき な ぴくにっく まっと も かして くれました",
+          "pr": "스테키나 피쿠닉쿠 맛토모 카시테 쿠레마시타",
+          "tip": "'貸してくれる'는 대여 상황에서 '빌려주다'라는 뜻으로 '〜てくれる'가 고마움을 담아요.",
+          "as": 175.227,
+          "ae": 178.122,
+          "blocks": [
+            {
+              "as": 175.237,
+              "ae": 177.32,
+              "en": "素敵なピクニックマットも貸して"
+            },
+            {
+              "as": 177.321,
+              "ae": 178.082,
+              "en": "くれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 텐트 앞 바닥에 펼쳐 보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 219.23,
+          "e": 227.32,
+          "text": "なので、テントの前の地面に広げてみようと思います。",
+          "ipa": "なので てんと の まえ の じめん に ひろげて みよう と おもいます",
+          "pr": "나노데, 텐토노 마에노 지멘니 히로게테 미요토 오모이마스",
+          "tip": "'広げる(ひろげる)'는 돗자리나 지도를 '펼치다', '〜てみようと思います'는 '~해 보려 해요'예요.",
+          "as": 178.947,
+          "ae": 182.892,
+          "blocks": [
+            {
+              "as": 178.957,
+              "ae": 181.078,
+              "en": "なので、テントの前の地面に"
+            },
+            {
+              "as": 181.079,
+              "ae": 182.852,
+              "en": "広げてみようと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌레가 들어오는 걸 원치 않으니까 이건 지퍼로 닫아 둘게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 227.06,
+          "e": 237.12,
+          "text": "虫が入ってこないように、ここはファスナーを閉めておきますね。",
+          "ipa": "むし が はいって こない ように ここ は ふぁすなー を しめて おきます ね",
+          "pr": "무시가 하잇테 코나이 요니, 코코와 화스나오 시메테 오키마스네",
+          "tip": "'〜ないように'는 '~하지 않도록', '〜ておきます'는 미리 조치해 두는 뉘앙스를 더해줘요.",
+          "as": 183.723,
+          "ae": 188.155,
+          "blocks": [
+            {
+              "as": 183.733,
+              "ae": 185.511,
+              "en": "虫が入ってこないように、"
+            },
+            {
+              "as": 185.755,
+              "ae": 186.854,
+              "en": "ここはファスナーを"
+            },
+            {
+              "as": 186.855,
+              "ae": 188.115,
+              "en": "閉めておきますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작은 테이블이랑, 어두워졌을 때 쓸 귀여운 달 조명, 그리고 선풍기도 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 234.58,
+          "e": 243.5,
+          "text": "小さなテーブルと、暗くなったとき用の可愛いムーンライト、それから扇風機もあります。",
+          "ipa": "ちいさな てーぶる と くらく なった とき よう の かわいい むーんらいと それから せんぷうき も あります",
+          "pr": "치이사나 테부루토, 쿠라쿠 낫타 토키요노 카와이이 문라이토, 소레카라 셈푸키모 아리마스",
+          "tip": "명사 뒤에 '~用(よう)'을 붙이면 '~용'이 되어 '暗くなったとき用(어두워졌을 때용)'처럼 쓸 수 있어요.",
+          "as": 188.979,
+          "ae": 195.399,
+          "blocks": [
+            {
+              "as": 188.989,
+              "ae": 190.267,
+              "en": "小さなテーブルと、"
+            },
+            {
+              "as": 190.499,
+              "ae": 191.81,
+              "en": "暗くなったとき用の"
+            },
+            {
+              "as": 191.811,
+              "ae": 193.142,
+              "en": "可愛いムーンライト、"
+            },
+            {
+              "as": 193.411,
+              "ae": 195.359,
+              "en": "それから扇風機もあります。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 한번 작동시켜 볼까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 242.8,
+          "e": 246.93,
+          "text": "これ、試しに使ってみましょうか。",
+          "ipa": "これ ためし に つかって みましょう か",
+          "pr": "코레, 타메시니 쓰캇테 미마쇼카",
+          "tip": "'試しに(ためしに)'는 '시험 삼아, 한번'이라는 부사로 '〜てみる'와 함께 자주 쓰여요.",
+          "as": 196.277,
+          "ae": 198.797,
+          "blocks": [
+            {
+              "as": 196.277,
+              "ae": 198.797,
+              "en": "これ、試しに使ってみましょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얘들아, 내 비욘세 '어라운드 더 월드' 장면 기억나?",
+          "vid": "VxeHfel7hgw",
+          "s": 246.23,
+          "e": 251.68,
+          "text": "みんな、私のビヨンセ風のあのシーン、覚えてますか？",
+          "ipa": "みんな わたし の びよんせ ふう の あの しーん おぼえて ます か",
+          "pr": "민나, 와타시노 비욘세후노 아노 신, 오보에테마스카?",
+          "tip": "'覚えてますか'는 '覚えて(い)ますか'에서 'い'가 탈락한 구어체로 자연스러운 회화에 딱 맞아요.",
+          "as": 199.635,
+          "ae": 203.755,
+          "blocks": [
+            {
+              "as": 199.645,
+              "ae": 202.51,
+              "en": "みんな、私のビヨンセ風のあのシーン、"
+            },
+            {
+              "as": 202.592,
+              "ae": 203.715,
+              "en": "覚えてますか？"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly_01_zh.mp3",
+      "audioDuration": 162.94,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분 좋은 아침이에요. 오늘 제가 하루를 어떻게 보내는지 보여드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 0.0,
+          "e": 8.03,
+          "text": "大家早上好！今天带大家看看我平时是怎么度过一天的。",
+          "ipa": "Dàjiā zǎoshang hǎo! Jīntiān dài dàjiā kànkan wǒ píngshí shì zěnme dùguò yì tiān de.",
+          "pr": "다자 자오샹 하오! 진톈 따이 다자 칸칸 워 핑스 스 전머 뚜궈 이 톈 더.",
+          "tip": "'带大家看看'은 '여러분께 ~을 보여드리다'라는 뜻의 브이로그 단골 표현입니다.",
+          "as": 0.05,
+          "ae": 5.295,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.213,
+              "en": "大家早上好！"
+            },
+            {
+              "as": 1.695,
+              "ae": 3.899,
+              "en": "今天带大家看看我平时"
+            },
+            {
+              "as": 3.901,
+              "ae": 5.255,
+              "en": "是怎么度过一天的。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 영상에서는 자연스러운 영어 표현과 새 어휘를 배우고, 보시는 동안 저를 따라 쉐도잉하면서 발음 연습도 하고 스피킹 실력도 키워보실 수 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 7.33,
+          "e": 25.12,
+          "text": "在这个视频里，大家可以学到地道的英语表达和新词汇，看的时候也可以试着跟读，练习发音并提升口语。",
+          "ipa": "Zài zhège shìpín lǐ, dàjiā kěyǐ xuédào dìdào de Yīngyǔ biǎodá hé xīn cíhuì, kàn de shíhou yě kěyǐ shìzhe gēndú, liànxí fāyīn bìng tíshēng kǒuyǔ.",
+          "pr": "짜이 저거 스핀 리, 다자 커이 쉬에따오 띠따오 더 잉위 뱌오다 허 신 츠후이, 칸 더 스허우 예 커이 스저 건두, 롄시 파인 빙 티성 커우위.",
+          "tip": "'地道(dìdào)'는 '원어민다운, 자연스러운'이라는 뜻으로 언어 표현을 칭찬할 때 씁니다.",
+          "as": 5.786,
+          "ae": 15.306,
+          "blocks": [
+            {
+              "as": 5.796,
+              "ae": 7.023,
+              "en": "在这个视频里，"
+            },
+            {
+              "as": 7.206,
+              "ae": 8.66,
+              "en": "大家可以学到地道的"
+            },
+            {
+              "as": 8.662,
+              "ae": 10.349,
+              "en": "英语表达和新词汇，"
+            },
+            {
+              "as": 10.644,
+              "ae": 12.861,
+              "en": "看的时候也可以试着跟读，"
+            },
+            {
+              "as": 12.981,
+              "ae": 15.266,
+              "en": "练习发音并提升口语。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 늦잠을 자서 조금 느긋한 아침을 보냈는데, 날씨를 확인해 보니 오늘 날씨가 정말 화창할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 22.02,
+          "e": 34.78,
+          "text": "我今天睡了个懒觉，早上过得挺悠闲的，不过我查了一下天气，今天看起来会是个大晴天。",
+          "ipa": "Wǒ jīntiān shuìle gè lǎnjiào, zǎoshang guòde tǐng yōuxián de, búguò wǒ chále yíxià tiānqì, jīntiān kàn qǐlái huì shì gè dà qíngtiān.",
+          "pr": "워 진톈 슈이러 거 란쟈오, 자오샹 궈더 팅 여우셴 더, 부궈 워 차러 이샤 톈치, 진톈 칸 치라이 후이 스 거 다 칭톈.",
+          "tip": "'睡懒觉'는 '늦잠 자다'라는 뜻이며, 동사 뒤 '了个'를 넣어 가벼운 완료를 표현합니다.",
+          "as": 15.818,
+          "ae": 23.413,
+          "blocks": [
+            {
+              "as": 15.828,
+              "ae": 17.331,
+              "en": "我今天睡了个懒觉，"
+            },
+            {
+              "as": 17.538,
+              "ae": 19.081,
+              "en": "早上过得挺悠闲的，"
+            },
+            {
+              "as": 19.325,
+              "ae": 20.931,
+              "en": "不过我查了一下天气，"
+            },
+            {
+              "as": 21.163,
+              "ae": 23.373,
+              "en": "今天看起来会是个大晴天。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 마저 다 마시고 피크닉하러 한강으로 출발하려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 34.08,
+          "e": 41.5,
+          "text": "所以我打算把咖啡喝完，就去汉江野餐。",
+          "ipa": "Suǒyǐ wǒ dǎsuàn bǎ kāfēi hēwán, jiù qù Hànjiāng yěcān.",
+          "pr": "숴이 워 다쏸 바 카페 허완, 지우 취 한장 예찬.",
+          "tip": "'把+목적어+동사+完' 구문은 해당 대상을 끝까지 다 처리·소비했음을 강조합니다.",
+          "as": 23.906,
+          "ae": 27.514,
+          "blocks": [
+            {
+              "as": 23.916,
+              "ae": 26.069,
+              "en": "所以我打算把咖啡喝完，"
+            },
+            {
+              "as": 26.213,
+              "ae": 27.474,
+              "en": "就去汉江野餐。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 출발해요. 방금 경로를 확인했는데 집 바로 앞에서 버스를 타고 중간에 환승하거나, 아니면 조금만 더 걸어가면",
+          "vid": "VxeHfel7hgw",
+          "s": 40.8,
+          "e": 57.47,
+          "text": "走吧！我刚才查了一下路线，可以在家门口直接坐公交再换乘，或者多走几步路，",
+          "ipa": "Zǒu ba! Wǒ gāngcái chále yíxià lùxiàn, kěyǐ zài jiāménkǒu zhíjiē zuò gōngjiāo zài huànchéng, huòzhě duō zǒu jǐ bù lù,",
+          "pr": "저우 바! 워 강차이 차러 이샤 루셴, 커이 짜이 자먼커우 즈제 쭤 공쟈오 짜이 환청, 훠저 둬 저우 지 부 루,",
+          "tip": "'换乘(huànchéng)'은 버스나 지하철을 '환승하다'라는 뜻의 실용 교통 어휘입니다.",
+          "as": 28.01,
+          "ae": 35.418,
+          "blocks": [
+            {
+              "as": 28.02,
+              "ae": 30.81,
+              "en": "走吧！我刚才查了一下路线，"
+            },
+            {
+              "as": 31.005,
+              "ae": 32.603,
+              "en": "可以在家门口直接"
+            },
+            {
+              "as": 32.604,
+              "ae": 33.91,
+              "en": "坐公交再换乘，"
+            },
+            {
+              "as": 34.105,
+              "ae": 35.377,
+              "en": "或者多走几步路，"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한강까지 한 번에 바로 가는 직행 버스가 있더라고요. 저는 환승하는 게 정말 싫거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 56.77,
+          "e": 64.64,
+          "text": "那边有直达汉江的公交车。我最讨厌换乘了。",
+          "ipa": "Nàbiān yǒu zhídá Hànjiāng de gōngjiāochē. Wǒ zuì tǎoyàn huànchéng le.",
+          "pr": "나볜 여우 즈다 한장 더 공쟈오처. 워 쭈이 타오얜 환청 러.",
+          "tip": "'直达(zhídá)'는 목적지까지 환승 없이 '직통·직행으로 가다'라는 뜻입니다.",
+          "as": 35.906,
+          "ae": 40.201,
+          "blocks": [
+            {
+              "as": 35.916,
+              "ae": 38.194,
+              "en": "那边有直达汉江的公交车。"
+            },
+            {
+              "as": 38.688,
+              "ae": 40.161,
+              "en": "我最讨厌换乘了。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 조금 걸어가서 직행 버스를 타려고 합니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 63.94,
+          "e": 71.01,
+          "text": "所以我们打算走过去坐那趟直达车。",
+          "ipa": "Suǒyǐ wǒmen dǎsuàn zǒu guòqù zuò nà tàng zhídáchē.",
+          "pr": "숴이 워먼 다쏸 저우 궈취 쭤 나 탕 즈다처.",
+          "tip": "버스나 기차의 운행 편수를 셀 때 양사로 '趟(tàng)'을 쓰는 것이 자연스럽습니다.",
+          "as": 40.682,
+          "ae": 44.015,
+          "blocks": [
+            {
+              "as": 40.692,
+              "ae": 42.182,
+              "en": "所以我们打算走"
+            },
+            {
+              "as": 42.182,
+              "ae": 43.975,
+              "en": "过去坐那趟直达车。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 버스 정류장에 도착해서 탈 버스가 오기를 기다리고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 70.31,
+          "e": 76.23,
+          "text": "我刚到公交站，正在等车来。",
+          "ipa": "Wǒ gāng dào gōngjiāozhàn, zhèngzài děng chē lái.",
+          "pr": "워 강 따오 공쟈오잔, 정짜이 덩 처 라이.",
+          "tip": "'正在(zhèngzài) + 동사'는 지금 바로 '~하고 있는 중이다'라는 진행 표현입니다.",
+          "as": 44.522,
+          "ae": 47.105,
+          "blocks": [
+            {
+              "as": 44.532,
+              "ae": 45.76,
+              "en": "我刚到公交站，"
+            },
+            {
+              "as": 45.93,
+              "ae": 47.065,
+              "en": "正在等车来。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전광판을 확인해 보니 한 3분 정도 뒤에 도착할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 75.53,
+          "e": 85.6,
+          "text": "我看了一下显示屏，大概3分钟左右就到。",
+          "ipa": "Wǒ kànle yíxià xiǎnshìpíng, dàgài sān fēnzhōng zuǒyòu jiù dào.",
+          "pr": "워 칸러 이샤 셴스핑, 따가이 산 펀종 쭤여우 지우 따오.",
+          "tip": "'~左右(zuǒyòu)'를 숫자 뒤에 붙이면 '~쯤, ~정도'라는 어림 표현이 됩니다.",
+          "as": 47.618,
+          "ae": 51.338,
+          "blocks": [
+            {
+              "as": 47.628,
+              "ae": 49.156,
+              "en": "我看了一下显示屏，"
+            },
+            {
+              "as": 49.338,
+              "ae": 51.298,
+              "en": "大概3分钟左右就到。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 지금 막 정류장으로 들어오고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 81.14,
+          "e": 87.08,
+          "text": "公交车正好开过来了。",
+          "ipa": "Gōngjiāochē zhènghǎo kāi guòlái le.",
+          "pr": "공쟈오처 정하오 카이 궈라이 러.",
+          "tip": "'开过来(kāi guòlái)'는 차가 말하는 사람 쪽으로 '운전해 오다/다가오다'입니다.",
+          "as": 51.842,
+          "ae": 53.862,
+          "blocks": [
+            {
+              "as": 51.842,
+              "ae": 53.862,
+              "en": "公交车正好开过来了。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여덟 정거장만 가면 돼서 금방 도착할 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 87.78,
+          "e": 97.4,
+          "text": "我们只坐八站就到，车程很快。",
+          "ipa": "Wǒmen zhǐ zuò bā zhàn jiù dào, chēchéng hěn kuài.",
+          "pr": "워먼 즈 쭤 바 잔 지우 따오, 처청 헌 콰이.",
+          "tip": "'车程(chēchéng)'은 '차로 이동하는 거리·소요 시간'을 간결하게 나타내는 단어입니다.",
+          "as": 54.362,
+          "ae": 57.17,
+          "blocks": [
+            {
+              "as": 54.372,
+              "ae": 55.925,
+              "en": "我们只坐八站就到，"
+            },
+            {
+              "as": 56.07,
+              "ae": 57.13,
+              "en": "车程很快。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 있지… 아, 여기 손잡이 있네!",
+          "vid": "VxeHfel7hgw",
+          "s": 99.14,
+          "e": 105.68,
+          "text": "扶手在哪儿呢……哦，这儿有扶手！",
+          "ipa": "Fúshǒu zài nǎr ne...... ò, zhèr yǒu fúshǒu!",
+          "pr": "푸셔우 짜이 나얼 너…… 오, 저얼 여우 푸셔우!",
+          "tip": "'扶手(fúshǒu)'는 버스 손잡이나 계단 난간 등을 가리킬 때 쓰는 필수 생활 어휘입니다.",
+          "as": 57.674,
+          "ae": 60.494,
+          "blocks": [
+            {
+              "as": 57.684,
+              "ae": 59.387,
+              "en": "扶手在哪儿呢……哦，"
+            },
+            {
+              "as": 59.519,
+              "ae": 60.454,
+              "en": "这儿有扶手！"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 정거장에서 내릴 거라서 하차 벨을 누를게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 101.62,
+          "e": 111.68,
+          "text": "我下一站就要下车了，先按一下下车铃。",
+          "ipa": "Wǒ xià yí zhàn jiùyào xiàchē le, xiān àn yíxià xiàchēlíng.",
+          "pr": "워 샤 이 잔 지우야오 샤처 러, 셴 안 이샤 샤처링.",
+          "tip": "'下一站'은 '다음 정거장/역'을 뜻하며, '下车'는 차에서 '내리다'라는 기본 표현입니다.",
+          "as": 61.01,
+          "ae": 64.493,
+          "blocks": [
+            {
+              "as": 61.02,
+              "ae": 62.735,
+              "en": "我下一站就要下车了，"
+            },
+            {
+              "as": 62.98,
+              "ae": 64.453,
+              "en": "先按一下下车铃。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 한강에 오는 게 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 112.34,
+          "e": 117.71,
+          "text": "我特别喜欢来汉江玩。",
+          "ipa": "Wǒ tèbié xǐhuan lái Hànjiāng wán.",
+          "pr": "워 터볘 시환 라이 한장 완.",
+          "tip": "'特别喜欢'은 '유독, 정말로 좋아한다'라는 뜻으로 '很喜欢'보다 감정이 한층 더 큽니다.",
+          "as": 64.994,
+          "ae": 66.902,
+          "blocks": [
+            {
+              "as": 64.994,
+              "ae": 66.902,
+              "en": "我特别喜欢来汉江玩。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여름에 가장 좋아하는 활동 중 하나예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 117.01,
+          "e": 121.88,
+          "text": "这是我夏天最喜欢的活动之一。",
+          "ipa": "Zhè shì wǒ xiàtiān zuì xǐhuan de huódòng zhī yī.",
+          "pr": "저 스 워 샤톈 쭈이 시환 더 훠동 즈 이.",
+          "tip": "'~之一(zhī yī)'는 영어의 'one of ~'처럼 '~ 중 하나'를 뜻하는 깔끔한 표현입니다.",
+          "as": 67.394,
+          "ae": 69.939,
+          "blocks": [
+            {
+              "as": 67.394,
+              "ae": 69.939,
+              "en": "这是我夏天最喜欢的活动之一。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번에는 제 돗자리를 따로 챙겨 오지 않았어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 121.18,
+          "e": 125.84,
+          "text": "这次我没有自带野餐垫。",
+          "ipa": "Zhè cì wǒ méiyǒu zìdài yěcāndiàn.",
+          "pr": "저 츠 워 메이여우 쯔따이 예찬뎬.",
+          "tip": "'自带(zìdài)'는 '직접 챙겨 오다'라는 뜻이며, 돗자리는 '野餐垫(예찬뎬)'이라 합니다.",
+          "as": 70.442,
+          "ae": 72.7,
+          "blocks": [
+            {
+              "as": 70.442,
+              "ae": 72.7,
+              "en": "这次我没有自带野餐垫。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 돗자리를 빌릴 수 있는 곳을 찾아보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 122.66,
+          "e": 127.34,
+          "text": "所以我们正在找能租垫子的地方。",
+          "ipa": "Suǒyǐ wǒmen zhèngzài zhǎo néng zū diànzi de dìfang.",
+          "pr": "숴이 워먼 정짜이 자오 넝 주 뎬즈 더 띠팡.",
+          "tip": "'能~的地方'은 '~할 수 있는 곳'이라는 뜻으로 길이나 장소를 찾을 때 자주 쓰입니다.",
+          "as": 73.202,
+          "ae": 75.935,
+          "blocks": [
+            {
+              "as": 73.212,
+              "ae": 74.627,
+              "en": "所以我们正在找"
+            },
+            {
+              "as": 74.627,
+              "ae": 75.895,
+              "en": "能租垫子的地方。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "대여점을 찾으면서 동시에 우리가 자리 잡을 만한 곳도 둘러보고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 126.64,
+          "e": 136.71,
+          "text": "在找租借点的时候，我也在顺便物色适合铺垫子的地方。",
+          "ipa": "Zài zhǎo zūjièdiǎn de shíhou, wǒ yě zài shùnbiàn wùsè shìhé pū diànzi de dìfang.",
+          "pr": "짜이 자오 주제뎬 더 스허우, 워 예 짜이 순볜 우서 스허 푸 뎬즈 더 띠팡.",
+          "tip": "'顺便(shùnbiàn)'은 '~하는 김에, 겸사겸사', '物色(wùsè)'는 '적당한 곳을 물색하다'입니다.",
+          "as": 76.442,
+          "ae": 81.137,
+          "blocks": [
+            {
+              "as": 76.452,
+              "ae": 78.03,
+              "en": "在找租借点的时候，"
+            },
+            {
+              "as": 78.187,
+              "ae": 79.585,
+              "en": "我也在顺便物色"
+            },
+            {
+              "as": 79.586,
+              "ae": 81.097,
+              "en": "适合铺垫子的地方。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 여기 분들 진짜 친절하시네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.01,
+          "e": 137.23,
+          "text": "哇，他们人真好。",
+          "ipa": "wā, tāmen rén zhēn hǎo.",
+          "pr": "와, 타먼 런 쩐 하오.",
+          "tip": "'人真好(rén zhēn hǎo)'는 '사람이 정말 착하고 친절하다'라는 뜻의 일상 칭찬 표현이에요.",
+          "as": 81.65,
+          "ae": 83.383,
+          "blocks": [
+            {
+              "as": 81.65,
+              "ae": 83.383,
+              "en": "哇，他们人真好。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서 일하시는 아주머니께서 아이스크림을 공짜로 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 136.53,
+          "e": 143.96,
+          "text": "在这里工作的阿姨免费送了我们一根冰棍。",
+          "ipa": "zài zhèlǐ gōngzuò de āyí miǎnfèi sòngle wǒmen yì gēn bīnggùn.",
+          "pr": "짜이 쩌리 꿍쭈어 더 아이 미엔페이 쏭러 워먼 이 껀 빙꾼.",
+          "tip": "'免费送(miǎnfèi sòng)'은 '공짜로 주다/증정하다'라는 뜻이고 아이스크림 양사는 '根'을 써요.",
+          "as": 83.882,
+          "ae": 87.277,
+          "blocks": [
+            {
+              "as": 83.892,
+              "ae": 85.888,
+              "en": "在这里工作的阿姨免费"
+            },
+            {
+              "as": 85.889,
+              "ae": 87.237,
+              "en": "送了我们一根冰棍。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비 완료! 여기서 바로 다 빌릴 수 있어서 정말 편해서 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 143.86,
+          "e": 156.66,
+          "text": "我准备好了。能当场租到所有东西真的太方便了，我很喜欢。",
+          "ipa": "wǒ zhǔnbèi hǎo le. néng dāngchǎng zū dào suǒyǒu dōngxi zhēn de tài fāngbiàn le, wǒ hěn xǐhuan.",
+          "pr": "워 준베이 하오 러. 넝 땅창 쭈 따오 쑤어요우 똥시 쩐 더 타이 팡비엔 러, 워 헌 시환.",
+          "tip": "'当场(dāngchǎng)'은 '현장에서 즉시'라는 뜻이고 '太~了'로 편리함에 대한 감탄을 강조해요.",
+          "as": 87.794,
+          "ae": 93.602,
+          "blocks": [
+            {
+              "as": 87.804,
+              "ae": 88.882,
+              "en": "我准备好了。"
+            },
+            {
+              "as": 89.364,
+              "ae": 90.625,
+              "en": "能当场租到所有"
+            },
+            {
+              "as": 90.626,
+              "ae": 92.419,
+              "en": "东西真的太方便了，"
+            },
+            {
+              "as": 92.639,
+              "ae": 93.562,
+              "en": "我很喜欢。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 웨건 안에 텐트랑 조명, 보드게임까지 필요할 만한 걸 다 챙겨 넣어 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 155.96,
+          "e": 166.32,
+          "text": "他们在这个手推车里放了帐篷、灯、还有桌游，所有我们能用到的东西都齐了。",
+          "ipa": "tāmen zài zhège shǒutuīchē lǐ fàngle zhàngpeng, dēng, háiyǒu zhuōyóu, suǒyǒu wǒmen néng yòngdào de dōngxi dōu qí le.",
+          "pr": "타먼 짜이 쩌거 쇼우투이처 리 팡러 짱펑, 덩, 하이요우 쭈어여우, 쑤어요우 워먼 넝 용따오 더 똥시 떠우 치 러.",
+          "tip": "'在~里放了~'는 '~안에 ~를 넣었다'는 기본 어순이고 '都齐了'는 '다 갖춰졌다'는 회화체예요.",
+          "as": 94.106,
+          "ae": 100.764,
+          "blocks": [
+            {
+              "as": 94.116,
+              "ae": 97.144,
+              "en": "他们在这个手推车里放了帐篷、灯、"
+            },
+            {
+              "as": 97.301,
+              "ae": 98.206,
+              "en": "还有桌游，"
+            },
+            {
+              "as": 98.501,
+              "ae": 100.724,
+              "en": "所有我们能用到的东西都齐了。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 이걸 설치할 자리만 찾으면 돼요.",
+          "vid": "VxeHfel7hgw",
+          "s": 163.06,
+          "e": 167.81,
+          "text": "现在我们只要找个地方把它搭起来就行了。",
+          "ipa": "xiànzài wǒmen zhǐyào zhǎo ge dìfang bǎ tā dā qǐlái jiù xíng le.",
+          "pr": "시엔짜이 워먼 즈야오 자오 거 띠팡 바 타 따 치라이 지우 싱 러.",
+          "tip": "'只要~就行了'는 '~하기만 하면 된다'라는 구문이고 텐트를 칠 때는 '搭(dā)' 동사를 써요.",
+          "as": 101.258,
+          "ae": 104.803,
+          "blocks": [
+            {
+              "as": 101.268,
+              "ae": 103.341,
+              "en": "现在我们只要找个地方"
+            },
+            {
+              "as": 103.366,
+              "ae": 104.763,
+              "en": "把它搭起来就行了。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "나무 아래에 딱 좋은 명당을 찾았어요. 그래서 그늘도 조금 있답니다.",
+          "vid": "VxeHfel7hgw",
+          "s": 167.11,
+          "e": 177.04,
+          "text": "我们在树底下找到了一个绝佳的位置，还有一点树荫。",
+          "ipa": "wǒmen zài shù dǐxia zhǎodàole yíge juéjiā de wèizhi, háiyǒu yìdiǎn shùyīn.",
+          "pr": "워먼 짜이 슈 띠시아 자오따오러 이거 쥐에지아 더 웨이즈, 하이요우 이디엔 슈인.",
+          "tip": "'找到(zhǎodào)'는 '찾아내다'라는 결과보어고 '树荫(shùyīn)'은 '나무 그늘'을 뜻해요.",
+          "as": 105.29,
+          "ae": 109.76,
+          "blocks": [
+            {
+              "as": 105.3,
+              "ae": 107.033,
+              "en": "我们在树底下找到了"
+            },
+            {
+              "as": 107.034,
+              "ae": 108.278,
+              "en": "一个绝佳的位置，"
+            },
+            {
+              "as": 108.485,
+              "ae": 109.72,
+              "en": "还有一点树荫。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 이 뷰 좀 보세요.",
+          "vid": "VxeHfel7hgw",
+          "s": 173.86,
+          "e": 178.31,
+          "text": "而且你们看这个风景。",
+          "ipa": "érqiě nǐmen kàn zhège fēngjǐng.",
+          "pr": "얼치에 니먼 칸 쩌거 펑징.",
+          "tip": "시청자에게 화면을 가리키며 말할 때 '你们看(nǐmen kàn)'을 쓰면 다정한 브이로그 톤이 돼요.",
+          "as": 110.258,
+          "ae": 112.291,
+          "blocks": [
+            {
+              "as": 110.258,
+              "ae": 112.291,
+              "en": "而且你们看这个风景。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "남산타워가 완벽하게 보이는 뷰예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 177.61,
+          "e": 183.32,
+          "text": "从这里正好能完美地看到南山塔。",
+          "ipa": "cóng zhèlǐ zhènghǎo néng wánměi de kàndào Nánshāntǎ.",
+          "pr": "총 쩌리 정하오 넝 완메이 더 칸따오 난산타.",
+          "tip": "'正好(zhènghǎo)'는 '마침 딱 좋게'라는 부사로 위치나 타이밍이 딱 맞을 때 자주 써요.",
+          "as": 112.802,
+          "ae": 115.835,
+          "blocks": [
+            {
+              "as": 112.812,
+              "ae": 114.251,
+              "en": "从这里正好能"
+            },
+            {
+              "as": 114.253,
+              "ae": 115.795,
+              "en": "完美地看到南山塔。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 멋지네요. 우선 제일 먼저 텐트부터 쳐 볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 182.62,
+          "e": 188.52,
+          "text": "太美了。话不多说，我们先来搭帐篷吧。",
+          "ipa": "tài měi le. huà bù duō shuō, wǒmen xiān lái dā zhàngpeng ba.",
+          "pr": "타이 메이 러. 화 뿌 뚜어 슈어, 워먼 시엔 라이 따 짱펑 바.",
+          "tip": "'先来~(xiān lái)'는 '먼저 ~부터 하자'라는 구어체고 '话不多说'는 '군말 말고'라는 느낌이에요.",
+          "as": 116.354,
+          "ae": 120.187,
+          "blocks": [
+            {
+              "as": 116.364,
+              "ae": 118.604,
+              "en": "太美了。话不多说，"
+            },
+            {
+              "as": 118.762,
+              "ae": 120.147,
+              "en": "我们先来搭帐篷吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 여태 쳐 본 텐트 중에 제일 쉬웠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 189.54,
+          "e": 194.88,
+          "text": "这是我搭过的最简单的帐篷了。",
+          "ipa": "zhè shì wǒ dā guo de zuì jiǎndān de zhàngpeng le.",
+          "pr": "쩌 스 워 따 꾸어 더 쭈이 지엔단 더 짱펑 러.",
+          "tip": "'动+过(guo)'는 과거 경험을 나타내며 '最+형용사'와 결합해 '해본 것 중 제일 ~한'이 돼요.",
+          "as": 120.698,
+          "ae": 123.081,
+          "blocks": [
+            {
+              "as": 120.698,
+              "ae": 123.081,
+              "en": "这是我搭过的最简单的帐篷了。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완성! 제가 처음 한국에 와서 한강에 갔을 때, 텐트 안에서 시간을 보내는 사람이 너무 많아서 깜짝 놀랐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 194.18,
+          "e": 207.96,
+          "text": "搞定。我刚来韩国去汉江的时候，看到这么多人在帐篷里玩，真的吓了一跳。",
+          "ipa": "gǎodìng. wǒ gāng lái Hánguó qù Hànjiāng de shíhou, kàndào zhème duō rén zài zhàngpeng lǐ wán, zhēn de xiàle yí tiào.",
+          "pr": "까오띵. 워 깡 라이 한구어 취 한지앙 더 스호우, 칸따오 쩌머 뚜어 런 짜이 짱펑 리 완, 쩐 더 시아러 이 티아오.",
+          "tip": "'搞定(gǎodìng)'은 '해결/완성했다', '吓了一跳'는 '깜짝 놀랐다'라는 일상 구어 표현이에요.",
+          "as": 123.578,
+          "ae": 130.236,
+          "blocks": [
+            {
+              "as": 123.588,
+              "ae": 126.816,
+              "en": "搞定。我刚来韩国去汉江的时候，"
+            },
+            {
+              "as": 126.986,
+              "ae": 128.891,
+              "en": "看到这么多人在帐篷里玩，"
+            },
+            {
+              "as": 129.023,
+              "ae": 130.196,
+              "en": "真的吓了一跳。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 피크닉을 갈 때 텐트를 딱히 쓰지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 207.26,
+          "e": 213.8,
+          "text": "在美国，去野餐的时候一般不太会用到帐篷。",
+          "ipa": "zài Měiguó, qù yěcān de shíhou yìbān bú tài huì yòngdào zhàngpeng.",
+          "pr": "짜이 메이구어, 취 예찬 더 스호우 이반 부 타이 훼이 용따오 짱펑.",
+          "tip": "'一般不太~(yìbān bú tài)'는 '보통 그다지 ~하지 않는다'로 일반적인 관습을 설명할 때 써요.",
+          "as": 130.73,
+          "ae": 134.763,
+          "blocks": [
+            {
+              "as": 130.74,
+              "ae": 133.373,
+              "en": "在美国，去野餐的时候一般"
+            },
+            {
+              "as": 133.374,
+              "ae": 134.723,
+              "en": "不太会用到帐篷。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "텐트는 정말 캠핑할 때만 써요.",
+          "vid": "VxeHfel7hgw",
+          "s": 213.1,
+          "e": 216.33,
+          "text": "我们一般真的只有露营的时候才用帐篷。",
+          "ipa": "wǒmen yìbān zhēn de zhǐyǒu lùyíng de shíhou cái yòng zhàngpeng.",
+          "pr": "워먼 이반 쩐 더 즈요우 루잉 더 스호우 차이 용 짱펑.",
+          "tip": "'只有~才~(zhǐyǒu~ cái~)'는 '오직 ~해야만 비로소 ~하다'라는 조건 강조 필수 구문이에요.",
+          "as": 135.266,
+          "ae": 138.561,
+          "blocks": [
+            {
+              "as": 135.276,
+              "ae": 136.49,
+              "en": "我们一般真的只有"
+            },
+            {
+              "as": 136.492,
+              "ae": 138.521,
+              "en": "露营的时候才用帐篷。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 예쁜 피크닉 매트도 주셨어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 215.63,
+          "e": 219.93,
+          "text": "他们还给了我们一个很好看的野餐垫。",
+          "ipa": "tāmen hái gěile wǒmen yíge hěn hǎokàn de yěcāndiàn.",
+          "pr": "타먼 하이 게이러 워먼 이거 헌 하오칸 더 예찬디엔.",
+          "tip": "'还(hái)'는 '게다가/또한'이라는 추가의 뜻이고 '野餐垫(yěcāndiàn)'은 피크닉 돗자리예요.",
+          "as": 139.082,
+          "ae": 142.115,
+          "blocks": [
+            {
+              "as": 139.092,
+              "ae": 140.656,
+              "en": "他们还给了我们一个"
+            },
+            {
+              "as": 140.658,
+              "ae": 142.075,
+              "en": "很好看的野餐垫。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 텐트 앞 바닥에 펼쳐 보려고 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 219.23,
+          "e": 227.32,
+          "text": "所以我打算把它铺在帐篷前面的地上。",
+          "ipa": "suǒyǐ wǒ dǎsuàn bǎ tā pū zài zhàngpeng qiánmiàn de dìshang.",
+          "pr": "쑤어이 워 따쏸 바 타 푸 짜이 짱펑 치엔미엔 더 띠샹.",
+          "tip": "'把~铺在~(bǎ~ pū zài~)'는 '~를 ~에 깔다/펼치다'라는 뜻으로 이불이나 돗자리에 딱 맞는 표현이에요.",
+          "as": 142.634,
+          "ae": 145.892,
+          "blocks": [
+            {
+              "as": 142.644,
+              "ae": 144.284,
+              "en": "所以我打算把它铺"
+            },
+            {
+              "as": 144.284,
+              "ae": 145.852,
+              "en": "在帐篷前面的地上。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌레가 들어오는 걸 원치 않으니까 이건 지퍼로 닫아 둘게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 227.06,
+          "e": 237.12,
+          "text": "我要把这个拉链拉上，因为不想让虫子钻进来。",
+          "ipa": "wǒ yào bǎ zhège lāliàn lāshàng, yīnwèi bù xiǎng ràng chóngzi zuān jìnlái.",
+          "pr": "워 야오 바 쩌거 라리엔 라샹, 인웨이 뿌 시앙 랑 총즈 쭈안 진라이.",
+          "tip": "'拉链(lāliàn)'은 지퍼, '拉上(lāshàng)'은 지퍼를 올리다, '钻进来'는 벌레가 기어 들어오다예요.",
+          "as": 146.402,
+          "ae": 150.385,
+          "blocks": [
+            {
+              "as": 146.412,
+              "ae": 148.015,
+              "en": "我要把这个拉链拉上，"
+            },
+            {
+              "as": 148.185,
+              "ae": 150.345,
+              "en": "因为不想让虫子钻进来。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "작은 테이블이랑, 어두워졌을 때 쓸 귀여운 달 조명, 그리고 선풍기도 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 234.58,
+          "e": 243.5,
+          "text": "我们有小桌子，天黑时用的可爱月亮灯，还有小风扇。",
+          "ipa": "wǒmen yǒu xiǎo zhuōzi, tiānhēi shí yòng de kě'ài yuèliangdēng, háiyǒu xiǎo fēngshàn.",
+          "pr": "워먼 여우 시아오 쭈어즈, 티엔헤이 스 용 더 커아이 위에리앙덩, 하이요우 시아오 펑샨.",
+          "tip": "'~时用的(shí yòng de)'는 '~할 때 쓰는'이라는 수식 구조로 물건의 용도를 소개할 때 편리해요.",
+          "as": 150.89,
+          "ae": 155.623,
+          "blocks": [
+            {
+              "as": 150.9,
+              "ae": 152.053,
+              "en": "我们有小桌子，"
+            },
+            {
+              "as": 152.298,
+              "ae": 154.365,
+              "en": "天黑时用的可爱月亮灯，"
+            },
+            {
+              "as": 154.535,
+              "ae": 155.583,
+              "en": "还有小风扇。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 한번 작동시켜 볼까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 242.8,
+          "e": 246.93,
+          "text": "我们来试用一下这个吧。",
+          "ipa": "wǒmen lái shìyòng yíxià zhège ba.",
+          "pr": "워먼 라이 스용 이시아 쩌거 바.",
+          "tip": "'试用一下(shìyòng yíxià)'는 새 물건을 '잠깐 시험 삼아 써 보다'라는 가벼운 제안 표현이에요.",
+          "as": 156.122,
+          "ae": 157.917,
+          "blocks": [
+            {
+              "as": 156.122,
+              "ae": 157.917,
+              "en": "我们来试用一下这个吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "얘들아, 내 비욘세 '어라운드 더 월드' 장면 기억나?",
+          "vid": "VxeHfel7hgw",
+          "s": 246.23,
+          "e": 251.68,
+          "text": "姐妹们，还记得我之前那个碧昂丝同款名场面吗？",
+          "ipa": "jiěmèimen, hái jìde wǒ zhīqián nàge Bì'ángsī tóngkuǎn míngchǎngmiàn ma?",
+          "pr": "지에메이먼, 하이 지더 워 즈치엔 나거 비앙스 통콴 밍창미엔 마?",
+          "tip": "'姐妹们(jiěmèimen)'은 여성 친구나 구독자를 부를 때 친근하게 쓰는 호칭, '名场面'은 명장면이에요.",
+          "as": 158.426,
+          "ae": 162.483,
+          "blocks": [
+            {
+              "as": 158.436,
+              "ae": 160.587,
+              "en": "姐妹们，还记得我之前那个"
+            },
+            {
+              "as": 160.59,
+              "ae": 162.444,
+              "en": "碧昂丝同款名场面吗？"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

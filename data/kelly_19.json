@@ -1,0 +1,3243 @@
+{
+  "id": "kelly_19",
+  "series": "kelly",
+  "part": "kelly_p04",
+  "title": "구독자 투표 카페 투어 (5/5)",
+  "desc": "한국과 미국의 술집 문화를 비교하며 소주를 마신 뒤 마지막 코스로 볼링장에 간다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly_19_en.mp3",
+      "audioDuration": 130.54,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마가 떠오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4196.5,
+          "e": 4201.76,
+          "text": "It reminds me of a K-drama.",
+          "ipa": "/ɪt rɪˈmaɪndz mi əv ə ˈkeɪˌdrɑːmə/",
+          "pr": "잇 리마인즈 미 어버 케이 드라마",
+          "tip": "'remind A of B'는 'A에게 B를 떠올리게 하다'라는 필수 일상 표현이에요.",
+          "as": 0.05,
+          "ae": 1.945,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.905,
+              "en": "It reminds me of a K-drama."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마에서는 뭘 하죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4199.3,
+          "e": 4204.56,
+          "text": "What do they do on K-drama?",
+          "ipa": "/wʌt də ðeɪ duː ɑːn ˈkeɪˌdrɑːmə/",
+          "pr": "와더 데이 두 온 케이 드라마?",
+          "tip": "'What do'가 빠르게 발음되면 't'가 약화되어 '와더/와러'처럼 들려요.",
+          "as": 2.258,
+          "ae": 3.816,
+          "blocks": [
+            {
+              "as": 2.268,
+              "ae": 3.776,
+              "en": "What do they do on K-drama?"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 한국 드라마 보면 항상 슬픔을 술로 달래는 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4201.06,
+          "e": 4209.36,
+          "text": "Mm, we feel like in K-dramas they're always drinking their sorrows.",
+          "ipa": "/m̩ wi fiːl laɪk ɪn ˈkeɪˌdrɑːməz ðer ˈɔːlweɪz ˈdrɪŋkɪŋ ðer ˈsɑːroʊz/",
+          "pr": "음, 위 필 라이킨 케이 드라마즈 데어 올웨이즈 드링킹 데어 서로우즈",
+          "tip": "'feel like + 절'은 '~인 것 같다'로 감상이나 생각을 말할 때 아주 유용해요.",
+          "as": 4.13,
+          "ae": 8.275,
+          "blocks": [
+            {
+              "as": 4.14,
+              "ae": 5.386,
+              "en": "Mm, we feel like"
+            },
+            {
+              "as": 5.387,
+              "ae": 7.348,
+              "en": "in K-dramas they're always drinking"
+            },
+            {
+              "as": 7.349,
+              "ae": 8.235,
+              "en": "their sorrows."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 소주로 슬픔을 달래잖아요. 그걸 위해 건배!",
+          "vid": "VxeHfel7hgw",
+          "s": 4208.66,
+          "e": 4213.83,
+          "text": "They're always drowning their sadness in soju. Cheers to that.",
+          "ipa": "/ðer ˈɔːlweɪz ˈdraʊnɪŋ ðer ˈsædnəs ɪn ˈsoʊdʒuː | tʃɪrz tə ðæt/",
+          "pr": "데어 올웨이즈 드라우닝 데어 새드너스 인 소주. 치얼스 터 댓",
+          "tip": "'drown one's sadness in ~'는 '~로 슬픔을 달래다'라는 관용 표현이에요.",
+          "as": 8.57,
+          "ae": 12.615,
+          "blocks": [
+            {
+              "as": 8.58,
+              "ae": 10.463,
+              "en": "They're always drowning their sadness"
+            },
+            {
+              "as": 10.464,
+              "ae": 11.22,
+              "en": "in soju."
+            },
+            {
+              "as": 11.502,
+              "ae": 12.575,
+              "en": "Cheers to that."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배. 한국은 대부분의 곳에서 술을 마실 때 안주를 같이 시키는 게 신기한 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4211.22,
+          "e": 4222.78,
+          "text": "Cheers. I think it's interesting how in Korea, most places you order food while you drink.",
+          "ipa": "/tʃɪrz | aɪ θɪŋk ɪts ˈɪntrəstɪŋ haʊ ɪn kəˈriːə moʊst ˈpleɪsɪz juː ˈɔːrdər fuːd waɪl juː drɪŋk/",
+          "pr": "치얼스. 아이 띵킷츠 인터레스팅 하우 인 코리아 모우스트 플레이시즈 유 오더 푸드 와일 유 드링크",
+          "tip": "'I think it's interesting how ~'는 '~한 점이 흥미롭다'로 문화 차이를 말할 때 좋아요.",
+          "as": 12.914,
+          "ae": 18.721,
+          "blocks": [
+            {
+              "as": 12.924,
+              "ae": 13.864,
+              "en": "Cheers."
+            },
+            {
+              "as": 14.147,
+              "ae": 14.857,
+              "en": "I think it's interesting how"
+            },
+            {
+              "as": 14.858,
+              "ae": 16.139,
+              "en": "in Korea,"
+            },
+            {
+              "as": 16.471,
+              "ae": 17.845,
+              "en": "most places you order food"
+            },
+            {
+              "as": 17.846,
+              "ae": 18.681,
+              "en": "while you drink."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 어떤 술집은 술을 마시려면 안주를 꼭 시켜야 하기도 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4222.08,
+          "e": 4227.46,
+          "text": "And some bars even require that you order food if you're going to have a drink.",
+          "ipa": "/ən sʌm bɑːrz ˈiːvən rɪˈkwaɪər ðæt juː ˈɔːrdər fuːd ɪf jər ˈɡoʊɪŋ tə hæv ə drɪŋk/",
+          "pr": "앤 섬 바즈 이븐 리콰이어 댓 유 오더 푸드 이프 여 거너 해버 드링크",
+          "tip": "'require that + 주어 + 동사원형'은 '~할 것을 요구하다'라는 격식 있는 구문이에요.",
+          "as": 19.034,
+          "ae": 22.842,
+          "blocks": [
+            {
+              "as": 19.044,
+              "ae": 20.677,
+              "en": "And some bars even require"
+            },
+            {
+              "as": 20.678,
+              "ae": 21.508,
+              "en": "that you order food"
+            },
+            {
+              "as": 21.51,
+              "ae": 21.94,
+              "en": "if you're going"
+            },
+            {
+              "as": 21.941,
+              "ae": 22.802,
+              "en": "to have a drink."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 바에 가면 진짜 술만 마시러 가거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4226.76,
+          "e": 4235.04,
+          "text": "In the US, when we go to a bar, we're there to drink.",
+          "ipa": "/ɪn ðə juːˈes | wen wi ɡoʊ tə ə bɑːr | wɪr ðer tə drɪŋk/",
+          "pr": "인 더 유에스, 웬 위 고우 터어 바, 위어 데어 터 드링크",
+          "tip": "'be there to + 동사'는 '~하러 그곳에 가 있다'라는 간결한 목적 표현이에요.",
+          "as": 23.138,
+          "ae": 26.471,
+          "blocks": [
+            {
+              "as": 23.148,
+              "ae": 23.959,
+              "en": "In the US,"
+            },
+            {
+              "as": 23.971,
+              "ae": 24.456,
+              "en": "when we go"
+            },
+            {
+              "as": 24.457,
+              "ae": 25.201,
+              "en": "to a bar,"
+            },
+            {
+              "as": 25.37,
+              "ae": 26.43,
+              "en": "we're there to drink."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 맥주나 샷만 시키고 그게 끝이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4231.22,
+          "e": 4235.65,
+          "text": "You just get beer or shots, and that's it.",
+          "ipa": "/juː dʒʌst ɡet bɪr ɔːr ʃɑːts | ən ðæts ɪt/",
+          "pr": "유 저스트 겟 비어 오어 샷츠, 앤 댓츠 잇",
+          "tip": "문장 끝에 'and that's it'을 붙이면 '그게 다예요'라는 뉘앙스를 살릴 수 있어요.",
+          "as": 26.762,
+          "ae": 29.145,
+          "blocks": [
+            {
+              "as": 26.772,
+              "ae": 28.311,
+              "en": "You just get beer or shots,"
+            },
+            {
+              "as": 28.313,
+              "ae": 29.104,
+              "en": "and that's it."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "뭐랄까, 음식은 딱히 많이 시키지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4234.95,
+          "e": 4237.76,
+          "text": "Like, you don't really order food too much.",
+          "ipa": "/laɪk | juː doʊnt ˈrɪəli ˈɔːrdər fuːd tuː mʌtʃ/",
+          "pr": "라잌, 유 돈 리얼리 오더 푸드 투 머치",
+          "tip": "회화 시작에 쓰는 'Like'는 '말하자면, 그러니까' 같은 자연스러운 추임새예요.",
+          "as": 29.45,
+          "ae": 31.932,
+          "blocks": [
+            {
+              "as": 29.46,
+              "ae": 31.206,
+              "en": "Like, you don't really order food"
+            },
+            {
+              "as": 31.207,
+              "ae": 31.892,
+              "en": "too much."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시킬 순 있지만 꼭 시킬 필요는 없어요. 짠! 건배! 우후!",
+          "vid": "VxeHfel7hgw",
+          "s": 4237.06,
+          "e": 4247.52,
+          "text": "You can, but you don't have to. Cheers. Cheers. Woohoo!",
+          "ipa": "/juː kæn | bʌt juː doʊnt ˈhæf tuː | tʃɪrz | tʃɪrz | ˈwuːhuː/",
+          "pr": "유 캔, 벗 유 돈 해프 투. 치얼스, 치얼스, 우후!",
+          "tip": "'have to'가 'don't have to'처럼 쓰일 땐 'v'가 무성음화돼 '해프 투'로 발음돼요.",
+          "as": 32.234,
+          "ae": 37.741,
+          "blocks": [
+            {
+              "as": 32.244,
+              "ae": 33.071,
+              "en": "You can,"
+            },
+            {
+              "as": 33.191,
+              "ae": 34.246,
+              "en": "but you don't have to."
+            },
+            {
+              "as": 34.529,
+              "ae": 35.459,
+              "en": "Cheers."
+            },
+            {
+              "as": 35.741,
+              "ae": 36.671,
+              "en": "Cheers."
+            },
+            {
+              "as": 36.954,
+              "ae": 37.701,
+              "en": "Woohoo!"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 거 마시니까 온몸에 전율이 오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4244.42,
+          "e": 4250.16,
+          "text": "That one gave me chills.",
+          "ipa": "/ðæt wʌn ɡeɪv mi tʃɪlz/",
+          "pr": "댓 원 게이브 미 칠즈",
+          "tip": "'give someone chills'는 술이 독하거나 감동적일 때 '소름 돋게 하다'란 뜻이에요.",
+          "as": 38.042,
+          "ae": 39.575,
+          "blocks": [
+            {
+              "as": 38.052,
+              "ae": 39.534,
+              "en": "That one gave me chills."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카메라맨 얼굴이 빨개지고 있어요. 괜찮으세요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4246.82,
+          "e": 4255.48,
+          "text": "The cameraman's face is turning red. Are you okay?",
+          "ipa": "/ðə ˈkæmrəmænz feɪs ɪz ˈtɜːrnɪŋ red | ɑːr juː oʊˈkeɪ/",
+          "pr": "더 카메라맨즈 페이스 이즈 터닝 레드. 아 유 오케이?",
+          "tip": "'turn + 색깔/형용사'는 얼굴빛이나 상태가 '~하게 변하다'라고 쓸 때 딱 좋아요.",
+          "as": 39.914,
+          "ae": 43.184,
+          "blocks": [
+            {
+              "as": 39.924,
+              "ae": 42.139,
+              "en": "The cameraman's face is turning red."
+            },
+            {
+              "as": 42.421,
+              "ae": 43.144,
+              "en": "Are you okay?"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가봅시다! 오늘의 마지막 코스예요. 우리 볼링 치러 왔어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 4251.54,
+          "e": 4259.9,
+          "text": "Let's go. Last stop of the day. We're bowling, baby.",
+          "ipa": "/lets ɡoʊ | læst stɑːp əv ðə deɪ | wɪr ˈboʊlɪŋ ˈbeɪbi/",
+          "pr": "렛츠 고우. 라스트 스탑 어브 더 데이. 위어 볼링, 베이비",
+          "tip": "'Last stop of the day'는 하루 투어의 '마지막 코스'를 멋지게 표현한 말이에요.",
+          "as": 43.49,
+          "ae": 47.322,
+          "blocks": [
+            {
+              "as": 43.5,
+              "ae": 44.24,
+              "en": "Let's go."
+            },
+            {
+              "as": 44.522,
+              "ae": 45.765,
+              "en": "Last stop of the day."
+            },
+            {
+              "as": 46.047,
+              "ae": 47.282,
+              "en": "We're bowling, baby."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 재미있어 보여요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4259.2,
+          "e": 4263.33,
+          "text": "It looks really fun.",
+          "ipa": "/ɪt lʊks ˈrɪəli fʌn/",
+          "pr": "잇 룩스 리얼리 펀",
+          "tip": "'It looks + 형용사'는 겉보기에 '~해 보인다'라고 감탄할 때 가장 많이 써요.",
+          "as": 47.618,
+          "ae": 49.138,
+          "blocks": [
+            {
+              "as": 47.628,
+              "ae": 49.098,
+              "en": "It looks really fun."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "번쩍이는 조명에 음악도 나오고, 여기 사람도 꽤 많네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4262.63,
+          "e": 4270.69,
+          "text": "They have strobe lights, music, and there's actually quite a lot of people here.",
+          "ipa": "/ðeɪ hæv ˈstroʊb laɪts | ˈmjuːzɪk | ən ðerz ˈæktʃuəli kwaɪt ə lɑːt əv ˈpiːpəl hɪr/",
+          "pr": "데이 해브 스트로브 라이츠, 뮤직, 앤 데어즈 액추얼리 콰이어 라러브 피플 히어",
+          "tip": "'quite a lot of'는 '콰이어 라러브'처럼 연음되며 '생각보다 꽤 많은'을 뜻해요.",
+          "as": 49.49,
+          "ae": 53.985,
+          "blocks": [
+            {
+              "as": 49.5,
+              "ae": 51.279,
+              "en": "They have strobe lights, music,"
+            },
+            {
+              "as": 51.297,
+              "ae": 53.158,
+              "en": "and there's actually quite a lot"
+            },
+            {
+              "as": 53.159,
+              "ae": 53.945,
+              "en": "of people here."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링 안 친 지 진짜 오래돼서 자신은 없지만 최선을 다해볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4269.99,
+          "e": 4277.78,
+          "text": "I haven't bowled in ages, so I'm not too confident, but I'll try my best.",
+          "ipa": "/aɪ ˈhævənt boʊld ɪn ˈeɪdʒɪz | soʊ aɪm nɑːt tuː ˈkɑːnfɪdənt | bʌt aɪl traɪ maɪ best/",
+          "pr": "아이 해븐트 볼드 인 에이지즈, 소우 아임 낫 투 컨피던트, 버라일 트라이 마이 베스트",
+          "tip": "'in ages'는 '아주 오랫동안'이라는 뜻으로 'haven't p.p. in ages'로 자주 써요.",
+          "as": 54.29,
+          "ae": 58.922,
+          "blocks": [
+            {
+              "as": 54.3,
+              "ae": 55.74,
+              "en": "I haven't bowled in ages,"
+            },
+            {
+              "as": 55.785,
+              "ae": 57.242,
+              "en": "so I'm not too confident,"
+            },
+            {
+              "as": 57.26,
+              "ae": 58.882,
+              "en": "but I'll try my best."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링화가 얼마나 요란하게 생겼는지 볼 때마다 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4277.08,
+          "e": 4279.63,
+          "text": "I always love how crazy bowling shoes look.",
+          "ipa": "/aɪ ˈɔːlweɪz lʌv haʊ ˈkreɪzi ˈboʊlɪŋ ʃuːz lʊk/",
+          "pr": "아이 올웨이즈 러브 하우 크레이지 볼링 슈즈 룩",
+          "tip": "'love how + 형용사 + 주어 + 동사'는 '주어가 얼마나 ~한지 정말 좋다'라는 감탄이에요.",
+          "as": 59.234,
+          "ae": 61.879,
+          "blocks": [
+            {
+              "as": 59.244,
+              "ae": 60.79,
+              "en": "I always love how crazy"
+            },
+            {
+              "as": 60.791,
+              "ae": 61.839,
+              "en": "bowling shoes look."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 신발이 찍찍이(벨크로) 신발이라는 게 좀 웃기면서도 귀엽네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4278.93,
+          "e": 4286.12,
+          "text": "It's kind of funny and cute that these are Velcro shoes.",
+          "ipa": "/ɪts ˈkaɪndə ˈfʌni ən kjuːt ðæt ðiːz ɑːr ˈvelkroʊ ʃuːz/",
+          "pr": "잇츠 카인다 퍼니 앤 큐트 댓 디즈 아 벨크로 슈즈",
+          "tip": "'kind of'는 '카인다'로 축약되며 '좀, 약간'이라는 부드러운 느낌을 더해줘요.",
+          "as": 62.186,
+          "ae": 65.256,
+          "blocks": [
+            {
+              "as": 62.196,
+              "ae": 63.167,
+              "en": "It's kind of funny"
+            },
+            {
+              "as": 63.168,
+              "ae": 65.216,
+              "en": "and cute that these are Velcro shoes."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다시 어린아이가 된 것 같은 기분이 들어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4285.42,
+          "e": 4289.05,
+          "text": "I feel like I'm a child again.",
+          "ipa": "/aɪ fiːl laɪk aɪm ə tʃaɪld əˈɡen/",
+          "pr": "아이 필 라이카임 어 차일드 어겐",
+          "tip": "'feel like'와 'I'm'이 이어질 때 '라이카임'처럼 자연스럽게 연음해 보세요.",
+          "as": 65.57,
+          "ae": 67.627,
+          "blocks": [
+            {
+              "as": 65.58,
+              "ae": 67.587,
+              "en": "I feel like I'm a child again."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 내 볼링공을 골라봅시다.",
+          "vid": "VxeHfel7hgw",
+          "s": 4288.35,
+          "e": 4291.39,
+          "text": "Let's pick out my bowling ball.",
+          "ipa": "/lets pɪk aʊt maɪ ˈboʊlɪŋ bɔːl/",
+          "pr": "렛츠 피카웃 마이 볼링 볼",
+          "tip": "'pick out'은 여러 개 중에서 '하나를 고르다'라는 뜻으로 '피카웃'으로 연음돼요.",
+          "as": 67.922,
+          "ae": 69.517,
+          "blocks": [
+            {
+              "as": 67.932,
+              "ae": 69.477,
+              "en": "Let's pick out my bowling ball."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 구멍이 엄청 넓네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4290.69,
+          "e": 4294.39,
+          "text": "Wow, they're so wide.",
+          "ipa": "/waʊ ðɛr soʊ waɪd/",
+          "pr": "와우, 데어 쏘 와이드.",
+          "tip": "'they're'는 약하게 '데어'로 발음하고 'so'로 강조감을 살려 말해요.",
+          "as": 69.818,
+          "ae": 71.775,
+          "blocks": [
+            {
+              "as": 69.828,
+              "ae": 71.736,
+              "en": "Wow, they're so wide."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "손이 커야겠는데요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4293.69,
+          "e": 4296.09,
+          "text": "You need big hands.",
+          "ipa": "/ju nid bɪɡ hændz/",
+          "pr": "유 니드 빅 핸즈.",
+          "tip": "'You'는 일반인 주어 '누구나 ~해야 한다'는 뜻으로 일상에서 자주 써요.",
+          "as": 72.074,
+          "ae": 73.419,
+          "blocks": [
+            {
+              "as": 72.084,
+              "ae": 73.379,
+              "en": "You need big hands."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 이게 훨씬 낫네요. 느낌 좋아요. 좀 녹슬긴 했지만요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4295.39,
+          "e": 4306.93,
+          "text": "Oh, this is better. This feels good. A little rusty.",
+          "ipa": "/oʊ ðɪs ɪz ˈbɛtər | ðɪs filz ɡʊd | ə ˈlɪtəl ˈrʌsti/",
+          "pr": "오, 디씨즈 베러. 디스 필즈 굿. 어 리를 러스티.",
+          "tip": "'better'와 'little'의 t가 모두 유성음 사이에서 플랩T '러/를'로 약화돼요.",
+          "as": 73.946,
+          "ae": 78.154,
+          "blocks": [
+            {
+              "as": 73.956,
+              "ae": 75.396,
+              "en": "Oh, this is better."
+            },
+            {
+              "as": 75.678,
+              "ae": 76.659,
+              "en": "This feels good."
+            },
+            {
+              "as": 76.941,
+              "ae": 78.114,
+              "en": "A little rusty."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "첫 투구는 거터볼이었지만, 다음엔 스트라이크 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4306.23,
+          "e": 4313.48,
+          "text": "First throw was a gutter ball, but my next throw will be a strike.",
+          "ipa": "/ˈfɜrst θroʊ wəz ə ˈɡʌtər bɔl | bət maɪ nɛkst θroʊ wɪl bi ə straɪk/",
+          "pr": "퍼스트 쓰로우 워저 거러 볼, 벗 마이 넥스트 쓰로우 윌 비어 스트라이크.",
+          "tip": "'was a'는 '워저', 'gutter'의 tt는 플랩T로 '거러'처럼 부드럽게 이어져요.",
+          "as": 78.458,
+          "ae": 82.053,
+          "blocks": [
+            {
+              "as": 78.468,
+              "ae": 80.058,
+              "en": "First throw was a gutter ball,"
+            },
+            {
+              "as": 80.203,
+              "ae": 82.013,
+              "en": "but my next throw will be a strike."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋았어. 그 친구가 날 이기는 건 뭐 괜찮아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4320.18,
+          "e": 4331.55,
+          "text": "Yes. Wow. I can live if she beats me.",
+          "ipa": "/jɛs | waʊ | aɪ kən lɪv ɪf ʃi bits mi/",
+          "pr": "예스. 와우. 아이 컨 리브 이프 쉬 비츠 미.",
+          "tip": "'I can live (with it)'은 '그 정도면 괜찮다/참을 만하다'라는 구어체 표현이에요.",
+          "as": 82.346,
+          "ae": 85.941,
+          "blocks": [
+            {
+              "as": 82.356,
+              "ae": 83.046,
+              "en": "Yes."
+            },
+            {
+              "as": 83.329,
+              "ae": 83.984,
+              "en": "Wow."
+            },
+            {
+              "as": 84.266,
+              "ae": 84.952,
+              "en": "I can live"
+            },
+            {
+              "as": 84.953,
+              "ae": 85.901,
+              "en": "if she beats me."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 카메라맨한테 지면 진짜 자존심 상할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4330.85,
+          "e": 4336.71,
+          "text": "If the cameraman beats me, that's going to be rough.",
+          "ipa": "/ɪf ðə ˈkæmrəmæn bits mi | ðæts ˈɡoʊɪŋ tə bi rʌf/",
+          "pr": "이프 더 카메라맨 비츠 미, 댓츠 거너 비 러프.",
+          "tip": "'going to'는 회화에서 '거너(gonna)'로 줄어 '댓츠 거너 비'로 연결돼요.",
+          "as": 86.234,
+          "ae": 89.454,
+          "blocks": [
+            {
+              "as": 86.244,
+              "ae": 87.909,
+              "en": "If the cameraman beats me,"
+            },
+            {
+              "as": 88.117,
+              "ae": 89.414,
+              "en": "that's going to be rough."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 저한테 최고의 동기부여네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4336.01,
+          "e": 4336.46,
+          "text": "This is my best motivator.",
+          "ipa": "/ðɪs ɪz maɪ bɛst ˈmoʊtəˌveɪtər/",
+          "pr": "디씨즈 마이 베스트 모러베이러.",
+          "tip": "'motivator'의 두 't'가 모음 사이에서 약해져 '모러베이러'처럼 부드럽게 들려요.",
+          "as": 89.762,
+          "ae": 91.595,
+          "blocks": [
+            {
+              "as": 89.772,
+              "ae": 91.555,
+              "en": "This is my best motivator."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무조건 이겨야겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4335.76,
+          "e": 4339.8,
+          "text": "I got to beat him.",
+          "ipa": "/aɪ ˈɡɑtə ˈbit ɪm/",
+          "pr": "아이 가러 비림.",
+          "tip": "'got to'는 '가러', 'beat him'은 'h'가 탈락하고 플랩T가 적용돼 '비림'으로 이어져요.",
+          "as": 91.898,
+          "ae": 93.118,
+          "blocks": [
+            {
+              "as": 91.908,
+              "ae": 93.078,
+              "en": "I got to beat him."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이 방법 안 통하니까 할머니 스타일로 갈게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4339.22,
+          "e": 4345.48,
+          "text": "Okay, I'll do granny style 'cause this ain't working.",
+          "ipa": "/oʊˈkeɪ | aɪl du ˈɡræni staɪl kəz ðɪs eɪnt ˈwɜrkɪŋ/",
+          "pr": "오케이, 아일 두 그래니 스타일 커즈 디스 에인트 워킹.",
+          "tip": "'granny style'은 두 손으로 가랑이 사이에서 굴리는 볼링 자세를 뜻하는 구어예요.",
+          "as": 93.77,
+          "ae": 97.24,
+          "blocks": [
+            {
+              "as": 93.78,
+              "ae": 96.238,
+              "en": "Okay, I'll do granny style 'cause"
+            },
+            {
+              "as": 96.239,
+              "ae": 97.2,
+              "en": "this ain't working."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 스페어 여왕인데, 스트라이크는 도통 안 나오네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4345.38,
+          "e": 4353.12,
+          "text": "I'm like the spare queen tonight, but I can't get a dang strike.",
+          "ipa": "/aɪm laɪk ðə spɛr kwin təˈnaɪt | bət aɪ kænt ɡɛt ə dæŋ straɪk/",
+          "pr": "아임 라이크 더 스페어 퀸 투나잇, 벗 아이 캔트 게러 댕 스트라이크.",
+          "tip": "'get a'는 '게러'로 연음되고 'dang'은 'damn'을 순화한 친근한 강조어예요.",
+          "as": 97.538,
+          "ae": 101.046,
+          "blocks": [
+            {
+              "as": 97.548,
+              "ae": 99.172,
+              "en": "I'm like the spare queen tonight,"
+            },
+            {
+              "as": 99.183,
+              "ae": 101.006,
+              "en": "but I can't get a dang strike."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분 먼저 치시게 비켜드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4350.82,
+          "e": 4356.92,
+          "text": "I'm going to let this guy go.",
+          "ipa": "/aɪm ˈɡoʊɪŋ tə lɛt ðɪs ɡaɪ ɡoʊ/",
+          "pr": "아임 거너 렛 디스 가이 고우.",
+          "tip": "'let + 목적어 + 동사원형'으로 옆 레인 사람이 먼저 치도록 양보할 때 써요.",
+          "as": 101.354,
+          "ae": 103.012,
+          "blocks": [
+            {
+              "as": 101.364,
+              "ae": 102.972,
+              "en": "I'm going to let this guy go."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 하나가 더 남아있죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4352.42,
+          "e": 4356.92,
+          "text": "Why is there one more?",
+          "ipa": "/waɪ ɪz ðɛr wʌn mɔr/",
+          "pr": "와이즈 데어 원 모어?",
+          "tip": "'Why is'가 자연스레 '와이즈'로 이어지며, 'one more'에 강세를 둬 의문을 표현해요.",
+          "as": 103.322,
+          "ae": 104.53,
+          "blocks": [
+            {
+              "as": 103.332,
+              "ae": 104.49,
+              "en": "Why is there one more?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 독하시네요. 좋아요, 인정할게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4361.38,
+          "e": 4368.08,
+          "text": "You're so spicy. Fair, baby. Fair.",
+          "ipa": "/jʊr soʊ ˈspaɪsi | fɛr ˈbeɪbi | fɛr/",
+          "pr": "유어 쏘 스파이시. 페어, 베이비. 페어.",
+          "tip": "'spicy'는 구어에서 '짓궂다/매섭다'라는 뜻으로, 유쾌한 장난을 칠 때 써요.",
+          "as": 105.194,
+          "ae": 108.689,
+          "blocks": [
+            {
+              "as": 105.204,
+              "ae": 106.482,
+              "en": "You're so spicy."
+            },
+            {
+              "as": 106.764,
+              "ae": 107.732,
+              "en": "Fair, baby."
+            },
+            {
+              "as": 108.014,
+              "ae": 108.649,
+              "en": "Fair."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이럴 확률이 얼마나 될까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4366.58,
+          "e": 4371.27,
+          "text": "What are the chances of that?",
+          "ipa": "/wʌt ər ðə ˈtʃænsəz əv ðæt/",
+          "pr": "와러 더 챈시즈 어브 댓?",
+          "tip": "'What are'가 플랩T로 '와러'로 발음되며, '그럴 확률이 얼마나 될까?'라는 관용구예요.",
+          "as": 108.986,
+          "ae": 110.369,
+          "blocks": [
+            {
+              "as": 108.996,
+              "ae": 110.329,
+              "en": "What are the chances of that?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "비겼어요. 다시는 볼링 안 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4370.57,
+          "e": 4377.56,
+          "text": "We tied. I'm never taking bowling again.",
+          "ipa": "/wi taɪd | aɪm ˈnɛvər ˈteɪkɪŋ ˈboʊlɪŋ əˈɡɛn/",
+          "pr": "위 타이드. 아임 네버 테이킹 볼링 어겐.",
+          "tip": "'tie'는 동사로 '비기다/동점이 되다'라는 뜻이며, 과장된 농담으로 여운을 줘요.",
+          "as": 110.858,
+          "ae": 113.878,
+          "blocks": [
+            {
+              "as": 110.868,
+              "ae": 111.646,
+              "en": "We tied."
+            },
+            {
+              "as": 111.928,
+              "ae": 113.838,
+              "en": "I'm never taking bowling again."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 취침 시간이 지나서, 이제 버스 타고 집에 가고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4378.5,
+          "e": 4386.24,
+          "text": "It's past my bedtime, so we're taking a bus home.",
+          "ipa": "/ɪts pæst maɪ ˈbɛdˌtaɪm | soʊ wɪr ˈteɪkɪŋ ə bʌs hoʊm/",
+          "pr": "이츠 패스트 마이 베드타임, 쏘 위어 테이킹 어 버스 홈.",
+          "tip": "'take a bus home'처럼 'home'은 부사이므로 앞에 전치사 'to'를 쓰지 않아요.",
+          "as": 114.17,
+          "ae": 117.128,
+          "blocks": [
+            {
+              "as": 114.18,
+              "ae": 115.554,
+              "en": "It's past my bedtime,"
+            },
+            {
+              "as": 115.565,
+              "ae": 117.088,
+              "en": "so we're taking a bus home."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 집에 도착해서 이제 잘 준비 다 됐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4386.66,
+          "e": 4391.88,
+          "text": "I just got home and am ready to go to bed.",
+          "ipa": "/aɪ dʒʌst ɡɑt hoʊm ənd æm ˈrɛdi tə ɡoʊ tə bɛd/",
+          "pr": "아이 저스트 갓 홈 앤 앰 레디 러 고우 러 베드.",
+          "tip": "'ready to go to bed'에서 'to'들이 연속으로 약화되어 '레디 러 고우 러'처럼 들려요.",
+          "as": 117.434,
+          "ae": 119.904,
+          "blocks": [
+            {
+              "as": 117.444,
+              "ae": 118.454,
+              "en": "I just got home"
+            },
+            {
+              "as": 118.479,
+              "ae": 119.102,
+              "en": "and am ready"
+            },
+            {
+              "as": 119.103,
+              "ae": 119.864,
+              "en": "to go to bed."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 평소에는 잘 안 하던 것들을 정말 많이 해봤네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4391.18,
+          "e": 4397.29,
+          "text": "I did a lot of things today that I don't normally do.",
+          "ipa": "/aɪ dɪd ə lɑt əv θɪŋz təˈdeɪ ðæt aɪ doʊnt ˈnɔrməli du/",
+          "pr": "아이 디더 라러브 씽즈 투데이 댓 아이 돈 노멀리 두.",
+          "tip": "'did a lot of'는 '디더 라러브'로 부드럽게 뭉개져 원어민 리듬감이 살아나요.",
+          "as": 120.218,
+          "ae": 123.013,
+          "blocks": [
+            {
+              "as": 120.228,
+              "ae": 121.249,
+              "en": "I did a lot of things"
+            },
+            {
+              "as": 121.25,
+              "ae": 122.973,
+              "en": "today that I don't normally do."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 이렇게 즐거운 하루를 계획해 주셔서 정말 감사해요. 다들 잘 자요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4396.59,
+          "e": 4403.37,
+          "text": "Thank you so much for planning such a fun day for me today. Good night, everyone.",
+          "ipa": "/θæŋk ju soʊ mʌtʃ fər ˈplænɪŋ sʌtʃ ə fʌn deɪ fər mi təˈdeɪ | ɡʊd naɪt ˈɛvriˌwʌn/",
+          "pr": "땡큐 쏘 머치 포 플래닝 서처 펀 데이 포 미 투데이. 굿나잇 에브리원.",
+          "tip": "'Thank you for + -ing'으로 감사 이유를 말하고, 'such a'는 '서처'로 연음해요.",
+          "as": 123.314,
+          "ae": 127.822,
+          "blocks": [
+            {
+              "as": 123.324,
+              "ae": 124.42,
+              "en": "Thank you so much"
+            },
+            {
+              "as": 124.421,
+              "ae": 125.457,
+              "en": "for planning such a fun"
+            },
+            {
+              "as": 125.458,
+              "ae": 126.314,
+              "en": "day for me today."
+            },
+            {
+              "as": 126.597,
+              "ae": 127.782,
+              "en": "Good night, everyone."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 중대 발표가 있어요. 제가...",
+          "vid": "VxeHfel7hgw",
+          "s": 4402.67,
+          "e": 4407.12,
+          "text": "I have big news. I...",
+          "ipa": "/aɪ hæv bɪɡ nuz | aɪ/",
+          "pr": "아이 해브 빅 뉴스. 아이...",
+          "tip": "'news'는 셀 수 없는 명사라 항상 단수 취급하며 'a'를 붙이지 않고 'big news'로 써요.",
+          "as": 128.114,
+          "ae": 130.197,
+          "blocks": [
+            {
+              "as": 128.124,
+              "ae": 129.377,
+              "en": "I have big news."
+            },
+            {
+              "as": 129.659,
+              "ae": 130.157,
+              "en": "I..."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly_19_ja.mp3",
+      "audioDuration": 192.07,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마가 떠오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4196.5,
+          "e": 4201.76,
+          "text": "韓国ドラマを思い出しますね。",
+          "ipa": "かんこく どらま を おもいだします ね。",
+          "pr": "칸코쿠 도라마오 오모이다시마스 네",
+          "tip": "'思い出す(おもいだす)'는 '떠올리다, 생각나다'라는 뜻의 자주 쓰는 동사예요.",
+          "as": 0.113,
+          "ae": 2.245,
+          "blocks": [
+            {
+              "as": 0.113,
+              "ae": 2.245,
+              "en": "韓国ドラマを思い出しますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마에서는 뭘 하죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4199.3,
+          "e": 4204.56,
+          "text": "韓国ドラマでは何をするんですか。",
+          "ipa": "かんこく どらま では なに を する ん です か。",
+          "pr": "칸코쿠 도라마데와 나니오 스룬데스카",
+          "tip": "'〜んですか'를 붙이면 상대방에게 설명이나 이유를 부드럽게 물어보는 느낌이 나요.",
+          "as": 3.075,
+          "ae": 5.607,
+          "blocks": [
+            {
+              "as": 3.075,
+              "ae": 5.607,
+              "en": "韓国ドラマでは何をするんですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 한국 드라마 보면 항상 슬픔을 술로 달래는 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4201.06,
+          "e": 4209.36,
+          "text": "そうですね、韓国ドラマだといつも悲しみを紛らわすようにお酒を飲んでいますよね。",
+          "ipa": "そう です ね、かんこく どらま だ と いつも かなしみ を まぎらわす よう に おさけ を のんで います よ ね。",
+          "pr": "소오데스 네, 칸코쿠 도라마 다토 이츠모 카나시미오 마기라와스 요오니 오사케오 논데이마스 요네",
+          "tip": "'〜ように飲む'는 '~하듯이 마시다'로 목적이나 비유를 나타낼 때 자연스러워요.",
+          "as": 6.435,
+          "ae": 12.517,
+          "blocks": [
+            {
+              "as": 6.445,
+              "ae": 7.31,
+              "en": "そうですね、"
+            },
+            {
+              "as": 7.542,
+              "ae": 9.821,
+              "en": "韓国ドラマだといつも悲しみを"
+            },
+            {
+              "as": 9.824,
+              "ae": 12.477,
+              "en": "紛らわすようにお酒を飲んでいますよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 소주로 슬픔을 달래잖아요. 그걸 위해 건배!",
+          "vid": "VxeHfel7hgw",
+          "s": 4208.66,
+          "e": 4213.83,
+          "text": "いつも焼酎で悲しみを忘れているんですよね。それに乾杯！",
+          "ipa": "いつも しょうちゅう で かなしみ を わすれて いる ん です よ ね。それ に かんぱい！",
+          "pr": "이츠모 쇼오츄우데 카나시미오 와스레테 이룬데스 요네. 소레니 칸파이",
+          "tip": "'それに乾杯'는 '그것을 위해 건배(Cheers to that)'를 그대로 옮긴 자연스러운 표현이에요.",
+          "as": 13.347,
+          "ae": 18.642,
+          "blocks": [
+            {
+              "as": 13.357,
+              "ae": 15.153,
+              "en": "いつも焼酎で悲しみを"
+            },
+            {
+              "as": 15.154,
+              "ae": 16.622,
+              "en": "忘れているんですよね。"
+            },
+            {
+              "as": 17.429,
+              "ae": 18.602,
+              "en": "それに乾杯！"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배. 한국은 대부분의 곳에서 술을 마실 때 안주를 같이 시키는 게 신기한 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4211.22,
+          "e": 4222.78,
+          "text": "乾杯。韓国ではほとんどのお店でお酒を飲みながら料理を注文するのが面白いですね。",
+          "ipa": "かんぱい。かんこく で は ほとんど の おみせ で おさけ を のみながら りょうり を ちゅうもん する の が おもしろい です ね。",
+          "pr": "칸파이. 칸코쿠데와 호톤도노 오미세데 오사케오 노미나가라 료오리오 츄우몬스루노가 오모시로이데스 네",
+          "tip": "'동사 ます형 + ながら'는 '~하면서'라는 동시 동작을 나타내는 필수 문형이에요.",
+          "as": 19.517,
+          "ae": 26.649,
+          "blocks": [
+            {
+              "as": 19.527,
+              "ae": 23.36,
+              "en": "乾杯。韓国ではほとんどのお店でお酒を"
+            },
+            {
+              "as": 23.361,
+              "ae": 26.609,
+              "en": "飲みながら料理を注文するのが面白いですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 어떤 술집은 술을 마시려면 안주를 꼭 시켜야 하기도 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4222.08,
+          "e": 4227.46,
+          "text": "それに、お酒を飲むなら料理の注文が必須というバーもありますよね。",
+          "ipa": "それ に、おさけ を のむ なら りょうり の ちゅうもん が ひっす と いう ばー も あります よ ね。",
+          "pr": "소레니, 오사케오 노무나라 료오리노 츄우몬가 히쓰토 이우 바아모 아리마스 요네",
+          "tip": "'〜なら'는 '~한다면'이라는 조건을 나타내며 앞 문장을 받아 설명할 때 자연스러워요.",
+          "as": 27.483,
+          "ae": 32.553,
+          "blocks": [
+            {
+              "as": 27.493,
+              "ae": 30.476,
+              "en": "それに、お酒を飲むなら料理の注文が"
+            },
+            {
+              "as": 30.477,
+              "ae": 32.513,
+              "en": "必須というバーもありますよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 바에 가면 진짜 술만 마시러 가거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4226.76,
+          "e": 4235.04,
+          "text": "アメリカでは、バーに行くときはお酒を飲むためだけに行きます。",
+          "ipa": "あめりか で は、ばー に いく とき は おさけ を のむ ため だけ に いきます。",
+          "pr": "아메리카데와, 바아니 이쿠 토키와 오사케오 노무 타메 다케니 이키마스",
+          "tip": "'〜ためだけに'는 '오직 ~하기 위해서만'이라는 뜻을 강조할 때 유용한 표현이에요.",
+          "as": 33.424,
+          "ae": 37.919,
+          "blocks": [
+            {
+              "as": 33.434,
+              "ae": 34.324,
+              "en": "アメリカでは、"
+            },
+            {
+              "as": 34.619,
+              "ae": 36.305,
+              "en": "バーに行くときはお酒を"
+            },
+            {
+              "as": 36.306,
+              "ae": 37.879,
+              "en": "飲むためだけに行きます。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 맥주나 샷만 시키고 그게 끝이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4231.22,
+          "e": 4235.65,
+          "text": "ただビールやショットを頼んで、それで終わりです。",
+          "ipa": "ただ びーる や しょっと を たのんで、それ で おわり です。",
+          "pr": "타다 비이루야 숏토오 타논데, 소레데 오와리데스",
+          "tip": "'それで終わりです'는 영어의 'and that's it'처럼 '그걸로 끝이에요'라는 뜻이에요.",
+          "as": 38.739,
+          "ae": 42.159,
+          "blocks": [
+            {
+              "as": 38.749,
+              "ae": 40.714,
+              "en": "ただビールやショットを頼んで、"
+            },
+            {
+              "as": 40.909,
+              "ae": 42.119,
+              "en": "それで終わりです。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "뭐랄까, 음식은 딱히 많이 시키지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4234.95,
+          "e": 4237.76,
+          "text": "なんていうか、あまり食べ物は注文しないんですよね。",
+          "ipa": "なんて いう か、あまり たべもの は ちゅうもん しない ん です よ ね。",
+          "pr": "난테 이우카, 아마리 타베모노와 츄우몬 시나인데스 요네",
+          "tip": "'なんていうか'는 영어의 'Like'처럼 말을 꺼내며 살짝 머뭇거릴 때 쓰는 추임새예요.",
+          "as": 42.987,
+          "ae": 46.969,
+          "blocks": [
+            {
+              "as": 42.997,
+              "ae": 43.937,
+              "en": "なんていうか、"
+            },
+            {
+              "as": 44.157,
+              "ae": 45.193,
+              "en": "あまり食べ物は"
+            },
+            {
+              "as": 45.194,
+              "ae": 46.929,
+              "en": "注文しないんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시킬 순 있지만 꼭 시킬 필요는 없어요. 짠! 건배! 우후!",
+          "vid": "VxeHfel7hgw",
+          "s": 4237.06,
+          "e": 4247.52,
+          "text": "頼んでもいいけど、必須ではないんです。乾杯、乾杯！イエーイ！",
+          "ipa": "たのんで も いい けど、ひっす で は ない ん です。かんぱい、かんぱい！いえーい！",
+          "pr": "타논데모 이이케도, 히쓰데와 나인데스. 칸파이, 칸파이! 이에에이!",
+          "tip": "'〜てもいいけど'는 '~해도 되지만'이라는 허가와 양보를 이어 말할 때 자주 써요.",
+          "as": 47.787,
+          "ae": 54.582,
+          "blocks": [
+            {
+              "as": 47.797,
+              "ae": 49.074,
+              "en": "頼んでもいいけど、"
+            },
+            {
+              "as": 49.257,
+              "ae": 52.987,
+              "en": "必須ではないんです。乾杯、乾杯！"
+            },
+            {
+              "as": 53.832,
+              "ae": 54.542,
+              "en": "イエーイ！"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 거 마시니까 온몸에 전율이 오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4244.42,
+          "e": 4250.16,
+          "text": "今のはゾクッときましたね。",
+          "ipa": "いま の は ぞくっと きました ね。",
+          "pr": "이마노와 조쿳토 키마시타 네",
+          "tip": "'ゾクッとくる'는 술이나 추위, 감동 등으로 몸이 '찌릿/오싹해지다'라는 의태어예요.",
+          "as": 55.456,
+          "ae": 57.351,
+          "blocks": [
+            {
+              "as": 55.456,
+              "ae": 57.351,
+              "en": "今のはゾクッときましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카메라맨 얼굴이 빨개지고 있어요. 괜찮으세요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4246.82,
+          "e": 4255.48,
+          "text": "カメラマンの顔が赤くなっていますよ。大丈夫ですか。",
+          "ipa": "かめらまん の かお が あかく なって います よ。だいじょうぶ です か。",
+          "pr": "카메라만노 카오가 아카쿠 낫테이마스 요. 다이죠오부데스카",
+          "tip": "'い형용사 어간 + く + なる'는 상태의 변화를 나타내며 진행형으로 자주 써요.",
+          "as": 58.179,
+          "ae": 62.811,
+          "blocks": [
+            {
+              "as": 58.189,
+              "ae": 59.385,
+              "en": "カメラマンの顔が"
+            },
+            {
+              "as": 59.386,
+              "ae": 60.754,
+              "en": "赤くなっていますよ。"
+            },
+            {
+              "as": 61.561,
+              "ae": 62.771,
+              "en": "大丈夫ですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가봅시다! 오늘의 마지막 코스예요. 우리 볼링 치러 왔어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 4251.54,
+          "e": 4259.9,
+          "text": "さあ、行きましょう。今日最後の目的地、ボウリングですよ！",
+          "ipa": "さあ、いきましょう。きょう さいご の もくてきち、ぼうりんぐ です よ！",
+          "pr": "사아, 이키마쇼오. 쿄오 사이고노 모쿠테키치, 보오린구데스 요",
+          "tip": "'〜ましょう'는 '같이 ~합시다'라는 청유형으로 브이로그 오프닝·전환에 자주 써요.",
+          "as": 63.627,
+          "ae": 68.734,
+          "blocks": [
+            {
+              "as": 63.637,
+              "ae": 64.989,
+              "en": "さあ、行きましょう。"
+            },
+            {
+              "as": 65.847,
+              "ae": 67.364,
+              "en": "今日最後の目的地、"
+            },
+            {
+              "as": 67.572,
+              "ae": 68.694,
+              "en": "ボウリングですよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 재미있어 보여요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4259.2,
+          "e": 4263.33,
+          "text": "すごく楽しそうですね。",
+          "ipa": "すごく たのしそう です ね。",
+          "pr": "스고쿠 타노시소오데스 네",
+          "tip": "'형용사 어간 + そう'는 '~해 보인다'라는 시각적 인상을 말하는 필수 표현이에요.",
+          "as": 69.555,
+          "ae": 71.275,
+          "blocks": [
+            {
+              "as": 69.555,
+              "ae": 71.275,
+              "en": "すごく楽しそうですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "번쩍이는 조명에 음악도 나오고, 여기 사람도 꽤 많네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4262.63,
+          "e": 4270.69,
+          "text": "ストロボライトや音楽もあって、意外と人がたくさんいますね。",
+          "ipa": "すとろぼらいと や おんがく も あって、いがいと ひと が たくさん います ね。",
+          "pr": "스토로보라이토야 온가쿠모 앗테, 이가이토 히토가 타쿠상 이마스 네",
+          "tip": "'意外と(いがいと)'는 '생각보다, 의외로'라는 뜻으로 'actually' 뉘앙스를 살려줘요.",
+          "as": 72.099,
+          "ae": 76.631,
+          "blocks": [
+            {
+              "as": 72.109,
+              "ae": 74.249,
+              "en": "ストロボライトや音楽もあって、"
+            },
+            {
+              "as": 74.544,
+              "ae": 76.591,
+              "en": "意外と人がたくさんいますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링 안 친 지 진짜 오래돼서 자신은 없지만 최선을 다해볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4269.99,
+          "e": 4277.78,
+          "text": "ボウリングはすごく久しぶりなので自信はないんですが、頑張ってみますね。",
+          "ipa": "ぼうりんぐ は すごく ひさしぶり な ので じしん は ない ん です が、がんばって みます ね。",
+          "pr": "보오린구와 스고쿠 히사시부리 나노데 지신와 나인데스가, 간밧테 미마스 네",
+          "tip": "'〜てみます'는 '한번 ~해 보다'라는 시도의 의미로 브이로그에서 쓰기 정말 좋아요.",
+          "as": 77.451,
+          "ae": 82.871,
+          "blocks": [
+            {
+              "as": 77.461,
+              "ae": 79.865,
+              "en": "ボウリングはすごく久しぶりなので"
+            },
+            {
+              "as": 79.883,
+              "ae": 81.301,
+              "en": "自信はないんですが、"
+            },
+            {
+              "as": 81.521,
+              "ae": 82.831,
+              "en": "頑張ってみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링화가 얼마나 요란하게 생겼는지 볼 때마다 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4277.08,
+          "e": 4279.63,
+          "text": "ボウリングシューズのこの派手な見た目がいつも好きなんですよね。",
+          "ipa": "ぼうりんぐ しゅーず の この はでな みため が いつも すき な ん です よ ね。",
+          "pr": "보오린구 슈우즈노 코노 하데나 미타메가 이츠모 스키난데스 요네",
+          "tip": "'見た目(みため)'는 '겉모습, 비주얼'을 뜻하는 명사로 사물의 생김새를 말할 때 좋아요.",
+          "as": 83.691,
+          "ae": 87.811,
+          "blocks": [
+            {
+              "as": 83.701,
+              "ae": 86.132,
+              "en": "ボウリングシューズのこの派手な見た目が"
+            },
+            {
+              "as": 86.138,
+              "ae": 87.771,
+              "en": "いつも好きなんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 신발이 찍찍이(벨크로) 신발이라는 게 좀 웃기면서도 귀엽네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4278.93,
+          "e": 4286.12,
+          "text": "マジックテープの靴なのがちょっと面白くて可愛いですね。",
+          "ipa": "まじっくてーぷ の くつ な の が ちょっと おもしろくて かわいい です ね。",
+          "pr": "마짓쿠테에푸노 쿠츠나노가 촛토 오모시로쿠테 카와이이데스 네",
+          "tip": "일본어에서는 벨크로(찍찍이)를 일상적으로 'マジックテープ(매직 테이프)'라고 불러요.",
+          "as": 88.635,
+          "ae": 92.667,
+          "blocks": [
+            {
+              "as": 88.645,
+              "ae": 90.419,
+              "en": "マジックテープの靴なのが"
+            },
+            {
+              "as": 90.43,
+              "ae": 92.627,
+              "en": "ちょっと面白くて可愛いですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다시 어린아이가 된 것 같은 기분이 들어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4285.42,
+          "e": 4289.05,
+          "text": "また子どもに戻ったような気分になりますね。",
+          "ipa": "また こども に もどった ような きぶん に なります ね。",
+          "pr": "마타 코도모니 모돗타 요오나 키분니 나리마스 네",
+          "tip": "'〜ような気分になる'는 '~한 기분이 들다'를 정중하게 표현하는 데 아주 유용해요.",
+          "as": 93.483,
+          "ae": 96.503,
+          "blocks": [
+            {
+              "as": 93.493,
+              "ae": 94.401,
+              "en": "また子どもに"
+            },
+            {
+              "as": 94.402,
+              "ae": 96.463,
+              "en": "戻ったような気分になりますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 내 볼링공을 골라봅시다.",
+          "vid": "VxeHfel7hgw",
+          "s": 4288.35,
+          "e": 4291.39,
+          "text": "自分のマイボールを選んでみましょう。",
+          "ipa": "じぶん の まいぼーる を えらんで みましょう。",
+          "pr": "지분노 마이보오루오 에란데 미마쇼오",
+          "tip": "'選んでみましょう'는 '골라 봅시다'라는 뜻으로 행동 시작을 자연스럽게 알려줘요.",
+          "as": 97.323,
+          "ae": 99.768,
+          "blocks": [
+            {
+              "as": 97.333,
+              "ae": 98.529,
+              "en": "自分のマイボールを"
+            },
+            {
+              "as": 98.53,
+              "ae": 99.728,
+              "en": "選んでみましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 구멍이 엄청 넓네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4290.69,
+          "e": 4294.39,
+          "text": "わあ、すごく広いですね。",
+          "ipa": "わあ すごく ひろいですね",
+          "pr": "와아 스고쿠 히로이데스네",
+          "tip": "'すごく(무척)'에 '〜ですね'를 붙여 놀람과 공감을 부드럽게 표현해요.",
+          "as": 100.587,
+          "ae": 102.682,
+          "blocks": [
+            {
+              "as": 100.587,
+              "ae": 102.682,
+              "en": "わあ、すごく広いですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "손이 커야겠는데요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4293.69,
+          "e": 4296.09,
+          "text": "手が大きくないと無理ですね。",
+          "ipa": "てが おおきくないと むりですね",
+          "pr": "테가 오오키쿠나이토 무리데스네",
+          "tip": "'〜ないと(〜하지 않으면)'를 써서 조건이 안 되면 어렵다는 뉘앙스를 전해요.",
+          "as": 103.552,
+          "ae": 105.597,
+          "blocks": [
+            {
+              "as": 103.552,
+              "ae": 105.597,
+              "en": "手が大きくないと無理ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 이게 훨씬 낫네요. 느낌 좋아요. 좀 녹슬긴 했지만요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4295.39,
+          "e": 4306.93,
+          "text": "あ、こっちの方がいいですね。いい感じです。ちょっと久しぶりですが。",
+          "ipa": "あ こっちの ほうが いいですね いい かんじです ちょっと ひさしぶりですが",
+          "pr": "아 콧치노 호오가 이이데스네 이이 칸지데스 촛토 히사시부리데스가",
+          "tip": "'こっちの方がいい(이쪽이 더 낫다)'와 'いい感じ(느낌 좋다)'는 브이로그 단골 표현이에요.",
+          "as": 106.456,
+          "ae": 112.951,
+          "blocks": [
+            {
+              "as": 106.466,
+              "ae": 108.556,
+              "en": "あ、こっちの方がいいですね。"
+            },
+            {
+              "as": 109.364,
+              "ae": 110.456,
+              "en": "いい感じです。"
+            },
+            {
+              "as": 111.301,
+              "ae": 112.911,
+              "en": "ちょっと久しぶりですが。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "첫 투구는 거터볼이었지만, 다음엔 스트라이크 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4306.23,
+          "e": 4313.48,
+          "text": "一投目はガターでしたが、次はストライクを出しますよ。",
+          "ipa": "いっとうめは がたーでしたが つぎは すとらいくを だしますよ",
+          "pr": "잇토오메와 가타아데시타가 츠기와 스토라이쿠오 다시마스요",
+          "tip": "순서를 말할 때 '〜目(메)'를 붙이고, 의지를 담아 '〜ますよ'로 마무리해요.",
+          "as": 113.824,
+          "ae": 117.882,
+          "blocks": [
+            {
+              "as": 113.834,
+              "ae": 115.549,
+              "en": "一投目はガターでしたが、"
+            },
+            {
+              "as": 115.769,
+              "ae": 117.842,
+              "en": "次はストライクを出しますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋았어. 그 친구가 날 이기는 건 뭐 괜찮아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4320.18,
+          "e": 4331.55,
+          "text": "やった、すごい。彼女に負ける分にはまだいいんです。",
+          "ipa": "やった すごい かのじょに まける ぶんには まだ いいんです",
+          "pr": "얏타 스고이 카노죠니 마케루 분니와 마다 이인데스",
+          "tip": "'〜分にはまだいい(〜하는 정도라면 아직 괜찮다)'로 양보하는 뉘앙스를 살려요.",
+          "as": 118.707,
+          "ae": 123.402,
+          "blocks": [
+            {
+              "as": 118.717,
+              "ae": 120.032,
+              "en": "やった、すごい。"
+            },
+            {
+              "as": 120.839,
+              "ae": 123.362,
+              "en": "彼女に負ける分にはまだいいんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 카메라맨한테 지면 진짜 자존심 상할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4330.85,
+          "e": 4336.71,
+          "text": "でもカメラマンに負けたら、ちょっときついですね。",
+          "ipa": "でも かめらまんに まけたら ちょっと きついですね",
+          "pr": "데모 카메라만니 마케타라 촛토 키츠이데스네",
+          "tip": "'きつい(힘들다/뼈아프다)'는 육체적 피로뿐 아니라 곤란한 상황에도 자주 써요.",
+          "as": 124.227,
+          "ae": 127.572,
+          "blocks": [
+            {
+              "as": 124.237,
+              "ae": 125.939,
+              "en": "でもカメラマンに負けたら、"
+            },
+            {
+              "as": 126.147,
+              "ae": 127.532,
+              "en": "ちょっときついですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 저한테 최고의 동기부여네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4336.01,
+          "e": 4336.46,
+          "text": "これが一番のモチベーションになりますね。",
+          "ipa": "これが いちばんの もちべーしょんに なりますね",
+          "pr": "코레가 이치방노 모치베에숀니 나리마스네",
+          "tip": "'一番の〜(최고의 ~)' 뒤에 '〜になります(〜가 되다)'를 붙여 자연스럽게 말해요.",
+          "as": 128.44,
+          "ae": 131.098,
+          "blocks": [
+            {
+              "as": 128.45,
+              "ae": 130.259,
+              "en": "これが一番のモチベーションに"
+            },
+            {
+              "as": 130.26,
+              "ae": 131.058,
+              "en": "なりますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무조건 이겨야겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4335.76,
+          "e": 4339.8,
+          "text": "絶対勝たないとですね。",
+          "ipa": "ぜったい かたないとですね",
+          "pr": "젯타이 카타나이토데스네",
+          "tip": "'〜ないと(〜해야만 해)' 뒤에 'ですね'를 붙여 스스로를 다짐하는 말투를 만들어요.",
+          "as": 131.931,
+          "ae": 133.713,
+          "blocks": [
+            {
+              "as": 131.931,
+              "ae": 133.713,
+              "en": "絶対勝たないとですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이 방법 안 통하니까 할머니 스타일로 갈게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4339.22,
+          "e": 4345.48,
+          "text": "よし、このやり方はダメなので、おばあちゃん投げでいきます。",
+          "ipa": "よし この やりかたは だめなので おばあちゃん なげで いきます",
+          "pr": "요시 코노 야리카타와 다메나노데 오바아찬 나게데 이키마스",
+          "tip": "'ダメなので(안 되니까)'로 이유를 대고 '〜でいきます(〜로 갈게요)'로 전환해요.",
+          "as": 134.547,
+          "ae": 138.879,
+          "blocks": [
+            {
+              "as": 134.557,
+              "ae": 136.922,
+              "en": "よし、このやり方はダメなので、"
+            },
+            {
+              "as": 137.092,
+              "ae": 138.839,
+              "en": "おばあちゃん投げでいきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 스페어 여왕인데, 스트라이크는 도통 안 나오네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4345.38,
+          "e": 4353.12,
+          "text": "今夜はスペアの女王みたいですが、ストライクが全然出ません。",
+          "ipa": "こんやは すぺあの じょおうみたいですが すとらいくが ぜんぜん でません",
+          "pr": "콘야와 스페아노 죠오미타이데스가 스토라이쿠가 젠젠 데마센",
+          "tip": "'〜みたいです(〜인 것 같아요)'로 비유하고 '全然〜ません'으로 아쉬움을 강조해요.",
+          "as": 139.744,
+          "ae": 144.252,
+          "blocks": [
+            {
+              "as": 139.754,
+              "ae": 142.132,
+              "en": "今夜はスペアの女王みたいですが、"
+            },
+            {
+              "as": 142.339,
+              "ae": 144.212,
+              "en": "ストライクが全然出ません。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분 먼저 치시게 비켜드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4350.82,
+          "e": 4356.92,
+          "text": "こちらの方に先に投げてもらいますね。",
+          "ipa": "こちらの かたに さきに なげて もらいますね",
+          "pr": "코치라노 카타니 사키니 나게테 모라이마스네",
+          "tip": "'〜てもらいます'는 상대방이 먼저 행동하게 두거나 배려할 때 자연스럽게 쓰여요.",
+          "as": 145.133,
+          "ae": 147.728,
+          "blocks": [
+            {
+              "as": 145.143,
+              "ae": 146.439,
+              "en": "こちらの方に先に"
+            },
+            {
+              "as": 146.44,
+              "ae": 147.688,
+              "en": "投げてもらいますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 하나가 더 남아있죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4352.42,
+          "e": 4356.92,
+          "text": "なんであと一本残ってるんですか？",
+          "ipa": "なんで あと いっぽん のこってるんですか",
+          "pr": "난데 아토 입폰 노콧테룬데스카",
+          "tip": "'なんで〜んですか'는 의외의 상황을 보고 이유를 물을 때 쓰는 구어 의문문이에요.",
+          "as": 148.563,
+          "ae": 151.045,
+          "blocks": [
+            {
+              "as": 148.563,
+              "ae": 151.045,
+              "en": "なんであと一本残ってるんですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 독하시네요. 좋아요, 인정할게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4361.38,
+          "e": 4368.08,
+          "text": "ほんと手厳しいですね。まあ、公平でいいですよ。",
+          "ipa": "ほんと てきびしいですね まあ こうへいで いいですよ",
+          "pr": "혼토 테키비시이데스네 마아 코오헤이데 이이데스요",
+          "tip": "'手厳しい(매섭다/엄격하다)'로 상대의 승부욕을 장난스럽게 받아넘기는 표현이에요.",
+          "as": 151.875,
+          "ae": 156.357,
+          "blocks": [
+            {
+              "as": 151.885,
+              "ae": 154.812,
+              "en": "ほんと手厳しいですね。まあ、"
+            },
+            {
+              "as": 154.982,
+              "ae": 156.317,
+              "en": "公平でいいですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이럴 확률이 얼마나 될까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4366.58,
+          "e": 4371.27,
+          "text": "こんなことって、どのくらいの確率なんでしょうか？",
+          "ipa": "こんな ことって どのくらいの かくりつなんでしょうか",
+          "pr": "콘나 코톳테 도노쿠라이노 카쿠리츠난데쇼오카",
+          "tip": "'〜って(〜라는 것은)'로 화제를 던지고 '〜なんでしょうか'로 놀라움을 표현해요.",
+          "as": 157.229,
+          "ae": 160.624,
+          "blocks": [
+            {
+              "as": 157.239,
+              "ae": 158.204,
+              "en": "こんなことって、"
+            },
+            {
+              "as": 158.436,
+              "ae": 160.584,
+              "en": "どのくらいの確率なんでしょうか？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "비겼어요. 다시는 볼링 안 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4370.57,
+          "e": 4377.56,
+          "text": "引き分けでした。もう二度とボウリングはやめときます。",
+          "ipa": "ひきわけでした もう にどと ぼうりんぐは やめときます",
+          "pr": "히키와케데시타 모오 니도토 보오린구와 야메토키마스",
+          "tip": "'引き分け(무승부)'와 'もう二度と〜(다시는 ~)'를 써서 유쾌하게 선언해요.",
+          "as": 161.451,
+          "ae": 165.733,
+          "blocks": [
+            {
+              "as": 161.461,
+              "ae": 162.551,
+              "en": "引き分けでした。"
+            },
+            {
+              "as": 163.358,
+              "ae": 164.732,
+              "en": "もう二度とボウリングは"
+            },
+            {
+              "as": 164.733,
+              "ae": 165.694,
+              "en": "やめときます。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 취침 시간이 지나서, 이제 버스 타고 집에 가고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4378.5,
+          "e": 4386.24,
+          "text": "もう寝る時間を過ぎているので、バスで家に帰ります。",
+          "ipa": "もう ねる じかんを すぎているので ばすで いえに かえります",
+          "pr": "모오 네루 지칸오 스기테이루노데 바스데 이에니 카에리마스",
+          "tip": "'寝る時間を過ぎる(잘 시간을 넘기다)'와 교통수단 '〜で(〜타고)'를 연결해요.",
+          "as": 166.563,
+          "ae": 170.47,
+          "blocks": [
+            {
+              "as": 166.573,
+              "ae": 168.55,
+              "en": "もう寝る時間を過ぎているので、"
+            },
+            {
+              "as": 168.82,
+              "ae": 170.43,
+              "en": "バスで家に帰ります。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 집에 도착해서 이제 잘 준비 다 됐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4386.66,
+          "e": 4391.88,
+          "text": "今お家に着いて、もう寝る準備ができています。",
+          "ipa": "いま おうちに ついて もう ねる じゅんびが できています",
+          "pr": "이마 오우치니 츠이테 모오 네루 쥰비가 데키테이마스",
+          "tip": "'準備ができている(준비가 되어 있다)'로 하루를 마치고 쉴 상태를 말해요.",
+          "as": 171.328,
+          "ae": 174.886,
+          "blocks": [
+            {
+              "as": 171.338,
+              "ae": 172.691,
+              "en": "今お家に着いて、"
+            },
+            {
+              "as": 172.911,
+              "ae": 174.846,
+              "en": "もう寝る準備ができています。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 평소에는 잘 안 하던 것들을 정말 많이 해봤네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4391.18,
+          "e": 4397.29,
+          "text": "今日は普段あまりしないことをたくさんやりましたね。",
+          "ipa": "きょうは ふだん あまり しない ことを たくさん やりましたね",
+          "pr": "쿄오와 후단 아마리 시나이 코토오 타쿠상 야리마시타네",
+          "tip": "'普段あまりしないこと(평소 잘 안 하는 일)'로 명사를 수식해 하루를 회고해요.",
+          "as": 175.744,
+          "ae": 179.239,
+          "blocks": [
+            {
+              "as": 175.754,
+              "ae": 177.781,
+              "en": "今日は普段あまりしないことを"
+            },
+            {
+              "as": 177.783,
+              "ae": 179.2,
+              "en": "たくさんやりましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 이렇게 즐거운 하루를 계획해 주셔서 정말 감사해요. 다들 잘 자요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4396.59,
+          "e": 4403.37,
+          "text": "今日はこんなに楽しい一日を計画してくれて本当にありがとうございます。おやすみなさい。",
+          "ipa": "きょうは こんなに たのしい いちにちを けいかくしてくれて ほんとうに ありがとうございます おやすみなさい",
+          "pr": "쿄오와 콘나니 타노시이 이치니치오 케이카쿠시테쿠레테 혼토오니 아리가토오 고자이마스 오야스미나사이",
+          "tip": "'〜してくれてありがとうございます'는 구독자의 배려에 감사할 때 딱 맞는 인사예요.",
+          "as": 180.125,
+          "ae": 187.32,
+          "blocks": [
+            {
+              "as": 180.135,
+              "ae": 182.918,
+              "en": "今日はこんなに楽しい一日を計画して"
+            },
+            {
+              "as": 182.919,
+              "ae": 185.325,
+              "en": "くれて本当にありがとうございます。"
+            },
+            {
+              "as": 186.17,
+              "ae": 187.28,
+              "en": "おやすみなさい。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 중대 발표가 있어요. 제가...",
+          "vid": "VxeHfel7hgw",
+          "s": 4402.67,
+          "e": 4407.12,
+          "text": "ビッグニュースがあります。私…",
+          "ipa": "びっぐにゅーすが あります わたし",
+          "pr": "빗구뉴우스가 아리마스 와타시",
+          "tip": "외래어 'ビッグニュース(큰 소식)'로 시선을 끈 뒤 다음 말로 기대감을 높여요.",
+          "as": 188.139,
+          "ae": 191.309,
+          "blocks": [
+            {
+              "as": 188.139,
+              "ae": 191.309,
+              "en": "ビッグニュースがあります。私…"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly_19_zh.mp3",
+      "audioDuration": 146.09,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마가 떠오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4196.5,
+          "e": 4201.76,
+          "text": "这让我想起了韩剧。",
+          "ipa": "zhè ràng wǒ xiǎngqǐ le Hánjù.",
+          "pr": "쩌 랑 워 시앙치 러 한쥐",
+          "tip": "'让 A 想起 B'는 'A에게 B를 떠올리게 하다'로 사동 표현 '让'을 씁니다.",
+          "as": 0.05,
+          "ae": 1.658,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 1.658,
+              "en": "这让我想起了韩剧。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국 드라마에서는 뭘 하죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4199.3,
+          "e": 4204.56,
+          "text": "韩剧里一般都干嘛呢？",
+          "ipa": "Hánjù lǐ yìbān dōu gànmá ne?",
+          "pr": "한쥐 리 이반 떠우 간마 너",
+          "tip": "'干嘛(gànmá)'는 회화에서 '뭐 하다'를 친근하게 말할 때 자주 쓰는 구어체예요.",
+          "as": 2.162,
+          "ae": 3.982,
+          "blocks": [
+            {
+              "as": 2.162,
+              "ae": 3.982,
+              "en": "韩剧里一般都干嘛呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 한국 드라마 보면 항상 슬픔을 술로 달래는 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4201.06,
+          "e": 4209.36,
+          "text": "嗯，感觉韩剧里总是借酒消愁呢。",
+          "ipa": "ǹg, gǎnjué Hánjù lǐ zǒngshì jièjiǔ-xiāochóu ne.",
+          "pr": "응, 간쥐에 한쥐 리 종스 지에지우 시아오처우 너",
+          "tip": "'借酒消愁'는 '술을 빌려 시름을 달랜다'는 뜻의 아주 자주 쓰이는 사자성어예요.",
+          "as": 4.49,
+          "ae": 7.485,
+          "blocks": [
+            {
+              "as": 4.49,
+              "ae": 7.485,
+              "en": "嗯，感觉韩剧里总是借酒消愁呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "항상 소주로 슬픔을 달래잖아요. 그걸 위해 건배!",
+          "vid": "VxeHfel7hgw",
+          "s": 4208.66,
+          "e": 4213.83,
+          "text": "总是用烧酒来消愁呢。为这个干杯！",
+          "ipa": "zǒngshì yòng shāojiǔ lái xiāochóu ne. wèi zhège gānbēi!",
+          "pr": "종스 용 샤오지우 라이 시아오처우 너. 웨이 쩌거 간베이",
+          "tip": "'用 A 来 B'는 'A를 써서 B하다', '为 ~ 干杯'는 '~를 위해 건배하다'라는 뜻이에요.",
+          "as": 7.994,
+          "ae": 11.439,
+          "blocks": [
+            {
+              "as": 8.004,
+              "ae": 9.819,
+              "en": "总是用烧酒来消愁呢。"
+            },
+            {
+              "as": 10.301,
+              "ae": 11.399,
+              "en": "为这个干杯！"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배. 한국은 대부분의 곳에서 술을 마실 때 안주를 같이 시키는 게 신기한 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4211.22,
+          "e": 4222.78,
+          "text": "干杯。我觉得很有意思的是，在韩国大部分地方都是边喝酒边点菜。",
+          "ipa": "gānbēi. wǒ juéde hěn yǒuyìsi de shì, zài Hánguó dàbùfen dìfang dōu shì biān hējiǔ biān diǎncài.",
+          "pr": "간베이. 워 쥐에더 헌 여우이스 더 스, 짜이 한궈 따부펀 띠팡 떠우 스 비엔 허지우 비엔 디엔차이",
+          "tip": "'边 A 边 B'는 'A하면서 B하다'로 두 동작을 동시에 할 때 쓰는 핵심 구문이에요.",
+          "as": 11.93,
+          "ae": 18.287,
+          "blocks": [
+            {
+              "as": 11.94,
+              "ae": 14.617,
+              "en": "干杯。我觉得很有意思的是，"
+            },
+            {
+              "as": 14.838,
+              "ae": 16.475,
+              "en": "在韩国大部分地方"
+            },
+            {
+              "as": 16.5,
+              "ae": 18.247,
+              "en": "都是边喝酒边点菜。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 어떤 술집은 술을 마시려면 안주를 꼭 시켜야 하기도 해요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4222.08,
+          "e": 4227.46,
+          "text": "而且有些酒吧甚至规定要喝酒就必须点菜。",
+          "ipa": "érqiě yǒuxiē jiǔbā shènzhì guīdìng yào hējiǔ jiù bìxū diǎncài.",
+          "pr": "얼치에 여우시에 지우바 선즈 궤이띵 야오 허지우 지우 비쉬 디엔차이",
+          "tip": "'甚至(shènzhì)'는 '심지어', '必须(bìxū)'는 '반드시 ~해야 한다'라는 필수 부사예요.",
+          "as": 18.794,
+          "ae": 23.039,
+          "blocks": [
+            {
+              "as": 18.804,
+              "ae": 21.046,
+              "en": "而且有些酒吧甚至规定"
+            },
+            {
+              "as": 21.064,
+              "ae": 22.999,
+              "en": "要喝酒就必须点菜。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 바에 가면 진짜 술만 마시러 가거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4226.76,
+          "e": 4235.04,
+          "text": "在美国，我们去酒吧就是为了喝酒。",
+          "ipa": "zài Měiguó, wǒmen qù jiǔbā jiùshì wèile hējiǔ.",
+          "pr": "짜이 메이궈, 워먼 취 지우바 지우스 웨일러 허지우",
+          "tip": "'就是为了 ~'는 '바로 ~하기 위해서이다'로 목적을 분명히 강조할 때 자주 써요.",
+          "as": 23.546,
+          "ae": 26.666,
+          "blocks": [
+            {
+              "as": 23.546,
+              "ae": 26.666,
+              "en": "在美国，我们去酒吧就是为了喝酒。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 맥주나 샷만 시키고 그게 끝이에요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4231.22,
+          "e": 4235.65,
+          "text": "就点啤酒或者烈酒，仅此而已。",
+          "ipa": "jiù diǎn píjiǔ huòzhě lièjiǔ, jǐncǐ-éryǐ.",
+          "pr": "지우 디엔 피지우 훠쩌 리에지우, 진츠 얼이",
+          "tip": "'仅此而已(jǐncǐ-éryǐ)'는 '단지 그뿐이다(that's it)'를 깔끔하게 마무리할 때 써요.",
+          "as": 27.17,
+          "ae": 30.027,
+          "blocks": [
+            {
+              "as": 27.18,
+              "ae": 28.857,
+              "en": "就点啤酒或者烈酒，"
+            },
+            {
+              "as": 29.002,
+              "ae": 29.987,
+              "en": "仅此而已。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "뭐랄까, 음식은 딱히 많이 시키지 않거든요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4234.95,
+          "e": 4237.76,
+          "text": "就是，一般不太会点吃的。",
+          "ipa": "jiùshì, yìbān bú tài huì diǎn chīde.",
+          "pr": "지우스, 이반 부 타이 훼이 디엔 츠더",
+          "tip": "'不太会 ~'는 '별로 ~하지 않는 편이다'로 습관이나 경향을 부드럽게 부정해요.",
+          "as": 30.554,
+          "ae": 32.899,
+          "blocks": [
+            {
+              "as": 30.554,
+              "ae": 32.899,
+              "en": "就是，一般不太会点吃的。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시킬 순 있지만 꼭 시킬 필요는 없어요. 짠! 건배! 우후!",
+          "vid": "VxeHfel7hgw",
+          "s": 4237.06,
+          "e": 4247.52,
+          "text": "可以点，但不是必须的。干杯，干杯！耶！",
+          "ipa": "kěyǐ diǎn, dàn bú shì bìxū de. gānbēi, gānbēi! yē!",
+          "pr": "커이 디엔, 딴 부 스 비쉬 더. 간베이, 간베이! 예!",
+          "tip": "'不是必须的'는 '필수는 아니다(don't have to)'를 간결하게 표현하는 일상 문구예요.",
+          "as": 33.41,
+          "ae": 38.318,
+          "blocks": [
+            {
+              "as": 33.41,
+              "ae": 38.318,
+              "en": "可以点，但不是必须的。干杯，干杯！耶！"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 거 마시니까 온몸에 전율이 오르네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4244.42,
+          "e": 4250.16,
+          "text": "刚才那口喝得我起鸡皮疙瘩了。",
+          "ipa": "gāngcái nà kǒu hē de wǒ qǐ jīpí-gēda le.",
+          "pr": "강차이 나 커우 허 더 워 치 지피 거다 러",
+          "tip": "'起鸡皮疙瘩'는 '소름이 돋다, 전율이 오르다'라는 뜻의 생생한 회화 표현이에요.",
+          "as": 38.81,
+          "ae": 41.667,
+          "blocks": [
+            {
+              "as": 38.81,
+              "ae": 41.667,
+              "en": "刚才那口喝得我起鸡皮疙瘩了。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카메라맨 얼굴이 빨개지고 있어요. 괜찮으세요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4246.82,
+          "e": 4255.48,
+          "text": "摄像师的脸都变红了，你还好吗？",
+          "ipa": "shèxiàngshī de liǎn dōu biàn hóng le, nǐ hái hǎo ma?",
+          "pr": "서시앙스 더 리엔 떠우 비엔 홍 러, 니 하이 하오 마",
+          "tip": "'变 + 형용사 + 了'는 '~해졌다'는 변화의 완료를 나타내는 기본 구문이에요.",
+          "as": 42.17,
+          "ae": 45.078,
+          "blocks": [
+            {
+              "as": 42.18,
+              "ae": 44.02,
+              "en": "摄像师的脸都变红了，"
+            },
+            {
+              "as": 44.202,
+              "ae": 45.037,
+              "en": "你还好吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가봅시다! 오늘의 마지막 코스예요. 우리 볼링 치러 왔어요!",
+          "vid": "VxeHfel7hgw",
+          "s": 4251.54,
+          "e": 4259.9,
+          "text": "走吧！今天的最后一站，我们来打保龄球啦！",
+          "ipa": "zǒu ba! jīntiān de zuìhòu yí zhàn, wǒmen lái dǎ bǎolíngqiú la!",
+          "pr": "쩌우 바! 진티엔 더 쮀이허우 이 짠, 워먼 라이 다 바오링치우 라",
+          "tip": "'最后一站'은 여행·투어의 '마지막 정거장/코스', 볼링은 '打保龄球'라고 해요.",
+          "as": 45.578,
+          "ae": 49.748,
+          "blocks": [
+            {
+              "as": 45.588,
+              "ae": 48.04,
+              "en": "走吧！今天的最后一站，"
+            },
+            {
+              "as": 48.21,
+              "ae": 49.708,
+              "en": "我们来打保龄球啦！"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 재미있어 보여요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4259.2,
+          "e": 4263.33,
+          "text": "看起来真的好好玩啊。",
+          "ipa": "kànqǐlái zhēnde hǎo hǎowán a.",
+          "pr": "칸치라이 전더 하오 하오완 아",
+          "tip": "'看起来(kànqǐlái)'는 '보기에 ~하다'로 첫인상이나 분위기를 말할 때 필수예요.",
+          "as": 50.258,
+          "ae": 51.953,
+          "blocks": [
+            {
+              "as": 50.258,
+              "ae": 51.953,
+              "en": "看起来真的好好玩啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "번쩍이는 조명에 음악도 나오고, 여기 사람도 꽤 많네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4262.63,
+          "e": 4270.69,
+          "text": "这里有闪光灯、有音乐，而且人其实还挺多的。",
+          "ipa": "zhèlǐ yǒu shǎnguāngdēng, yǒu yīnyuè, érqiě rén qíshí hái tǐng duō de.",
+          "pr": "쩌리 여우 샨광덩, 여우 인위에, 얼치에 런 치스 하이 팅 뚜어 더",
+          "tip": "'还挺 ~ 的'는 '생각보다 꽤 ~하다'라는 구어체 강조 표현으로 정말 자주 쓰여요.",
+          "as": 52.466,
+          "ae": 56.811,
+          "blocks": [
+            {
+              "as": 52.476,
+              "ae": 54.541,
+              "en": "这里有闪光灯、有音乐，"
+            },
+            {
+              "as": 54.811,
+              "ae": 56.771,
+              "en": "而且人其实还挺多的。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링 안 친 지 진짜 오래돼서 자신은 없지만 최선을 다해볼게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4269.99,
+          "e": 4277.78,
+          "text": "我好久没打保龄球了，所以不太有信心，不过我会尽力的。",
+          "ipa": "wǒ hǎojiǔ méi dǎ bǎolíngqiú le, suǒyǐ bú tài yǒu xìnxīn, búguò wǒ huì jìnlì de.",
+          "pr": "워 하오지우 메이 다 바오링치우 러, 쑤어이 부 타이 여우 신신, 부궈 워 훼이 진리 더",
+          "tip": "'好久没 ~ 了'는 '오랫동안 ~하지 않았다'로 오랜만에 뭔가를 할 때 쓰는 기본 패턴이에요.",
+          "as": 57.314,
+          "ae": 62.046,
+          "blocks": [
+            {
+              "as": 57.324,
+              "ae": 58.989,
+              "en": "我好久没打保龄球了，"
+            },
+            {
+              "as": 59.259,
+              "ae": 60.551,
+              "en": "所以不太有信心，"
+            },
+            {
+              "as": 60.721,
+              "ae": 62.006,
+              "en": "不过我会尽力的。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "볼링화가 얼마나 요란하게 생겼는지 볼 때마다 너무 좋아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4277.08,
+          "e": 4279.63,
+          "text": "我一直都很喜欢保龄球鞋看起来这么花哨的样子。",
+          "ipa": "wǒ yìzhí dōu hěn xǐhuan bǎolíngqiú xié kànqǐlái zhème huāshao de yàngzi.",
+          "pr": "워 이즈 떠우 헌 시환 바오링치우 시에 칸치라이 쩌머 화샤오 더 양즈",
+          "tip": "'花哨(huāshao)'는 색깔이나 디자인이 '화려하고 요란하다'라고 묘사할 때 딱 맞아요.",
+          "as": 62.546,
+          "ae": 66.528,
+          "blocks": [
+            {
+              "as": 62.556,
+              "ae": 64.728,
+              "en": "我一直都很喜欢保龄球鞋"
+            },
+            {
+              "as": 64.753,
+              "ae": 66.488,
+              "en": "看起来这么花哨的样子。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 신발이 찍찍이(벨크로) 신발이라는 게 좀 웃기면서도 귀엽네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4278.93,
+          "e": 4286.12,
+          "text": "这种魔术贴鞋子还挺搞笑又可爱的呢。",
+          "ipa": "zhè zhǒng móshùtiē xiézi hái tǐng gǎoxiào yòu kě'ài de ne.",
+          "pr": "쩌 종 모수티에 시에즈 하이 팅 가오시아오 여우 커아이 더 너",
+          "tip": "중국어로 벨크로는 '魔术贴(móshùtiē)'라고 하며, 'A又B'로 두 형용사를 연결해요.",
+          "as": 67.034,
+          "ae": 70.341,
+          "blocks": [
+            {
+              "as": 67.044,
+              "ae": 68.74,
+              "en": "这种魔术贴鞋子还"
+            },
+            {
+              "as": 68.741,
+              "ae": 70.301,
+              "en": "挺搞笑又可爱的呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다시 어린아이가 된 것 같은 기분이 들어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4285.42,
+          "e": 4289.05,
+          "text": "感觉自己又变回小孩子了。",
+          "ipa": "gǎnjué zìjǐ yòu biànhuí xiǎoháizi le.",
+          "pr": "간쥐에 쯔지 여우 비엔훼이 샤오하이즈 러",
+          "tip": "'变回(biànhuí)'는 '다시 ~로 되돌아가다/변하다'라는 뜻의 동사 보어 결합이에요.",
+          "as": 70.85,
+          "ae": 73.12,
+          "blocks": [
+            {
+              "as": 70.85,
+              "ae": 73.12,
+              "en": "感觉自己又变回小孩子了。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 내 볼링공을 골라봅시다.",
+          "vid": "VxeHfel7hgw",
+          "s": 4288.35,
+          "e": 4291.39,
+          "text": "来挑一个我的保龄球吧。",
+          "ipa": "lái tiāo yígè wǒ de bǎolíngqiú ba.",
+          "pr": "라이 티아오 이거 워 더 바오링치우 바",
+          "tip": "'挑(tiāo)'는 여러 개 중 마음에 드는 것을 '고르다'라는 뜻의 핵심 구어 동사예요.",
+          "as": 73.634,
+          "ae": 75.529,
+          "blocks": [
+            {
+              "as": 73.634,
+              "ae": 75.529,
+              "en": "来挑一个我的保龄球吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 구멍이 엄청 넓네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4290.69,
+          "e": 4294.39,
+          "text": "哇，这几个好宽啊。",
+          "ipa": "wā, zhè jǐ gè hǎo kuān a.",
+          "pr": "와, 저 지 거 하오 콴 아.",
+          "tip": "감탄사 '哇'와 정도 부사 '好 + 형용사 + 啊'로 자연스러운 놀람을 나타내요.",
+          "as": 76.034,
+          "ae": 77.892,
+          "blocks": [
+            {
+              "as": 76.034,
+              "ae": 77.892,
+              "en": "哇，这几个好宽啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "손이 커야겠는데요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4293.69,
+          "e": 4296.09,
+          "text": "这得手大才行啊。",
+          "ipa": "zhè děi shǒu dà cái xíng a.",
+          "pr": "저 데이 서우 따 차이 싱 아.",
+          "tip": "'得(děi)'는 '~해야 한다'는 뜻의 구어 조동사로 '才行'과 잘 어울려요.",
+          "as": 78.386,
+          "ae": 80.006,
+          "blocks": [
+            {
+              "as": 78.386,
+              "ae": 80.006,
+              "en": "这得手大才行啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 이게 훨씬 낫네요. 느낌 좋아요. 좀 녹슬긴 했지만요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4295.39,
+          "e": 4306.93,
+          "text": "哦，这个好多了。手感不错，就是有点生疏。",
+          "ipa": "ó, zhège hǎo duō le. shǒugǎn búcuò, jiùshì yǒudiǎn shēngshū.",
+          "pr": "오, 저거 하오 뚜어 러. 서우간 부추어, 지우쓰 여우디앤 성수.",
+          "tip": "'好多了(훨씬 낫다)'와 '有点 + 형용사(조금 ~하다)'로 감상을 자연스레 이어가요.",
+          "as": 80.498,
+          "ae": 85.006,
+          "blocks": [
+            {
+              "as": 80.508,
+              "ae": 82.111,
+              "en": "哦，这个好多了。"
+            },
+            {
+              "as": 82.593,
+              "ae": 83.586,
+              "en": "手感不错，"
+            },
+            {
+              "as": 83.718,
+              "ae": 84.966,
+              "en": "就是有点生疏。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "첫 투구는 거터볼이었지만, 다음엔 스트라이크 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4306.23,
+          "e": 4313.48,
+          "text": "第一球进沟了，不过下一球我一定能全中。",
+          "ipa": "dì yī qiú jìn gōu le, búguò xià yī qiú wǒ yídìng néng quánzhòng.",
+          "pr": "띠 이 치우 진 거우 러, 부구어 시아 이 치우 워 이딩 넝 취앤종.",
+          "tip": "'进沟(거터에 빠지다)'와 '全中(스트라이크)'는 볼링장에서 바로 쓰는 실전 어휘예요.",
+          "as": 85.514,
+          "ae": 89.159,
+          "blocks": [
+            {
+              "as": 85.524,
+              "ae": 86.639,
+              "en": "第一球进沟了，"
+            },
+            {
+              "as": 86.897,
+              "ae": 89.119,
+              "en": "不过下一球我一定能全中。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋았어. 그 친구가 날 이기는 건 뭐 괜찮아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4320.18,
+          "e": 4331.55,
+          "text": "太棒了，哇。要是她赢了我，我还能接受。",
+          "ipa": "tài bàng le, wa. yàoshi tā yíng le wǒ, wǒ hái néng jiēshòu.",
+          "pr": "타이 방 러, 와. 야오쓰 타 잉 러 워, 워 하이 넝 지에서우.",
+          "tip": "'要是…(만약 ~라면)'으로 가정하고 '还能接受(아직 받아들일 만하다)'로 답해요.",
+          "as": 89.666,
+          "ae": 93.924,
+          "blocks": [
+            {
+              "as": 89.676,
+              "ae": 91.029,
+              "en": "太棒了，哇。"
+            },
+            {
+              "as": 91.511,
+              "ae": 92.691,
+              "en": "要是她赢了我，"
+            },
+            {
+              "as": 92.861,
+              "ae": 93.884,
+              "en": "我还能接受。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 카메라맨한테 지면 진짜 자존심 상할 것 같아요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4330.85,
+          "e": 4336.71,
+          "text": "要是输给摄影师，那可就太难受了。",
+          "ipa": "yàoshi shū gěi shèyǐngshī, nà kě jiù tài nánshòu le.",
+          "pr": "야오쓰 수 게이 서잉쓰, 나 커 지우 타이 난서우 러.",
+          "tip": "'输给~(누구에게 지다)'와 강조 표현 '可就(그렇다면 바로)'로 아쉬움을 강조해요.",
+          "as": 94.442,
+          "ae": 97.512,
+          "blocks": [
+            {
+              "as": 94.452,
+              "ae": 95.905,
+              "en": "要是输给摄影师，"
+            },
+            {
+              "as": 96.087,
+              "ae": 97.472,
+              "en": "那可就太难受了。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 저한테 최고의 동기부여네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4336.01,
+          "e": 4336.46,
+          "text": "这对我来说是最好的动力了。",
+          "ipa": "zhè duì wǒ láishuō shì zuì hǎo de dònglì le.",
+          "pr": "저 뚜이 워 라이수어 쓰 쭈이 하오 더 똥리 러.",
+          "tip": "'对我来说(나에게 있어서)'를 문장 앞에 두면 개인적인 소감을 말하기 좋아요.",
+          "as": 97.994,
+          "ae": 100.464,
+          "blocks": [
+            {
+              "as": 97.994,
+              "ae": 100.464,
+              "en": "这对我来说是最好的动力了。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무조건 이겨야겠어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4335.76,
+          "e": 4339.8,
+          "text": "我非赢他不可。",
+          "ipa": "wǒ fēi yíng tā bù kě.",
+          "pr": "워 페이 잉 타 부 커.",
+          "tip": "'非…不可(~하지 않으면 안 된다)' 구문으로 강한 승부욕과 결심을 표현해요.",
+          "as": 100.946,
+          "ae": 102.279,
+          "blocks": [
+            {
+              "as": 100.946,
+              "ae": 102.279,
+              "en": "我非赢他不可。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이 방법 안 통하니까 할머니 스타일로 갈게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4339.22,
+          "e": 4345.48,
+          "text": "好吧，这招不管用，我干脆用奶奶式滚球法好了。",
+          "ipa": "hǎo ba, zhè zhāo bù guǎnyòng, wǒ gāncuì yòng nǎinai shì gǔnqiúfǎ hǎo le.",
+          "pr": "하오 바, 저 자오 부 관용, 워 간추이 용 나이나이 쓰 귄치우파 하오 러.",
+          "tip": "'不管用(소용없다)'과 '干脆(아예/차라리)'를 함께 써서 유쾌하게 작전을 바꿔요.",
+          "as": 102.818,
+          "ae": 107.138,
+          "blocks": [
+            {
+              "as": 102.828,
+              "ae": 104.631,
+              "en": "好吧，这招不管用，"
+            },
+            {
+              "as": 104.801,
+              "ae": 107.098,
+              "en": "我干脆用奶奶式滚球法好了。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 스페어 여왕인데, 스트라이크는 도통 안 나오네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4345.38,
+          "e": 4353.12,
+          "text": "今晚我简直成了补中女王，可是一个全中都打不出来。",
+          "ipa": "jīnwǎn wǒ jiǎnzhí chéng le bǔzhòng nǚwáng, kěshì yí gè quánzhòng dōu dǎ bù chūlái.",
+          "pr": "진완 워 지앤즈 청 러 부종 뉘왕, 커쓰 이 거 취앤종 떠우 다 부 추라이.",
+          "tip": "'简直(완전히)'로 과장된 별명을 강조하고 '打不出来(쳐내지 못하다)'로 결과를 말해요.",
+          "as": 107.642,
+          "ae": 111.9,
+          "blocks": [
+            {
+              "as": 107.652,
+              "ae": 109.842,
+              "en": "今晚我简直成了补中女王，"
+            },
+            {
+              "as": 110.0,
+              "ae": 111.86,
+              "en": "可是一个全中都打不出来。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분 먼저 치시게 비켜드릴게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4350.82,
+          "e": 4356.92,
+          "text": "我先让这位先生打吧。",
+          "ipa": "wǒ xiān ràng zhè wèi xiānsheng dǎ ba.",
+          "pr": "워 시앤 랑 저 웨이 시앤성 다 바.",
+          "tip": "'让 + 사람 + 동사' 사동 표현으로 다른 사람에게 순서를 양보할 때 활용해요.",
+          "as": 112.394,
+          "ae": 114.202,
+          "blocks": [
+            {
+              "as": 112.394,
+              "ae": 114.202,
+              "en": "我先让这位先生打吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "왜 하나가 더 남아있죠?",
+          "vid": "VxeHfel7hgw",
+          "s": 4352.42,
+          "e": 4356.92,
+          "text": "怎么还多了一根啊？",
+          "ipa": "zěnme hái duō le yì gēn a?",
+          "pr": "전머 하이 뚜어 러 이 건 아?",
+          "tip": "핀을 세는 양사 '根(gēn)'과 의문사 '怎么(어째서)'로 뜻밖의 상황을 물어요.",
+          "as": 114.698,
+          "ae": 116.143,
+          "blocks": [
+            {
+              "as": 114.698,
+              "ae": 116.143,
+              "en": "怎么还多了一根啊？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 독하시네요. 좋아요, 인정할게요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4361.38,
+          "e": 4368.08,
+          "text": "你可真狠啊。行吧，算你公平。",
+          "ipa": "nǐ kě zhēn hěn a. xíng ba, suàn nǐ gōngpíng.",
+          "pr": "니 커 전 헌 아. 싱 바, 쏸 니 공핑.",
+          "tip": "'你可真狠(너 정말 독하네)'은 친구끼리 짓궂게 놀릴 때 자주 쓰는 농담이에요.",
+          "as": 116.642,
+          "ae": 120.012,
+          "blocks": [
+            {
+              "as": 116.652,
+              "ae": 118.842,
+              "en": "你可真狠啊。行吧，"
+            },
+            {
+              "as": 119.05,
+              "ae": 119.972,
+              "en": "算你公平。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이럴 확률이 얼마나 될까요?",
+          "vid": "VxeHfel7hgw",
+          "s": 4366.58,
+          "e": 4371.27,
+          "text": "这种概率能有多大啊？",
+          "ipa": "zhè zhǒng gàilǜ néng yǒu duō dà a?",
+          "pr": "저 종 가이뤼 넝 여우 뚜어 따 아?",
+          "tip": "'能有多大(얼마나 클 수 있을까)'라는 반어적 질문으로 희귀한 우연을 강조해요.",
+          "as": 120.53,
+          "ae": 122.513,
+          "blocks": [
+            {
+              "as": 120.53,
+              "ae": 122.513,
+              "en": "这种概率能有多大啊？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "비겼어요. 다시는 볼링 안 칠 거예요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4370.57,
+          "e": 4377.56,
+          "text": "打平了。我再也不打保龄球了。",
+          "ipa": "dǎpíng le. wǒ zài yě bù dǎ bǎolíngqiú le.",
+          "pr": "다핑 러. 워 자이 예 부 다 바오링치우 러.",
+          "tip": "'打平(비기다)'과 '再也不…了(다시는 ~하지 않겠다)'로 결연한 농담을 전해요.",
+          "as": 123.026,
+          "ae": 126.084,
+          "blocks": [
+            {
+              "as": 123.026,
+              "ae": 126.084,
+              "en": "打平了。我再也不打保龄球了。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 취침 시간이 지나서, 이제 버스 타고 집에 가고 있어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4378.5,
+          "e": 4386.24,
+          "text": "已经过了我睡觉的时间了，所以我们坐公交回家。",
+          "ipa": "yǐjīng guò le wǒ shuìjiào de shíjiān le, suǒyǐ wǒmen zuò gōngjiāo huí jiā.",
+          "pr": "이징 구어 러 워 쒜이지아오 더 쓰지앤 러, 쑤어이 워먼 쭈어 공지아오 후이 지아.",
+          "tip": "'过了…的时间(시간이 지나다)'과 '坐公交(버스를 타다)'는 귀가 브이로그 필수표현이에요.",
+          "as": 126.578,
+          "ae": 131.086,
+          "blocks": [
+            {
+              "as": 126.588,
+              "ae": 128.816,
+              "en": "已经过了我睡觉的时间了，"
+            },
+            {
+              "as": 129.111,
+              "ae": 131.046,
+              "en": "所以我们坐公交回家。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 집에 도착해서 이제 잘 준비 다 됐어요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4386.66,
+          "e": 4391.88,
+          "text": "刚到家，准备睡觉了。",
+          "ipa": "gāng dào jiā, zhǔnbèi shuìjiào le.",
+          "pr": "강 따오 지아, 준베이 쒜이지아오 러.",
+          "tip": "'刚(방금)'으로 도착 직후임을 알리고 '准备…了(막 ~하려 한다)'로 이어가요.",
+          "as": 131.594,
+          "ae": 133.627,
+          "blocks": [
+            {
+              "as": 131.594,
+              "ae": 133.627,
+              "en": "刚到家，准备睡觉了。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 평소에는 잘 안 하던 것들을 정말 많이 해봤네요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4391.18,
+          "e": 4397.29,
+          "text": "今天做了很多平时不太做的事。",
+          "ipa": "jīntiān zuò le hěn duō píngshí bú tài zuò de shì.",
+          "pr": "진티앤 쭈어 러 헌 뚜어 핑쓰 부 타이 쭈어 더 쓰.",
+          "tip": "'平时不太做的事(평소 잘 안 하는 일)'처럼 수식어를 '的' 앞에 두는 어순을 익혀요.",
+          "as": 134.138,
+          "ae": 136.746,
+          "blocks": [
+            {
+              "as": 134.138,
+              "ae": 136.746,
+              "en": "今天做了很多平时不太做的事。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 이렇게 즐거운 하루를 계획해 주셔서 정말 감사해요. 다들 잘 자요.",
+          "vid": "VxeHfel7hgw",
+          "s": 4396.59,
+          "e": 4403.37,
+          "text": "非常感谢大家今天为我安排了这么有趣的一天。大家晚安。",
+          "ipa": "fēicháng gǎnxiè dàjiā jīntiān wèi wǒ ānpái le zhème yǒuqù de yì tiān. dàjiā wǎn'ān.",
+          "pr": "페이창 간시에 따지아 진티앤 웨이 워 안파이 러 저머 여우취 더 이 티앤. 따지아 완안.",
+          "tip": "'为我安排了…(나를 위해 ~를 계획해 주었다)'로 감사함을 전하고 '晚安'으로 마쳐요.",
+          "as": 137.258,
+          "ae": 142.453,
+          "blocks": [
+            {
+              "as": 137.268,
+              "ae": 139.264,
+              "en": "非常感谢大家今天为我"
+            },
+            {
+              "as": 139.265,
+              "ae": 140.933,
+              "en": "安排了这么有趣的一天。"
+            },
+            {
+              "as": 141.428,
+              "ae": 142.413,
+              "en": "大家晚安。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 중대 발표가 있어요. 제가...",
+          "vid": "VxeHfel7hgw",
+          "s": 4402.67,
+          "e": 4407.12,
+          "text": "我有个大消息要宣布。我…",
+          "ipa": "wǒ yǒu gè dà xiāoxi yào xuānbù. wǒ...",
+          "pr": "워 여우 거 따 시아오시 야오 쉬앤부. 워...",
+          "tip": "'大消息(큰 소식)' 앞에 '有个'를 붙여 일상 브이로그에서 자연스럽게 소식을 꺼내요.",
+          "as": 142.97,
+          "ae": 145.64,
+          "blocks": [
+            {
+              "as": 142.97,
+              "ae": 145.64,
+              "en": "我有个大消息要宣布。我…"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
