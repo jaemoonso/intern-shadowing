@@ -22,7 +22,8 @@
   const LANG_NAME = { en: '영어', ja: '일본어', zh: '중국어' };
 
   // App state
-  let catalog = { movies: [], groups: [], lessons: [] };
+  let catalog = { categories: [], movies: [], groups: [], lessons: [] };
+  let category = null;
   let movie = null;
   let group = null;
   let lesson = null;
@@ -766,10 +767,14 @@
 
   async function openLesson(l) {
     lesson = l;
-    if (!group && l.group) {
+    if (l.group) {
       group = l.group;
       const grpObj = (catalog.groups || []).find(g => g.id === group);
-      if (grpObj && grpObj.movie) movie = grpObj.movie;
+      if (grpObj && grpObj.movie) {
+        movie = grpObj.movie;
+        const mvObj = (catalog.movies || []).find(m => m.id === movie);
+        if (mvObj && mvObj.category) category = mvObj.category;
+      }
     }
     put('lb_last_lesson', l.id);
     stopAllTimers();
@@ -813,7 +818,7 @@
     setPlayUI(false);
     $('player').hidden = true;
     $('home').hidden = false;
-    renderHome(movie, group);
+    renderHome(category, movie, group);
   };
 
   $('doneBtn').onclick = () => {
@@ -1018,26 +1023,29 @@
     $('resumeBtn').onclick = () => openLesson(found);
   }
 
-  function renderHome(m, g) {
+  function renderHome(c, m, g) {
+    category = c || null;
     movie = m || null;
     group = g || null;
     updateResumeBanner();
     $('list').innerHTML = '';
-    $('list').dataset.level = (movie || group) ? 'in' : 'top';
-    $('crumb').hidden = !(movie || group);
+    $('list').dataset.level = (category || movie || group) ? 'in' : 'top';
+    $('crumb').hidden = !(category || movie || group);
     scrollTo(0, 0);
 
-    // Level 3: Part 안의 Scene 목록
+    // Level 4: Part 안의 Scene 목록
     if (group) {
       const grp = catalog.groups.find(x => x.id === group);
-      $('gname').textContent = grp ? grp.name : group;
+      const mv = (catalog.movies || []).find(x => x.id === movie);
+      const mvGroups = catalog.groups.filter(x => x.movie === movie);
+      $('gname').textContent = (mvGroups.length === 1 && mv) ? mv.name : (grp ? grp.name : group);
       catalog.lessons.filter(l => l.group === group).forEach(l =>
         card('', l.title, l.desc, l.durationText, isDone(l.id) ? '✓ 완료' : '', () => openLesson(l))
       );
       return;
     }
 
-    // Level 2: 영화 안의 Part 목록
+    // Level 3: 시리즈(영화/브이로그) 안의 Part 목록
     if (movie) {
       const mv = (catalog.movies || []).find(x => x.id === movie);
       $('gname').textContent = mv ? mv.name : movie;
@@ -1046,13 +1054,58 @@
         if (items.length) {
           const doneCount = items.filter(l => isDone(l.id)).length;
           const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
-          card(grp.icon, grp.name, grp.desc, `${items.length}개 장면`, doneLabel, () => renderHome(movie, grp.id));
+          card(grp.icon, grp.name, grp.desc, `${items.length}개 장면`, doneLabel, () => renderHome(category, movie, grp.id));
         }
       });
       return;
     }
 
-    // Level 1: 최상위 영화 목록
+    // Level 2: 대분류(생활영어 / 캘리쌤 브이로그 / 영화 쉐도잉) 안의 시리즈 목록
+    if (category) {
+      const catObj = (catalog.categories || []).find(x => x.id === category);
+      $('gname').textContent = catObj ? catObj.name : category;
+      (catalog.movies || []).filter(mv => mv.category === category).forEach(mv => {
+        const mvGrps = catalog.groups.filter(x => x.movie === mv.id);
+        const grpIds = new Set(mvGrps.map(x => x.id));
+        const items = catalog.lessons.filter(l => grpIds.has(l.group));
+        if (items.length) {
+          const doneCount = items.filter(l => isDone(l.id)).length;
+          const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
+          const metaParts = [];
+          if (mv.badge) metaParts.push(mv.badge);
+          if (mvGrps.length > 1) metaParts.push(`${mvGrps.length}개 Part`);
+          metaParts.push(`${items.length}개 장면`);
+          const openTarget = mvGrps.length === 1
+            ? () => renderHome(category, mv.id, mvGrps[0].id)
+            : () => renderHome(category, mv.id, null);
+          card(mv.icon || '映', mv.name, mv.desc, metaParts.join(' · '), doneLabel, openTarget);
+        }
+      });
+      return;
+    }
+
+    // Level 1: 최상위 대분류 (1. 생활영어 / 2. 캘리쌤 브이로그 / 3. 영화 쉐도잉)
+    const cats = catalog.categories || [];
+    if (cats.length) {
+      cats.forEach(catObj => {
+        const catMovies = (catalog.movies || []).filter(mv => mv.category === catObj.id);
+        const mvIds = new Set(catMovies.map(mv => mv.id));
+        const grpIds = new Set(catalog.groups.filter(x => mvIds.has(x.movie)).map(x => x.id));
+        const items = catalog.lessons.filter(l => grpIds.has(l.group));
+        if (items.length) {
+          const doneCount = items.filter(l => isDone(l.id)).length;
+          const doneLabel = doneCount ? `✓ ${doneCount}/${items.length} 완료` : '';
+          const metaParts = [];
+          if (catObj.badge) metaParts.push(catObj.badge);
+          metaParts.push(`${catMovies.length}개 시리즈`);
+          metaParts.push(`${items.length}개 장면`);
+          card(catObj.icon || '話', catObj.name, catObj.desc, metaParts.join(' · '), doneLabel, () => renderHome(catObj.id, null, null));
+        }
+      });
+      return;
+    }
+
+    // Fallback (legacy catalog without categories)
     const movies = (catalog.movies && catalog.movies.length)
       ? catalog.movies
       : [{ id: 'intern', icon: '映', name: '인턴 (The Intern)', desc: '영화 쉐도잉' }];
@@ -1066,14 +1119,21 @@
         if (mv.badge) metaParts.push(mv.badge);
         if (grpIds.size > 1) metaParts.push(`${grpIds.size}개 Part`);
         metaParts.push(`${items.length}개 장면`);
-        card(mv.icon || '映', mv.name, mv.desc, metaParts.join(' · '), doneLabel, () => renderHome(mv.id, null));
+        card(mv.icon || '映', mv.name, mv.desc, metaParts.join(' · '), doneLabel, () => renderHome(null, mv.id, null));
       }
     });
   }
 
   $('up').onclick = () => {
-    if (group) renderHome(movie, null);
-    else renderHome(null, null);
+    if (group) {
+      const mvGroups = catalog.groups.filter(x => x.movie === movie);
+      if (mvGroups.length === 1) renderHome(category, null, null);
+      else renderHome(category, movie, null);
+    } else if (movie) {
+      renderHome(category, null, null);
+    } else {
+      renderHome(null, null, null);
+    }
   };
 
   $('reload').onclick = async () => {
@@ -1098,7 +1158,7 @@
 
   fetch('data/lessons.json')
     .then(r => r.json())
-    .then(data => { catalog = data; renderHome(null, null); })
+    .then(data => { catalog = data; renderHome(null, null, null); })
     .catch(() => { $('list').textContent = '레슨 목록을 불러오지 못했습니다.'; });
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {

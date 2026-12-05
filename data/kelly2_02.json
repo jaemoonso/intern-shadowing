@@ -1,0 +1,3602 @@
+{
+  "id": "kelly2_02",
+  "series": "kelly2",
+  "part": "kelly2_p01",
+  "title": "24시간 여행 브이로그 (2/3)",
+  "desc": "공항 수하물 찾기와 환승 수속을 마친 뒤, 책 기부와 웬디스 주문을 하는 캘리의 여정",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly2_02_en.mp3",
+      "audioDuration": 139.63,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 저희는 수하물 찾는 곳에서 짐을 기다리고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 226.18,
+          "e": 233.31,
+          "text": "Thank you. We're waiting for our bags at baggage claim.",
+          "ipa": "/θæŋk juː. wɪr ˈweɪɾɪŋ fɔːr aʊər bæɡz æt ˈbæɡɪdʒ kleɪm./",
+          "pr": "땡큐. 위어 웨이링 퍼 아워 백즈 앳 배기지 클레임.",
+          "tip": "waiting for에서 t는 플랩T로 약하게, baggage claim은 공항 수하물 찾는 곳이에요.",
+          "as": 0.05,
+          "ae": 3.47,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.8,
+              "en": "Thank you."
+            },
+            {
+              "as": 1.083,
+              "ae": 2.343,
+              "en": "We're waiting for our bags"
+            },
+            {
+              "as": 2.344,
+              "ae": 3.43,
+              "en": "at baggage claim."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 22번 수하물 벨트 앞에 있어요. 환영합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 232.61,
+          "e": 240.0,
+          "text": "We're at carousel number 22. Welcome to you.",
+          "ipa": "/wɪr æt ˈkærəsɛl ˈnʌmbər ˈtwɛnti tuː. ˈwɛlkəm tuː juː./",
+          "pr": "위어 앳 캐러셀 넘버 트웨니 투. 웰컴 투 유.",
+          "tip": "carousel은 공항 회전 수하물 벨트를 뜻하며 twenty는 t가 약해져 트웨니로 들려요.",
+          "as": 3.77,
+          "ae": 7.015,
+          "blocks": [
+            {
+              "as": 3.78,
+              "ae": 5.732,
+              "en": "We're at carousel number 22."
+            },
+            {
+              "as": 6.015,
+              "ae": 6.975,
+              "en": "Welcome to you."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례합니다. 저희가 다음 비행기가 있어서요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 236.74,
+          "e": 241.44,
+          "text": "Excuse me. We have another flight.",
+          "ipa": "/ɪkˈskjuːz miː. wiː hæv əˈnʌðər flaɪt./",
+          "pr": "익스큐즈 미. 위 해브 어나더 플라잇.",
+          "tip": "환승 비행기가 있다는 걸 직원에게 알릴 때 We have another flight로 간단히 말해요.",
+          "as": 7.322,
+          "ae": 9.905,
+          "blocks": [
+            {
+              "as": 7.332,
+              "ae": 8.422,
+              "en": "Excuse me."
+            },
+            {
+              "as": 8.705,
+              "ae": 9.865,
+              "en": "We have another flight."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 짐은 다 찾으셨죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 239.3,
+          "e": 241.76,
+          "text": "Okay. You got your luggage, right?",
+          "ipa": "/oʊˈkeɪ. juː ɡɑːt jʊr ˈlʌɡɪdʒ, raɪt?/",
+          "pr": "오케이. 유 갓 여 러기지, 라잇?",
+          "tip": "문장 끝에 right?를 붙이면 짐 챙기셨죠?처럼 상대의 확인을 구하는 뉘앙스가 돼요.",
+          "as": 10.202,
+          "ae": 12.71,
+          "blocks": [
+            {
+              "as": 10.212,
+              "ae": 10.777,
+              "en": "Okay."
+            },
+            {
+              "as": 11.06,
+              "ae": 12.67,
+              "en": "You got your luggage, right?"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 알겠습니다. 최대한 빨리 입국 심사하고 세관 통과해서 곧장 가방 부치시고 비행기 타세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 240.74,
+          "e": 250.08,
+          "text": "Yes. Okay. Clear immigration customs as soon as possible, and go straight and drop off the bag. Take your flight.",
+          "ipa": "/jɛs. oʊˈkeɪ. klɪr ˌɪməˈɡreɪʃən ˈkʌstəmz æz suːn æz ˈpɑːsəbəl, ænd ɡoʊ streɪt ænd drɑːp ɔːf ðə bæɡ. teɪk jʊr flaɪt./",
+          "pr": "예스. 오케이. 클리어 이미그레이션 커스텀즈 애즈 순 애즈 파서블, 앤 고 스트뤠잇 앤 드랍 오프 더 백. 테이크 여 플라잇.",
+          "tip": "clear immigration/customs는 입국·세관 심사를 통과하다, drop off는 짐을 부치다예요.",
+          "as": 13.01,
+          "ae": 20.555,
+          "blocks": [
+            {
+              "as": 13.02,
+              "ae": 13.623,
+              "en": "Yes."
+            },
+            {
+              "as": 13.905,
+              "ae": 14.46,
+              "en": "Okay."
+            },
+            {
+              "as": 14.743,
+              "ae": 16.066,
+              "en": "Clear immigration customs"
+            },
+            {
+              "as": 16.067,
+              "ae": 17.235,
+              "en": "as soon as possible,"
+            },
+            {
+              "as": 17.43,
+              "ae": 18.223,
+              "en": "and go straight"
+            },
+            {
+              "as": 18.305,
+              "ae": 19.373,
+              "en": "and drop off the bag."
+            },
+            {
+              "as": 19.655,
+              "ae": 20.515,
+              "en": "Take your flight."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그런데 이 친구가 두 번째 티켓을 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 246.9,
+          "e": 251.02,
+          "text": "Okay. He lost his second ticket.",
+          "ipa": "/oʊˈkeɪ. hiː lɔːst hɪz ˈsɛkənd ˈtɪkɪt./",
+          "pr": "오케이. 히 로스트 히즈 세컨 티킷.",
+          "tip": "second에서 끝소리 d는 다음 단어 t 앞에서 약화되거나 탈락해 세컨 티킷처럼 들려요.",
+          "as": 20.858,
+          "ae": 23.366,
+          "blocks": [
+            {
+              "as": 20.868,
+              "ae": 21.32,
+              "en": "Okay."
+            },
+            {
+              "as": 21.603,
+              "ae": 23.325,
+              "en": "He lost his second ticket."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고객 서비스 데스크에서 탑승권을 다시 드릴 겁니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 250.32,
+          "e": 256.52,
+          "text": "We will give you a boarding pass at customer service.",
+          "ipa": "/wiː wɪl ɡɪv juː ə ˈbɔːrdɪŋ pæs æt ˈkʌstəmər ˈsɜːrvɪs./",
+          "pr": "위 윌 기브 유 어 보딩 패스 앳 커스터머 서비스.",
+          "tip": "boarding pass는 탑승권을 말하며 give you a가 이어져 기뷰어처럼 자연스럽게 연음돼요.",
+          "as": 23.666,
+          "ae": 26.386,
+          "blocks": [
+            {
+              "as": 23.676,
+              "ae": 24.822,
+              "en": "We will give you a boarding"
+            },
+            {
+              "as": 24.823,
+              "ae": 26.346,
+              "en": "pass at customer service."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 잠시만요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 252.66,
+          "e": 260.29,
+          "text": "Thank you. Give me one minute.",
+          "ipa": "/θæŋk juː. ɡɪv miː wʌn ˈmɪnɪt./",
+          "pr": "땡큐. 기브 미 원 미닛.",
+          "tip": "Give me one minute는 잠깐만 기다려 달라는 표현으로 일상에서 김미 원 미닛처럼 줄여 말해요.",
+          "as": 26.69,
+          "ae": 28.835,
+          "blocks": [
+            {
+              "as": 26.7,
+              "ae": 27.44,
+              "en": "Thank you."
+            },
+            {
+              "as": 27.723,
+              "ae": 28.795,
+              "en": "Give me one minute."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 페이지만 다 읽고 나서 작은 도서관에 기부할 거예요. 책 한 권 가져가고, 책 한 권 나누고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 259.59,
+          "e": 265.97,
+          "text": "I need to finish my page, and then I'm going to donate it to the little library. Take a book. Share a book.",
+          "ipa": "/aɪ niːd tuː ˈfɪnɪʃ maɪ peɪdʒ, ænd ðɛn aɪm ˈɡoʊɪŋ tuː ˈdoʊneɪt ɪt tuː ðə ˈlɪɾəl ˈlaɪbrɛri. teɪk ə bʊk. ʃɛr ə bʊk./",
+          "pr": "아이 니드 투 피니쉬 마이 페이지, 앤 덴 아임 거너 도네잇 잇 투 더 리를 라이브러리. 테이크 어 북. 쉐어 어 북.",
+          "tip": "going to는 거너로 축약되고 little은 플랩T로 리를처럼 발음되며 donate it도 연음돼요.",
+          "as": 29.138,
+          "ae": 35.558,
+          "blocks": [
+            {
+              "as": 29.148,
+              "ae": 30.771,
+              "en": "I need to finish my page,"
+            },
+            {
+              "as": 30.796,
+              "ae": 31.456,
+              "en": "and then I'm going"
+            },
+            {
+              "as": 31.457,
+              "ae": 32.056,
+              "en": "to donate it"
+            },
+            {
+              "as": 32.057,
+              "ae": 33.3,
+              "en": "to the little library."
+            },
+            {
+              "as": 33.583,
+              "ae": 34.35,
+              "en": "Take a book."
+            },
+            {
+              "as": 34.633,
+              "ae": 35.518,
+              "en": "Share a book."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "누군가 이 책을 재미있게 읽었으면 좋겠네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 265.27,
+          "e": 269.8,
+          "text": "I hope someone enjoys this.",
+          "ipa": "/aɪ hoʊp ˈsʌmwʌn ɪnˈdʒɔɪz ðɪs./",
+          "pr": "아이 홉 썸원 인조이즈 디스.",
+          "tip": "I hope + 주어 + 현재형 동사는 앞으로 누군가가 이 책을 재미있게 읽길 바랄 때 써요.",
+          "as": 35.858,
+          "ae": 37.691,
+          "blocks": [
+            {
+              "as": 35.868,
+              "ae": 37.651,
+              "en": "I hope someone enjoys this."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스키틀즈 자판기네요. 안녕하세요, 웬디스 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 270.58,
+          "e": 278.41,
+          "text": "A Skittles vending machine. Hi. Hello, Wendy's.",
+          "ipa": "/ə ˈskɪɾəlz ˈvɛndɪŋ məˈʃiːn. haɪ. hɛˈloʊ, ˈwɛndiz./",
+          "pr": "어 스키를즈 벤딩 머신. 하이. 헬로우, 웬디즈.",
+          "tip": "Skittles의 tt는 미국식 플랩T로 스키를즈처럼 들리고 vending machine은 자판기예요.",
+          "as": 37.994,
+          "ae": 42.202,
+          "blocks": [
+            {
+              "as": 38.004,
+              "ae": 39.907,
+              "en": "A Skittles vending machine."
+            },
+            {
+              "as": 40.189,
+              "ae": 40.706,
+              "en": "Hi."
+            },
+            {
+              "as": 40.989,
+              "ae": 42.162,
+              "en": "Hello, Wendy's."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "치킨 텐더 3조각이랑 디핑 소스 같이 주시겠어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 277.71,
+          "e": 282.14,
+          "text": "Can I please get a three-piece tenders for the dipping sauce?",
+          "ipa": "/kæn aɪ pliːz ɡɛt ə θriː piːs ˈtɛndərz fɔːr ðə ˈdɪpɪŋ sɔːs?/",
+          "pr": "캐나이 플리즈 게러 쓰리피스 텐더즈 퍼 더 디핑 소스?",
+          "tip": "Can I please get ~?은 식당에서 정중히 주문할 때 쓰는 단골 표현이고 get a가 게러로 연음돼요.",
+          "as": 42.506,
+          "ae": 45.451,
+          "blocks": [
+            {
+              "as": 42.516,
+              "ae": 43.924,
+              "en": "Can I please get a three-piece"
+            },
+            {
+              "as": 43.925,
+              "ae": 45.411,
+              "en": "tenders for the dipping sauce?"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "어떤 걸로 드릴까요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 281.44,
+          "e": 286.08,
+          "text": "What would you like?",
+          "ipa": "/wʌt wʊd juː laɪk?/",
+          "pr": "와루쥬 라익?",
+          "tip": "would와 you가 만나면 쥬 소리로 합쳐져 와루쥬 라익처럼 들리니 꼭 귀로 익혀 두세요.",
+          "as": 45.746,
+          "ae": 46.779,
+          "blocks": [
+            {
+              "as": 45.756,
+              "ae": 46.739,
+              "en": "What would you like?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시그니처 소스 하나랑 랜치 하나, 그리고 씬 민트 프로스티 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 282.26,
+          "e": 288.96,
+          "text": "One Signature and one ranch, and Thin Mint Frosty.",
+          "ipa": "/wʌn ˈsɪɡnətʃər ænd wʌn ræntʃ, ænd θɪn mɪnt ˈfrɔːsti./",
+          "pr": "원 시그니처 앤 원 랜치, 앤 띤 민트 프로스티.",
+          "tip": "소스를 여러 개 고를 때는 One [소스명] and one [소스명]처럼 간단히 나열하면 돼요.",
+          "as": 47.618,
+          "ae": 51.176,
+          "blocks": [
+            {
+              "as": 47.628,
+              "ae": 49.551,
+              "en": "One Signature and one ranch,"
+            },
+            {
+              "as": 49.576,
+              "ae": 51.136,
+              "en": "and Thin Mint Frosty."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "음, 저희가 지금 씬 민트는 없어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 286.58,
+          "e": 292.56,
+          "text": "Well, we don't have, like, the Thin Mint right now.",
+          "ipa": "/wɛl, wiː doʊnt hæv, laɪk, ðə θɪn mɪnt raɪt naʊ./",
+          "pr": "웰, 위 돈 해브, 라익, 더 띤 민트 라잇 나우.",
+          "tip": "구어체에서 like는 추임새로 자주 들어가며 right now는 현재 매장에 재고가 없을 때 써요.",
+          "as": 51.482,
+          "ae": 54.965,
+          "blocks": [
+            {
+              "as": 51.492,
+              "ae": 53.557,
+              "en": "Well, we don't have, like,"
+            },
+            {
+              "as": 53.627,
+              "ae": 54.925,
+              "en": "the Thin Mint right now."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 그냥 오리지널 프로스티로 할게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 289.62,
+          "e": 294.32,
+          "text": "Maybe just an original Frosty then.",
+          "ipa": "/ˈmeɪbi dʒʌst æn əˈrɪdʒənəl ˈfrɔːsti ðɛn./",
+          "pr": "메이비 저스트 언 어리지널 프로스티 덴.",
+          "tip": "원하는 메뉴가 품절일 때 Maybe just ~ then으로 그러면 그냥 ~로 할게요라고 말해요.",
+          "as": 55.274,
+          "ae": 57.269,
+          "blocks": [
+            {
+              "as": 55.284,
+              "ae": 57.229,
+              "en": "Maybe just an original Frosty then."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 버거는 토핑 다 넣어서 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 291.86,
+          "e": 295.92,
+          "text": "And then the burger, everything on it.",
+          "ipa": "/ænd ðɛn ðə ˈbɜːrɡər, ˈɛvriθɪŋ ɑːn ɪt./",
+          "pr": "앤 덴 더 버거, 에브리씽 어닛.",
+          "tip": "everything on it은 버거나 샌드위치 주문 시 기본 토핑을 다 넣어 달라는 실전 표현이에요.",
+          "as": 57.578,
+          "ae": 59.861,
+          "blocks": [
+            {
+              "as": 57.588,
+              "ae": 58.691,
+              "en": "And then the burger,"
+            },
+            {
+              "as": 58.861,
+              "ae": 59.821,
+              "en": "everything on it."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠습니다. 더 필요한 거 있으세요? 아니요, 그게 다예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 293.62,
+          "e": 298.48,
+          "text": "All right. Anything else? Nope. That's it.",
+          "ipa": "/ɔːl raɪt. ˈɛniθɪŋ ɛls? noʊp. ðæts ɪt./",
+          "pr": "올 라잇. 애니씽 엘스? 노우프. 댓츠 잇.",
+          "tip": "점원이 Anything else?(더 필요한 거 있나요?)라고 물을 때 That's it(이게 다예요)로 답해요.",
+          "as": 60.17,
+          "ae": 64.065,
+          "blocks": [
+            {
+              "as": 60.18,
+              "ae": 60.895,
+              "en": "All right."
+            },
+            {
+              "as": 61.178,
+              "ae": 62.12,
+              "en": "Anything else?"
+            },
+            {
+              "as": 62.403,
+              "ae": 63.032,
+              "en": "Nope."
+            },
+            {
+              "as": 63.315,
+              "ae": 64.025,
+              "en": "That's it."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "주문하신 분 성함 어떻게 되세요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 296.02,
+          "e": 299.2,
+          "text": "Can I get the name for the order?",
+          "ipa": "/kæn aɪ ɡɛt ðə neɪm fɔːr ðə ˈɔːrdər?/",
+          "pr": "캐나이 겟 더 네임 퍼 디 오더?",
+          "tip": "미국 패스트푸드점이나 카페에서 음식을 부를 이름을 물을 때 가장 많이 쓰는 표현이에요.",
+          "as": 64.37,
+          "ae": 65.89,
+          "blocks": [
+            {
+              "as": 64.38,
+              "ae": 65.151,
+              "en": "Can I get the name"
+            },
+            {
+              "as": 65.152,
+              "ae": 65.85,
+              "en": "for the order?"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리요. 총 28달러 74센트입니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 297.78,
+          "e": 302.84,
+          "text": "Kelly. It's going to be $28.74.",
+          "ipa": "/ˈkɛli. ɪts ˈɡoʊɪŋ tuː biː ˈtwɛnti eɪt ˈdɑːlərz ænd ˈsɛvənti fɔːr sɛnts./",
+          "pr": "캘리. 잇츠 거너 비 트웨니 에잇 세븐티 포.",
+          "tip": "가격 $28.74를 말할 때 보통 달러·센트 단위는 생략하고 twenty-eight seventy-four로 읽어요.",
+          "as": 66.242,
+          "ae": 70.35,
+          "blocks": [
+            {
+              "as": 66.252,
+              "ae": 66.88,
+              "en": "Kelly."
+            },
+            {
+              "as": 67.162,
+              "ae": 70.309,
+              "en": "It's going to be $28.74."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "죄송한데 케첩도 한 줌만 더 주실 수 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 302.26,
+          "e": 306.69,
+          "text": "Sorry. Can I get a handful of ketchups, too?",
+          "ipa": "/ˈsɑːri. kæn aɪ ɡɛt ə ˈhændfʊl əv ˈkɛtʃəps, tuː?/",
+          "pr": "쏘리. 캐나이 게러 핸드풀러브 케첩스, 투?",
+          "tip": "a handful of는 한 줌, 넉넉히 몇 개라는 뜻이라 케첩이나 냅킨을 더 달라고 할 때 좋아요.",
+          "as": 70.658,
+          "ae": 73.578,
+          "blocks": [
+            {
+              "as": 70.668,
+              "ae": 71.358,
+              "en": "Sorry."
+            },
+            {
+              "as": 71.641,
+              "ae": 72.614,
+              "en": "Can I get a handful"
+            },
+            {
+              "as": 72.615,
+              "ae": 73.538,
+              "en": "of ketchups, too?"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 305.99,
+          "e": 308.59,
+          "text": "Thank you. Thank you.",
+          "ipa": "/θæŋk juː. θæŋk juː./",
+          "pr": "땡큐. 땡큐.",
+          "tip": "주문한 음식이나 추가 요청을 건네받고 인사를 주고받을 때는 가볍게 Thank you로 마무리해요.",
+          "as": 73.874,
+          "ae": 75.706,
+          "blocks": [
+            {
+              "as": 73.884,
+              "ae": 74.624,
+              "en": "Thank you."
+            },
+            {
+              "as": 74.906,
+              "ae": 75.666,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 지금 시애틀 공항에서 4시간 동안 경유 대기 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 307.89,
+          "e": 314.39,
+          "text": "Mm, well, I'm at Seattle Airport for a 4-hour layover.",
+          "ipa": "/m wɛl aɪm æt siˈætəl ˈɛərpɔːrt fɔːr ə ˈfɔːr ˈaʊər ˈleɪoʊvər/",
+          "pr": "음 웰, 아임 앳 씨애를 에어폴트 포러 포라워 레이오버",
+          "tip": "layover는 '경유(대기 시간)' 뜻으로 공항 환승할 때 꼭 쓰이는 단어예요.",
+          "as": 76.01,
+          "ae": 79.992,
+          "blocks": [
+            {
+              "as": 76.02,
+              "ae": 77.097,
+              "en": "Mm, well,"
+            },
+            {
+              "as": 77.367,
+              "ae": 78.603,
+              "en": "I'm at Seattle Airport"
+            },
+            {
+              "as": 78.604,
+              "ae": 79.952,
+              "en": "for a 4-hour layover."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 웬디스에서 좀 사 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 313.69,
+          "e": 315.96,
+          "text": "So I got some Wendy's.",
+          "ipa": "/soʊ aɪ ɡɑːt sʌm ˈwɛndiz/",
+          "pr": "쏘우 아이 갓 썸 웬디즈",
+          "tip": "음식을 사 먹었을 때 buy 대신 I got ~을 쓰면 훨씬 자연스러워요.",
+          "as": 80.306,
+          "ae": 81.876,
+          "blocks": [
+            {
+              "as": 80.316,
+              "ae": 81.836,
+              "en": "So I got some Wendy's."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 돌아와서 먹는 첫 끼예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 315.26,
+          "e": 318.6,
+          "text": "It's my first meal back in the US.",
+          "ipa": "/ɪts maɪ fɜːrst miːl bæk ɪn ðə juːˈɛs/",
+          "pr": "잇츠 마이 퍼스트 밀 백 인 더 유에스",
+          "tip": "back in + 장소는 '다시 ~에 돌아와서'라는 느낌을 간단히 살려 주는 표현이에요.",
+          "as": 82.178,
+          "ae": 84.148,
+          "blocks": [
+            {
+              "as": 82.188,
+              "ae": 83.409,
+              "en": "It's my first meal back"
+            },
+            {
+              "as": 83.41,
+              "ae": 84.108,
+              "en": "in the US."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 프로스티 맛이 정말 그리웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 317.9,
+          "e": 321.21,
+          "text": "Mm, I've missed the taste of Frosties.",
+          "ipa": "/m aɪv mɪst ðə teɪst əv ˈfrɔːstiz/",
+          "pr": "음, 아이브 미스트 더 테이스트 어브 프로스티즈",
+          "tip": "I've missed ~는 과거부터 지금까지 계속 그리워했다는 뜻으로 자주 쓰여요.",
+          "as": 84.458,
+          "ae": 86.803,
+          "blocks": [
+            {
+              "as": 84.468,
+              "ae": 86.763,
+              "en": "Mm, I've missed the taste of Frosties."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 맛있어요. 치킨 텐더랑 랜치 소스.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 320.51,
+          "e": 323.9,
+          "text": "So good. Chicken tenders and ranch.",
+          "ipa": "/soʊ ɡʊd ˈtʃɪkən ˈtɛndərz ənd ræntʃ/",
+          "pr": "쏘우 굿. 치킨 텐더즈 앤 랜치",
+          "tip": "음식 맛을 짧게 감탄할 땐 So good!에 먹은 메뉴 명사만 붙여도 완벽해요.",
+          "as": 87.098,
+          "ae": 89.918,
+          "blocks": [
+            {
+              "as": 87.108,
+              "ae": 87.96,
+              "en": "So good."
+            },
+            {
+              "as": 88.243,
+              "ae": 89.878,
+              "en": "Chicken tenders and ranch."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 평범한데, 그냥 고향 생각이 나요. 너무 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 323.2,
+          "e": 330.04,
+          "text": "It's so basic, but it just reminds me of home. I love it.",
+          "ipa": "/ɪts soʊ ˈbeɪsɪk bʌt ɪt dʒʌst rɪˈmaɪndz miː əv hoʊm aɪ lʌv ɪt/",
+          "pr": "잇츠 쏘우 베이식, 버릿 저스트 리마인즈 미 어브 홈. 아이 러빗",
+          "tip": "remind A of B는 'A에게 B를 떠올리게 하다'라는 핵심 일상 동사구예요.",
+          "as": 90.218,
+          "ae": 94.563,
+          "blocks": [
+            {
+              "as": 90.228,
+              "ae": 91.456,
+              "en": "It's so basic,"
+            },
+            {
+              "as": 91.588,
+              "ae": 92.761,
+              "en": "but it just reminds me"
+            },
+            {
+              "as": 92.762,
+              "ae": 93.356,
+              "en": "of home."
+            },
+            {
+              "as": 93.638,
+              "ae": 94.523,
+              "en": "I love it."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 제가 티켓을 잃어버린 것 같아요... 네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 329.38,
+          "e": 335.28,
+          "text": "Hello. I think I lost my ticket in the... Yes.",
+          "ipa": "/həˈloʊ aɪ θɪŋk aɪ lɔːst maɪ ˈtɪkɪt ɪn ðə jɛs/",
+          "pr": "헬로우. 아이 띵카이 로스트 마이 티켓 인 더... 예스",
+          "tip": "I think I lost ~는 물건을 잃어버렸을 때 공항이나 가게에서 바로 쓰는 말이에요.",
+          "as": 94.874,
+          "ae": 98.682,
+          "blocks": [
+            {
+              "as": 94.884,
+              "ae": 95.524,
+              "en": "Hello."
+            },
+            {
+              "as": 95.807,
+              "ae": 97.292,
+              "en": "I think I lost my ticket"
+            },
+            {
+              "as": 97.293,
+              "ae": 97.649,
+              "en": "in the..."
+            },
+            {
+              "as": 97.932,
+              "ae": 98.642,
+              "en": "Yes."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "괜찮아요. 저 괜찮아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 333.94,
+          "e": 338.32,
+          "text": "You're okay. I'm okay.",
+          "ipa": "/jʊr oʊˈkeɪ aɪm oʊˈkeɪ/",
+          "pr": "유어 오케이. 아임 오케이",
+          "tip": "상대방이 당황할 때 You're okay는 '괜찮아요, 걱정 마세요'라는 안심 표현이에요.",
+          "as": 98.978,
+          "ae": 100.811,
+          "blocks": [
+            {
+              "as": 98.988,
+              "ae": 99.716,
+              "en": "You're okay."
+            },
+            {
+              "as": 99.998,
+              "ae": 100.771,
+              "en": "I'm okay."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분은 티켓이 있고, 저는 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 335.54,
+          "e": 340.16,
+          "text": "She has a ticket. I lost it.",
+          "ipa": "/ʃiː hæz ə ˈtɪkɪt aɪ lɔːst ɪt/",
+          "pr": "쉬 해저 티켓. 아이 로스팃",
+          "tip": "lost it에서 앞 단어 끝 t와 it이 이어져 '로스팃'처럼 한 덩어리로 발음돼요.",
+          "as": 101.114,
+          "ae": 103.409,
+          "blocks": [
+            {
+              "as": 101.124,
+              "ae": 102.151,
+              "en": "She has a ticket."
+            },
+            {
+              "as": 102.434,
+              "ae": 103.369,
+              "en": "I lost it."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 탑승 곧 시작하나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 337.62,
+          "e": 341.19,
+          "text": "Thank you. Boarding starting soon?",
+          "ipa": "/θæŋk juː ˈbɔːrdɪŋ ˈstɑːrtɪŋ suːn/",
+          "pr": "땡큐. 보딩 스탈팅 쑨?",
+          "tip": "탑승구에서 Is를 생략하고 Boarding starting soon?으로 짧게 물을 수 있어요.",
+          "as": 103.706,
+          "ae": 106.014,
+          "blocks": [
+            {
+              "as": 103.716,
+              "ae": 104.456,
+              "en": "Thank you."
+            },
+            {
+              "as": 104.739,
+              "ae": 105.974,
+              "en": "Boarding starting soon?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "곧 시작할 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.49,
+          "e": 341.33,
+          "text": "It should be soon.",
+          "ipa": "/ɪt ʃʊd biː suːn/",
+          "pr": "잇 슈드 비 쑨",
+          "tip": "should be soon은 '곧 시작될 거예요'처럼 완곡하게 예상할 때 자주 써요.",
+          "as": 106.322,
+          "ae": 107.567,
+          "blocks": [
+            {
+              "as": 106.332,
+              "ae": 107.527,
+              "en": "It should be soon."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "승무원분들이 방금 내려갔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.63,
+          "e": 343.28,
+          "text": "The crew just went down.",
+          "ipa": "/ðə kruː dʒʌst wɛnt daʊn/",
+          "pr": "더 크루 저스트 웬 다운",
+          "tip": "went down처럼 t와 d가 이어지면 앞의 t가 거의 탈락해 '웬 다운'으로 들려요.",
+          "as": 108.194,
+          "ae": 109.739,
+          "blocks": [
+            {
+              "as": 108.204,
+              "ae": 109.699,
+              "en": "The crew just went down."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 승객 하기가 끝났대요. 알겠습니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 341.06,
+          "e": 346.24,
+          "text": "They just finished deplaning. Okay. Thank you.",
+          "ipa": "/ðeɪ dʒʌst ˈfɪnɪʃt diːˈpleɪnɪŋ oʊˈkeɪ θæŋk juː/",
+          "pr": "데이 저스트 피니시트 디플레이닝. 오케이. 땡큐",
+          "tip": "deplane은 '비행기에서 내리다(하기하다)'라는 뜻의 공항 전문 용어예요.",
+          "as": 110.066,
+          "ae": 113.611,
+          "blocks": [
+            {
+              "as": 110.076,
+              "ae": 111.803,
+              "en": "They just finished deplaning."
+            },
+            {
+              "as": 112.086,
+              "ae": 112.529,
+              "en": "Okay."
+            },
+            {
+              "as": 112.811,
+              "ae": 113.571,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 출발한 지 얼마나 됐죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 343.3,
+          "e": 349.6,
+          "text": "Thank you. How long has it been?",
+          "ipa": "/θæŋk juː haʊ lɔːŋ hæz ɪt bɪn/",
+          "pr": "땡큐. 하우 롱 해짓 빈?",
+          "tip": "How long has it been?은 '얼마나 지났지/걸렸지?'라고 기간을 물을 때 써요.",
+          "as": 113.906,
+          "ae": 116.114,
+          "blocks": [
+            {
+              "as": 113.916,
+              "ae": 114.656,
+              "en": "Thank you."
+            },
+            {
+              "as": 114.939,
+              "ae": 116.074,
+              "en": "How long has it been?"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시차 때문에 잘 모르겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 346.82,
+          "e": 352.4,
+          "text": "I don't know with the time differences.",
+          "ipa": "/aɪ doʊnt noʊ wɪð ðə taɪm ˈdɪfərənsɪz/",
+          "pr": "아론 노우 윗 더 타임 디퍼런시즈",
+          "tip": "I don't know는 회화에서 t가 약해져 '아론 노우'처럼 짧게 굴려 발음해요.",
+          "as": 116.426,
+          "ae": 118.309,
+          "blocks": [
+            {
+              "as": 116.436,
+              "ae": 117.044,
+              "en": "I don't know"
+            },
+            {
+              "as": 117.045,
+              "ae": 118.269,
+              "en": "with the time differences."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어젯밤에 짐을 너무 늦게 싸서 4시간 정도만 자고 버티고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 348.9,
+          "e": 356.74,
+          "text": "I'm running on like 4 hours of sleep because I packed so late last night.",
+          "ipa": "/aɪm ˈrʌnɪŋ ɑːn laɪk ˈfɔːr ˈaʊərz əv sliːp bɪˈkɔːz aɪ pækt soʊ leɪt læst naɪt/",
+          "pr": "아임 러닝 온 라익 포라워즈 어브 슬립 비커즈 아이 팩트 쏘우 레잇 래스트 나잇",
+          "tip": "run on ~ hours of sleep은 '~시간만 자고 버티다'라는 원어민 핵심 숙어예요.",
+          "as": 118.61,
+          "ae": 122.918,
+          "blocks": [
+            {
+              "as": 118.62,
+              "ae": 120.228,
+              "en": "I'm running on like 4"
+            },
+            {
+              "as": 120.229,
+              "ae": 120.788,
+              "en": "hours of sleep"
+            },
+            {
+              "as": 120.794,
+              "ae": 121.703,
+              "en": "because I packed"
+            },
+            {
+              "as": 121.704,
+              "ae": 122.877,
+              "en": "so late last night."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여행한 지 얼마나 됐어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 356.04,
+          "e": 357.86,
+          "text": "How long have you been traveling?",
+          "ipa": "/haʊ lɔːŋ hæv juː bɪn ˈtrævəlɪŋ/",
+          "pr": "하우 롱 해뷰 빈 트래블링?",
+          "tip": "How long have you been ~ing?는 '얼마나 오래 ~하고 있어요?'라는 현재완료진행이에요.",
+          "as": 123.218,
+          "ae": 124.8,
+          "blocks": [
+            {
+              "as": 123.228,
+              "ae": 124.761,
+              "en": "How long have you been traveling?"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "12시간이요. 거의 24시간째예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 357.16,
+          "e": 359.92,
+          "text": "12 hours. Almost 24 hours.",
+          "ipa": "/twɛlv ˈaʊərz ˈɔːlmoʊst ˈtwɛnti fɔːr ˈaʊərz/",
+          "pr": "트웰브 아워즈. 올모스트 트웨니 포라워즈",
+          "tip": "미국 영어에서 twenty는 t가 약화돼 '트웨니'처럼 발음되는 경우가 많아요.",
+          "as": 125.114,
+          "ae": 128.159,
+          "blocks": [
+            {
+              "as": 125.124,
+              "ae": 126.177,
+              "en": "12 hours."
+            },
+            {
+              "as": 126.459,
+              "ae": 128.119,
+              "en": "Almost 24 hours."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 앞으로 3시간 더 남았어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 358.26,
+          "e": 365.12,
+          "text": "Wow. Three more hours to go.",
+          "ipa": "/waʊ θriː mɔːr ˈaʊərz tə ɡoʊ/",
+          "pr": "와우. 쓰리 모라워즈 터 고우",
+          "tip": "숫자 + more hours to go는 '앞으로 ~시간 남았다'는 여행 필수 표현이에요.",
+          "as": 128.45,
+          "ae": 130.907,
+          "blocks": [
+            {
+              "as": 128.46,
+              "ae": 129.125,
+              "en": "Wow."
+            },
+            {
+              "as": 129.407,
+              "ae": 130.868,
+              "en": "Three more hours to go."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "장거리 비행 후 두 번째 비행기에서도 짐칸 자리가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 362.9,
+          "e": 367.5,
+          "text": "Overhead space for the second on the long flight.",
+          "ipa": "/ˈoʊvərhɛd speɪs fɔːr ðə ˈsɛkənd ɑːn ðə lɔːŋ flaɪt/",
+          "pr": "오버헤드 스페이스 포 더 세컨드 온 더 롱 플라잇",
+          "tip": "overhead space는 기내 좌석 위 '짐칸(선반) 공간'을 가리키는 단어예요.",
+          "as": 131.21,
+          "ae": 133.968,
+          "blocks": [
+            {
+              "as": 131.22,
+              "ae": 132.978,
+              "en": "Overhead space for the second"
+            },
+            {
+              "as": 132.979,
+              "ae": 133.928,
+              "en": "on the long flight."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지난 비행기에선 복도 쪽 자리였는데, 이번 비행기에선 창가 자리예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 366.8,
+          "e": 371.76,
+          "text": "I had an aisle seat and on this flight I have a window seat.",
+          "ipa": "/aɪ hæd ən aɪl siːt ənd ɑːn ðɪs flaɪt aɪ hæv ə ˈwɪndoʊ siːt/",
+          "pr": "아이 해던 아일 씻 앤 온 디스 플라잇 아이 해버 윈도우 씻",
+          "tip": "aisle seat(복도석)의 s는 묵음이라 '아일'로 발음해야 원어민이 바로 알아들어요.",
+          "as": 134.258,
+          "ae": 137.503,
+          "blocks": [
+            {
+              "as": 134.268,
+              "ae": 135.493,
+              "en": "I had an aisle seat"
+            },
+            {
+              "as": 135.498,
+              "ae": 137.463,
+              "en": "and on this flight I have a window seat."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 운이 좋은 날이네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 371.06,
+          "e": 374.32,
+          "text": "It's my lucky day.",
+          "ipa": "/ɪts maɪ ˈlʌki deɪ/",
+          "pr": "잇츠 마이 럭키 데이",
+          "tip": "It's my lucky day는 좋은 일이 생겼을 때 가볍게 감탄하는 원어민 표현이에요.",
+          "as": 137.81,
+          "ae": 139.03,
+          "blocks": [
+            {
+              "as": 137.82,
+              "ae": 138.99,
+              "en": "It's my lucky day."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly2_02_ja.mp3",
+      "audioDuration": 216.48,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 저희는 수하물 찾는 곳에서 짐을 기다리고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 226.18,
+          "e": 233.31,
+          "text": "ありがとうございます。今、手荷物受取所で荷物を待っています。",
+          "ipa": "ありがとうございます。いま、てにもつ うけとりじょで にもつを まっています。",
+          "pr": "아리가토고자이마스. 이마, 테니모츠 우케토리조데 니모츠오 맛테이마스.",
+          "tip": "手荷物受取所(테니모츠 우케토리조)는 공항 수하물 찾는 곳을 뜻하는 필수 단어예요.",
+          "as": 0.113,
+          "ae": 5.895,
+          "blocks": [
+            {
+              "as": 0.122,
+              "ae": 2.725,
+              "en": "ありがとうございます。今、"
+            },
+            {
+              "as": 2.945,
+              "ae": 5.855,
+              "en": "手荷物受取所で荷物を待っています。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 22번 수하물 벨트 앞에 있어요. 환영합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 232.61,
+          "e": 240.0,
+          "text": "22番のターンテーブルにいます。ようこそ。",
+          "ipa": "にじゅうにばんの たーんてーぶるに います。ようこそ。",
+          "pr": "니주니반노 탄테부루니 이마스. 요코소.",
+          "tip": "ターンテーブル(탄테부루)는 일본 공항에서 수하물 회전 벨트를 부를 때 흔히 써요.",
+          "as": 6.723,
+          "ae": 10.793,
+          "blocks": [
+            {
+              "as": 6.733,
+              "ae": 9.123,
+              "en": "22番のターンテーブルにいます。"
+            },
+            {
+              "as": 9.931,
+              "ae": 10.753,
+              "en": "ようこそ。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례합니다. 저희가 다음 비행기가 있어서요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 236.74,
+          "e": 241.44,
+          "text": "すみません。乗り継ぎの便があるんですが。",
+          "ipa": "すみません。のりつぎの びんが あるんですが。",
+          "pr": "스미마센. 노리츠기노 빈가 아룬데스가.",
+          "tip": "乗り継ぎの便(노리츠기노 빈)은 환승 항공편을 말할 때 아주 자연스러운 표현이에요.",
+          "as": 11.619,
+          "ae": 15.289,
+          "blocks": [
+            {
+              "as": 11.629,
+              "ae": 12.519,
+              "en": "すみません。"
+            },
+            {
+              "as": 13.327,
+              "ae": 15.249,
+              "en": "乗り継ぎの便があるんですが。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 짐은 다 찾으셨죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 239.3,
+          "e": 241.76,
+          "text": "はい。お荷物は受け取りましたか？",
+          "ipa": "はい。おにもつは うけとりましたか？",
+          "pr": "하이. 오니모츠와 우케토리마시타카?",
+          "tip": "荷物(니모츠) 앞에 お를 붙여 お荷物라고 하면 공항 직원의 정중한 표현이 돼요.",
+          "as": 16.082,
+          "ae": 18.965,
+          "blocks": [
+            {
+              "as": 16.082,
+              "ae": 18.965,
+              "en": "はい。お荷物は受け取りましたか？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 알겠습니다. 최대한 빨리 입국 심사하고 세관 통과해서 곧장 가방 부치시고 비행기 타세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 240.74,
+          "e": 250.08,
+          "text": "はい。できるだけ早く入国審査と税関を通って、そのまま荷物を預けて搭乗してください。",
+          "ipa": "はい。できるだけ はやく にゅうこくしんさと ぜいかんを とおって、そのまま にもつを あずけて とうじょうしてください。",
+          "pr": "하이. 데키루다케 하야쿠 뉴코쿠신사토 제이칸오 톳테, 소노마마 니모츠오 아즈케테 토조시테 쿠다사이.",
+          "tip": "入国審査(입국심사)와 税関(세관)을 通る(통과하다)는 환승 시 꼭 알아둘 어휘예요.",
+          "as": 19.706,
+          "ae": 26.801,
+          "blocks": [
+            {
+              "as": 19.716,
+              "ae": 22.231,
+              "en": "はい。できるだけ早く入国"
+            },
+            {
+              "as": 22.231,
+              "ae": 23.806,
+              "en": "審査と税関を通って、"
+            },
+            {
+              "as": 24.188,
+              "ae": 25.556,
+              "en": "そのまま荷物を預けて"
+            },
+            {
+              "as": 25.556,
+              "ae": 26.761,
+              "en": "搭乗してください。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그런데 이 친구가 두 번째 티켓을 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 246.9,
+          "e": 251.02,
+          "text": "はい。実は、彼が2枚目のチケットをなくしてしまって。",
+          "ipa": "はい。じつは、かれが にまいめの ちけっとを なくしてしまって。",
+          "pr": "하이. 지츠와, 카레가 니마이메노 치켓토오 나쿠시테 시맛테.",
+          "tip": "なくしてしまって는 잃어버리고 말아서라는 뜻으로 직원에게 사정을 설명할 때 좋아요.",
+          "as": 27.542,
+          "ae": 32.55,
+          "blocks": [
+            {
+              "as": 27.552,
+              "ae": 29.417,
+              "en": "はい。実は、"
+            },
+            {
+              "as": 29.662,
+              "ae": 31.286,
+              "en": "彼が2枚目のチケットを"
+            },
+            {
+              "as": 31.287,
+              "ae": 32.51,
+              "en": "なくしてしまって。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고객 서비스 데스크에서 탑승권을 다시 드릴 겁니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 250.32,
+          "e": 256.52,
+          "text": "カスタマーサービスで搭乗券をお渡ししますね。",
+          "ipa": "かすたまーさーびすで とうじょうけんを おわたししますね。",
+          "pr": "카스타마 사비스데 토조켄오 오와타시시마스네.",
+          "tip": "搭乗券(토조켄)은 탑승권, お渡しします는 건네드리겠다는 정중한 표현이에요.",
+          "as": 33.362,
+          "ae": 36.619,
+          "blocks": [
+            {
+              "as": 33.372,
+              "ae": 34.512,
+              "en": "カスタマーサービスで"
+            },
+            {
+              "as": 34.657,
+              "ae": 36.579,
+              "en": "搭乗券をお渡ししますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 잠시만요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 252.66,
+          "e": 260.29,
+          "text": "ありがとうございます。少々お待ちください。",
+          "ipa": "ありがとうございます。しょうしょう おまちください。",
+          "pr": "아리가토고자이마스. 쇼쇼 오마치쿠다사이.",
+          "tip": "少々お待ちください(쇼쇼 오마치쿠다사이)는 잠시만 기다려 달라는 기본 정중 표현이에요.",
+          "as": 37.432,
+          "ae": 41.265,
+          "blocks": [
+            {
+              "as": 37.443,
+              "ae": 38.795,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 39.602,
+              "ae": 41.225,
+              "en": "少々お待ちください。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 페이지만 다 읽고 나서 작은 도서관에 기부할 거예요. 책 한 권 가져가고, 책 한 권 나누고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 259.59,
+          "e": 265.97,
+          "text": "このページを読み終えたら、ミニ図書館に寄付しようと思います。本を取って、本をシェアしよう。",
+          "ipa": "この ぺーじを よみおえたら、みに としょかんに きふしようと おもいます。ほんを とって、ほんを しぇあしよう。",
+          "pr": "코노 페지오 요미오에타라, 미니 토쇼칸니 키후시요토 오모이마스. 혼오 톳테, 혼오 셰아시요.",
+          "tip": "〜ようと思います는 ~하려고 해요라는 의지 표현이고 寄付(키후)는 기부라는 뜻이에요.",
+          "as": 42.136,
+          "ae": 49.907,
+          "blocks": [
+            {
+              "as": 42.147,
+              "ae": 43.761,
+              "en": "このページを読み終えたら、"
+            },
+            {
+              "as": 44.032,
+              "ae": 46.511,
+              "en": "ミニ図書館に寄付しようと思います。"
+            },
+            {
+              "as": 47.319,
+              "ae": 48.324,
+              "en": "本を取って、"
+            },
+            {
+              "as": 48.556,
+              "ae": 49.867,
+              "en": "本をシェアしよう。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "누군가 이 책을 재미있게 읽었으면 좋겠네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 265.27,
+          "e": 269.8,
+          "text": "誰かが楽しんでくれたらいいなと思います。",
+          "ipa": "だれかが たのしんで くれたら いいなと おもいます。",
+          "pr": "다레카가 타노신데 쿠레타라 이이나토 오모이마스.",
+          "tip": "〜てくれたらいいな는 누가 ~해 주면 좋겠다는 따뜻한 바람을 전할 때 쓰여요.",
+          "as": 50.739,
+          "ae": 53.609,
+          "blocks": [
+            {
+              "as": 50.749,
+              "ae": 51.92,
+              "en": "誰かが楽しんで"
+            },
+            {
+              "as": 51.921,
+              "ae": 53.569,
+              "en": "くれたらいいなと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스키틀즈 자판기네요. 안녕하세요, 웬디스 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 270.58,
+          "e": 278.41,
+          "text": "スキットルズの自販機だ。こんにちは、ウェンディーズ。",
+          "ipa": "すきっとるずの じはんきだ。こんにちは、うぇんでぃーず。",
+          "pr": "스키토루즈노 지한키다. 콘니치와, 웬디즈.",
+          "tip": "自販機(지한키)는 自動販売機(자동판매기)의 줄임말로 일본 일상에서 훨씬 자주 써요.",
+          "as": 54.435,
+          "ae": 58.917,
+          "blocks": [
+            {
+              "as": 54.445,
+              "ae": 56.222,
+              "en": "スキットルズの自販機だ。"
+            },
+            {
+              "as": 57.08,
+              "ae": 57.847,
+              "en": "こんにちは、"
+            },
+            {
+              "as": 58.055,
+              "ae": 58.877,
+              "en": "ウェンディーズ。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "치킨 텐더 3조각이랑 디핑 소스 같이 주시겠어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 277.71,
+          "e": 282.14,
+          "text": "チキンテンダーの3ピースと、ディップソースをいただけますか？",
+          "ipa": "ちきんてんだーの さんぴーすと、でぃっぷそーすを いただけますか？",
+          "pr": "치킨텐다노 산피스토, 딥푸소쓰오 이타다케마스카?",
+          "tip": "〜をいただけますか？는 매장이나 식당에서 메뉴를 정중하게 주문할 때 아주 유용해요.",
+          "as": 59.739,
+          "ae": 63.822,
+          "blocks": [
+            {
+              "as": 59.749,
+              "ae": 61.576,
+              "en": "チキンテンダーの3ピースと、"
+            },
+            {
+              "as": 61.809,
+              "ae": 63.782,
+              "en": "ディップソースをいただけますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "어떤 걸로 드릴까요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 281.44,
+          "e": 286.08,
+          "text": "どちらになさいますか？",
+          "ipa": "どちらに なさいますか？",
+          "pr": "도치라니 나사이마스카?",
+          "tip": "どちらになさいますか？는 손님에게 어떤 것을 선택하실지 묻는 정중한 점원 표현이에요.",
+          "as": 64.659,
+          "ae": 66.254,
+          "blocks": [
+            {
+              "as": 64.659,
+              "ae": 66.254,
+              "en": "どちらになさいますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시그니처 소스 하나랑 랜치 하나, 그리고 씬 민트 프로스티 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 282.26,
+          "e": 288.96,
+          "text": "シグネチャーソース1つとランチソース1つ、それとシンミントのフロスティをお願いします。",
+          "ipa": "しぐねちゃーそーす ひとつと らんちそーす ひとつ、それと しんみんとの ふろすてぃを おねがいします。",
+          "pr": "시구네차 소쓰 히토츠토 란치 소쓰 히토츠, 소레토 신민토노 후로스티오 오네가이시마스.",
+          "tip": "메뉴 뒤에 〜をお願いします를 붙이면 일본 어디서나 자연스럽게 주문할 수 있어요.",
+          "as": 67.083,
+          "ae": 73.228,
+          "blocks": [
+            {
+              "as": 67.093,
+              "ae": 68.201,
+              "en": "シグネチャーソース"
+            },
+            {
+              "as": 68.202,
+              "ae": 69.958,
+              "en": "1つとランチソース1つ、"
+            },
+            {
+              "as": 70.253,
+              "ae": 72.164,
+              "en": "それとシンミントのフロスティを"
+            },
+            {
+              "as": 72.165,
+              "ae": 73.188,
+              "en": "お願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "음, 저희가 지금 씬 민트는 없어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 286.58,
+          "e": 292.56,
+          "text": "すみません、今はシンミントが品切れなんです。",
+          "ipa": "すみません、いまは しんみんとが しなぎれなんです。",
+          "pr": "스미마센, 이마와 신민토가 시나기레난데스.",
+          "tip": "品切れ(시나기레)는 매장에서 물건이나 메뉴가 다 떨어졌다는 뜻의 필수 표현이에요.",
+          "as": 74.067,
+          "ae": 77.562,
+          "blocks": [
+            {
+              "as": 74.077,
+              "ae": 74.867,
+              "en": "すみません、"
+            },
+            {
+              "as": 75.137,
+              "ae": 77.522,
+              "en": "今はシンミントが品切れなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 그냥 오리지널 프로스티로 할게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 289.62,
+          "e": 294.32,
+          "text": "じゃあ、オリジナルのフロスティにします。",
+          "ipa": "じゃあ、おりじなるの ふろすてぃに します。",
+          "pr": "자, 오리지나루노 후로스티니 시마스.",
+          "tip": "〜にします는 메뉴나 옵션을 최종 결정해서 '~로 할게요'라고 말할 때 쓰는 기본 문형이에요.",
+          "as": 78.387,
+          "ae": 81.07,
+          "blocks": [
+            {
+              "as": 78.387,
+              "ae": 81.07,
+              "en": "じゃあ、オリジナルのフロスティにします。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 버거는 토핑 다 넣어서 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 291.86,
+          "e": 295.92,
+          "text": "あとハンバーガーは全部入りでお願いします。",
+          "ipa": "あと はんばーがーは ぜんぶいりで おねがいします。",
+          "pr": "아토 한바가와 젠부이리데 오네가이시마스.",
+          "tip": "全部入り(젠부이리)는 버거나 라멘 등을 주문할 때 토핑을 전부 넣어 달라는 표현이에요.",
+          "as": 81.891,
+          "ae": 84.824,
+          "blocks": [
+            {
+              "as": 81.901,
+              "ae": 83.077,
+              "en": "あとハンバーガーは"
+            },
+            {
+              "as": 83.08,
+              "ae": 84.784,
+              "en": "全部入りでお願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠습니다. 더 필요한 거 있으세요? 아니요, 그게 다예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 293.62,
+          "e": 298.48,
+          "text": "かしこまりました。ほかにご注文は？いえ、以上です。",
+          "ipa": "かしこまりました。ほかに ごちゅうもんは？いえ、いじょうです。",
+          "pr": "카시코마리마시타. 호카니 고추몬와? 이에, 이조데스.",
+          "tip": "주문을 마칠 때 以上です(이조데스)라고 말하면 '이게 다예요'라는 깔끔한 마무리가 돼요.",
+          "as": 85.697,
+          "ae": 91.454,
+          "blocks": [
+            {
+              "as": 85.707,
+              "ae": 86.859,
+              "en": "かしこまりました。"
+            },
+            {
+              "as": 87.667,
+              "ae": 90.334,
+              "en": "ほかにご注文は？いえ、"
+            },
+            {
+              "as": 90.554,
+              "ae": 91.414,
+              "en": "以上です。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "주문하신 분 성함 어떻게 되세요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 296.02,
+          "e": 299.2,
+          "text": "ご注文のお名前をお伺いできますか？",
+          "ipa": "ごちゅうもんの おなまえを おうかがいできますか？",
+          "pr": "고추몬노 오나마에오 오우카가이데키마스카?",
+          "tip": "お伺いできますか는 '여쭤봐도 될까요?'라는 뜻의 아주 정중한 서비스업 표현이에요.",
+          "as": 92.283,
+          "ae": 95.078,
+          "blocks": [
+            {
+              "as": 92.283,
+              "ae": 95.078,
+              "en": "ご注文のお名前をお伺いできますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리요. 총 28달러 74센트입니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 297.78,
+          "e": 302.84,
+          "text": "ケリーです。お会計は28ドル74セントになります。",
+          "ipa": "けりーです。おかいけいは にじゅうはちどる ななじゅうよんせんとに なります。",
+          "pr": "케리데스. 오카이케이와 니주하치도루 나나주욘센토니 나리마스.",
+          "tip": "お会計は〜になります는 계산 금액을 안내할 때 일본 점원들이 가장 흔히 쓰는 말이에요.",
+          "as": 95.957,
+          "ae": 101.24,
+          "blocks": [
+            {
+              "as": 95.967,
+              "ae": 96.77,
+              "en": "ケリーです。"
+            },
+            {
+              "as": 97.615,
+              "ae": 100.025,
+              "en": "お会計は28ドル74"
+            },
+            {
+              "as": 100.026,
+              "ae": 101.2,
+              "en": "セントになります。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "죄송한데 케첩도 한 줌만 더 주실 수 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 302.26,
+          "e": 306.69,
+          "text": "すみません、ケチャップも多めにもらえますか？",
+          "ipa": "すみません、けちゃっぷも おおめに もらえますか？",
+          "pr": "스미마센, 케찹푸모 오메니 모라에마스카?",
+          "tip": "多めに(오메니)는 '넉넉하게, 많이'라는 뜻이라 소스나 얼음을 더 달라고 할 때 딱이에요.",
+          "as": 102.075,
+          "ae": 105.345,
+          "blocks": [
+            {
+              "as": 102.085,
+              "ae": 102.913,
+              "en": "すみません、"
+            },
+            {
+              "as": 103.12,
+              "ae": 105.305,
+              "en": "ケチャップも多めにもらえますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 305.99,
+          "e": 308.59,
+          "text": "ありがとうございます。ありがとうございます。",
+          "ipa": "ありがとうございます。ありがとうございます。",
+          "pr": "아리가토고자이마스. 아리가토고자이마스.",
+          "tip": "음식을 건네받고 나올 때 밝게 ありがとうございます를 건네면 기분 좋은 마무리가 돼요.",
+          "as": 106.217,
+          "ae": 109.837,
+          "blocks": [
+            {
+              "as": 106.227,
+              "ae": 107.579,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 108.424,
+              "ae": 109.797,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 지금 시애틀 공항에서 4시간 동안 경유 대기 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 307.89,
+          "e": 314.39,
+          "text": "えっと、今はシアトル空港で4時間の乗り継ぎ待ちをしています。",
+          "ipa": "えっと、 いまは しあとる くうこうで よじかんの のりつぎまちを しています。",
+          "pr": "엣또, 이마와 시아토루 쿠우코오데 요지칸노 노리쓰기마치오 시테이마스.",
+          "tip": "乗り継ぎ(のりつぎ)는 '환승/경유'라는 뜻으로 공항 브이로그 필수 단어예요.",
+          "as": 110.667,
+          "ae": 115.612,
+          "blocks": [
+            {
+              "as": 110.677,
+              "ae": 113.873,
+              "en": "えっと、今はシアトル空港で4時間の"
+            },
+            {
+              "as": 113.874,
+              "ae": 115.572,
+              "en": "乗り継ぎ待ちをしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 웬디스에서 좀 사 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 313.69,
+          "e": 315.96,
+          "text": "それで、ウェンディーズを買ってきました。",
+          "ipa": "それで、 うぇんでぃーずを かってきました。",
+          "pr": "소레데, 웬디즈오 캇테키마시타.",
+          "tip": "買ってきました(사 왔어요)처럼 てくる를 붙이면 동작 후 이동을 자연스레 표현해요.",
+          "as": 116.451,
+          "ae": 119.046,
+          "blocks": [
+            {
+              "as": 116.451,
+              "ae": 119.046,
+              "en": "それで、ウェンディーズを買ってきました。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 돌아와서 먹는 첫 끼예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 315.26,
+          "e": 318.6,
+          "text": "アメリカに戻ってきて初めての食事ですね。",
+          "ipa": "あめりかに もどってきて はじめての しょくじですね。",
+          "pr": "아메리카니 모돗테키테 하지메테노 쇼쿠지데스네.",
+          "tip": "戻ってきて(돌아와서) 뒤에 初めての~를 붙이면 귀국 첫 경험을 말하기 좋아요.",
+          "as": 119.921,
+          "ae": 123.128,
+          "blocks": [
+            {
+              "as": 119.931,
+              "ae": 121.386,
+              "en": "アメリカに戻ってきて"
+            },
+            {
+              "as": 121.392,
+              "ae": 123.088,
+              "en": "初めての食事ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 프로스티 맛이 정말 그리웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 317.9,
+          "e": 321.21,
+          "text": "うーん、フロスティの味がずっと恋しかったんです。",
+          "ipa": "うーん、 ふろすてぃの あじが ずっと こいしかったんです。",
+          "pr": "응, 후로스티노 아지가 즛토 코이시캇탄데스.",
+          "tip": "恋しい(こいしい)는 음식이나 사람이 그리울 때 쓰는 감성적인 일본어 표현이에요.",
+          "as": 124.001,
+          "ae": 127.471,
+          "blocks": [
+            {
+              "as": 124.011,
+              "ae": 125.819,
+              "en": "うーん、フロスティの味が"
+            },
+            {
+              "as": 125.82,
+              "ae": 127.431,
+              "en": "ずっと恋しかったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 맛있어요. 치킨 텐더랑 랜치 소스.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 320.51,
+          "e": 323.9,
+          "text": "すごく美味しいです。チキンテンダーとランチソースですね。",
+          "ipa": "すごく おいしいです。 ちきんてんだーと らんちそーすですね。",
+          "pr": "스고쿠 오이시이데스. 치킨텐다아토 란치소오스데스네.",
+          "tip": "메뉴를 소개할 때 마지막에 〜ですね를 붙이면 시청자에게 말 거는 느낌이 살아요.",
+          "as": 128.307,
+          "ae": 132.927,
+          "blocks": [
+            {
+              "as": 128.317,
+              "ae": 129.745,
+              "en": "すごく美味しいです。"
+            },
+            {
+              "as": 130.552,
+              "ae": 131.563,
+              "en": "チキンテンダーと"
+            },
+            {
+              "as": 131.564,
+              "ae": 132.887,
+              "en": "ランチソースですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 평범한데, 그냥 고향 생각이 나요. 너무 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 323.2,
+          "e": 330.04,
+          "text": "すごく普通なんですけど、なんだか実家を思い出しますね。大好きです。",
+          "ipa": "すごく ふつうなんですけど、 なんだか じっかを おもいだしますね。 だいすきです。",
+          "pr": "스고쿠 후쓰우난데스케도, 난다카 짓카오 오모이다시마스네. 다이스키데스.",
+          "tip": "思い出す(おもいだす)는 '생각나다, 떠오르다' 뜻으로 추억을 말할 때 유용해요.",
+          "as": 133.755,
+          "ae": 139.638,
+          "blocks": [
+            {
+              "as": 133.765,
+              "ae": 135.43,
+              "en": "すごく普通なんですけど、"
+            },
+            {
+              "as": 135.688,
+              "ae": 137.743,
+              "en": "なんだか実家を思い出しますね。"
+            },
+            {
+              "as": 138.55,
+              "ae": 139.598,
+              "en": "大好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 제가 티켓을 잃어버린 것 같아요... 네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 329.38,
+          "e": 335.28,
+          "text": "こんにちは。チケットをなくしてしまったみたいで…はい。",
+          "ipa": "こんにちは。 ちけっとを なくしてしまった みたいで… はい。",
+          "pr": "곤니치와. 치켓토오 나쿠시테시맛타 미타이데... 하이.",
+          "tip": "〜てしまう(해 버리다)는 분실이나 실수처럼 안타까운 상황을 자연스레 전해줘요.",
+          "as": 140.525,
+          "ae": 145.045,
+          "blocks": [
+            {
+              "as": 140.535,
+              "ae": 141.313,
+              "en": "こんにちは。"
+            },
+            {
+              "as": 142.12,
+              "ae": 143.256,
+              "en": "チケットをなくして"
+            },
+            {
+              "as": 143.257,
+              "ae": 145.005,
+              "en": "しまったみたいで…はい。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "괜찮아요. 저 괜찮아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 333.94,
+          "e": 338.32,
+          "text": "大丈夫ですよ。私は大丈夫です。",
+          "ipa": "だいじょうぶですよ。 わたしは だいじょうぶです。",
+          "pr": "다이죠부데스요. 와타시와 다이죠부데스.",
+          "tip": "大丈夫ですよ(괜찮아요)는 상대를 안심시킬 때도, 내 상태를 답할 때도 쓰여요.",
+          "as": 145.875,
+          "ae": 149.533,
+          "blocks": [
+            {
+              "as": 145.885,
+              "ae": 147.075,
+              "en": "大丈夫ですよ。"
+            },
+            {
+              "as": 147.883,
+              "ae": 149.493,
+              "en": "私は大丈夫です。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분은 티켓이 있고, 저는 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 335.54,
+          "e": 340.16,
+          "text": "彼女はチケットを持っていて、私はなくしちゃいました。",
+          "ipa": "かのじょは ちけっとを もっていて、 わたしは なくしちゃいました。",
+          "pr": "카노죠와 치켓토오 못테이테, 와타시와 나쿠시차이마시타.",
+          "tip": "〜ちゃいました는 〜てしまいました의 회화체 축약으로 구어에서 정말 자주 써요.",
+          "as": 150.363,
+          "ae": 154.246,
+          "blocks": [
+            {
+              "as": 150.373,
+              "ae": 152.238,
+              "en": "彼女はチケットを持っていて、"
+            },
+            {
+              "as": 152.496,
+              "ae": 154.206,
+              "en": "私はなくしちゃいました。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 탑승 곧 시작하나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 337.62,
+          "e": 341.19,
+          "text": "ありがとうございます。搭乗はもうすぐ始まりますか？",
+          "ipa": "ありがとうございます。 とうじょうは もうすぐ はじまりますか？",
+          "pr": "아리가토고자이마스. 토우죠와 모우스구 하지마리마스카?",
+          "tip": "搭乗(とうじょう)는 비행기 '탑승', もうすぐ는 '곧'이라는 공항 필수 표현이에요.",
+          "as": 155.105,
+          "ae": 159.537,
+          "blocks": [
+            {
+              "as": 155.115,
+              "ae": 156.467,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 157.312,
+              "ae": 159.497,
+              "en": "搭乗はもうすぐ始まりますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "곧 시작할 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.49,
+          "e": 341.33,
+          "text": "もうすぐだと思いますよ。",
+          "ipa": "もうすぐだと おもいますよ。",
+          "pr": "모우스구다토 오모이마스요.",
+          "tip": "〜だと思いますよ를 붙이면 확답 대신 부드럽고 정중하게 안내하는 느낌을 줘요.",
+          "as": 160.371,
+          "ae": 162.204,
+          "blocks": [
+            {
+              "as": 160.371,
+              "ae": 162.204,
+              "en": "もうすぐだと思いますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "승무원분들이 방금 내려갔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.63,
+          "e": 343.28,
+          "text": "乗務員がちょうど今、中へ降りていきましたよ。",
+          "ipa": "じょうむいんが ちょうど いま、 なかへ おりていきましたよ。",
+          "pr": "죠우무인가 쵸우도 이마, 나카에 오리테이키마시타요.",
+          "tip": "ちょうど今(딱 지금/방금)을 넣으면 직원이 방금 일어난 상황을 생생히 전해줘요.",
+          "as": 163.035,
+          "ae": 166.48,
+          "blocks": [
+            {
+              "as": 163.045,
+              "ae": 164.56,
+              "en": "乗務員がちょうど今、"
+            },
+            {
+              "as": 164.78,
+              "ae": 166.44,
+              "en": "中へ降りていきましたよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 승객 하기가 끝났대요. 알겠습니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 341.06,
+          "e": 346.24,
+          "text": "今ちょうど降機が終わったところですって。わかりました。ありがとうございます。",
+          "ipa": "いま ちょうど こうきが おわったところですって。 わかりました。 ありがとうございます。",
+          "pr": "이마 쵸우도 코우키가 오왓타 토코로데슷테. 와카리마시타. 아리가토고자이마스.",
+          "tip": "〜たところです는 '방금 ~한 참이다'라는 뜻으로 완료 직후의 시점을 나타내요.",
+          "as": 167.345,
+          "ae": 174.002,
+          "blocks": [
+            {
+              "as": 167.355,
+              "ae": 168.55,
+              "en": "今ちょうど降機が"
+            },
+            {
+              "as": 168.551,
+              "ae": 169.982,
+              "en": "終わったところですって。"
+            },
+            {
+              "as": 170.79,
+              "ae": 171.745,
+              "en": "わかりました。"
+            },
+            {
+              "as": 172.59,
+              "ae": 173.962,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 출발한 지 얼마나 됐죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 343.3,
+          "e": 349.6,
+          "text": "ありがとうございます。出てからどのくらい経ちましたかね？",
+          "ipa": "ありがとうございます。 でてから どのくらい たちましたかね？",
+          "pr": "아리가토고자이마스. 데테카라 도노쿠라이 타치마시타카네?",
+          "tip": "どのくらい経ちましたか(얼마나 지났나요)는 경과 시간을 물을 때 아주 유용해요.",
+          "as": 174.857,
+          "ae": 179.327,
+          "blocks": [
+            {
+              "as": 174.867,
+              "ae": 176.219,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 177.027,
+              "ae": 179.287,
+              "en": "出てからどのくらい経ちましたかね？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시차 때문에 잘 모르겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 346.82,
+          "e": 352.4,
+          "text": "時差があるからよくわからないですね。",
+          "ipa": "じさが あるから よく わからないですね。",
+          "pr": "지사가 아루카라 요쿠 와카라나이데스네.",
+          "tip": "時差(じさ)는 '시차'라는 뜻이고, よくわからない는 '잘 모르겠다'는 구어체예요.",
+          "as": 180.147,
+          "ae": 182.617,
+          "blocks": [
+            {
+              "as": 180.157,
+              "ae": 181.078,
+              "en": "時差があるから"
+            },
+            {
+              "as": 181.079,
+              "ae": 182.577,
+              "en": "よくわからないですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어젯밤에 짐을 너무 늦게 싸서 4시간 정도만 자고 버티고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 348.9,
+          "e": 356.74,
+          "text": "昨晩パッキングするのがすごく遅くなって、4時間くらいしか寝ていないんです。",
+          "ipa": "さくばん ぱっきんぐするのが すごく おそくなって、 よじかんくらいしか ねていないんです。",
+          "pr": "사쿠반 팟킹구스루노가 스고쿠 오소쿠낫테, 요지칸쿠라이시카 네테이나인데스.",
+          "tip": "〜時間しか寝ていない는 '~시간밖에 못 잤다'라며 수면 부족을 표현할 때 써요.",
+          "as": 183.435,
+          "ae": 188.943,
+          "blocks": [
+            {
+              "as": 183.445,
+              "ae": 185.159,
+              "en": "昨晩パッキングするのが"
+            },
+            {
+              "as": 185.161,
+              "ae": 186.435,
+              "en": "すごく遅くなって、"
+            },
+            {
+              "as": 186.68,
+              "ae": 188.903,
+              "en": "4時間くらいしか寝ていないんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여행한 지 얼마나 됐어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 356.04,
+          "e": 357.86,
+          "text": "移動し始めてどのくらいになりますか？",
+          "ipa": "いどうしはじめて どのくらいに なりますか？",
+          "pr": "이도우시하지메테 도노쿠라이니 나리마스카?",
+          "tip": "どのくらいになりますか는 '얼마나 되나요'라는 뜻으로 시간·기간을 정중히 물어요.",
+          "as": 189.809,
+          "ae": 192.366,
+          "blocks": [
+            {
+              "as": 189.819,
+              "ae": 190.838,
+              "en": "移動し始めて"
+            },
+            {
+              "as": 190.842,
+              "ae": 192.326,
+              "en": "どのくらいになりますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "12시간이요. 거의 24시간째예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 357.16,
+          "e": 359.92,
+          "text": "12時間です。もうすぐ24時間になりますね。",
+          "ipa": "じゅうにじかんです。 もうすぐ にじゅうよじかんに なりますね。",
+          "pr": "쥬우니지칸데스. 모우스구 니쥬우요지칸니 나리마스네.",
+          "tip": "もうすぐ〜になります는 '거의/곧 ~가 된다'는 뜻으로 누적 시간을 말할 때 써요.",
+          "as": 193.203,
+          "ae": 197.798,
+          "blocks": [
+            {
+              "as": 193.213,
+              "ae": 194.503,
+              "en": "12時間です。"
+            },
+            {
+              "as": 195.311,
+              "ae": 197.758,
+              "en": "もうすぐ24時間になりますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 앞으로 3시간 더 남았어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 358.26,
+          "e": 365.12,
+          "text": "わあ、あと3時間ですね。",
+          "ipa": "わあ、 あと さんじかんですね。",
+          "pr": "와아, 아토 산지칸데스네.",
+          "tip": "あと + 시간は '앞으로 ~ 남았다'는 뜻으로 남은 일정 말할 때 가장 간단해요.",
+          "as": 198.627,
+          "ae": 200.897,
+          "blocks": [
+            {
+              "as": 198.627,
+              "ae": 200.897,
+              "en": "わあ、あと3時間ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "장거리 비행 후 두 번째 비행기에서도 짐칸 자리가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 362.9,
+          "e": 367.5,
+          "text": "長距離フライトに続いて、2本目でも上の棚のスペースがありますね。",
+          "ipa": "ちょうきょり ふらいとに つづいて、 にほんめでも うえの たなの すぺーすが ありますね。",
+          "pr": "쵸우쿄리 후라이토니 쓰즈이테, 니혼메데모 우에노 타나노 스페에스가 아리마스네.",
+          "tip": "上の棚(うえのたな)는 기내 위쪽 선반을 뜻하며, 2本目는 '두 번째 비행기'예요.",
+          "as": 201.723,
+          "ae": 206.806,
+          "blocks": [
+            {
+              "as": 201.733,
+              "ae": 203.536,
+              "en": "長距離フライトに続いて、"
+            },
+            {
+              "as": 203.818,
+              "ae": 205.954,
+              "en": "2本目でも上の棚のスペースが"
+            },
+            {
+              "as": 205.955,
+              "ae": 206.766,
+              "en": "ありますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지난 비행기에선 복도 쪽 자리였는데, 이번 비행기에선 창가 자리예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 366.8,
+          "e": 371.76,
+          "text": "さっきは通路側の席だったんですけど、今回は窓側の席です。",
+          "ipa": "さっきは つうろがわの せきだったんですけど、 こんかいは まどがわの せきです。",
+          "pr": "삭키와 쓰우로가와노 세키닷탄데스케도, 콘카이와 마도가와노 세키데스.",
+          "tip": "通路側(つうろがわ)는 복도 쪽, 窓側(まどがわ)는 창가 쪽 좌석을 말할 때 쓰여요.",
+          "as": 207.627,
+          "ae": 212.61,
+          "blocks": [
+            {
+              "as": 207.637,
+              "ae": 209.27,
+              "en": "さっきは通路側の席"
+            },
+            {
+              "as": 209.271,
+              "ae": 210.302,
+              "en": "だったんですけど、"
+            },
+            {
+              "as": 210.547,
+              "ae": 212.57,
+              "en": "今回は窓側の席です。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 운이 좋은 날이네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 371.06,
+          "e": 374.32,
+          "text": "今日はすごくラッキーな日ですね。",
+          "ipa": "きょうは すごく らっきーな ひですね。",
+          "pr": "쿄우와 스고쿠 랏키이나 히데스네.",
+          "tip": "ラッキーな日(운이 좋은 날)처럼 외래어 형용동사에는 な를 붙여 명사를 꾸며줘요.",
+          "as": 213.473,
+          "ae": 215.718,
+          "blocks": [
+            {
+              "as": 213.473,
+              "ae": 215.718,
+              "en": "今日はすごくラッキーな日ですね。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly2_02_zh.mp3",
+      "audioDuration": 162.0,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 저희는 수하물 찾는 곳에서 짐을 기다리고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 226.18,
+          "e": 233.31,
+          "text": "谢谢。我们正在行李提取处等行李。",
+          "ipa": "Xièxie. Wǒmen zhèngzài xínglǐ tíqǔchù děng xínglǐ.",
+          "pr": "셰셰. 워먼 정짜이 싱리 티취추 덩 싱리.",
+          "tip": "行李提取处(xínglǐ tíqǔchù)는 공항에서 수하물을 찾는 곳을 가리킬 때 써요.",
+          "as": 0.05,
+          "ae": 3.52,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 3.52,
+              "en": "谢谢。我们正在行李提取处等行李。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 22번 수하물 벨트 앞에 있어요. 환영합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 232.61,
+          "e": 240.0,
+          "text": "我们在22号行李转盘这里。欢迎你们。",
+          "ipa": "Wǒmen zài èrshí'èr hào xínglǐ zhuànpán zhèlǐ. Huānyíng nǐmen.",
+          "pr": "워먼 짜이 얼스얼 하오 싱리 좐판 저리. 환잉 니먼.",
+          "tip": "行李转盘(xínglǐ zhuànpán)은 회전식 수하물 벨트를 뜻하는 유용한 공항 표현이에요.",
+          "as": 4.034,
+          "ae": 8.004,
+          "blocks": [
+            {
+              "as": 4.044,
+              "ae": 6.521,
+              "en": "我们在22号行李转盘这里。"
+            },
+            {
+              "as": 7.016,
+              "ae": 7.964,
+              "en": "欢迎你们。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례합니다. 저희가 다음 비행기가 있어서요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 236.74,
+          "e": 241.44,
+          "text": "不好意思，我们还有下一趟航班。",
+          "ipa": "Bù hǎoyìsi, wǒmen hái yǒu xià yí tàng hángbān.",
+          "pr": "부 하오이스, 워먼 하이 여우 샤 이 탕 항반.",
+          "tip": "下一趟航班(xià yí tàng hángbān)은 다음 비행편을 뜻하며 趟(tàng)은 양사예요.",
+          "as": 8.522,
+          "ae": 11.117,
+          "blocks": [
+            {
+              "as": 8.532,
+              "ae": 9.385,
+              "en": "不好意思，"
+            },
+            {
+              "as": 9.592,
+              "ae": 11.077,
+              "en": "我们还有下一趟航班。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 짐은 다 찾으셨죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 239.3,
+          "e": 241.76,
+          "text": "好的。你们已经拿到行李了吧？",
+          "ipa": "Hǎo de. Nǐmen yǐjīng nádào xínglǐ le ba?",
+          "pr": "하오더. 니먼 이징 나따오 싱리 러 바?",
+          "tip": "拿到(nádào)는 물건을 손에 넣거나 찾았다는 뜻이고, 吧(ba)는 추측·확인을 나타내요.",
+          "as": 11.642,
+          "ae": 14.525,
+          "blocks": [
+            {
+              "as": 11.642,
+              "ae": 14.525,
+              "en": "好的。你们已经拿到行李了吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네. 알겠습니다. 최대한 빨리 입국 심사하고 세관 통과해서 곧장 가방 부치시고 비행기 타세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 240.74,
+          "e": 250.08,
+          "text": "好的。你们尽快过海关和边检，然后直接去托运行李登机吧。",
+          "ipa": "Hǎo de. Nǐmen jǐnkuài guò hǎiguān hé biānjiǎn, ránhòu zhíjiē qù tuōyùn xínglǐ dēngjī ba.",
+          "pr": "하오더. 니먼 진콰이 꿔 하이관 허 볜졘, 란허우 즈졔 취 퉈윈 싱리 덩지 바.",
+          "tip": "托运行李(tuōyùn xínglǐ)는 수하물을 위탁하다, 登机(dēngjī)는 탑승하다는 뜻이에요.",
+          "as": 15.338,
+          "ae": 20.583,
+          "blocks": [
+            {
+              "as": 15.348,
+              "ae": 18.326,
+              "en": "好的。你们尽快过海关和边检，"
+            },
+            {
+              "as": 18.646,
+              "ae": 20.543,
+              "en": "然后直接去托运行李登机吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그런데 이 친구가 두 번째 티켓을 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 246.9,
+          "e": 251.02,
+          "text": "好的。不过他把第二张机票弄丢了。",
+          "ipa": "Hǎo de. Búguò tā bǎ dì-èr zhāng jīpiào nòngdiū le.",
+          "pr": "하오더. 부꿔 타 바 띠얼 장 지퍄오 넝띠우 러.",
+          "tip": "弄丢了(nòngdiū le)는 실수로 잃어버렸다는 뜻으로 把자문과 함께 아주 자주 쓰여요.",
+          "as": 21.386,
+          "ae": 25.031,
+          "blocks": [
+            {
+              "as": 21.386,
+              "ae": 25.031,
+              "en": "好的。不过他把第二张机票弄丢了。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고객 서비스 데스크에서 탑승권을 다시 드릴 겁니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 250.32,
+          "e": 256.52,
+          "text": "我们会在客服柜台重新给您打印登机牌。",
+          "ipa": "Wǒmen huì zài kèfú guìtái chóngxīn gěi nín dǎyìn dēngjīpái.",
+          "pr": "워먼 후이 짜이 커푸 구이타이 충신 게이 닌 다인 덩지파이.",
+          "tip": "登机牌(dēngjīpái)는 비행기 탑승권을 뜻하며, 客服柜台는 고객 서비스 데스크예요.",
+          "as": 25.538,
+          "ae": 28.933,
+          "blocks": [
+            {
+              "as": 25.548,
+              "ae": 27.058,
+              "en": "我们会在客服柜台"
+            },
+            {
+              "as": 27.083,
+              "ae": 28.893,
+              "en": "重新给您打印登机牌。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 잠시만요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 252.66,
+          "e": 260.29,
+          "text": "谢谢。请稍等一下。",
+          "ipa": "Xièxie. Qǐng shāoděng yíxià.",
+          "pr": "셰셰. 칭 샤오덩 이샤.",
+          "tip": "请稍等一下(qǐng shāoděng yíxià)는 잠깐만 기다려 달라고 정중히 말할 때 써요.",
+          "as": 29.738,
+          "ae": 32.046,
+          "blocks": [
+            {
+              "as": 29.738,
+              "ae": 32.046,
+              "en": "谢谢。请稍等一下。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 페이지만 다 읽고 나서 작은 도서관에 기부할 거예요. 책 한 권 가져가고, 책 한 권 나누고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 259.59,
+          "e": 265.97,
+          "text": "我得把这一页看完，然后把它捐给小图书馆。拿一本书，分享一本书。",
+          "ipa": "Wǒ děi bǎ zhè yí yè kànwán, ránhòu bǎ tā juāngěi xiǎo túshūguǎn. Ná yì běn shū, fēnxiǎng yì běn shū.",
+          "pr": "워 데이 바 저 이 예 칸완, 란허우 바 타 줸게이 샤오 투수관. 나 이 번 수, 펀샹 이 번 수.",
+          "tip": "捐给(juāngěi)는 ~에 기부하다라는 뜻이고, 得(děi)는 ~해야 한다는 회화 표현이에요.",
+          "as": 32.57,
+          "ae": 38.815,
+          "blocks": [
+            {
+              "as": 32.58,
+              "ae": 34.083,
+              "en": "我得把这一页看完，"
+            },
+            {
+              "as": 34.265,
+              "ae": 36.12,
+              "en": "然后把它捐给小图书馆。"
+            },
+            {
+              "as": 36.615,
+              "ae": 37.483,
+              "en": "拿一本书，"
+            },
+            {
+              "as": 37.653,
+              "ae": 38.775,
+              "en": "分享一本书。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "누군가 이 책을 재미있게 읽었으면 좋겠네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 265.27,
+          "e": 269.8,
+          "text": "希望有人会喜欢这本书。",
+          "ipa": "Xīwàng yǒurén huì xǐhuan zhè běn shū.",
+          "pr": "시왕 여우런 후이 시환 저 번 수.",
+          "tip": "希望(xīwàng) 뒤에 기대하는 내용을 두면 ~했으면 좋겠다는 뜻이 자연스럽게 나와요.",
+          "as": 39.314,
+          "ae": 41.347,
+          "blocks": [
+            {
+              "as": 39.314,
+              "ae": 41.347,
+              "en": "希望有人会喜欢这本书。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스키틀즈 자판기네요. 안녕하세요, 웬디스 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 270.58,
+          "e": 278.41,
+          "text": "彩虹糖自动贩卖机。嗨，你好，温蒂汉堡。",
+          "ipa": "Cǎihóngtáng zìdòng fànmàijī. Hāi, nǐhǎo, Wēndì Hànbǎo.",
+          "pr": "차이홍탕 쯔둥 판마이지. 하이, 니하오, 원띠 한바오.",
+          "tip": "自动贩卖机(zìdòng fànmàijī)는 자판기이고 彩虹糖은 스키틀즈의 중국어 이름이에요.",
+          "as": 41.858,
+          "ae": 46.378,
+          "blocks": [
+            {
+              "as": 41.868,
+              "ae": 45.295,
+              "en": "彩虹糖自动贩卖机。嗨，你好，"
+            },
+            {
+              "as": 45.453,
+              "ae": 46.338,
+              "en": "温蒂汉堡。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "치킨 텐더 3조각이랑 디핑 소스 같이 주시겠어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 277.71,
+          "e": 282.14,
+          "text": "请问我可以点一份三块装鸡柳，搭配蘸酱吗？",
+          "ipa": "Qǐngwèn wǒ kěyǐ diǎn yí fèn sān kuài zhuāng jīliǔ, dāpèi zhànjiàng ma?",
+          "pr": "칭원 워 커이 뎬 이 펀 산 콰이 좡 지리우, 다페이 잔쟝 마?",
+          "tip": "点(diǎn)은 음식 주문하기, 蘸酱(zhànjiàng)은 찍어 먹는 디핑 소스를 뜻해요.",
+          "as": 46.898,
+          "ae": 50.843,
+          "blocks": [
+            {
+              "as": 46.908,
+              "ae": 49.573,
+              "en": "请问我可以点一份三块装鸡柳，"
+            },
+            {
+              "as": 49.73,
+              "ae": 50.803,
+              "en": "搭配蘸酱吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "어떤 걸로 드릴까요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 281.44,
+          "e": 286.08,
+          "text": "您想要哪一种呢？",
+          "ipa": "Nín xiǎngyào nǎ yì zhǒng ne?",
+          "pr": "닌 샹야오 나 이 종 너?",
+          "tip": "哪一种(nǎ yì zhǒng)은 어떤 종류를 고를지 손님에게 공손히 물어볼 때 자주 써요.",
+          "as": 51.338,
+          "ae": 52.77,
+          "blocks": [
+            {
+              "as": 51.338,
+              "ae": 52.77,
+              "en": "您想要哪一种呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시그니처 소스 하나랑 랜치 하나, 그리고 씬 민트 프로스티 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 282.26,
+          "e": 288.96,
+          "text": "一个招牌酱和一个牧场酱，还要一个薄荷巧克力冰沙。",
+          "ipa": "Yí gè zhāopái jiàng hé yí gè mùchǎng jiàng, hái yào yí gè bòhe qiǎokèlì bīngshā.",
+          "pr": "이 거 자오파이 쟝 허 이 거 무창 쟝, 하이 야오 이 거 버허 챠오커리 빙사.",
+          "tip": "还要(hái yào)는 주문할 때 '그리고 이것도 주세요'라며 메뉴를 추가할 때 쓰는 말이에요.",
+          "as": 53.282,
+          "ae": 57.889,
+          "blocks": [
+            {
+              "as": 53.292,
+              "ae": 55.557,
+              "en": "一个招牌酱和一个牧场酱，"
+            },
+            {
+              "as": 55.802,
+              "ae": 57.849,
+              "en": "还要一个薄荷巧克力冰沙。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "음, 저희가 지금 씬 민트는 없어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 286.58,
+          "e": 292.56,
+          "text": "不好意思，我们现在没有薄荷味的那款了。",
+          "ipa": "Bù hǎoyìsi, wǒmen xiànzài méiyǒu bòhe wèi de nà kuǎn le.",
+          "pr": "부 하오이스, 워먼 셴짜이 메이여우 버허 웨이 더 나 콴 러.",
+          "tip": "没有…了(méiyǒu...le)는 현재 품절되거나 다 떨어졌다는 걸 알릴 때 자주 써요.",
+          "as": 58.394,
+          "ae": 61.714,
+          "blocks": [
+            {
+              "as": 58.404,
+              "ae": 59.244,
+              "en": "不好意思，"
+            },
+            {
+              "as": 59.477,
+              "ae": 61.674,
+              "en": "我们现在没有薄荷味的那款了。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 그냥 오리지널 프로스티로 할게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 289.62,
+          "e": 294.32,
+          "text": "那就要一个原味冰沙好了。",
+          "ipa": "Nà jiù yào yí gè yuánwèi bīngshā hǎo le.",
+          "pr": "나 지우 야오 이 거 위안웨이 빙사 하오 러.",
+          "tip": "那就要…好了는 대안을 고르며 '그럼 그냥 이걸로 할게요'라고 가볍게 결정할 때 써요.",
+          "as": 62.21,
+          "ae": 64.28,
+          "blocks": [
+            {
+              "as": 62.21,
+              "ae": 64.28,
+              "en": "那就要一个原味冰沙好了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 버거는 토핑 다 넣어서 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 291.86,
+          "e": 295.92,
+          "text": "然后汉堡的话，配料全都要。",
+          "ipa": "Ránhòu hànbǎo de huà, pèiliào quán dōu yào.",
+          "pr": "란허우 한바오 더 화, 페이랴오 취안 더우 야오.",
+          "tip": "配料全都要(pèiliào quán dōu yào)는 들어가는 토핑을 빠짐없이 다 넣어 달라는 말이에요.",
+          "as": 64.778,
+          "ae": 67.386,
+          "blocks": [
+            {
+              "as": 64.788,
+              "ae": 66.028,
+              "en": "然后汉堡的话，"
+            },
+            {
+              "as": 66.148,
+              "ae": 67.346,
+              "en": "配料全都要。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠습니다. 더 필요한 거 있으세요? 아니요, 그게 다예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 293.62,
+          "e": 298.48,
+          "text": "好的，还需要别的吗？不用了，就这些。",
+          "ipa": "Hǎo de, hái xūyào biéde ma? Búyòng le, jiù zhèxiē.",
+          "pr": "하오더, 하이 쉬야오 비에더 마? 부융 러, 지우 저셰.",
+          "tip": "就这些(jiù zhèxiē)는 주문을 마무리하며 '이게 다예요'라고 말할 때 가장 자연스러워요.",
+          "as": 67.898,
+          "ae": 71.881,
+          "blocks": [
+            {
+              "as": 67.898,
+              "ae": 71.881,
+              "en": "好的，还需要别的吗？不用了，就这些。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "주문하신 분 성함 어떻게 되세요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 296.02,
+          "e": 299.2,
+          "text": "请问您点餐留什么名字？",
+          "ipa": "Qǐngwèn nín diǎncān liú shénme míngzi?",
+          "pr": "칭원 닌 뎬찬 리우 선머 밍즈?",
+          "tip": "留什么名字(liú shénme míngzi)는 주문서에 남길 이름을 물어볼 때 자연스럽게 써요.",
+          "as": 72.386,
+          "ae": 74.569,
+          "blocks": [
+            {
+              "as": 72.386,
+              "ae": 74.569,
+              "en": "请问您点餐留什么名字？"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리요. 총 28달러 74센트입니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 297.78,
+          "e": 302.84,
+          "text": "我叫凯莉。一共是28块7毛4分。",
+          "ipa": "Wǒ jiào Kǎilì. Yígòng shì èrshíbā kuài qī máo sì fēn.",
+          "pr": "워 쟈오 카이리. 이공 스 얼스바 콰이 치 마오 쓰 펀.",
+          "tip": "구어체로 가격을 읽을 때는 块(kuài)·毛(máo)·分(fēn) 단위를 차례대로 써요.",
+          "as": 75.074,
+          "ae": 79.007,
+          "blocks": [
+            {
+              "as": 75.084,
+              "ae": 76.074,
+              "en": "我叫凯莉。"
+            },
+            {
+              "as": 76.557,
+              "ae": 78.967,
+              "en": "一共是28块7毛4分。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "죄송한데 케첩도 한 줌만 더 주실 수 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 302.26,
+          "e": 306.69,
+          "text": "不好意思，能再给我多拿一把番茄酱吗？",
+          "ipa": "Bù hǎoyìsi, néng zài gěi wǒ duō ná yì bǎ fānqiéjiàng ma?",
+          "pr": "부 하오이스, 넝 짜이 게이 워 둬 나 이 바 판쳬쟝 마?",
+          "tip": "一把(yì bǎ)는 손으로 한 줌 집을 수 있는 양을 뜻해서 일회용 소스를 세기에 좋아요.",
+          "as": 79.514,
+          "ae": 82.784,
+          "blocks": [
+            {
+              "as": 79.524,
+              "ae": 80.377,
+              "en": "不好意思，"
+            },
+            {
+              "as": 80.634,
+              "ae": 82.744,
+              "en": "能再给我多拿一把番茄酱吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 305.99,
+          "e": 308.59,
+          "text": "谢谢，谢谢你。",
+          "ipa": "Xièxie, xièxie nǐ.",
+          "pr": "셰셰, 셰셰 니.",
+          "tip": "고마움을 조금 더 친근하게 강조하고 싶을 때는 谢谢 뒤에 你를 붙여 谢谢你라고 말해요.",
+          "as": 83.282,
+          "ae": 84.84,
+          "blocks": [
+            {
+              "as": 83.282,
+              "ae": 84.84,
+              "en": "谢谢，谢谢你。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 지금 시애틀 공항에서 4시간 동안 경유 대기 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 307.89,
+          "e": 314.39,
+          "text": "嗯，我现在在西雅图机场，要转机等四个小时。",
+          "ipa": "ńg, wǒ xiànzài zài Xīyǎtú jīchǎng, yào zhuǎnjī děng sì gè xiǎoshí.",
+          "pr": "응, 워 시엔짜이 짜이 시야투 지창, 야오 좐지 덩 쓰 거 샤오스.",
+          "tip": "转机(zhuǎnjī)는 '비행기를 갈아타다(환승·경유)'라는 뜻의 필수 표현이에요.",
+          "as": 85.346,
+          "ae": 89.691,
+          "blocks": [
+            {
+              "as": 85.356,
+              "ae": 87.796,
+              "en": "嗯，我现在在西雅图机场，"
+            },
+            {
+              "as": 87.916,
+              "ae": 89.651,
+              "en": "要转机等四个小时。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 웬디스에서 좀 사 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 313.69,
+          "e": 315.96,
+          "text": "所以我去买了点温蒂汉堡。",
+          "ipa": "suǒyǐ wǒ qù mǎi le diǎn Wēndì Hànbǎo.",
+          "pr": "쑤어이 워 취 마이 러 디엔 원디 한바오.",
+          "tip": "买了点~(좀 샀어요)에서 点은 '조금, 약간'이라는 가벼운 뉘앙스를 더해 줘요.",
+          "as": 90.194,
+          "ae": 92.589,
+          "blocks": [
+            {
+              "as": 90.194,
+              "ae": 92.589,
+              "en": "所以我去买了点温蒂汉堡。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 돌아와서 먹는 첫 끼예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 315.26,
+          "e": 318.6,
+          "text": "这是我回到美国后的第一顿饭。",
+          "ipa": "zhè shì wǒ huídào Měiguó hòu de dì yī dùn fàn.",
+          "pr": "쩌 스 워 후이다오 메이궈 허우 더 디 이 둔 판.",
+          "tip": "顿(dùn)은 식사 횟수를 세는 양사로 第一顿饭는 '첫 번째 끼니'를 뜻해요.",
+          "as": 93.098,
+          "ae": 95.443,
+          "blocks": [
+            {
+              "as": 93.098,
+              "ae": 95.443,
+              "en": "这是我回到美国后的第一顿饭。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 프로스티 맛이 정말 그리웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 317.9,
+          "e": 321.21,
+          "text": "嗯，我真的好想念这个奶昔的味道。",
+          "ipa": "ńg, wǒ zhēn de hǎo xiǎngniàn zhège nǎixī de wèidào.",
+          "pr": "응, 워 전 더 하오 샹니엔 쩌거 나이시 더 웨이다오.",
+          "tip": "想念(xiǎngniàn)은 사람뿐 아니라 그리운 음식 맛을 말할 때도 잘 어울려요.",
+          "as": 95.954,
+          "ae": 98.887,
+          "blocks": [
+            {
+              "as": 95.954,
+              "ae": 98.887,
+              "en": "嗯，我真的好想念这个奶昔的味道。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 맛있어요. 치킨 텐더랑 랜치 소스.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 320.51,
+          "e": 323.9,
+          "text": "太好吃了，炸鸡柳配牧场酱。",
+          "ipa": "tài hǎochī le, zhájīliǔ pèi mùchǎngjiàng.",
+          "pr": "타이 하오츠 러, 자지류 페이 무창장.",
+          "tip": "配(pèi)는 '~와 곁들여/어울려'라는 뜻으로 음식과 소스 조합에 꼭 쓰여요.",
+          "as": 99.41,
+          "ae": 102.168,
+          "blocks": [
+            {
+              "as": 99.42,
+              "ae": 100.335,
+              "en": "太好吃了，"
+            },
+            {
+              "as": 100.543,
+              "ae": 102.128,
+              "en": "炸鸡柳配牧场酱。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 평범한데, 그냥 고향 생각이 나요. 너무 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 323.2,
+          "e": 330.04,
+          "text": "虽然很普通，但就是让我想起家的味道。我超爱。",
+          "ipa": "suīrán hěn pǔtōng, dàn jiùshì ràng wǒ xiǎngqǐ jiā de wèidào. wǒ chāo ài.",
+          "pr": "쑤이란 헌 푸퉁, 단 찌우스 랑 워 샹치 지아 더 웨이다오. 워 차오 아이.",
+          "tip": "让我想起~(내가 ~를 떠올리게 하다)는 감상평을 말할 때 자주 쓰는 구문이에요.",
+          "as": 102.674,
+          "ae": 107.694,
+          "blocks": [
+            {
+              "as": 102.684,
+              "ae": 103.787,
+              "en": "虽然很普通，"
+            },
+            {
+              "as": 104.019,
+              "ae": 107.654,
+              "en": "但就是让我想起家的味道。我超爱。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 제가 티켓을 잃어버린 것 같아요... 네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 329.38,
+          "e": 335.28,
+          "text": "你好，我好像把票弄丢了……对。",
+          "ipa": "nǐhǎo, wǒ hǎoxiàng bǎ piào nòngdiū le…… duì.",
+          "pr": "니하오, 워 하오샹 바 피아오 넝디우 러…… 뚜이.",
+          "tip": "弄丢了(nòngdiū le)는 '잃어버렸다'는 뜻의 구어체로 把 구문과 함께 자주 써요.",
+          "as": 108.194,
+          "ae": 111.064,
+          "blocks": [
+            {
+              "as": 108.194,
+              "ae": 111.064,
+              "en": "你好，我好像把票弄丢了……对。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "괜찮아요. 저 괜찮아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 333.94,
+          "e": 338.32,
+          "text": "没事的。我没事。",
+          "ipa": "méishì de. wǒ méishì.",
+          "pr": "메이스 더. 워 메이스.",
+          "tip": "没事(méishì)는 '별일 없다, 괜찮다'는 뜻으로 가벼운 안심·사양에 만능이에요.",
+          "as": 111.554,
+          "ae": 113.762,
+          "blocks": [
+            {
+              "as": 111.554,
+              "ae": 113.762,
+              "en": "没事的。我没事。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분은 티켓이 있고, 저는 잃어버렸어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 335.54,
+          "e": 340.16,
+          "text": "她有票，我把我的弄丢了。",
+          "ipa": "tā yǒu piào, wǒ bǎ wǒ de nòngdiū le.",
+          "pr": "타 여우 피아오, 워 바 워 더 넝디우 러.",
+          "tip": "我的처럼 명사 없이 '내 것'을 가리킬 때는 뒤에 票를 생략해 간결히 말해요.",
+          "as": 114.266,
+          "ae": 116.511,
+          "blocks": [
+            {
+              "as": 114.266,
+              "ae": 116.511,
+              "en": "她有票，我把我的弄丢了。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 탑승 곧 시작하나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 337.62,
+          "e": 341.19,
+          "text": "谢谢。马上要开始登机了吗？",
+          "ipa": "xièxie. mǎshàng yào kāishǐ dēngjī le ma?",
+          "pr": "셰셰. 마샹 야오 카이스 덩지 러 마?",
+          "tip": "登机(dēngjī)는 '비행기에 탑승하다'이고 马上要~了는 '곧 ~하려 하다'예요.",
+          "as": 117.002,
+          "ae": 119.897,
+          "blocks": [
+            {
+              "as": 117.002,
+              "ae": 119.897,
+              "en": "谢谢。马上要开始登机了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "곧 시작할 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.49,
+          "e": 341.33,
+          "text": "应该很快了。",
+          "ipa": "yīnggāi hěn kuài le.",
+          "pr": "잉가이 헌 콰이 러.",
+          "tip": "应该(yīnggāi)는 '아마도 ~일 것이다'라는 추측을 부드럽게 전할 때 쓰여요.",
+          "as": 120.41,
+          "ae": 121.693,
+          "blocks": [
+            {
+              "as": 120.41,
+              "ae": 121.693,
+              "en": "应该很快了。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "승무원분들이 방금 내려갔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 340.63,
+          "e": 343.28,
+          "text": "机组人员刚刚下去了。",
+          "ipa": "jīzǔ rényuán gānggāng xiàqù le.",
+          "pr": "지주 런위안 강강 샤취 러.",
+          "tip": "刚刚(gānggāng)은 '방금 막'이라는 뜻으로 직전의 동작을 강조할 때 쓰여요.",
+          "as": 122.282,
+          "ae": 124.127,
+          "blocks": [
+            {
+              "as": 122.282,
+              "ae": 124.127,
+              "en": "机组人员刚刚下去了。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 승객 하기가 끝났대요. 알겠습니다. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 341.06,
+          "e": 346.24,
+          "text": "刚刚才下完客。好的，谢谢您。",
+          "ipa": "gānggāng cái xià wán kè. hǎo de, xièxie nín.",
+          "pr": "강강 차이 샤 완 커. 하오 더, 셰셰 닌.",
+          "tip": "下完客는 승객 내리기가 끝났다는 뜻이고, 谢谢您은 공항 직원에게 높여 말할 때 써요.",
+          "as": 124.61,
+          "ae": 128.018,
+          "blocks": [
+            {
+              "as": 124.61,
+              "ae": 128.018,
+              "en": "刚刚才下完客。好的，谢谢您。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 출발한 지 얼마나 됐죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 343.3,
+          "e": 349.6,
+          "text": "谢谢。到现在已经过去多久了？",
+          "ipa": "xièxie. dào xiànzài yǐjīng guòqù duōjiǔ le?",
+          "pr": "셰셰. 다오 시엔짜이 이징 궈취 뚜어지우 러?",
+          "tip": "过去多久了(얼마나 지났지?)는 시간 경과를 물을 때 가장 자연스러운 구어예요.",
+          "as": 128.522,
+          "ae": 131.88,
+          "blocks": [
+            {
+              "as": 128.522,
+              "ae": 131.88,
+              "en": "谢谢。到现在已经过去多久了？"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시차 때문에 잘 모르겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 346.82,
+          "e": 352.4,
+          "text": "因为有时差，我也不太清楚了。",
+          "ipa": "yīnwèi yǒu shíchā, wǒ yě bú tài qīngchu le.",
+          "pr": "인웨이 여우 스차, 워 예 부 타이 칭추 러.",
+          "tip": "时差(shíchā)는 '시차'이고 不太清楚(잘 모르겠다)는 완곡한 대답 표현이에요.",
+          "as": 132.386,
+          "ae": 134.869,
+          "blocks": [
+            {
+              "as": 132.396,
+              "ae": 133.436,
+              "en": "因为有时差，"
+            },
+            {
+              "as": 133.606,
+              "ae": 134.829,
+              "en": "我也不太清楚了。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어젯밤에 짐을 너무 늦게 싸서 4시간 정도만 자고 버티고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 348.9,
+          "e": 356.74,
+          "text": "昨晚收拾行李太晚了，我差不多只睡了四个小时硬撑着。",
+          "ipa": "zuówǎn shōushi xíngli tài wǎn le, wǒ chàbuduō zhǐ shuì le sì gè xiǎoshí yìngchēng zhe.",
+          "pr": "쭈어완 서우스 싱리 타이 완 러, 워 차부뚜어 즈 쉐이 러 쓰 거 샤오스 잉청 저.",
+          "tip": "硬撑着(yìngchēng zhe)는 피곤한데도 '억지로 버티다'라는 생생한 구어예요.",
+          "as": 135.362,
+          "ae": 140.032,
+          "blocks": [
+            {
+              "as": 135.372,
+              "ae": 137.137,
+              "en": "昨晚收拾行李太晚了，"
+            },
+            {
+              "as": 137.357,
+              "ae": 138.598,
+              "en": "我差不多只睡了"
+            },
+            {
+              "as": 138.601,
+              "ae": 139.992,
+              "en": "四个小时硬撑着。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여행한 지 얼마나 됐어요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 356.04,
+          "e": 357.86,
+          "text": "你已经在路上奔波多久了？",
+          "ipa": "nǐ yǐjīng zài lùshang bēnbō duōjiǔ le?",
+          "pr": "니 이징 짜이 루샹 번보 뚜어지우 러?",
+          "tip": "在路上(길 위에서/이동 중에)과 奔波(분주히 이동하다)를 쓰면 장거리 느낌이나요.",
+          "as": 140.546,
+          "ae": 142.716,
+          "blocks": [
+            {
+              "as": 140.546,
+              "ae": 142.716,
+              "en": "你已经在路上奔波多久了？"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "12시간이요. 거의 24시간째예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 357.16,
+          "e": 359.92,
+          "text": "十二个小时。都快二十四个小时了。",
+          "ipa": "shí'èr gè xiǎoshí. dōu kuài èrshísì gè xiǎoshí le.",
+          "pr": "스얼 거 샤오스. 더우 콰이 얼스쓰 거 샤오스 러.",
+          "tip": "都快~了(dōu kuài ~ le)는 '벌써 거의 ~가 다 됐다'며 놀라움을 강조해요.",
+          "as": 143.21,
+          "ae": 146.655,
+          "blocks": [
+            {
+              "as": 143.22,
+              "ae": 144.398,
+              "en": "十二个小时。"
+            },
+            {
+              "as": 144.892,
+              "ae": 146.615,
+              "en": "都快二十四个小时了。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 앞으로 3시간 더 남았어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 358.26,
+          "e": 365.12,
+          "text": "哇，还有三个小时才到。",
+          "ipa": "wa, hái yǒu sān gè xiǎoshí cái dào.",
+          "pr": "와, 하이 여우 산 거 샤오스 차이 다오.",
+          "tip": "还有~才到는 '아직 ~시간 더 있어야 도착한다'는 기다림의 뉘앙스를 잘 살려줘요.",
+          "as": 147.146,
+          "ae": 149.591,
+          "blocks": [
+            {
+              "as": 147.146,
+              "ae": 149.591,
+              "en": "哇，还有三个小时才到。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "장거리 비행 후 두 번째 비행기에서도 짐칸 자리가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 362.9,
+          "e": 367.5,
+          "text": "长途飞行后的第二程，头顶行李架还有空位。",
+          "ipa": "chángtú fēixíng hòu de dì èr chéng, tóudǐng xínglǐjià hái yǒu kòngwèi.",
+          "pr": "창투 페이싱 허우 더 디 얼 청, 터우딩 싱리지아 하이 여우 콩웨이.",
+          "tip": "头顶行李架(기내 머리 위 짐칸)와 第二程(두 번째 구간 비행)은 환승 필수 어휘예요.",
+          "as": 150.098,
+          "ae": 154.268,
+          "blocks": [
+            {
+              "as": 150.108,
+              "ae": 151.986,
+              "en": "长途飞行后的第二程，"
+            },
+            {
+              "as": 152.168,
+              "ae": 154.228,
+              "en": "头顶行李架还有空位。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지난 비행기에선 복도 쪽 자리였는데, 이번 비행기에선 창가 자리예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 366.8,
+          "e": 371.76,
+          "text": "上一程我坐的是过道座，这趟航班我有靠窗座。",
+          "ipa": "shàng yī chéng wǒ zuò de shì guòdào zuò, zhè tàng hángbān wǒ yǒu kàochuāng zuò.",
+          "pr": "샹 이 청 워 쭈어 더 스 궈다오 쭈어, 쩌 탕 항반 워 여우 카오촹 쭈어.",
+          "tip": "过道座(복도석)와 靠窗座(창가석)는 기내 좌석을 말할 때 꼭 필요한 짝 표현이에요.",
+          "as": 154.778,
+          "ae": 159.186,
+          "blocks": [
+            {
+              "as": 154.788,
+              "ae": 156.891,
+              "en": "上一程我坐的是过道座，"
+            },
+            {
+              "as": 157.148,
+              "ae": 159.146,
+              "en": "这趟航班我有靠窗座。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 완전 운이 좋은 날이네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 371.06,
+          "e": 374.32,
+          "text": "今天真是我的幸运日。",
+          "ipa": "jīntiān zhēn shì wǒ de xìngyùnrì.",
+          "pr": "진티엔 전 스 워 더 싱윈르.",
+          "tip": "幸运日(xìngyùnrì)는 '행운의 날'이라는 뜻으로 기분 좋은 날에 딱 맞아요.",
+          "as": 159.698,
+          "ae": 161.543,
+          "blocks": [
+            {
+              "as": 159.698,
+              "ae": 161.543,
+              "en": "今天真是我的幸运日。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

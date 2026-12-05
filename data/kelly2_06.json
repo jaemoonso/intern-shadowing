@@ -1,0 +1,3247 @@
+{
+  "id": "kelly2_06",
+  "series": "kelly2",
+  "part": "kelly2_p02",
+  "title": "샌프란시스코 여행 (3/5)",
+  "desc": "샌프란시스코에서 지인들과 작별 인사를 나눈 뒤 방전된 휴대폰용 보조배터리를 고르는 장면입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly2_06_en.mp3",
+      "audioDuration": 131.14,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 사람 좀 봐. 와, 카메라맨 벌써 취했어. 완전 술 약하네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 908.66,
+          "e": 920.2,
+          "text": "This guy. Look, cameraman's getting lit. You're a lightweight.",
+          "ipa": "/ðɪs ɡaɪ. lʊk, ˈkæmrəmænz ˈɡɛtɪŋ lɪt. jʊr ə ˈlaɪtweɪt./",
+          "pr": "디스 가이. 룩, 캠러맨즈 게링 릿. 유어 러 라잇웨잇.",
+          "tip": "getting lit은 '취해가다', lightweight는 '술이 약한 사람'을 뜻하는 슬랭이에요.",
+          "as": 0.05,
+          "ae": 4.433,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.85,
+              "en": "This guy."
+            },
+            {
+              "as": 1.133,
+              "ae": 1.675,
+              "en": "Look,"
+            },
+            {
+              "as": 1.72,
+              "ae": 3.1,
+              "en": "cameraman's getting lit."
+            },
+            {
+              "as": 3.383,
+              "ae": 4.393,
+              "en": "You're a lightweight."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "술을 영 못 마시네. 내가 승자다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 919.5,
+          "e": 926.4,
+          "text": "He can't handle his liquor. I'm a winner.",
+          "ipa": "/hi kænt ˈhændəl hɪz ˈlɪkər. aɪm ə ˈwɪnər./",
+          "pr": "히 캔 핸들 히즈 리커. 아이머 위너.",
+          "tip": "handle one's liquor는 '술을 잘 받아내다/주량을 감당하다'라는 관용 표현이에요.",
+          "as": 4.73,
+          "ae": 7.588,
+          "blocks": [
+            {
+              "as": 4.74,
+              "ae": 6.367,
+              "en": "He can't handle his liquor."
+            },
+            {
+              "as": 6.65,
+              "ae": 7.547,
+              "en": "I'm a winner."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쟤쯤은 술로 가볍게 이길 수 있지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 922.5,
+          "e": 927.52,
+          "text": "I can drink him under the table.",
+          "ipa": "/aɪ kæn drɪŋk hɪm ˈʌndər ðə ˈteɪbəl./",
+          "pr": "아이 캔 드링크 임 언더 더 테이블.",
+          "tip": "drink someone under the table은 '상대가 쓰러질 때까지 마셔 이기다'라는 숙어예요.",
+          "as": 7.898,
+          "ae": 9.818,
+          "blocks": [
+            {
+              "as": 7.908,
+              "ae": 9.104,
+              "en": "I can drink him under"
+            },
+            {
+              "as": 9.105,
+              "ae": 9.778,
+              "en": "the table."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 925.7,
+          "e": 928.08,
+          "text": "Thank you very much.",
+          "ipa": "/ˈθæŋk ju ˈvɛri mʌtʃ./",
+          "pr": "땡큐 베리 머취.",
+          "tip": "Thank you에서 k와 y가 이어져 '땡큐'로 연음되고, much 끝 /tʃ/는 약하게 내요.",
+          "as": 10.13,
+          "ae": 11.412,
+          "blocks": [
+            {
+              "as": 10.14,
+              "ae": 11.373,
+              "en": "Thank you very much."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "고마워요. 같이 시간 보내줘서 고마웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 926.82,
+          "e": 930.56,
+          "text": "Thank you. Thanks for hanging out.",
+          "ipa": "/ˈθæŋk ju. ˈθæŋks fɔr ˈhæŋɪŋ aʊt./",
+          "pr": "땡큐. 땡스 퍼 행잉 아웃.",
+          "tip": "Thanks for ~ing는 '~해줘서 고마워'이고, hang out은 '어울려 놀다'라는 뜻이에요.",
+          "as": 12.002,
+          "ae": 14.11,
+          "blocks": [
+            {
+              "as": 12.012,
+              "ae": 12.627,
+              "en": "Thank you."
+            },
+            {
+              "as": 12.91,
+              "ae": 14.069,
+              "en": "Thanks for hanging out."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 좋아요. 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 928.18,
+          "e": 934.37,
+          "text": "Yeah, fine. Thank you.",
+          "ipa": "/jæ, faɪn. ˈθæŋk ju./",
+          "pr": "예, 파인. 땡큐.",
+          "tip": "일상 회화에서 '네, 괜찮아요/좋아요'라고 가볍게 답할 때 Yeah, fine으로 줄여 말해요.",
+          "as": 14.402,
+          "ae": 16.572,
+          "blocks": [
+            {
+              "as": 14.412,
+              "ae": 15.49,
+              "en": "Yeah, fine."
+            },
+            {
+              "as": 15.772,
+              "ae": 16.532,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "남은 여행도 즐겁게 보내세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 933.67,
+          "e": 935.37,
+          "text": "Enjoy the rest of your trip, too.",
+          "ipa": "/ɪnˈdʒɔɪ ðə ˈrɛst əv jʊr ˈtrɪp, tu./",
+          "pr": "인조이 더 레스트 어브 유어 트립, 투.",
+          "tip": "the rest of your trip은 '남은 여행'이란 뜻으로 여행자와의 작별 인사에 꼭 써보세요.",
+          "as": 16.874,
+          "ae": 18.907,
+          "blocks": [
+            {
+              "as": 16.884,
+              "ae": 18.312,
+              "en": "Enjoy the rest of your trip,"
+            },
+            {
+              "as": 18.444,
+              "ae": 18.866,
+              "en": "too."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "또 봐요. 제대로 된 곳에 가야지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 934.67,
+          "e": 939.36,
+          "text": "See you. Go in the right place.",
+          "ipa": "/ˈsi ju. ˈɡoʊ ɪn ðə ˈraɪt ˈpleɪs./",
+          "pr": "씨유. 고 인 더 라잇 플레이스.",
+          "tip": "See you는 헤어질 때 가볍게 쓰는 인사이고, right place는 '제대로 된 곳/맞는 장소'예요.",
+          "as": 19.202,
+          "ae": 21.597,
+          "blocks": [
+            {
+              "as": 19.212,
+              "ae": 19.965,
+              "en": "See you."
+            },
+            {
+              "as": 20.247,
+              "ae": 21.557,
+              "en": "Go in the right place."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "몇 가지 모델이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 938.66,
+          "e": 941.67,
+          "text": "We have a few models.",
+          "ipa": "/wi ˈhæv ə ˈfju ˈmɑdəlz./",
+          "pr": "위 해버 퓨 마덜즈.",
+          "tip": "have a가 '해버'로 연음되고, a few는 셀 수 있는 명사 앞에서 '몇 가지의'라는 뜻이에요.",
+          "as": 21.89,
+          "ae": 23.172,
+          "blocks": [
+            {
+              "as": 21.9,
+              "ae": 23.132,
+              "en": "We have a few models."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저 제품이 마음에 드시는군요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 940.97,
+          "e": 941.88,
+          "text": "I see you like that.",
+          "ipa": "/aɪ ˈsi ju ˈlaɪk ðæt./",
+          "pr": "아이 씨 유 라잌 댓.",
+          "tip": "손님이 특정 물건을 유심히 볼 때 점원이 I see you like that(맘에 드시나 보네요)라고 해요.",
+          "as": 23.762,
+          "ae": 24.919,
+          "blocks": [
+            {
+              "as": 23.772,
+              "ae": 24.879,
+              "en": "I see you like that."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그래서 이런 제품을 추천해 드릴 수 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 941.18,
+          "e": 943.92,
+          "text": "So, I can offer you something like this.",
+          "ipa": "/soʊ, aɪ kæn ˈɔfər ju ˈsʌmθɪŋ laɪk ðɪs./",
+          "pr": "쏘우, 아이 캔 오퍼 유 썸띵 라잌 디스.",
+          "tip": "something like this는 '이런 종류의 것'이라는 뜻으로 물건을 권하거나 설명할 때 유용해요.",
+          "as": 25.634,
+          "ae": 28.041,
+          "blocks": [
+            {
+              "as": 25.644,
+              "ae": 27.365,
+              "en": "So, I can offer you something"
+            },
+            {
+              "as": 27.366,
+              "ae": 28.001,
+              "en": "like this."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "초슬림이에요. 호환되는지 한번 볼까요. 좋아요, 완충되어 있어요. 저희가 충전해 두거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 943.22,
+          "e": 949.04,
+          "text": "Ultra slim. So, let's see if it's compatible or not. Okay. Fully charged. We charge them.",
+          "ipa": "/ˈʌltrə ˈslɪm. soʊ, lɛts ˈsi ɪf ɪts kəmˈpætəbəl ɔr nɑt. oʊˈkeɪ. ˈfʊli ˈtʃɑrdʒd. wi ˈtʃɑrdʒ ðəm./",
+          "pr": "얼트라 슬림. 쏘우, 렛츠 씨 이핏츠 컴패러블 오어 낫. 오케이. 풀리 촤즤드. 위 촤지 뎀.",
+          "tip": "let's see if ~ or not은 '~인지 아닌지 보자'이고, compatible은 '호환되는'이란 단어예요.",
+          "as": 28.346,
+          "ae": 34.953,
+          "blocks": [
+            {
+              "as": 28.356,
+              "ae": 29.209,
+              "en": "Ultra slim."
+            },
+            {
+              "as": 29.491,
+              "ae": 29.959,
+              "en": "So,"
+            },
+            {
+              "as": 29.991,
+              "ae": 31.202,
+              "en": "let's see if it's compatible"
+            },
+            {
+              "as": 31.203,
+              "ae": 31.683,
+              "en": "or not."
+            },
+            {
+              "as": 31.966,
+              "ae": 32.521,
+              "en": "Okay."
+            },
+            {
+              "as": 32.803,
+              "ae": 33.771,
+              "en": "Fully charged."
+            },
+            {
+              "as": 34.053,
+              "ae": 34.913,
+              "en": "We charge them."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 아 휴대폰 배터리가 아예 다 나갔네요, 그렇죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 948.02,
+          "e": 950.88,
+          "text": "Mhm. Oh, your phone is dead, huh?",
+          "ipa": "/ˈmhm. oʊ, jʊr ˈfoʊn ɪz ˈdɛd, hʌ?/",
+          "pr": "음흠. 오, 유어 포우니즈 데드, 허?",
+          "tip": "배터리가 방전돼 꺼졌을 때 영어로 My/Your phone is dead라고 간단하게 말해요.",
+          "as": 35.258,
+          "ae": 38.653,
+          "blocks": [
+            {
+              "as": 35.268,
+              "ae": 35.958,
+              "en": "Mhm."
+            },
+            {
+              "as": 36.24,
+              "ae": 36.895,
+              "en": "Oh,"
+            },
+            {
+              "as": 37.178,
+              "ae": 38.613,
+              "en": "your phone is dead, huh?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 세상에나. 비상사태예요, 비상사태. 맞아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 949.62,
+          "e": 954.14,
+          "text": "Yeah. Oh my goodness. Emergency. Emergency. Yes.",
+          "ipa": "/jæ. oʊ maɪ ˈɡʊdnəs. ɪˈmɜrdʒənsi. ɪˈmɜrdʒənsi. jɛs./",
+          "pr": "예. 오 마이 굿니스. 이머전씨. 이머전씨. 예스.",
+          "tip": "goodness 끝 /s/와 d는 약하게 내고, emergency는 둘째 음절 '-머-'에 강세를 줘요.",
+          "as": 38.954,
+          "ae": 44.411,
+          "blocks": [
+            {
+              "as": 38.964,
+              "ae": 39.541,
+              "en": "Yeah."
+            },
+            {
+              "as": 39.824,
+              "ae": 41.029,
+              "en": "Oh my goodness."
+            },
+            {
+              "as": 41.311,
+              "ae": 42.204,
+              "en": "Emergency."
+            },
+            {
+              "as": 42.486,
+              "ae": 43.379,
+              "en": "Emergency."
+            },
+            {
+              "as": 43.661,
+              "ae": 44.371,
+              "en": "Yes."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고속 충전이에요. 보이시죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 953.44,
+          "e": 956.33,
+          "text": "Fast charge. You see?",
+          "ipa": "/ˈfæst ˈtʃɑrdʒ. ju ˈsi?/",
+          "pr": "패스트 촤지. 유 씨?",
+          "tip": "Fast char.는 'Fast charge(고속 충전)'의 인식 오류로, 빠르게 충전됨을 강조하는 말이에요.",
+          "as": 44.714,
+          "ae": 46.721,
+          "blocks": [
+            {
+              "as": 44.724,
+              "ae": 45.714,
+              "en": "Fast charge."
+            },
+            {
+              "as": 45.996,
+              "ae": 46.681,
+              "en": "You see?"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "엄청 빠르죠. 오, 배경화면 사진 멋지네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 955.63,
+          "e": 959.2,
+          "text": "Very quick. Oh, nice picture.",
+          "ipa": "/ˈvɛri ˈkwɪk. oʊ, ˈnaɪs ˈpɪktʃər./",
+          "pr": "베리 퀵. 오, 나이스 픽쳐.",
+          "tip": "전원이 켜지며 뜬 사진을 보고 칭찬할 때 간단히 Oh, nice picture!라고 할 수 있어요.",
+          "as": 47.018,
+          "ae": 49.838,
+          "blocks": [
+            {
+              "as": 47.028,
+              "ae": 47.843,
+              "en": "Very quick."
+            },
+            {
+              "as": 48.125,
+              "ae": 49.798,
+              "en": "Oh, nice picture."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 이건 얼마예요? 손님한텐 1,000달러요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 956.18,
+          "e": 963.04,
+          "text": "Thank you. How much is this one? $1,000 for you.",
+          "ipa": "/ˈθæŋk ju. ˈhaʊ mʌtʃ ɪz ˈðɪs wʌn? wʌn ˈθaʊzənd ˈdɑlərz fɔr ju./",
+          "pr": "땡큐. 하우 머취즈 디스 원? 원 따우전 달러즈 퍼 유.",
+          "tip": "How much is this one?은 물건 가격을 물을 때 쓰는 필수 패턴이고, for you는 장난기 어린 응대예요.",
+          "as": 50.138,
+          "ae": 54.283,
+          "blocks": [
+            {
+              "as": 50.148,
+              "ae": 50.888,
+              "en": "Thank you."
+            },
+            {
+              "as": 51.17,
+              "ae": 52.388,
+              "en": "How much is this one?"
+            },
+            {
+              "as": 52.67,
+              "ae": 54.243,
+              "en": "$1,000 for you."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "1,000달러요? 와, 완전 대박 특가네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 959.62,
+          "e": 964.0,
+          "text": "$1,000. Oh, what a deal.",
+          "ipa": "/wʌn ˈθaʊzənd ˈdɑlərz. oʊ, ˈwʌt ə ˈdil./",
+          "pr": "원 따우전 달러즈. 오, 와러 딜.",
+          "tip": "what a는 플랩T로 '와러'처럼 발음하고, what a deal은 농담 섞어 '엄청 싸네요!' 할 때 써요.",
+          "as": 54.578,
+          "ae": 57.623,
+          "blocks": [
+            {
+              "as": 54.588,
+              "ae": 55.928,
+              "en": "$1,000."
+            },
+            {
+              "as": 56.21,
+              "ae": 56.703,
+              "en": "Oh,"
+            },
+            {
+              "as": 56.748,
+              "ae": 57.583,
+              "en": "what a deal."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "49.99달러요. 49.99달러인데, 혹시 조금 더 저렴한 것도 있나요? 더 싼 제품도 있긴 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 962.34,
+          "e": 968.97,
+          "text": "$49.99. $49.99. Do you have anything a little bit cheaper, or... I do have a cheaper one.",
+          "ipa": "/ˈfɔrti naɪn ˈnaɪnti naɪn. ˈfɔrti naɪn ˈnaɪnti naɪn. du ju ˈhæv ˈɛniθɪŋ ə ˈlɪtəl bɪt ˈtʃipər, ɔr... aɪ ˈdu hæv ə ˈtʃipər wʌn./",
+          "pr": "포리나인 나인티나인. 포리나인 나인티나인. 두유 해브 에니띵 어 리를빗 취퍼, 오어... 아이 두 해버 취퍼 원.",
+          "tip": "Do you have anything cheaper?(더 싼 거 있나요?)와 동사를 강조한 I do have가 포인트예요.",
+          "as": 57.914,
+          "ae": 67.609,
+          "blocks": [
+            {
+              "as": 57.924,
+              "ae": 60.464,
+              "en": "$49.99."
+            },
+            {
+              "as": 60.746,
+              "ae": 63.276,
+              "en": "$49.99."
+            },
+            {
+              "as": 63.559,
+              "ae": 64.845,
+              "en": "Do you have anything a little"
+            },
+            {
+              "as": 64.846,
+              "ae": 65.914,
+              "en": "bit cheaper, or..."
+            },
+            {
+              "as": 66.209,
+              "ae": 67.569,
+              "en": "I do have a cheaper one."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이 제품은 29달러 99센트예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 968.27,
+          "e": 972.24,
+          "text": "Okay, I have this one for $29.99.",
+          "ipa": "/oʊˈkeɪ, aɪ hæv ðɪs wʌn fɔːr ˈtwɛnti naɪn ˈnaɪnti naɪn/",
+          "pr": "오케이, 아이 해브 디스 원 퍼 투웨니 나인 나이니 나인.",
+          "tip": "가격을 말할 때 'I have ~ for + 가격' 패턴을 쓰면 자연스럽게 상품을 안내할 수 있어요.",
+          "as": 67.922,
+          "ae": 71.817,
+          "blocks": [
+            {
+              "as": 67.932,
+              "ae": 71.777,
+              "en": "Okay, I have this one for $29.99."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 이건 여기 아랫부분에 그냥 끼우시면 돼요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 969.62,
+          "e": 972.64,
+          "text": "And that just hooks on the bottom here.",
+          "ipa": "/ænd ðæt dʒʌst hʊks ɒn ðə ˈbɑːtəm hɪr/",
+          "pr": "앤 댓 저스트 훅스 온 더 바럼 히어.",
+          "tip": "'hook on ~'은 '~에 걸다/끼우다'라는 뜻이고, 'bottom'의 t는 플랩T로 '바럼'처럼 발음돼요.",
+          "as": 72.122,
+          "ae": 73.829,
+          "blocks": [
+            {
+              "as": 72.132,
+              "ae": 72.965,
+              "en": "And that just hooks"
+            },
+            {
+              "as": 72.966,
+              "ae": 73.789,
+              "en": "on the bottom here."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠어요. 혹시 완충되어 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 971.54,
+          "e": 974.12,
+          "text": "Okay. Is it fully charged?",
+          "ipa": "/oʊˈkeɪ. ɪz ɪt ˈfʊli tʃɑːrdʒd/",
+          "pr": "오케이. 이짓 풀리 차아즈드?",
+          "tip": "'Is it'은 연음으로 '이짓'처럼 이어지고, 'fully charged'는 '완충된'이란 뜻의 핵심 표현이에요.",
+          "as": 74.138,
+          "ae": 76.183,
+          "blocks": [
+            {
+              "as": 74.148,
+              "ae": 74.6,
+              "en": "Okay."
+            },
+            {
+              "as": 74.883,
+              "ae": 76.143,
+              "en": "Is it fully charged?"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저희는 요거랑 요것만 충전해 둬요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 973.42,
+          "e": 976.91,
+          "text": "We charge only this one and this one.",
+          "ipa": "/wi tʃɑːrdʒ ˈoʊnli ðɪs wʌn ænd ðɪs wʌn/",
+          "pr": "위 차아지 온니 디스 원 앤 디스 원.",
+          "tip": "'this one and this one'처럼 실물을 가리키며 반복할 때는 'this'를 강하게 발음해요.",
+          "as": 76.49,
+          "ae": 78.822,
+          "blocks": [
+            {
+              "as": 76.5,
+              "ae": 78.027,
+              "en": "We charge only this one"
+            },
+            {
+              "as": 78.123,
+              "ae": 78.782,
+              "en": "and this one."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 안 해 놔요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.21,
+          "e": 977.2,
+          "text": "We don't this one.",
+          "ipa": "/wi doʊnt ðɪs wʌn/",
+          "pr": "위 돈 디스 원.",
+          "tip": "앞 문장의 동사 'charge'가 생략된 구어체로, 실제 회화에서는 끝의 t가 거의 탈락해요.",
+          "as": 79.13,
+          "ae": 80.138,
+          "blocks": [
+            {
+              "as": 79.14,
+              "ae": 80.097,
+              "en": "We don't this one."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요, 이걸로 살게요. 수고하세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.5,
+          "e": 980.4,
+          "text": "Okay. Sold. Take care.",
+          "ipa": "/oʊˈkeɪ. soʊld. teɪk kɛr/",
+          "pr": "오케이. 솔드. 테익 케어.",
+          "tip": "'Sold!'는 '좋아요, 살게요!'처럼 구매를 바로 결정할 때 쓰는 재치 있는 일상 표현이에요.",
+          "as": 81.002,
+          "ae": 83.497,
+          "blocks": [
+            {
+              "as": 81.012,
+              "ae": 81.465,
+              "en": "Okay."
+            },
+            {
+              "as": 81.747,
+              "ae": 82.489,
+              "en": "Sold."
+            },
+            {
+              "as": 82.772,
+              "ae": 83.457,
+              "en": "Take care."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 좀 비싸긴 했지만 완충돼 있어요. 완충돼 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 979.7,
+          "e": 986.8,
+          "text": "Thank you. That was expensive, but it's fully charged. It's fully charged.",
+          "ipa": "/θæŋk juː. ðæt wəz ɪkˈspɛnsɪv, bʌt ɪts ˈfʊli tʃɑːrdʒd. ɪts ˈfʊli tʃɑːrdʒd/",
+          "pr": "땡큐. 댓 워즈 익스펜시브, 버릿츠 풀리 차아즈드. 잇츠 풀리 차아즈드.",
+          "tip": "'but it's'는 t가 플랩T로 약화되어 '버릿츠'처럼 한 단어처럼 이어서 발음하는 게 포인트예요.",
+          "as": 83.81,
+          "ae": 89.267,
+          "blocks": [
+            {
+              "as": 83.82,
+              "ae": 84.56,
+              "en": "Thank you."
+            },
+            {
+              "as": 84.842,
+              "ae": 86.067,
+              "en": "That was expensive,"
+            },
+            {
+              "as": 86.092,
+              "ae": 87.585,
+              "en": "but it's fully charged."
+            },
+            {
+              "as": 87.867,
+              "ae": 89.227,
+              "en": "It's fully charged."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 우리가 돈을 좀 쓰는 날이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 983.14,
+          "e": 987.84,
+          "text": "Today is our splurge day.",
+          "ipa": "/təˈdeɪ ɪz ˈaʊər splɜːrdʒ deɪ/",
+          "pr": "투데이 이즈 아월 스플러지 데이.",
+          "tip": "'splurge'는 '돈을 아끼지 않고 펑펑 쓰다/사치를 부리다'라는 뜻의 회화 필수 단어예요.",
+          "as": 89.57,
+          "ae": 91.565,
+          "blocks": [
+            {
+              "as": 89.58,
+              "ae": 91.525,
+              "en": "Today is our splurge day."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그동안 집에서 밥 먹으면서 돈을 아끼려고 노력해 왔거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 987.14,
+          "e": 991.52,
+          "text": "We've been trying to save money eating at home.",
+          "ipa": "/wiv bɪn ˈtraɪɪŋ tə seɪv ˈmʌni ˈiːtɪŋ æt hoʊm/",
+          "pr": "위브 빈 트라잉 러 세이브 머니 이링 앳 홈.",
+          "tip": "'trying to'는 '트라잉 투'보다 약하게 '트라잉 러'처럼, 'eating'은 '이링'으로 굴려 발음해요.",
+          "as": 91.874,
+          "ae": 94.294,
+          "blocks": [
+            {
+              "as": 91.884,
+              "ae": 92.605,
+              "en": "We've been trying"
+            },
+            {
+              "as": 92.606,
+              "ae": 94.254,
+              "en": "to save money eating at home."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 친구 집에서 지내고 있거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 988.74,
+          "e": 993.35,
+          "text": "We're staying at my friend's house.",
+          "ipa": "/wɪr ˈsteɪɪŋ æt maɪ frɛndz haʊs/",
+          "pr": "위어 스테잉 앳 마이 프렌즈 하우스.",
+          "tip": "'stay at ~'s house'는 '친구 집에 묵다/머물다'라는 뜻으로 여행 브이로그에서 자주 쓰여요.",
+          "as": 94.586,
+          "ae": 96.381,
+          "blocks": [
+            {
+              "as": 94.596,
+              "ae": 96.341,
+              "en": "We're staying at my friend's house."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 오늘은 제대로 한 번 써 볼 것 같네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 992.65,
+          "e": 996.0,
+          "text": "But today, I guess we're going all out.",
+          "ipa": "/bʌt təˈdeɪ, aɪ ɡɛs wɪr ˈɡoʊɪŋ ɔːl aʊt/",
+          "pr": "벗 투데이, 아이 게스 위어 고잉 올 아웃.",
+          "tip": "'go all out'은 '전력을 다하다, 돈이나 노력을 아끼지 않고 펑펑 쓰다'라는 관용구예요.",
+          "as": 96.674,
+          "ae": 98.794,
+          "blocks": [
+            {
+              "as": 96.684,
+              "ae": 97.416,
+              "en": "But today,"
+            },
+            {
+              "as": 97.42,
+              "ae": 98.754,
+              "en": "I guess we're going all out."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 직원분이 너무 친절했어요. 제가 팔랑귀라 딱 넘어갔네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 995.3,
+          "e": 1001.6,
+          "text": "He was so nice, though. I'm a sucker. He got me.",
+          "ipa": "/hi wəz soʊ naɪs, ðoʊ. aɪm ə ˈsʌkər. hi ɡɑːt mi/",
+          "pr": "히 워즈 쏘 나이스, 도우. 아임 어 써커. 히 갓 미.",
+          "tip": "'I'm a sucker'는 '내가 귀가 얇지/호구지', 'He got me'는 '직원한테 넘어갔다'는 뜻이에요.",
+          "as": 99.098,
+          "ae": 102.956,
+          "blocks": [
+            {
+              "as": 99.108,
+              "ae": 100.611,
+              "en": "He was so nice, though."
+            },
+            {
+              "as": 100.893,
+              "ae": 101.848,
+              "en": "I'm a sucker."
+            },
+            {
+              "as": 102.13,
+              "ae": 102.915,
+              "en": "He got me."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기는 정말 관광객이 많은 관광지 같은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 997.78,
+          "e": 1002.32,
+          "text": "This is a very touristy area.",
+          "ipa": "/ðɪs ɪz ə ˈvɛri ˈtʊrɪsti ˈɛriə/",
+          "pr": "디시즈 어 베리 투어리스티 에리어.",
+          "tip": "'touristy'는 '관광객이 많고 관광지 느낌이 물씬 나는'이라는 뜻의 여행 필수 형용사예요.",
+          "as": 103.25,
+          "ae": 105.282,
+          "blocks": [
+            {
+              "as": 103.26,
+              "ae": 105.243,
+              "en": "This is a very touristy area."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기념품 가게도 많고 체인 레스토랑도 많네요. 저는 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1001.62,
+          "e": 1007.03,
+          "text": "Lots of souvenir shops, chain restaurants. I like it.",
+          "ipa": "/lɑːts əv ˌsuːvəˈnɪr ʃɑːps, tʃeɪn ˈrɛstrɑːnts. aɪ laɪk ɪt/",
+          "pr": "랏츠 어브 수버니어 샵스, 체인 레스토랑츠. 아이 라이킷.",
+          "tip": "'souvenir'는 스펠링과 달리 '수버니어'로 읽고, 'like it'은 연음으로 '라이킷'처럼 발음해요.",
+          "as": 105.578,
+          "ae": 109.473,
+          "blocks": [
+            {
+              "as": 105.588,
+              "ae": 108.303,
+              "en": "Lots of souvenir shops, chain restaurants."
+            },
+            {
+              "as": 108.586,
+              "ae": 109.433,
+              "en": "I like it."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재밌어요. 저도 관광객이니까 당연한 거죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1006.33,
+          "e": 1012.08,
+          "text": "It's fun. And I'm a tourist, so makes sense.",
+          "ipa": "/ɪts fʌn. ænd aɪm ə ˈtʊrɪst, soʊ meɪks sɛns/",
+          "pr": "잇츠 펀. 앤 아임 어 투어리스트, 쏘 메익스 센스.",
+          "tip": "'makes sense'는 주어 'it'을 생략해 '당연하죠/말이 되죠'라고 맞장구칠 때 아주 자주 써요.",
+          "as": 109.778,
+          "ae": 113.248,
+          "blocks": [
+            {
+              "as": 109.788,
+              "ae": 110.566,
+              "en": "It's fun."
+            },
+            {
+              "as": 110.848,
+              "ae": 112.036,
+              "en": "And I'm a tourist,"
+            },
+            {
+              "as": 112.061,
+              "ae": 113.208,
+              "en": "so makes sense."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유명한 사워도우를 먹어 보려고 보딘에 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1009.46,
+          "e": 1019.68,
+          "text": "We came to Boudin to try the famous sourdough.",
+          "ipa": "/wi keɪm tə buːˈdiːn tə traɪ ðə ˈfeɪməs ˈsaʊərdoʊ/",
+          "pr": "위 케임 투 부딘 투 트라이 더 페이머스 사워도우.",
+          "tip": "샌프란시스코 명소 'Boudin'은 자막 오타로 자주 틀리니 주의하고, 'try'는 '먹어보다'라는 뜻이에요.",
+          "as": 113.546,
+          "ae": 116.004,
+          "blocks": [
+            {
+              "as": 113.556,
+              "ae": 114.027,
+              "en": "We came to Boudin"
+            },
+            {
+              "as": 114.028,
+              "ae": 115.964,
+              "en": "to try the famous sourdough."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 물 하나랑 브레드 볼에 담긴 클램 차우더 하나 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1015.62,
+          "e": 1023.44,
+          "text": "Hi. One water and then one clam chowder in the bread bowl.",
+          "ipa": "/haɪ. wʌn ˈwɔːtər ænd ðɛn wʌn klæm ˈtʃaʊdər ɪn ðə brɛd boʊl/",
+          "pr": "하이. 원 워러 앤 덴 원 클램 차우더 인 더 브레드 볼.",
+          "tip": "음식 주문 시 'One ~ and then one ~'처럼 말하면 간단하고, 'water'는 플랩T로 '워러'로 발음해요.",
+          "as": 116.306,
+          "ae": 120.289,
+          "blocks": [
+            {
+              "as": 116.316,
+              "ae": 116.844,
+              "en": "Hi."
+            },
+            {
+              "as": 117.126,
+              "ae": 118.612,
+              "en": "One water and then one"
+            },
+            {
+              "as": 118.613,
+              "ae": 120.249,
+              "en": "clam chowder in the bread bowl."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그렇게 해 주세요. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1020.9,
+          "e": 1025.28,
+          "text": "Yes, please. Thank you.",
+          "ipa": "/jɛs, pliːz. θæŋk juː/",
+          "pr": "예스, 플리즈. 땡큐.",
+          "tip": "직원이 추가 옵션이나 영수증 등을 물을 때 'Yes, please'라고 답하면 공손하고 자연스러워요.",
+          "as": 120.602,
+          "ae": 122.922,
+          "blocks": [
+            {
+              "as": 120.612,
+              "ae": 121.84,
+              "en": "Yes, please."
+            },
+            {
+              "as": 122.122,
+              "ae": 122.882,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 24번이요. 감사합니다. 네, 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1022.74,
+          "e": 1028.01,
+          "text": "Hey, 24. Thank you. Yep. Thank you.",
+          "ipa": "/heɪ, ˈtwɛnti fɔːr. θæŋk juː. jɛp. θæŋk juː/",
+          "pr": "헤이, 투웨니 포어. 땡큐. 옙. 땡큐.",
+          "tip": "'24'를 읽을 때 'twenty'의 두 번째 t가 약화되어 '투웨니'처럼 들리고, 'Yep'은 가벼운 긍정이에요.",
+          "as": 123.218,
+          "ae": 127.613,
+          "blocks": [
+            {
+              "as": 123.228,
+              "ae": 124.656,
+              "en": "Hey, 24."
+            },
+            {
+              "as": 124.938,
+              "ae": 125.668,
+              "en": "Thank you."
+            },
+            {
+              "as": 125.951,
+              "ae": 126.531,
+              "en": "Yep."
+            },
+            {
+              "as": 126.813,
+              "ae": 127.573,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 그릇도 먹을 수 있어요. 사워도우 빵이거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1027.31,
+          "e": 1030.72,
+          "text": "The bowl is edible. It's sourdough bread.",
+          "ipa": "/ðə boʊl ɪz ˈɛdəbəl. ɪts ˈsaʊərdoʊ brɛd/",
+          "pr": "더 볼 이즈 에더블. 잇츠 사워도우 브레드.",
+          "tip": "'edible'은 '먹을 수 있는'이라는 뜻의 형용사로, 음식 브이로그에서 그릇까지 먹을 때 자주 써요.",
+          "as": 127.922,
+          "ae": 130.88,
+          "blocks": [
+            {
+              "as": 127.932,
+              "ae": 129.235,
+              "en": "The bowl is edible."
+            },
+            {
+              "as": 129.517,
+              "ae": 130.84,
+              "en": "It's sourdough bread."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly2_06_ja.mp3",
+      "audioDuration": 199.27,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 사람 좀 봐. 와, 카메라맨 벌써 취했어. 완전 술 약하네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 908.66,
+          "e": 920.2,
+          "text": "この人、見てください。カメラマンさんがもう酔っ払っていますね。お酒が弱いんですね。",
+          "ipa": "このひと、みて ください。かめらまんさんが もう よっぱらって いますね。おさけが よわいんですね。",
+          "pr": "코노히토, 미테 쿠다사이. 카메라만상가 모오 옫파랏테 이마스네. 오사케가 요와인데스네.",
+          "tip": "'酔っ払う(옫파라우)'는 '술에 취하다', 'お酒が弱い'는 '술이 약하다'라는 뜻이에요.",
+          "as": 0.113,
+          "ae": 7.907,
+          "blocks": [
+            {
+              "as": 0.122,
+              "ae": 1.9,
+              "en": "この人、見てください。"
+            },
+            {
+              "as": 2.745,
+              "ae": 3.718,
+              "en": "カメラマンさんが"
+            },
+            {
+              "as": 3.719,
+              "ae": 5.375,
+              "en": "もう酔っ払っていますね。"
+            },
+            {
+              "as": 6.183,
+              "ae": 7.867,
+              "en": "お酒が弱いんですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "술을 영 못 마시네. 내가 승자다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 919.5,
+          "e": 926.4,
+          "text": "本当にお酒に弱いですね。私の勝ちです。",
+          "ipa": "ほんとうに おさけに よわいですね。わたしの かちです。",
+          "pr": "혼토오니 오사케니 요와이데스네. 와타시노 카치데스.",
+          "tip": "'私の勝ちです(와타시노 카치데스)'는 가볍게 장난치며 '내가 이겼네요' 할 때 딱이에요.",
+          "as": 8.739,
+          "ae": 13.122,
+          "blocks": [
+            {
+              "as": 8.749,
+              "ae": 10.914,
+              "en": "本当にお酒に弱いですね。"
+            },
+            {
+              "as": 11.722,
+              "ae": 13.082,
+              "en": "私の勝ちです。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쟤쯤은 술로 가볍게 이길 수 있지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 922.5,
+          "e": 927.52,
+          "text": "私の方がずっとたくさん飲めますよ。",
+          "ipa": "わたしの ほうが ずっと たくさん のめますよ。",
+          "pr": "와타시노 호오가 즛토 타쿠상 노메마스요.",
+          "tip": "'〜の方がずっと(노 호오가 즛토)'를 쓰면 '~쪽이 훨씬 더'라고 비교를 강조할 수 있어요.",
+          "as": 13.947,
+          "ae": 16.617,
+          "blocks": [
+            {
+              "as": 13.947,
+              "ae": 16.617,
+              "en": "私の方がずっとたくさん飲めますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 925.7,
+          "e": 928.08,
+          "text": "本当にありがとうございます。",
+          "ipa": "ほんとうに ありがとう ございます。",
+          "pr": "혼토오니 아리가토오 고자이마스.",
+          "tip": "'本当に(혼토오니)'를 앞에 붙이면 평범한 감사 인사보다 훨씬 진심이 느껴져요.",
+          "as": 17.451,
+          "ae": 19.446,
+          "blocks": [
+            {
+              "as": 17.451,
+              "ae": 19.446,
+              "en": "本当にありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "고마워요. 같이 시간 보내줘서 고마웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 926.82,
+          "e": 930.56,
+          "text": "ありがとうございます。一緒に過ごせて楽しかったです。",
+          "ipa": "ありがとう ございます。いっしょに すごせて たのしかったです。",
+          "pr": "아리가토오 고자이마스. 잇쇼니 스고세테 타노시캇타데스.",
+          "tip": "'一緒に過ごせて(잇쇼니 스고세테)'는 '함께 시간을 보낼 수 있어서'라는 자연스러운 인사예요.",
+          "as": 20.258,
+          "ae": 24.466,
+          "blocks": [
+            {
+              "as": 20.268,
+              "ae": 21.671,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 22.39,
+              "ae": 24.425,
+              "en": "一緒に過ごせて楽しかったです。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 좋아요. 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 928.18,
+          "e": 934.37,
+          "text": "はい、大丈夫ですよ。ありがとうございます。",
+          "ipa": "はい、だいじょうぶですよ。ありがとう ございます。",
+          "pr": "하이, 다이죠오부데스요. 아리가토오 고자이마스.",
+          "tip": "'大丈夫ですよ(다이죠오부데스요)'는 상대의 배려에 '괜찮아요/좋아요'라고 답할 때 유용해요.",
+          "as": 25.227,
+          "ae": 29.21,
+          "blocks": [
+            {
+              "as": 25.237,
+              "ae": 26.952,
+              "en": "はい、大丈夫ですよ。"
+            },
+            {
+              "as": 27.797,
+              "ae": 29.169,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "남은 여행도 즐겁게 보내세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 933.67,
+          "e": 935.37,
+          "text": "残りの旅行も楽しんでくださいね。",
+          "ipa": "のこりの りょこうも たのしんで くださいね。",
+          "pr": "노코리노 료코오모 타노신데 쿠다사이네.",
+          "tip": "'残りの〜(노코리노)'는 '남은 ~'라는 뜻이라 여행이나 휴가 인사할 때 활용하기 좋아요.",
+          "as": 30.002,
+          "ae": 32.41,
+          "blocks": [
+            {
+              "as": 30.002,
+              "ae": 32.41,
+              "en": "残りの旅行も楽しんでくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "또 봐요. 제대로 된 곳에 가야지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 934.67,
+          "e": 939.36,
+          "text": "またね。ちゃんとした場所に行かないとですね。",
+          "ipa": "またね。ちゃんとした ばしょに いかないと ですね。",
+          "pr": "마타네. 찬토시타 바쇼니 이카나이토 데스네.",
+          "tip": "'〜ないとですね(나이토데스네)'는 '~해야겠네요'라며 혼잣말이나 다짐을 할 때 자주 써요.",
+          "as": 33.171,
+          "ae": 36.954,
+          "blocks": [
+            {
+              "as": 33.181,
+              "ae": 35.727,
+              "en": "またね。ちゃんとした場所に"
+            },
+            {
+              "as": 35.728,
+              "ae": 36.913,
+              "en": "行かないとですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "몇 가지 모델이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 938.66,
+          "e": 941.67,
+          "text": "いくつかモデルがございますよ。",
+          "ipa": "いくつか もでるが ございますよ。",
+          "pr": "이쿠츠카 모데루가 고자이마스요.",
+          "tip": "'ございます(고자이마스)'는 'あります'의 정중한 표현으로 가게 직원이 손님에게 자주 써요.",
+          "as": 37.754,
+          "ae": 39.674,
+          "blocks": [
+            {
+              "as": 37.754,
+              "ae": 39.674,
+              "en": "いくつかモデルがございますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저 제품이 마음에 드시는군요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 940.97,
+          "e": 941.88,
+          "text": "そちらがお気に召したようですね。",
+          "ipa": "そちらが おきにめした ようですね。",
+          "pr": "소치라가 오키니메시타 요오데스네.",
+          "tip": "'お気に召す(오키니메스)'는 '마음에 들다'의 높임말이고, '〜ようですね'는 추측을 나타내요.",
+          "as": 40.394,
+          "ae": 42.327,
+          "blocks": [
+            {
+              "as": 40.394,
+              "ae": 42.327,
+              "en": "そちらがお気に召したようですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그래서 이런 제품을 추천해 드릴 수 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 941.18,
+          "e": 943.92,
+          "text": "ですので、このような商品をおすすめできます。",
+          "ipa": "ですので、このような しょうひんを おすすめ できます。",
+          "pr": "데스노데, 코노요오나 쇼오힝오 오스스메 데키마스.",
+          "tip": "'このような(코노요오나)'는 '이러한'이라는 정중한 표현이고, 'おすすめ'는 '추천'이에요.",
+          "as": 43.082,
+          "ae": 46.427,
+          "blocks": [
+            {
+              "as": 43.092,
+              "ae": 43.707,
+              "en": "ですので、"
+            },
+            {
+              "as": 44.077,
+              "ae": 46.387,
+              "en": "このような商品をおすすめできます。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "초슬림이에요. 호환되는지 한번 볼까요. 좋아요, 완충되어 있어요. 저희가 충전해 두거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 943.22,
+          "e": 949.04,
+          "text": "超薄型ですよ。互換性があるか見てみましょう。はい、フル充電されています。お店で充電してあるんです。",
+          "ipa": "ちょううすがたですよ。ごかんせいが あるか みて みましょう。はい、ふるじゅうでん されて います。おみせで じゅうでん して あるんです。",
+          "pr": "초오우스가타데스요. 고칸세에가 아루카 미테 미마쇼오. 하이, 후루쥬우덴 사레테 이마스. 오미세데 쥬우덴 시테 아룬데스.",
+          "tip": "'見てみましょう(미테 미마쇼오)'는 '한번 봅시다', '充電(쥬우덴)'은 '충전'이라는 뜻이에요.",
+          "as": 47.162,
+          "ae": 56.507,
+          "blocks": [
+            {
+              "as": 47.172,
+              "ae": 48.399,
+              "en": "超薄型ですよ。"
+            },
+            {
+              "as": 49.107,
+              "ae": 52.112,
+              "en": "互換性があるか見てみましょう。はい、"
+            },
+            {
+              "as": 52.37,
+              "ae": 53.862,
+              "en": "フル充電されています。"
+            },
+            {
+              "as": 54.582,
+              "ae": 56.467,
+              "en": "お店で充電してあるんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 아 휴대폰 배터리가 아예 다 나갔네요, 그렇죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 948.02,
+          "e": 950.88,
+          "text": "なるほど。あ、スマホの充電が切れているんですね？",
+          "ipa": "なるほど。あ、すまほの じゅうでんが きれて いるんですね？",
+          "pr": "나루호도. 아, 스마호노 쥬우덴가 키레테 이룬데스네?",
+          "tip": "'充電が切れる(쥬우덴가 키레루)'는 배터리가 다 닳아 꺼졌을 때 쓰는 자연스러운 표현이에요.",
+          "as": 57.242,
+          "ae": 61.462,
+          "blocks": [
+            {
+              "as": 57.252,
+              "ae": 59.054,
+              "en": "なるほど。あ、"
+            },
+            {
+              "as": 59.312,
+              "ae": 61.422,
+              "en": "スマホの充電が切れているんですね？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 세상에나. 비상사태예요, 비상사태. 맞아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 949.62,
+          "e": 954.14,
+          "text": "はい、大変です。緊急事態、緊急事態なんです。",
+          "ipa": "はい、たいへんです。きんきゅうじたい、きんきゅうじたい なんです。",
+          "pr": "하이, 타이헨데스. 킨큐우지타이, 킨큐우지타이 난데스.",
+          "tip": "'緊急事態(킨큐우지타이)'는 '비상사태'로, 급한 상황임을 과장해 말할 때 딱 맞아요.",
+          "as": 62.259,
+          "ae": 67.492,
+          "blocks": [
+            {
+              "as": 62.269,
+              "ae": 63.821,
+              "en": "はい、大変です。"
+            },
+            {
+              "as": 64.629,
+              "ae": 65.634,
+              "en": "緊急事態、"
+            },
+            {
+              "as": 65.879,
+              "ae": 67.451,
+              "en": "緊急事態なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고속 충전이에요. 보이시죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 953.44,
+          "e": 956.33,
+          "text": "急速充電ですよ。ほら、見えますか？",
+          "ipa": "きゅうそくじゅうでんですよ。ほら、みえますか？",
+          "pr": "큐우소쿠 쥬우덴데스요. 호라, 미에마스카?",
+          "tip": "'急速充電(큐우소쿠 쥬우덴)'이 '고속 충전'이고, '見えますか'는 '보이시나요?'라는 뜻이에요.",
+          "as": 68.282,
+          "ae": 71.977,
+          "blocks": [
+            {
+              "as": 68.292,
+              "ae": 70.882,
+              "en": "急速充電ですよ。ほら、"
+            },
+            {
+              "as": 71.127,
+              "ae": 71.937,
+              "en": "見えますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "엄청 빠르죠. 오, 배경화면 사진 멋지네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 955.63,
+          "e": 959.2,
+          "text": "すごく速いですね。あ、素敵な写真ですね。",
+          "ipa": "すごく はやいですね。あ、すてきな しゃしんですね。",
+          "pr": "스고쿠 하야이데스네. 아, 스테키나 샤신데스네.",
+          "tip": "'素敵(스테키)'는 사진·옷·분위기 등 뭐든 멋지고 예쁠 때 칭찬하기 좋은 만능 형용사예요.",
+          "as": 72.722,
+          "ae": 76.742,
+          "blocks": [
+            {
+              "as": 72.732,
+              "ae": 75.097,
+              "en": "すごく速いですね。あ、"
+            },
+            {
+              "as": 75.342,
+              "ae": 76.702,
+              "en": "素敵な写真ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 이건 얼마예요? 손님한텐 1,000달러요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 956.18,
+          "e": 963.04,
+          "text": "ありがとうございます。これはいくらですか？お客さんには特別に1,000ドルです。",
+          "ipa": "ありがとう ございます。これは いくらですか？おきゃくさんには とくべつに せんどるです。",
+          "pr": "아리가토오 고자이마스. 코레와 이쿠라데스카? 오캬쿠상니와 토쿠베츠니 센도루데스.",
+          "tip": "'これはいくらですか(코레와 이쿠라데스카)'는 쇼핑할 때 가격을 묻는 가장 기본적인 문장이에요.",
+          "as": 77.56,
+          "ae": 84.581,
+          "blocks": [
+            {
+              "as": 77.57,
+              "ae": 78.923,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 79.768,
+              "ae": 81.06,
+              "en": "これはいくらですか？"
+            },
+            {
+              "as": 81.868,
+              "ae": 83.591,
+              "en": "お客さんには特別に1,"
+            },
+            {
+              "as": 83.867,
+              "ae": 84.54,
+              "en": "000ドルです。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "1,000달러요? 와, 완전 대박 특가네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 959.62,
+          "e": 964.0,
+          "text": "1,000ドルですか。わあ、すごくお得ですね。",
+          "ipa": "せんどるですか。わあ、すごく おとくですね。",
+          "pr": "센도루데스카. 와아, 스고쿠 오토쿠데스네.",
+          "tip": "'お得(오토쿠)'는 '가성비 좋다/이득이다'라는 뜻이라 가격 농담을 재치 있게 받아칠 때 좋아요.",
+          "as": 85.419,
+          "ae": 89.439,
+          "blocks": [
+            {
+              "as": 85.429,
+              "ae": 87.819,
+              "en": "1,000ドルですか。わあ、"
+            },
+            {
+              "as": 88.014,
+              "ae": 89.399,
+              "en": "すごくお得ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "49.99달러요. 49.99달러인데, 혹시 조금 더 저렴한 것도 있나요? 더 싼 제품도 있긴 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 962.34,
+          "e": 968.97,
+          "text": "49ドル99セントです。もう少し安いものはありますか？もっと安いのもありますよ。",
+          "ipa": "よんじゅうきゅうどる きゅうじゅうきゅうせんとです。もう すこし やすい ものは ありますか？もっと やすいのも ありますよ。",
+          "pr": "욘쥬우큐우도루 큐우쥬우큐우센토데스. 모오 스코시 야스이 모노와 아리마스카? 못토 야스이노모 아리마스요.",
+          "tip": "'もう少し安いもの(모오 스코시 야스이 모노)'로 '조금 더 저렴한 것'을 정중히 물어볼 수 있어요.",
+          "as": 90.267,
+          "ae": 98.712,
+          "blocks": [
+            {
+              "as": 90.277,
+              "ae": 92.929,
+              "en": "49ドル99セントです。"
+            },
+            {
+              "as": 93.737,
+              "ae": 95.967,
+              "en": "もう少し安いものはありますか？"
+            },
+            {
+              "as": 96.774,
+              "ae": 98.672,
+              "en": "もっと安いのもありますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이 제품은 29달러 99센트예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 968.27,
+          "e": 972.24,
+          "text": "はい、こちらは29ドル99セントになります。",
+          "ipa": "はい、 こちら は にじゅうきゅう どる きゅうじゅうきゅう せんと に なります。",
+          "pr": "하이, 코치라와 니주큐도루 큐주큐센토니 나리마스.",
+          "tip": "'〜になります'는 점원이 손님에게 가격이나 상품을 정중하게 안내할 때 쓰는 표현입니다.",
+          "as": 99.506,
+          "ae": 103.326,
+          "blocks": [
+            {
+              "as": 99.516,
+              "ae": 102.193,
+              "en": "はい、こちらは29ドル99"
+            },
+            {
+              "as": 102.193,
+              "ae": 103.286,
+              "en": "セントになります。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 이건 여기 아랫부분에 그냥 끼우시면 돼요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 969.62,
+          "e": 972.64,
+          "text": "そして、これは下の部分に取り付けるだけですよ。",
+          "ipa": "そして、 これ は した の ぶぶん に とりつける だけ です よ。",
+          "pr": "소시테, 코레와 시타노 부분니 토리츠케루 다케데스요.",
+          "tip": "'取り付ける(とりつける)'는 부품이나 액세서리를 '장착하다/끼우다'라는 뜻의 유용한 동사예요.",
+          "as": 104.042,
+          "ae": 107.412,
+          "blocks": [
+            {
+              "as": 104.052,
+              "ae": 106.104,
+              "en": "そして、これは下の部分に"
+            },
+            {
+              "as": 106.104,
+              "ae": 107.372,
+              "en": "取り付けるだけですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠어요. 혹시 완충되어 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 971.54,
+          "e": 974.12,
+          "text": "わかりました。フル充電されていますか？",
+          "ipa": "わかりました。 ふる じゅうでん されて います か？",
+          "pr": "와카리마시타. 후루 주덴 사레테 이마스카?",
+          "tip": "'フル充電(ふるじゅうでん)'은 '완충'이라는 뜻이며, 수동태 '〜されていますか'로 상태를 물어요.",
+          "as": 108.171,
+          "ae": 111.841,
+          "blocks": [
+            {
+              "as": 108.181,
+              "ae": 109.146,
+              "en": "わかりました。"
+            },
+            {
+              "as": 109.953,
+              "ae": 111.801,
+              "en": "フル充電されていますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저희는 요거랑 요것만 충전해 둬요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 973.42,
+          "e": 976.91,
+          "text": "充電してあるのは、これとこれだけなんです。",
+          "ipa": "じゅうでん して ある の は、 これ と これ だけ なんです。",
+          "pr": "주덴 시테 아루노와, 코레토 코레 다케난데스.",
+          "tip": "'〜てある'는 어떤 의도를 가지고 미리 준비해 둔 상태를 나타낼 때 쓰는 문형입니다.",
+          "as": 112.634,
+          "ae": 115.716,
+          "blocks": [
+            {
+              "as": 112.644,
+              "ae": 113.821,
+              "en": "充電してあるのは、"
+            },
+            {
+              "as": 114.166,
+              "ae": 115.676,
+              "en": "これとこれだけなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 안 해 놔요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.21,
+          "e": 977.2,
+          "text": "こちらは充電していないんですよ。",
+          "ipa": "こちら は じゅうでん して いない ん です よ。",
+          "pr": "코치라와 주덴 시테 이나인데스요.",
+          "tip": "'〜ていないんです'는 현재 상태가 그렇지 않음을 부드럽게 설명할 때 쓰는 표현입니다.",
+          "as": 116.426,
+          "ae": 118.471,
+          "blocks": [
+            {
+              "as": 116.426,
+              "ae": 118.471,
+              "en": "こちらは充電していないんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요, 이걸로 살게요. 수고하세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.5,
+          "e": 980.4,
+          "text": "わかりました、これにします。お気をつけて。",
+          "ipa": "わかりました、 これ に します。 おきをつけて。",
+          "pr": "와카리마시타, 코레니 시마스. 오키오츠케테.",
+          "tip": "물건을 골라 구매를 결정할 때 'これにします(이걸로 할게요)'를 가장 많이 사용해요.",
+          "as": 119.235,
+          "ae": 123.267,
+          "blocks": [
+            {
+              "as": 119.245,
+              "ae": 120.135,
+              "en": "わかりました、"
+            },
+            {
+              "as": 120.317,
+              "ae": 121.31,
+              "en": "これにします。"
+            },
+            {
+              "as": 122.155,
+              "ae": 123.227,
+              "en": "お気をつけて。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 좀 비싸긴 했지만 완충돼 있어요. 완충돼 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 979.7,
+          "e": 986.8,
+          "text": "ありがとうございます。ちょっと高かったですが、フル充電されていますね。",
+          "ipa": "ありがとう ございます。 ちょっと たかかった です が、 ふる じゅうでん されて います ね。",
+          "pr": "아리가토 고자이마스. 촛토 타카캇타데스가, 후루 주덴 사레테 이마스네.",
+          "tip": "'ちょっと高かったですが'처럼 'ちょっと'를 붙이면 비싸다는 표현도 부드럽게 들려요.",
+          "as": 124.12,
+          "ae": 129.878,
+          "blocks": [
+            {
+              "as": 124.13,
+              "ae": 125.483,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 126.29,
+              "ae": 127.895,
+              "en": "ちょっと高かったですが、"
+            },
+            {
+              "as": 128.065,
+              "ae": 129.838,
+              "en": "フル充電されていますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 우리가 돈을 좀 쓰는 날이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 983.14,
+          "e": 987.84,
+          "text": "今日は思い切ってお金を使う日にします。",
+          "ipa": "きょう は おもいきって おかね を つかう ひ に します。",
+          "pr": "쿄와 오모이킷테 오카네오 츠카우 히니 시마스.",
+          "tip": "'思い切って(おもいきって)'는 '과감히, 마음먹고'라는 뜻으로 플렉스하는 상황에서 잘 써요.",
+          "as": 130.707,
+          "ae": 133.639,
+          "blocks": [
+            {
+              "as": 130.717,
+              "ae": 131.85,
+              "en": "今日は思い切って"
+            },
+            {
+              "as": 131.851,
+              "ae": 133.6,
+              "en": "お金を使う日にします。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그동안 집에서 밥 먹으면서 돈을 아끼려고 노력해 왔거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 987.14,
+          "e": 991.52,
+          "text": "ずっと家でご飯を食べて節約するようにしていたんです。",
+          "ipa": "ずっと いえ で ごはん を たべて せつやく する よう に して いた ん です。",
+          "pr": "즛토 이에데 고항오 타베테 세츠야쿠 스루 요니 시테 이탄데스.",
+          "tip": "'〜ようにしている'는 습관적으로 '~하려고 노력하고 있다'라는 뜻을 나타내는 중요 표현이에요.",
+          "as": 134.475,
+          "ae": 138.37,
+          "blocks": [
+            {
+              "as": 134.485,
+              "ae": 136.249,
+              "en": "ずっと家でご飯を食べて"
+            },
+            {
+              "as": 136.251,
+              "ae": 138.33,
+              "en": "節約するようにしていたんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 친구 집에서 지내고 있거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 988.74,
+          "e": 993.35,
+          "text": "今は友達の家に泊まっているんですよ。",
+          "ipa": "いま は ともだち の いえ に とまって いる ん です よ。",
+          "pr": "이마와 토모다치노 이에니 토맛테 이룬데스요.",
+          "tip": "남의 집이나 호텔에 머물 때는 '泊まる(とまる)'를 쓰며, 진행형 '〜ている'로 현재 상태를 말해요.",
+          "as": 139.241,
+          "ae": 142.073,
+          "blocks": [
+            {
+              "as": 139.251,
+              "ae": 140.746,
+              "en": "今は友達の家に"
+            },
+            {
+              "as": 140.747,
+              "ae": 142.033,
+              "en": "泊まっているんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 오늘은 제대로 한 번 써 볼 것 같네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 992.65,
+          "e": 996.0,
+          "text": "でも今日は、思いっきり楽しもうと思います。",
+          "ipa": "でも きょう は、 おもいっきり たのしもう と おもいます。",
+          "pr": "데모 쿄와, 오모잇키리 타노시모토 오모이마스.",
+          "tip": "'〜ようと思います'는 화자의 의지나 계획을 부드럽게 전할 때 자주 쓰는 표현입니다.",
+          "as": 142.899,
+          "ae": 146.394,
+          "blocks": [
+            {
+              "as": 142.909,
+              "ae": 143.912,
+              "en": "でも今日は、"
+            },
+            {
+              "as": 144.082,
+              "ae": 146.354,
+              "en": "思いっきり楽しもうと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 직원분이 너무 친절했어요. 제가 팔랑귀라 딱 넘어갔네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 995.3,
+          "e": 1001.6,
+          "text": "でも店員さんがすごく優しかったんです。私、押しに弱くてまんまと買っちゃいました。",
+          "ipa": "でも てんいんさん が すごく やさしかった ん です。 わたし、 おし に よわくて まんまと かっちゃいました。",
+          "pr": "데모 텐인상가 스고쿠 야사시캇탄데스. 와타시, 오시니 요와쿠테 만마토 캇차이마시타.",
+          "tip": "'押しに弱い(おしによわい)'는 남의 권유나 친절에 쉽게 넘어가는 '팔랑귀'를 뜻하는 표현이에요.",
+          "as": 147.219,
+          "ae": 154.539,
+          "blocks": [
+            {
+              "as": 147.229,
+              "ae": 148.526,
+              "en": "でも店員さんが"
+            },
+            {
+              "as": 148.552,
+              "ae": 151.707,
+              "en": "すごく優しかったんです。私、"
+            },
+            {
+              "as": 151.989,
+              "ae": 152.937,
+              "en": "押しに弱くて"
+            },
+            {
+              "as": 152.938,
+              "ae": 154.499,
+              "en": "まんまと買っちゃいました。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기는 정말 관광객이 많은 관광지 같은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 997.78,
+          "e": 1002.32,
+          "text": "ここはすごく観光地っぽいエリアですね。",
+          "ipa": "ここ は すごく かんこうち っぽい えりあ です ね。",
+          "pr": "코코와 스고쿠 칸코치뽀이 에리아데스네.",
+          "tip": "명사 뒤에 '〜っぽい'를 붙이면 '~스럽다, ~느낌이 난다'라는 뉘앙스를 가볍게 전달할 수 있어요.",
+          "as": 155.355,
+          "ae": 158.2,
+          "blocks": [
+            {
+              "as": 155.365,
+              "ae": 156.861,
+              "en": "ここはすごく観光地"
+            },
+            {
+              "as": 156.862,
+              "ae": 158.16,
+              "en": "っぽいエリアですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기념품 가게도 많고 체인 레스토랑도 많네요. 저는 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1001.62,
+          "e": 1007.03,
+          "text": "お土産屋さんやチェーン店がたくさんあって、私は好きですね。",
+          "ipa": "おみやげやさん や ちぇーんてん が たくさん あって、 わたし は すき です ね。",
+          "pr": "오미야게야상야 첸텐가 타쿠상 앗테, 와타시와 스키데스네.",
+          "tip": "'お土産屋さん(おみやげやさん)'은 기념품 가게를 친근하게 부르는 말이고, '〜や'로 예시를 나열해요.",
+          "as": 159.065,
+          "ae": 163.472,
+          "blocks": [
+            {
+              "as": 159.075,
+              "ae": 160.858,
+              "en": "お土産屋さんやチェーン店が"
+            },
+            {
+              "as": 160.859,
+              "ae": 161.79,
+              "en": "たくさんあって、"
+            },
+            {
+              "as": 162.047,
+              "ae": 163.432,
+              "en": "私は好きですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재밌어요. 저도 관광객이니까 당연한 거죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1006.33,
+          "e": 1012.08,
+          "text": "楽しいですよ。私も観光客なので、ちょうどいいですね。",
+          "ipa": "たのしい です よ。 わたし も かんこうきゃく な ので、 ちょうど いい です ね。",
+          "pr": "타노시이데스요. 와타시모 칸코캬쿠나노데, 초도 이이데스네.",
+          "tip": "'ちょうどいい'는 '딱 좋다/어울린다'라는 뜻으로 상황에 잘 맞을 때 폭넓게 쓰는 표현이에요.",
+          "as": 164.307,
+          "ae": 169.502,
+          "blocks": [
+            {
+              "as": 164.317,
+              "ae": 165.445,
+              "en": "楽しいですよ。"
+            },
+            {
+              "as": 166.252,
+              "ae": 168.12,
+              "en": "私も観光客なので、"
+            },
+            {
+              "as": 168.277,
+              "ae": 169.462,
+              "en": "ちょうどいいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유명한 사워도우를 먹어 보려고 보딘에 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1009.46,
+          "e": 1019.68,
+          "text": "有名なサワードウを食べてみたくて、ブディンにやって来ました。",
+          "ipa": "ゆうめいな さわーどう を たべて みたくて、 ぶでぃん に やって きました。",
+          "pr": "유메이나 사와도오 타베테 미타쿠테, 부딘니 얏테 키마시타.",
+          "tip": "'〜てみたくて'는 '~해 보고 싶어서'라는 뜻이고, 'やって来ました'는 목적지에 도착했을 때 잘 써요.",
+          "as": 170.331,
+          "ae": 174.464,
+          "blocks": [
+            {
+              "as": 170.341,
+              "ae": 172.631,
+              "en": "有名なサワードウを食べてみたくて、"
+            },
+            {
+              "as": 172.913,
+              "ae": 174.424,
+              "en": "ブディンにやって来ました。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 물 하나랑 브레드 볼에 담긴 클램 차우더 하나 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1015.62,
+          "e": 1023.44,
+          "text": "すみません、お水ひとつと、ブレッドボウルのクラムチャウダーをひとつお願いします。",
+          "ipa": "すみません、 おみず ひとつ と、 ぶれっどぼうる の くらむちゃうだー を ひとつ おねがいします。",
+          "pr": "스미마센, 오미즈 히토츠토, 부렛도보루노 쿠라무차우다오 히토츠 오네가이시마스.",
+          "tip": "식당에서 개수별로 주문할 때는 'ひとつ(1개), ふたつ(2개)' 뒤에 'お願いします'를 붙이면 돼요.",
+          "as": 175.299,
+          "ae": 181.206,
+          "blocks": [
+            {
+              "as": 175.309,
+              "ae": 176.112,
+              "en": "すみません、"
+            },
+            {
+              "as": 176.294,
+              "ae": 177.349,
+              "en": "お水ひとつと、"
+            },
+            {
+              "as": 177.631,
+              "ae": 179.673,
+              "en": "ブレッドボウルのクラムチャウダーを"
+            },
+            {
+              "as": 179.675,
+              "ae": 181.167,
+              "en": "ひとつお願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그렇게 해 주세요. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1020.9,
+          "e": 1025.28,
+          "text": "はい、お願いします。ありがとうございます。",
+          "ipa": "はい、 おねがいします。 ありがとう ございます。",
+          "pr": "하이, 오네가이시마스. 아리가토 고자이마스.",
+          "tip": "점원의 제안을 수락할 때는 'はい、お願いします'가 가장 무난하고 정중한 응답이에요.",
+          "as": 182.03,
+          "ae": 185.913,
+          "blocks": [
+            {
+              "as": 182.041,
+              "ae": 183.655,
+              "en": "はい、お願いします。"
+            },
+            {
+              "as": 184.5,
+              "ae": 185.873,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 24번이요. 감사합니다. 네, 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1022.74,
+          "e": 1028.01,
+          "text": "あ、24番ですね。ありがとうございます。はい、どうも。",
+          "ipa": "あ、 にじゅうよんばん です ね。 ありがとう ございます。 はい、 どうも。",
+          "pr": "아, 니주욘반데스네. 아리가토 고자이마스. 하이, 도모.",
+          "tip": "번호표가 불렸을 때 '〜番ですね(〜번이네요)'로 확인하고 'どうも'로 가볍게 감사를 전해요.",
+          "as": 186.785,
+          "ae": 192.88,
+          "blocks": [
+            {
+              "as": 186.794,
+              "ae": 188.66,
+              "en": "あ、24番ですね。"
+            },
+            {
+              "as": 189.505,
+              "ae": 192.84,
+              "en": "ありがとうございます。はい、どうも。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 그릇도 먹을 수 있어요. 사워도우 빵이거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1027.31,
+          "e": 1030.72,
+          "text": "この器ごと食べられるんですよ。サワードウのパンなんです。",
+          "ipa": "この うつわ ごと たべられる ん です よ。 さわーどう の ぱん なんです。",
+          "pr": "코노 우츠와고토 타베라레룬데스요. 사와도노 판난데스.",
+          "tip": "명사 뒤에 '〜ごと'를 붙이면 '~째로, ~통째로'라는 뜻이 되어 그릇째 먹는 상황에 딱 맞아요.",
+          "as": 193.745,
+          "ae": 198.514,
+          "blocks": [
+            {
+              "as": 193.755,
+              "ae": 195.92,
+              "en": "この器ごと食べられるんですよ。"
+            },
+            {
+              "as": 196.727,
+              "ae": 198.475,
+              "en": "サワードウのパンなんです。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly2_06_zh.mp3",
+      "audioDuration": 145.8,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 사람 좀 봐. 와, 카메라맨 벌써 취했어. 완전 술 약하네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 908.66,
+          "e": 920.2,
+          "text": "你看这个人，摄影师都喝高了，酒量真浅啊。",
+          "ipa": "Nǐ kàn zhège rén, shèyǐngshī dōu hēgāo le, jiǔliàng zhēn qiǎn a.",
+          "pr": "니 칸 저거 런, 서잉스 떠우 허까오 러, 지우량 전 치엔 아.",
+          "tip": "'喝高了(허까오러)'는 '취했다', '酒量浅(지우량치엔)'은 '술이 약하다'라는 회화 표현이에요.",
+          "as": 0.05,
+          "ae": 3.908,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.025,
+              "en": "你看这个人，"
+            },
+            {
+              "as": 1.145,
+              "ae": 2.512,
+              "en": "摄影师都喝高了，"
+            },
+            {
+              "as": 2.708,
+              "ae": 3.868,
+              "en": "酒量真浅啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "술을 영 못 마시네. 내가 승자다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 919.5,
+          "e": 926.4,
+          "text": "他真不会喝酒，我赢了。",
+          "ipa": "Tā zhēn bú huì hējiǔ, wǒ yíng le.",
+          "pr": "타 전 부 후이 허지우, 워 잉 러.",
+          "tip": "'不会喝酒'는 술을 못 마신다는 뜻이고, '我赢了(워 잉 러)'는 '내가 이겼다'라는 말이에요.",
+          "as": 4.418,
+          "ae": 6.563,
+          "blocks": [
+            {
+              "as": 4.418,
+              "ae": 6.563,
+              "en": "他真不会喝酒，我赢了。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쟤쯤은 술로 가볍게 이길 수 있지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 922.5,
+          "e": 927.52,
+          "text": "论喝酒我肯定能喝过他。",
+          "ipa": "Lùn hējiǔ wǒ kěndìng néng hēguò tā.",
+          "pr": "룬 허지우 워 컨딩 넝 허궈 타.",
+          "tip": "'喝过他(허궈 타)'처럼 동사 뒤에 '过'를 붙이면 '~보다 더 잘해 이기다'라는 뜻이 돼요.",
+          "as": 7.058,
+          "ae": 9.353,
+          "blocks": [
+            {
+              "as": 7.058,
+              "ae": 9.353,
+              "en": "论喝酒我肯定能喝过他。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 925.7,
+          "e": 928.08,
+          "text": "非常感谢。",
+          "ipa": "Fēicháng gǎnxiè.",
+          "pr": "페이창 간시에.",
+          "tip": "'谢谢'보다 조금 더 정중하게 고마움을 표현할 때 '非常感谢(페이창 간시에)'를 자주 써요.",
+          "as": 9.866,
+          "ae": 11.036,
+          "blocks": [
+            {
+              "as": 9.866,
+              "ae": 11.036,
+              "en": "非常感谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "고마워요. 같이 시간 보내줘서 고마웠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 926.82,
+          "e": 930.56,
+          "text": "谢谢，很高兴今天一起玩。",
+          "ipa": "Xièxie, hěn gāoxìng jīntiān yìqǐ wán.",
+          "pr": "시에시에, 헌 까오싱 진티엔 이치 완.",
+          "tip": "'一起玩(이치 완)'은 친구끼리 만나 밥 먹고 수다 떨며 어울려 논다는 뜻으로 폭넓게 써요.",
+          "as": 11.738,
+          "ae": 13.983,
+          "blocks": [
+            {
+              "as": 11.738,
+              "ae": 13.983,
+              "en": "谢谢，很高兴今天一起玩。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 좋아요. 고마워요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 928.18,
+          "e": 934.37,
+          "text": "嗯，挺好的，谢谢。",
+          "ipa": "Ǹg, tǐng hǎo de, xièxie.",
+          "pr": "응, 팅 하오 더, 시에시에.",
+          "tip": "'挺好的(팅 하오 더)'는 '꽤 좋아요/괜찮아요'라는 뜻으로 일상 대화에서 정말 자주 써요.",
+          "as": 14.762,
+          "ae": 16.832,
+          "blocks": [
+            {
+              "as": 14.762,
+              "ae": 16.832,
+              "en": "嗯，挺好的，谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "남은 여행도 즐겁게 보내세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 933.67,
+          "e": 935.37,
+          "text": "祝你接下来的旅程也玩得开心。",
+          "ipa": "Zhù nǐ jiēxiàlái de lǚchéng yě wán de kāixīn.",
+          "pr": "주 니 지에시아라이 더 뤼청 예 완 더 카이신.",
+          "tip": "'接下来的旅程(지에시아라이 더 뤼청)'은 '앞으로 남은 여행 일정'을 뜻하는 예쁜 표현이에요.",
+          "as": 17.33,
+          "ae": 19.788,
+          "blocks": [
+            {
+              "as": 17.33,
+              "ae": 19.788,
+              "en": "祝你接下来的旅程也玩得开心。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "또 봐요. 제대로 된 곳에 가야지.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 934.67,
+          "e": 939.36,
+          "text": "再见啦，得去对地方才行。",
+          "ipa": "Zàijiàn la, děi qù duì dìfang cái xíng.",
+          "pr": "자이지엔 라, 데이 취 뚜이 띠팡 차이 싱.",
+          "tip": "'得…才行(데이 … 차이 싱)'은 '~해야만 된다'라는 뜻으로 일정이나 방향을 챙길 때 써요.",
+          "as": 20.594,
+          "ae": 23.002,
+          "blocks": [
+            {
+              "as": 20.594,
+              "ae": 23.002,
+              "en": "再见啦，得去对地方才行。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "몇 가지 모델이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 938.66,
+          "e": 941.67,
+          "text": "我们有几款型号。",
+          "ipa": "Wǒmen yǒu jǐ kuǎn xínghào.",
+          "pr": "워먼 여우 지 콴 싱하오.",
+          "tip": "'款(콴)'은 제품이나 디자인의 종류를 세는 양사라 쇼핑할 때 정말 자주 쓰여요.",
+          "as": 23.498,
+          "ae": 24.893,
+          "blocks": [
+            {
+              "as": 23.498,
+              "ae": 24.893,
+              "en": "我们有几款型号。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저 제품이 마음에 드시는군요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 940.97,
+          "e": 941.88,
+          "text": "我看出来你喜欢那个。",
+          "ipa": "Wǒ kàn chūlái nǐ xǐhuan nàge.",
+          "pr": "워 칸 추라이 니 시환 나거.",
+          "tip": "'看出来(칸 추라이)'는 '보고 알아채다'라는 뜻의 결과보어로 눈치챘을 때 자주 써요.",
+          "as": 25.706,
+          "ae": 27.514,
+          "blocks": [
+            {
+              "as": 25.706,
+              "ae": 27.514,
+              "en": "我看出来你喜欢那个。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그래서 이런 제품을 추천해 드릴 수 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 941.18,
+          "e": 943.92,
+          "text": "所以我可以给你推荐像这样的款式。",
+          "ipa": "Suǒyǐ wǒ kěyǐ gěi nǐ tuījiàn xiàng zhèyàng de kuǎnshì.",
+          "pr": "숴이 워 커이 게이 니 투이지엔 시앙 저양 더 콴스.",
+          "tip": "'推荐(투이지엔)'은 '추천하다', '像这样的(시앙 저양 더)'는 '이런 식의'라는 뜻이에요.",
+          "as": 28.322,
+          "ae": 31.229,
+          "blocks": [
+            {
+              "as": 28.332,
+              "ae": 29.828,
+              "en": "所以我可以给你"
+            },
+            {
+              "as": 29.829,
+              "ae": 31.189,
+              "en": "推荐像这样的款式。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "초슬림이에요. 호환되는지 한번 볼까요. 좋아요, 완충되어 있어요. 저희가 충전해 두거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 943.22,
+          "e": 949.04,
+          "text": "超薄款的。我们来看看兼不兼容。好的，满电的，我们提前充好电了。",
+          "ipa": "Chāobáo kuǎn de. Wǒmen lái kànkan jiān bù jiānróng. Hǎo de, mǎndiàn de, wǒmen tíqián chōng hǎo diàn le.",
+          "pr": "차오바오 콴 더. 워먼 라이 칸칸 지엔 부 지엔롱. 하오 더, 만띠엔 더, 워먼 티치엔 총 하오 띠엔 러.",
+          "tip": "'兼容(지엔롱)'은 '호환되다', '满电(만띠엔)'은 '배터리 완충'이라는 전자제품 필수 단어예요.",
+          "as": 32.042,
+          "ae": 39.112,
+          "blocks": [
+            {
+              "as": 32.052,
+              "ae": 33.079,
+              "en": "超薄款的。"
+            },
+            {
+              "as": 33.562,
+              "ae": 37.492,
+              "en": "我们来看看兼不兼容。好的，满电的，"
+            },
+            {
+              "as": 37.762,
+              "ae": 39.072,
+              "en": "我们提前充好电了。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 아 휴대폰 배터리가 아예 다 나갔네요, 그렇죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 948.02,
+          "e": 950.88,
+          "text": "嗯，啊，你手机没电关机了吧？",
+          "ipa": "Ǹg, a, nǐ shǒujī méidiàn guānjī le ba?",
+          "pr": "응, 아, 니 서우지 메이띠엔 관지 러 바?",
+          "tip": "'没电(메이띠엔)'은 배터리가 없다는 뜻이고, '关机(관지)'는 전원이 꺼졌다는 말이에요.",
+          "as": 39.914,
+          "ae": 42.971,
+          "blocks": [
+            {
+              "as": 39.914,
+              "ae": 42.971,
+              "en": "嗯，啊，你手机没电关机了吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 세상에나. 비상사태예요, 비상사태. 맞아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 949.62,
+          "e": 954.14,
+          "text": "是啊，天哪，太紧急了，十万火急！",
+          "ipa": "Shì a, tiān na, tài jǐnjí le, shíwàn huǒjí!",
+          "pr": "스 아, 티엔 나, 타이 진지 러, 스완 훠지!",
+          "tip": "'十万火急(스완 훠지)'는 '발등에 불이 떨어질 만큼 급하다'는 뜻의 생생한 사자성어예요.",
+          "as": 43.778,
+          "ae": 47.235,
+          "blocks": [
+            {
+              "as": 43.788,
+              "ae": 45.065,
+              "en": "是啊，天哪，"
+            },
+            {
+              "as": 45.198,
+              "ae": 46.04,
+              "en": "太紧急了，"
+            },
+            {
+              "as": 46.223,
+              "ae": 47.195,
+              "en": "十万火急！"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "고속 충전이에요. 보이시죠?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 953.44,
+          "e": 956.33,
+          "text": "支持快充的，你看？",
+          "ipa": "Zhīchí kuàichōng de, nǐ kàn?",
+          "pr": "즈츠 콰이총 더, 니 칸?",
+          "tip": "'快充(콰이총)'은 '快速充电(고속 충전)'의 줄임말로 중국에서도 아주 일상적으로 써요.",
+          "as": 47.738,
+          "ae": 49.708,
+          "blocks": [
+            {
+              "as": 47.738,
+              "ae": 49.708,
+              "en": "支持快充的，你看？"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "엄청 빠르죠. 오, 배경화면 사진 멋지네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 955.63,
+          "e": 959.2,
+          "text": "充得特别快。哇，照片很好看啊。",
+          "ipa": "Chōng de tèbié kuài. Wa, zhàopiàn hěn hǎokàn a.",
+          "pr": "총 더 터비에 콰이. 와, 자오피엔 헌 하오칸 아.",
+          "tip": "'充得特别快'처럼 정도보어 '得(더)'를 쓰면 충전 속도가 무척 빠르다는 걸 강조할 수 있어요.",
+          "as": 50.522,
+          "ae": 54.429,
+          "blocks": [
+            {
+              "as": 50.532,
+              "ae": 52.909,
+              "en": "充得特别快。哇，"
+            },
+            {
+              "as": 53.217,
+              "ae": 54.389,
+              "en": "照片很好看啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 이건 얼마예요? 손님한텐 1,000달러요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 956.18,
+          "e": 963.04,
+          "text": "谢谢。这个多少钱？算你一千美元吧。",
+          "ipa": "Xièxie. Zhège duōshǎo qián? Suàn nǐ yìqiān Měiyuán ba.",
+          "pr": "시에시에. 저거 뚜오사오 치엔? 쏸 니 이치엔 메이위엔 바.",
+          "tip": "'多少钱(뚜오사오 치엔)'으로 가격을 묻고, 점원이 '算你~(너한테는 ~로 쳐줄게)'라고 농담해요.",
+          "as": 55.226,
+          "ae": 59.583,
+          "blocks": [
+            {
+              "as": 55.236,
+              "ae": 57.563,
+              "en": "谢谢。这个多少钱？"
+            },
+            {
+              "as": 58.046,
+              "ae": 59.543,
+              "en": "算你一千美元吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "1,000달러요? 와, 완전 대박 특가네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 959.62,
+          "e": 964.0,
+          "text": "一千美元？哇，那可太划算了。",
+          "ipa": "Yìqiān Měiyuán? Wa, nà kě tài huásuàn le.",
+          "pr": "이치엔 메이위엔? 와, 나 커 타이 화쏸 러.",
+          "tip": "'太划算了(타이 화쏸 러)'는 '완전 개이득/가성비 최고다'라는 뜻으로 반어적 농담에도 쓰여요.",
+          "as": 60.074,
+          "ae": 63.494,
+          "blocks": [
+            {
+              "as": 60.084,
+              "ae": 61.999,
+              "en": "一千美元？哇，"
+            },
+            {
+              "as": 62.219,
+              "ae": 63.454,
+              "en": "那可太划算了。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "49.99달러요. 49.99달러인데, 혹시 조금 더 저렴한 것도 있나요? 더 싼 제품도 있긴 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 962.34,
+          "e": 968.97,
+          "text": "49.99美元。请问有没有稍微便宜一点的？确实有更便宜的款。",
+          "ipa": "Sìshíjiǔ diǎn jiǔjiǔ Měiyuán. Qǐngwèn yǒu méiyǒu shāowēi piányi yìdiǎn de? Quèshí yǒu gèng piányi de kuǎn.",
+          "pr": "쓰스지우 디엔 지우지우 메이위엔. 칭원 여우 메이여우 사오웨이 피엔이 이띠엔 더? 취에스 여우 껑 피엔이 더 콴.",
+          "tip": "'稍微便宜一点的(사오웨이 피엔이 이띠엔 더)'는 흥정하거나 대안을 찾을 때 필수 쇼핑 표현이에요.",
+          "as": 63.986,
+          "ae": 70.768,
+          "blocks": [
+            {
+              "as": 63.996,
+              "ae": 65.786,
+              "en": "49.99美元。"
+            },
+            {
+              "as": 66.281,
+              "ae": 68.648,
+              "en": "请问有没有稍微便宜一点的？"
+            },
+            {
+              "as": 69.131,
+              "ae": 70.728,
+              "en": "确实有更便宜的款。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이 제품은 29달러 99센트예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 968.27,
+          "e": 972.24,
+          "text": "好的，这款是29.99美元。",
+          "ipa": "hǎo de, zhè kuǎn shì èrshíjiǔ diǎn jiǔjiǔ měiyuán.",
+          "pr": "하오 더, 저 콴 스 얼스주 뎬 주주 메이위안.",
+          "tip": "물건을 가리키며 '이 모델/제품'이라고 할 때 양사 '款(kuǎn)'을 쓰면 아주 자연스러워요.",
+          "as": 71.282,
+          "ae": 74.377,
+          "blocks": [
+            {
+              "as": 71.282,
+              "ae": 74.377,
+              "en": "好的，这款是29.99美元。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 이건 여기 아랫부분에 그냥 끼우시면 돼요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 969.62,
+          "e": 972.64,
+          "text": "然后这个直接卡在底部这里就行了。",
+          "ipa": "ránhòu zhège zhíjiē kǎ zài dǐbù zhèlǐ jiù xíng le.",
+          "pr": "란허우 저거 즈제 카 짜이 디부 저리 주 싱 러.",
+          "tip": "'卡在~(kǎ zài ~)'는 홈이나 자리에 딱 끼워 고정한다는 뜻으로 기기 설명에 자주 써요.",
+          "as": 75.194,
+          "ae": 77.964,
+          "blocks": [
+            {
+              "as": 75.204,
+              "ae": 76.905,
+              "en": "然后这个直接卡在"
+            },
+            {
+              "as": 76.908,
+              "ae": 77.924,
+              "en": "底部这里就行了。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "알겠어요. 혹시 완충되어 있나요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 971.54,
+          "e": 974.12,
+          "text": "好的，这个电是充满的吗？",
+          "ipa": "hǎo de, zhège diàn shì chōngmǎn de ma?",
+          "pr": "하오 더, 저거 뎬 스 총만 더 마?",
+          "tip": "'充满(chōngmǎn)'은 배터리가 완충되었다는 뜻으로 '电是充满的吗？'처럼 회화에서 자주 물어요.",
+          "as": 78.77,
+          "ae": 81.04,
+          "blocks": [
+            {
+              "as": 78.77,
+              "ae": 81.04,
+              "en": "好的，这个电是充满的吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "저희는 요거랑 요것만 충전해 둬요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 973.42,
+          "e": 976.91,
+          "text": "我们只给这个和这个充了电。",
+          "ipa": "wǒmen zhǐ gěi zhège hé zhège chōng le diàn.",
+          "pr": "워먼 즈 게이 저거 허 저거 총 러 뎬.",
+          "tip": "'给~充电(gěi ~ chōngdiàn)'은 '~에 충전하다'라는 뜻의 이합사 활용 패턴이에요.",
+          "as": 81.554,
+          "ae": 83.612,
+          "blocks": [
+            {
+              "as": 81.554,
+              "ae": 83.612,
+              "en": "我们只给这个和这个充了电。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 안 해 놔요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.21,
+          "e": 977.2,
+          "text": "这个我们没充。",
+          "ipa": "zhège wǒmen méi chōng.",
+          "pr": "저거 워먼 메이 총.",
+          "tip": "과거의 동작이 이루어지지 않았음을 부정할 때는 '不'가 아니라 '没(méi)'을 씁니다.",
+          "as": 84.41,
+          "ae": 85.593,
+          "blocks": [
+            {
+              "as": 84.41,
+              "ae": 85.593,
+              "en": "这个我们没充。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요, 이걸로 살게요. 수고하세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 976.5,
+          "e": 980.4,
+          "text": "好，就买这个了。多保重。",
+          "ipa": "hǎo, jiù mǎi zhège le. duō bǎozhòng.",
+          "pr": "하오, 주 마이 저거 러. 둬 바오종.",
+          "tip": "'就~了(jiù ~ le)'는 망설임 없이 바로 결정할 때 쓰기 좋은 말투이고, '保重'은 작별 인사예요.",
+          "as": 86.378,
+          "ae": 89.285,
+          "blocks": [
+            {
+              "as": 86.378,
+              "ae": 89.285,
+              "en": "好，就买这个了。多保重。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 좀 비싸긴 했지만 완충돼 있어요. 완충돼 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 979.7,
+          "e": 986.8,
+          "text": "谢谢。虽然有点贵，不过电是满的，电是满的。",
+          "ipa": "xièxie. suīrán yǒudiǎn guì, búguò diàn shì mǎn de, diàn shì mǎn de.",
+          "pr": "셰셰. 쑤이란 여우뎬 궤이, 부궈 뎬 스 만 더, 뎬 스 만 더.",
+          "tip": "'虽然 ~ 不过 ~(비록 ~이지만, 그래도 ~하다)' 구문으로 앞뒤 내용을 자연스럽게 대조해요.",
+          "as": 89.786,
+          "ae": 94.556,
+          "blocks": [
+            {
+              "as": 89.796,
+              "ae": 92.049,
+              "en": "谢谢。虽然有点贵，"
+            },
+            {
+              "as": 92.219,
+              "ae": 93.374,
+              "en": "不过电是满的，"
+            },
+            {
+              "as": 93.581,
+              "ae": 94.516,
+              "en": "电是满的。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘은 우리가 돈을 좀 쓰는 날이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 983.14,
+          "e": 987.84,
+          "text": "今天是我们的放纵消费日。",
+          "ipa": "jīntiān shì wǒmen de fàngzòng xiāofèi rì.",
+          "pr": "진톈 스 워먼 더 팡종 샤오페이 르.",
+          "tip": "'放纵(fàngzòng)'은 평소 아끼다가 마음껏 즐기거나 쓸 때 브이로그에서 자주 쓰는 말이에요.",
+          "as": 95.066,
+          "ae": 97.324,
+          "blocks": [
+            {
+              "as": 95.066,
+              "ae": 97.324,
+              "en": "今天是我们的放纵消费日。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그동안 집에서 밥 먹으면서 돈을 아끼려고 노력해 왔거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 987.14,
+          "e": 991.52,
+          "text": "我们一直尽量在家里吃饭来省钱。",
+          "ipa": "wǒmen yìzhí jǐnliàng zài jiālǐ chīfàn lái shěngqián.",
+          "pr": "워먼 이즈 진량 짜이 자리 츠판 라이 성쳰.",
+          "tip": "'尽量(jǐnliàng)'은 '가능한 한, 최대한'이라는 뜻이고 '省钱(shěngqián)'은 '돈을 아끼다'예요.",
+          "as": 97.826,
+          "ae": 100.646,
+          "blocks": [
+            {
+              "as": 97.836,
+              "ae": 99.044,
+              "en": "我们一直尽量在"
+            },
+            {
+              "as": 99.045,
+              "ae": 100.606,
+              "en": "家里吃饭来省钱。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 친구 집에서 지내고 있거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 988.74,
+          "e": 993.35,
+          "text": "我们现在住在我朋友家里。",
+          "ipa": "wǒmen xiànzài zhù zài wǒ péngyou jiālǐ.",
+          "pr": "워먼 셴자이 주 짜이 워 펑여우 자리.",
+          "tip": "장소나 집에 머문다고 할 때는 동사 '住' 뒤에 바로 '在 + 장소'를 붙여 표현합니다.",
+          "as": 101.162,
+          "ae": 103.257,
+          "blocks": [
+            {
+              "as": 101.162,
+              "ae": 103.257,
+              "en": "我们现在住在我朋友家里。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 오늘은 제대로 한 번 써 볼 것 같네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 992.65,
+          "e": 996.0,
+          "text": "不过今天嘛，我想我们要放开花钱了。",
+          "ipa": "búguò jīntiān ma, wǒ xiǎng wǒmen yào fàngkāi huāqián le.",
+          "pr": "부궈 진톈 마, 워 샹 워먼 야오 팡카이 화쳰 러.",
+          "tip": "'放开(fàngkāi)'는 거리낌 없이 마음껏 한다는 의미로 '放开吃/放开花'처럼 다양하게 활용돼요.",
+          "as": 103.754,
+          "ae": 107.137,
+          "blocks": [
+            {
+              "as": 103.764,
+              "ae": 104.742,
+              "en": "不过今天嘛，"
+            },
+            {
+              "as": 104.937,
+              "ae": 107.097,
+              "en": "我想我们要放开花钱了。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 직원분이 너무 친절했어요. 제가 팔랑귀라 딱 넘어갔네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 995.3,
+          "e": 1001.6,
+          "text": "不过他人真的太好了。我这人耳根子软，被他拿捏住了。",
+          "ipa": "búguò tā rén zhēnde tài hǎo le. wǒ zhèrén ěrgēnzi ruǎn, bèi tā nániē zhù le.",
+          "pr": "부궈 타 런 전더 타이 하오 러. 워 저런 얼건즈 롼, 베이 타 나녜 주 러.",
+          "tip": "'耳根子软(ěrgenzi ruǎn)'은 '귀가 얇다'라는 뜻이고, '拿捏(nániē)'는 마음을 사로잡다는 유행어예요.",
+          "as": 107.642,
+          "ae": 112.85,
+          "blocks": [
+            {
+              "as": 107.652,
+              "ae": 109.617,
+              "en": "不过他人真的太好了。"
+            },
+            {
+              "as": 110.1,
+              "ae": 111.455,
+              "en": "我这人耳根子软，"
+            },
+            {
+              "as": 111.612,
+              "ae": 112.81,
+              "en": "被他拿捏住了。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기는 정말 관광객이 많은 관광지 같은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 997.78,
+          "e": 1002.32,
+          "text": "这一带真的很有旅游区的感觉。",
+          "ipa": "zhè yídài zhēnde hěn yǒu lǚyóuqū de gǎnjué.",
+          "pr": "저 이다이 전더 헌 여우 뤼여우취 더 간줴.",
+          "tip": "'这一带(zhè yídài)'는 '이 일대/구역'이라는 뜻으로 여행지에서 주변 지역을 가리킬 때 딱 좋아요.",
+          "as": 113.354,
+          "ae": 115.899,
+          "blocks": [
+            {
+              "as": 113.354,
+              "ae": 115.899,
+              "en": "这一带真的很有旅游区的感觉。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기념품 가게도 많고 체인 레스토랑도 많네요. 저는 좋아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1001.62,
+          "e": 1007.03,
+          "text": "好多纪念品店，还有连锁餐厅，我挺喜欢的。",
+          "ipa": "hǎoduō jìniànpǐndiàn, háiyǒu liánsuǒ cāntīng, wǒ tǐng xǐhuan de.",
+          "pr": "하오둬 지녠핀뎬, 하이여우 롄쒀 찬팅, 워 팅 시환 더.",
+          "tip": "'纪念品店'은 기념품 가게, '连锁餐厅'은 체인 식당이라는 뜻이고 '挺~的'는 '꽤 ~하다'는 구어체예요.",
+          "as": 116.402,
+          "ae": 120.285,
+          "blocks": [
+            {
+              "as": 116.412,
+              "ae": 117.752,
+              "en": "好多纪念品店，"
+            },
+            {
+              "as": 117.897,
+              "ae": 119.065,
+              "en": "还有连锁餐厅，"
+            },
+            {
+              "as": 119.21,
+              "ae": 120.245,
+              "en": "我挺喜欢的。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재밌어요. 저도 관광객이니까 당연한 거죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1006.33,
+          "e": 1012.08,
+          "text": "很有意思啊。而且我本来就是游客嘛，很合理。",
+          "ipa": "hěn yǒuyìsi a. érqiě wǒ běnlái jiù shì yóukè ma, hěn hélǐ.",
+          "pr": "헌 여우이스 아. 얼쳬 워 번라이 주 스 여우커 마, 헌 허리.",
+          "tip": "'本来就是~(원래 ~이니까)'와 말투 조사 '嘛(ma)'를 함께 쓰면 당연한 이유를 자연스럽게 말해요.",
+          "as": 120.794,
+          "ae": 125.377,
+          "blocks": [
+            {
+              "as": 120.804,
+              "ae": 121.782,
+              "en": "很有意思啊。"
+            },
+            {
+              "as": 122.264,
+              "ae": 125.337,
+              "en": "而且我本来就是游客嘛，很合理。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유명한 사워도우를 먹어 보려고 보딘에 왔어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1009.46,
+          "e": 1019.68,
+          "text": "我们来Boudin尝尝这里有名的酸面包。",
+          "ipa": "wǒmen lái Boudin chángchang zhèlǐ yǒumíng de suānmiànbāo.",
+          "pr": "워먼 라이 부딘 창창 저리 여우밍 더 쏸몐바오.",
+          "tip": "동사를 '尝尝(chángchang)'처럼 중첩하면 '가볍게 한 번 맛보다'라는 친근한 어감이 살아나요.",
+          "as": 125.858,
+          "ae": 129.078,
+          "blocks": [
+            {
+              "as": 125.868,
+              "ae": 126.841,
+              "en": "我们来Boudin"
+            },
+            {
+              "as": 126.866,
+              "ae": 129.038,
+              "en": "尝尝这里有名的酸面包。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 물 하나랑 브레드 볼에 담긴 클램 차우더 하나 주세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1015.62,
+          "e": 1023.44,
+          "text": "你好，我要一瓶水，还有一份面包碗蛤蜊浓汤。",
+          "ipa": "nǐhǎo, wǒ yào yì píng shuǐ, háiyǒu yí fèn miànbāowǎn gélí nóngtāng.",
+          "pr": "니하오, 워 야오 이 핑 쉐이, 하이여우 이 펀 몐바오완 거리 농탕.",
+          "tip": "식당 주문 시 '我要(wǒ yào) + 수량 + 양사 + 메뉴' 패턴을 쓰면 깔끔하고, '份'은 음식의 양사예요.",
+          "as": 129.578,
+          "ae": 133.536,
+          "blocks": [
+            {
+              "as": 129.588,
+              "ae": 131.303,
+              "en": "你好，我要一瓶水，"
+            },
+            {
+              "as": 131.486,
+              "ae": 133.496,
+              "en": "还有一份面包碗蛤蜊浓汤。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그렇게 해 주세요. 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1020.9,
+          "e": 1025.28,
+          "text": "好的，麻烦你了，谢谢。",
+          "ipa": "hǎo de, máfan nǐ le, xièxie.",
+          "pr": "하오 더, 마판 니 러, 셰셰.",
+          "tip": "'麻烦你了(máfan nǐ le)'는 상대에게 무언가를 부탁하거나 수고를 끼칠 때 쓰는 예의 바른 표현이에요.",
+          "as": 134.042,
+          "ae": 136.375,
+          "blocks": [
+            {
+              "as": 134.042,
+              "ae": 136.375,
+              "en": "好的，麻烦你了，谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 24번이요. 감사합니다. 네, 감사합니다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1022.74,
+          "e": 1028.01,
+          "text": "哎，24号！谢谢。对的，谢谢。",
+          "ipa": "āi, èrshísì hào! xièxie. duì de, xièxie.",
+          "pr": "아이, 얼스쓰 하오! 셰셰. 뛔이 더, 셰셰.",
+          "tip": "대기 번호나 주문 번호를 말할 때는 숫자 뒤에 '号(hào)'를 붙이고, '对的'로 맞다고 답해요.",
+          "as": 136.874,
+          "ae": 141.494,
+          "blocks": [
+            {
+              "as": 136.874,
+              "ae": 141.494,
+              "en": "哎，24号！谢谢。对的，谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 그릇도 먹을 수 있어요. 사워도우 빵이거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 1027.31,
+          "e": 1030.72,
+          "text": "这个碗也是可以吃的，它是酸面包做的。",
+          "ipa": "zhège wǎn yě shì kěyǐ chī de, tā shì suānmiànbāo zuò de.",
+          "pr": "저거 완 예 스 커이 츠 더, 타 스 쏸몐바오 쭤 더.",
+          "tip": "무엇으로 만들어졌는지 설명할 때는 '是 + 재료 + 做的' 구조를 사용하면 아주 자연스러워요.",
+          "as": 141.986,
+          "ae": 145.356,
+          "blocks": [
+            {
+              "as": 141.996,
+              "ae": 143.674,
+              "en": "这个碗也是可以吃的，"
+            },
+            {
+              "as": 143.906,
+              "ae": 145.316,
+              "en": "它是酸面包做的。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

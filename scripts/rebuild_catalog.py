@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-data/*.json 전체를 스캔해 4개 오리지널 3개국어 시리즈(startup/soho/soundlab/traveler)와
-기존 인턴(intern) 시리즈를 통합한 data/lessons.json 및 sw.js를 자동 갱신합니다.
+data/*.json 전체를 스캔해 3대 대분류(생활영어 / 캘리쌤 브이로그 / 영화 쉐도잉) 계층의
+data/lessons.json 및 sw.js를 자동 갱신합니다.
 """
 import json
 import re
@@ -12,9 +12,35 @@ DATA_DIR = ROOT / "data"
 LESSONS_PATH = DATA_DIR / "lessons.json"
 SW_PATH = ROOT / "sw.js"
 
+CATEGORIES_META = [
+    {
+        "id": "daily",
+        "icon": "話",
+        "name": "생활영어",
+        "desc": "오피스·일상 로맨스·연음 마스터·해외 출장 4대 오리지널 3개국어 시리즈 (화당 50문장 풀버전)",
+        "badge": "EN·日·中",
+    },
+    {
+        "id": "vlog",
+        "icon": "日",
+        "name": "캘리쌤 브이로그",
+        "desc": "실제 원어민 브이로그 전 문장 3개국어 쉐도잉 + 🎬 원음 유튜브 타임스탬프 연동",
+        "badge": "EN·日·中",
+    },
+    {
+        "id": "cinema",
+        "icon": "映",
+        "name": "영화 쉐도잉",
+        "desc": "실제 영화 대본 기반 리스닝 블록 쉐도잉 (100LS 시리즈)",
+        "badge": "EN",
+    },
+]
+
 SERIES_META = [
+    # --- 1. 생활영어 ---
     {
         "id": "startup",
+        "category": "daily",
         "icon": "社",
         "name": "브루클린 스타트업 (오피스 드라마)",
         "desc": "《인턴》 감성 오피스 50문장 풀에피소드 · EN 브루클린 / 日 도쿄(시부야) / 中 쑤저우·상하이 현지화",
@@ -26,6 +52,7 @@ SERIES_META = [
     },
     {
         "id": "soho",
+        "category": "daily",
         "icon": "雨",
         "name": "소호의 비 오는 날 (일상 로맨스)",
         "desc": "《어바웃 타임·노팅 힐》 감성 50문장 풀에피소드 · EN 런던 소호 / 日 교토·오사카 / 中 쑤저우·항저우·광저우 현지화",
@@ -37,6 +64,7 @@ SERIES_META = [
     },
     {
         "id": "soundlab",
+        "category": "daily",
         "icon": "音",
         "name": "원어민 연음 마스터 극장 (Native Sound Lab)",
         "desc": "귀 뚫기 특화 50문장 2인 상황극 · EN 시애틀·뉴욕 / 日 오사카·도쿄 / 中 광저우·쑤저우 현지화",
@@ -48,6 +76,7 @@ SERIES_META = [
     },
     {
         "id": "traveler",
+        "category": "daily",
         "icon": "旅",
         "name": "해외 출장 & 여행 돌발상황 (Global Traveler)",
         "desc": "실전 서바이벌 50문장 풀에피소드 · EN 뉴욕·런던 / 日 도쿄·오사카·교토 / 中 광저우·쑤저우·상하이 현지화",
@@ -57,11 +86,13 @@ SERIES_META = [
             "traveler_s2": ("S2", "Season 2 · 비즈니스 출장 & 장기 체류", "6~10화 · 환승 지연, 현지 교통, 업무 네트워킹"),
         },
     },
+    # --- 2. 캘리쌤 브이로그 ---
     {
         "id": "kelly",
-        "icon": "日",
-        "name": "캘리쌤 브이로그 영어 (일상 쉐도잉)",
-        "desc": "유튜브 일상 브이로그 10편 전 문장 (2시간 30분) · 한강·다이어트·카페·모닝·출근·저녁 루틴 3개국어 + 🎬 원음 연동",
+        "category": "vlog",
+        "icon": "生",
+        "name": "일상 생활 (브이로그 41~50편)",
+        "desc": "2시간 30분 전 문장(1,613문장) · 한강·다이어트·카페·부산 모닝/주말/출근/저녁 루틴 + 🎬 원음 연동",
         "badge": "EN·日·中",
         "parts": {
             "kelly_p01": ("01", "Part 1 · 주말 한강 브이로그",           "00:00~14:08 · 늦잠, 버스 환승, 한강 텐트 대여 & 피크닉"),
@@ -74,6 +105,25 @@ SERIES_META = [
             "kelly_p08": ("08", "Part 8 · 부산 뉴 주말루틴",            "1:42:44~1:55:27 · 여유로운 주말 외출, 브런치 & 산책"),
             "kelly_p09": ("09", "Part 9 · 부산 뉴 출근루틴",            "1:55:27~2:13:01 · 출근 준비, 대중교통, 오전 업무"),
             "kelly_p10": ("10", "Part 10 · 부산 뉴 저녁루틴",           "2:13:01~2:30:35 · 퇴근, 저녁 식사, 샤워 & 취침 루틴"),
+        },
+    },
+    {
+        "id": "kelly2",
+        "category": "vlog",
+        "icon": "旅",
+        "name": "여행 & 미국·도쿄 브이로그 (필수 1000문장)",
+        "desc": "1시간 48분 전 문장(1,467문장) · 24시간 여행, 샌프란시스코, 미국 회사 인턴, 야구, 월요일 루틴, 도쿄 여행 + 🎬 원음 연동",
+        "badge": "EN·日·中",
+        "parts": {
+            "kelly2_p01": ("01", "Part 1 · 24시간 여행 브이로그",       "00:00~08:55 · 짐 싸기, KTX·공항버스, 인천공항 출국"),
+            "kelly2_p02": ("02", "Part 2 · 샌프란시스코 여행",          "08:55~22:19 · 시내 투어, 맛집, 현지 일상 체험"),
+            "kelly2_p03": ("03", "Part 3 · 미국 회사 인턴 브이로그",    "22:19~36:20 · 실리콘밸리 오피스 일일 인턴 체험"),
+            "kelly2_p04": ("04", "Part 4 · 미국 야구경기 브이로그",     "36:20~43:27 · 야구장 직관, 먹거리 & 응원 분위기"),
+            "kelly2_p05": ("05", "Part 5 · 브라이덜 파티 브이로그",     "43:27~51:27 · 친구들과의 파티 준비 & 대화"),
+            "kelly2_p06": ("06", "Part 6 · 미국인의 월요일 루틴",       "51:27~1:05:35 · 미국 일상 속 월요일 하루 보내기"),
+            "kelly2_p07": ("07", "Part 7 · 일주일 한식 먹방 챌린지",    "1:05:35~1:25:25 · 다양한 한식 도전 & 맛 표현"),
+            "kelly2_p08": ("08", "Part 8 · 도쿄 여행 브이로그",         "1:25:25~1:37:39 · 도쿄 거리, 쇼핑 & 카페 탐방"),
+            "kelly2_p09": ("09", "Part 9 · 도쿄 로컬 추천 여행",        "1:37:39~1:47:58 · 현지인 추천 맛집·스팟 투어"),
         },
     },
 ]
@@ -106,8 +156,9 @@ def main():
     movies = []
     groups = []
     lessons = []
+    used_cats = set()
 
-    # 1) 4개 오리지널 3개국어 시리즈
+    # 1) 3개국어 시리즈 (생활영어 4개 + 캘리쌤 브이로그 2개)
     for s in SERIES_META:
         sid = s["id"]
         files = sorted(DATA_DIR.glob(f"{sid}_*.json"), key=ep_sort_key)
@@ -137,8 +188,10 @@ def main():
                 "durationText": f"{len(lines)}문장{dur_str} · {'·'.join(lang_tags)}",
             })
         if used_parts:
+            used_cats.add(s["category"])
             movies.append({
                 "id": sid,
+                "category": s["category"],
                 "icon": s["icon"],
                 "name": s["name"],
                 "desc": s["desc"],
@@ -151,7 +204,7 @@ def main():
                 if pid not in s["parts"]:
                     groups.append({"id": pid, "movie": sid, "icon": "S", "name": pid, "desc": ""})
 
-    # 2) 기존 인턴(The Intern) 시리즈
+    # 2) 영화 쉐도잉 — 기존 인턴(The Intern)
     intern_files = sorted(DATA_DIR.glob("intern_*.json"), key=ep_sort_key)
     used_intern_parts = set()
     for f in intern_files:
@@ -175,8 +228,10 @@ def main():
         })
 
     if used_intern_parts:
+        used_cats.add("cinema")
         movies.append({
             "id": "intern",
+            "category": "cinema",
             "icon": "映",
             "name": "인턴 (The Intern)",
             "desc": "오피스 영어 · 자연스러운 일상 회화 (100LS 시리즈 #001~#370)",
@@ -186,7 +241,8 @@ def main():
             if gid in used_intern_parts:
                 groups.append({"id": gid, "movie": "intern", "icon": icon, "name": name, "desc": desc})
 
-    catalog = {"movies": movies, "groups": groups, "lessons": lessons}
+    categories = [c for c in CATEGORIES_META if c["id"] in used_cats]
+    catalog = {"categories": categories, "movies": movies, "groups": groups, "lessons": lessons}
     LESSONS_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Update sw.js: bump shell version & keep core app shell lean
@@ -201,7 +257,7 @@ def main():
         )
         SW_PATH.write_text(sw, encoding="utf-8")
 
-    print(f"Rebuilt catalog: {len(movies)} series, {len(groups)} parts/seasons, {len(lessons)} scenes.")
+    print(f"Rebuilt catalog: {len(categories)} categories, {len(movies)} series, {len(groups)} parts/seasons, {len(lessons)} scenes.")
 
 
 if __name__ == "__main__":

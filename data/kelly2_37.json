@@ -1,0 +1,3349 @@
+{
+  "id": "kelly2_37",
+  "series": "kelly2",
+  "part": "kelly2_p09",
+  "title": "도쿄 로컬 추천 여행 (3/3)",
+  "desc": "도쿄 강아지 카페 힐링 후 인기 함바그 맛집에서 인생 식사를 즐기는 구간.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly2_37_en.mp3",
+      "audioDuration": 129.77,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "인사해 봐. 누가 간식을 꺼내니까 바로 가버렸네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6259.78,
+          "e": 6269.36,
+          "text": "Say hi. Someone broke out the treats and he left.",
+          "ipa": "/seɪ haɪ. ˈsʌmwʌn broʊk aʊt ðə triːts ænd hi lɛft./",
+          "pr": "세이 하이. 써먼 브로우카웃 더 트릿츠 앤 히 레프트.",
+          "tip": "break out은 '(간식 등을) 꺼내 놓다'라는 뜻의 자연스러운 일상 표현이에요.",
+          "as": 0.05,
+          "ae": 3.732,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.875,
+              "en": "Say hi."
+            },
+            {
+              "as": 1.157,
+              "ae": 2.756,
+              "en": "Someone broke out the treats"
+            },
+            {
+              "as": 2.757,
+              "ae": 3.692,
+              "en": "and he left."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 너무 재밌었다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6264.98,
+          "e": 6268.35,
+          "text": "That was so fun.",
+          "ipa": "/ðæt wʌz soʊ fʌn./",
+          "pr": "댓 워즈 쏘우 펀.",
+          "tip": "재미있었던 일을 바로 돌아보며 감탄할 때 가장 자주 쓰는 기본 감탄 패턴이에요.",
+          "as": 4.034,
+          "ae": 5.441,
+          "blocks": [
+            {
+              "as": 4.044,
+              "ae": 5.402,
+              "en": "That was so fun."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 충전 제대로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6267.65,
+          "e": 6271.68,
+          "text": "I got my puppy fix.",
+          "ipa": "/aɪ ɡɑt maɪ ˈpʌpi fɪks./",
+          "pr": "아이 갓 마이 퍼피 픽스.",
+          "tip": "get one's ~ fix는 '~로 욕구를 채우다, ~ 충전하다'라는 뜻의 원어민 구어예요.",
+          "as": 5.906,
+          "ae": 7.514,
+          "blocks": [
+            {
+              "as": 5.916,
+              "ae": 7.473,
+              "en": "I got my puppy fix."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유일한 문제는 다 집으로 데려가고 싶다는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6268.66,
+          "e": 6274.48,
+          "text": "The only problem is I want to take them all home with me.",
+          "ipa": "/ði ˈoʊnli ˈprɑbləm ɪz aɪ wɑnə teɪk ðɛm ɔl hoʊm wɪð mi./",
+          "pr": "디 오운리 프라블럼 이즈 아이 워너 테익 뎀 올 호움 윗 미.",
+          "tip": "want to는 회화에서 '워너'로 약화되고, take ~ home은 '집에 데려가다'예요.",
+          "as": 7.826,
+          "ae": 10.784,
+          "blocks": [
+            {
+              "as": 7.836,
+              "ae": 9.307,
+              "en": "The only problem is I want"
+            },
+            {
+              "as": 9.308,
+              "ae": 10.194,
+              "en": "to take them all home"
+            },
+            {
+              "as": 10.195,
+              "ae": 10.743,
+              "en": "with me."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 진짜 너무 키우고 싶다. 언젠가는 꼭.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6273.78,
+          "e": 6279.24,
+          "text": "I want a dog so bad. Maybe one day.",
+          "ipa": "/aɪ wɑnə dɔɡ soʊ bæd. ˈmeɪbi wʌn deɪ./",
+          "pr": "아이 워너 도그 쏘우 배드. 메이비 원 데이.",
+          "tip": "so bad(ly)는 구어에서 '엄청나게, 간절히'라는 뜻으로 부사처럼 자주 쓰여요.",
+          "as": 11.09,
+          "ae": 14.01,
+          "blocks": [
+            {
+              "as": 11.1,
+              "ae": 12.665,
+              "en": "I want a dog so bad."
+            },
+            {
+              "as": 12.947,
+              "ae": 13.97,
+              "en": "Maybe one day."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이틀 전쯤에 예약을 해둬서 엄청 기대됐거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6280.26,
+          "e": 6285.81,
+          "text": "I was excited because I made the reservation like two days ago.",
+          "ipa": "/aɪ wʌz ɪkˈsaɪtɪd bɪˈkʌz aɪ meɪd ðə ˌrɛzərˈveɪʃən laɪk tu deɪz əˈɡoʊ./",
+          "pr": "아이 워즈 익사이릿 비커즈 아이 메이드 더 레저베이션 라익 투 데이저고우.",
+          "tip": "make a reservation은 '예약하다'이고, days ago는 '데이저고우'로 연음돼요.",
+          "as": 14.306,
+          "ae": 18.038,
+          "blocks": [
+            {
+              "as": 14.316,
+              "ae": 15.348,
+              "en": "I was excited"
+            },
+            {
+              "as": 15.352,
+              "ae": 16.812,
+              "en": "because I made the reservation"
+            },
+            {
+              "as": 16.813,
+              "ae": 17.998,
+              "en": "like two days ago."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 시부야 지점은 아예 예약이 꽉 차 있더라고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6285.11,
+          "e": 6287.76,
+          "text": "Yeah. The one in Shibuya is like completely booked.",
+          "ipa": "/jæ. ðə wʌn ɪn ʃɪˈbuːjə ɪz laɪk kəmˈpliːtli bʊkt./",
+          "pr": "예. 더 워닌 시부야 이즈 라익 컴플릿리 북트.",
+          "tip": "completely booked는 '완전히 예약이 꽉 찬'이라는 뜻으로 식당·호텔에서 유용해요.",
+          "as": 18.338,
+          "ae": 21.883,
+          "blocks": [
+            {
+              "as": 18.348,
+              "ae": 18.925,
+              "en": "Yeah."
+            },
+            {
+              "as": 19.208,
+              "ae": 20.756,
+              "en": "The one in Shibuya is like"
+            },
+            {
+              "as": 20.757,
+              "ae": 21.843,
+              "en": "completely booked."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거긴 예약 잡는 게 거의 불가능에 가깝다고 들었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6287.06,
+          "e": 6289.54,
+          "text": "I heard it's almost impossible to get.",
+          "ipa": "/aɪ hɜːrd ɪts ˈɔlmoʊst ɪmˈpɑsəbəl tə ɡɛt./",
+          "pr": "아이 허드 잇츠 올모우스트 임파서블 터 겟.",
+          "tip": "I heard (that) ~는 '내가 듣기로는 ~래'라고 소문이나 정보를 전할 때 써요.",
+          "as": 22.178,
+          "ae": 24.511,
+          "blocks": [
+            {
+              "as": 22.188,
+              "ae": 23.896,
+              "en": "I heard it's almost impossible"
+            },
+            {
+              "as": 23.897,
+              "ae": 24.47,
+              "en": "to get."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우와, 그럼 예약 없이 현장 웨이팅으로 오신 거예요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6288.84,
+          "e": 6292.96,
+          "text": "So, wow. Just a walk-up then.",
+          "ipa": "/soʊ, waʊ. dʒʌst ə ˈwɔk ʌp ðɛn./",
+          "pr": "쏘우, 와우. 저스터 워컵 덴.",
+          "tip": "walk-up은 '예약 없이 현장 방문(웨이팅)으로 들어가는 손님·방식'을 말해요.",
+          "as": 24.818,
+          "ae": 27.376,
+          "blocks": [
+            {
+              "as": 24.828,
+              "ae": 25.818,
+              "en": "So, wow."
+            },
+            {
+              "as": 26.101,
+              "ae": 27.335,
+              "en": "Just a walk-up then."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "엄청 운이 좋네요. 저도 그렇게 생각해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6291.46,
+          "e": 6295.48,
+          "text": "Very lucky. I think so.",
+          "ipa": "/ˈvɛri ˈlʌki. aɪ θɪŋk soʊ./",
+          "pr": "베리 럭키. 아이 띵크 쏘우.",
+          "tip": "상대 말에 동의하거나 '그렇죠 / 그런 것 같아요'라고 맞장구칠 때 I think so를 써요.",
+          "as": 27.674,
+          "ae": 30.044,
+          "blocks": [
+            {
+              "as": 27.684,
+              "ae": 28.699,
+              "en": "Very lucky."
+            },
+            {
+              "as": 28.982,
+              "ae": 30.004,
+              "en": "I think so."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 첫 입은 소스나 양념 없이 그대로 먹어보라고 하더라고요. 헐, 이게 뭐야? 육즙이 엄청나요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6294.78,
+          "e": 6319.22,
+          "text": "Yeah. They say to take the first bite as is without any sauce or condiments. What the heck? That's so juicy.",
+          "ipa": "/jæ. ðeɪ seɪ tə teɪk ðə fɜːrst baɪt æz ɪz wɪˈðaʊt ˈɛni sɔs ɔr ˈkɑndəmənts. wʌt ðə hɛk? ðæts soʊ ˈdʒuːsi./",
+          "pr": "예. 데이 세이 터 테익 더 퍼스트 바잇 애즈 이즈 위다웃 애니 소스 오어 칸더먼츠. 왓 더 헥? 댓츠 쏘우 주시.",
+          "tip": "as is는 '있는 그대로, 아무것도 더하지 않고'이고, condiments는 '양념·조미료'예요.",
+          "as": 30.338,
+          "ae": 37.821,
+          "blocks": [
+            {
+              "as": 30.348,
+              "ae": 30.926,
+              "en": "Yeah."
+            },
+            {
+              "as": 31.208,
+              "ae": 32.431,
+              "en": "They say to take the first"
+            },
+            {
+              "as": 32.432,
+              "ae": 34.269,
+              "en": "bite as is without any sauce"
+            },
+            {
+              "as": 34.27,
+              "ae": 35.126,
+              "en": "or condiments."
+            },
+            {
+              "as": 35.408,
+              "ae": 36.238,
+              "en": "What the heck?"
+            },
+            {
+              "as": 36.521,
+              "ae": 37.781,
+              "en": "That's so juicy."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "풍미도 진짜 대박이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6318.52,
+          "e": 6320.0,
+          "text": "It's so flavorful, too.",
+          "ipa": "/ɪts soʊ ˈfleɪvərfəl, tuː./",
+          "pr": "잇츠 쏘우 플레이버풀, 투.",
+          "tip": "flavorful은 '풍미가 깊은, 감칠맛이 가득한'이라는 뜻의 고급 맛집 리액션 표현이에요.",
+          "as": 38.114,
+          "ae": 39.834,
+          "blocks": [
+            {
+              "as": 38.124,
+              "ae": 39.794,
+              "en": "It's so flavorful, too."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아무 소스도 안 찍었는데도요. 그리고 버섯이랑 달걀도 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6319.3,
+          "e": 6325.0,
+          "text": "Even without any sauce. And the mushrooms, eggs.",
+          "ipa": "/ˈiːvən wɪˈðaʊt ˈɛni sɔs. ænd ðə ˈmʌʃruːmz, ɛɡz./",
+          "pr": "이븐 위다웃 애니 소스. 앤 더 머쉬룸즈, 에그즈.",
+          "tip": "Even without ~은 '~가 없어도/없는데도'라는 뜻으로 앞 문장을 강조하며 덧붙여요.",
+          "as": 40.13,
+          "ae": 43.513,
+          "blocks": [
+            {
+              "as": 40.14,
+              "ae": 41.605,
+              "en": "Even without any sauce."
+            },
+            {
+              "as": 41.888,
+              "ae": 43.473,
+              "en": "And the mushrooms, eggs."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 겉보기엔 되게 수수하고 심플해 보이는데 완전 풍미 폭탄이에요. 진짜 미쳤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6327.22,
+          "e": 6339.68,
+          "text": "Dude, it looks so plain and simple, but it's a total flavor bomb. It's really amazing.",
+          "ipa": "/duːd, ɪt lʊks soʊ pleɪn ænd ˈsɪmpəl, bʌt ɪts ə ˈtoʊtəl ˈfleɪvər bɑm. ɪts ˈrɪli əˈmeɪzɪŋ./",
+          "pr": "듀드, 잇 룩스 쏘우 플레인 앤 심플, 벗 잇츠 어 토우털 플레이버 밤. 잇츠 릴리 어메이징.",
+          "tip": "flavor bomb은 '입안에서 풍미가 폭발하는 음식'을 뜻하는 요즘 원어민 리액션이에요.",
+          "as": 43.826,
+          "ae": 49.821,
+          "blocks": [
+            {
+              "as": 43.836,
+              "ae": 46.114,
+              "en": "Dude, it looks so plain and simple,"
+            },
+            {
+              "as": 46.159,
+              "ae": 47.938,
+              "en": "but it's a total flavor bomb."
+            },
+            {
+              "as": 48.221,
+              "ae": 49.781,
+              "en": "It's really amazing."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "단연코 지금까지 도쿄에서 먹은 것 중에 제일 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6336.9,
+          "e": 6344.44,
+          "text": "Hands down, this is my favorite thing I've eaten in Tokyo so far.",
+          "ipa": "/hændz daʊn, ðɪs ɪz maɪ ˈfeɪvərɪt θɪŋ aɪv ˈiːtən ɪn ˈtoʊkioʊ soʊ fɑr./",
+          "pr": "핸즈 다운, 디시즈 마이 페이버릿 띵 아이브 이튼 인 토우키오우 쏘우 파.",
+          "tip": "Hands down은 '단연코, 의심의 여지 없이'라는 뜻으로 최애를 꼽을 때 자주 써요.",
+          "as": 50.114,
+          "ae": 54.272,
+          "blocks": [
+            {
+              "as": 50.124,
+              "ae": 51.039,
+              "en": "Hands down,"
+            },
+            {
+              "as": 51.159,
+              "ae": 52.295,
+              "en": "this is my favorite thing"
+            },
+            {
+              "as": 52.296,
+              "ae": 54.232,
+              "en": "I've eaten in Tokyo so far."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "간 무랑 새콤한 소스를 곁들여 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6344.1,
+          "e": 6349.94,
+          "text": "I added radish and tangy sauce.",
+          "ipa": "/aɪ ˈædɪd ˈrædɪʃ ænd ˈtæŋi sɔs./",
+          "pr": "아이 애딧 래디쉬 앤 탱이 소스.",
+          "tip": "tangy는 '새콤하고 톡 쏘는 맛의'라는 뜻으로 폰즈나 감귤류 소스를 묘사할 때 딱이에요.",
+          "as": 54.578,
+          "ae": 56.761,
+          "blocks": [
+            {
+              "as": 54.588,
+              "ae": 55.714,
+              "en": "I added radish"
+            },
+            {
+              "as": 55.717,
+              "ae": 56.721,
+              "en": "and tangy sauce."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "천천히 음미하면서 먹으려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6349.24,
+          "e": 6354.8,
+          "text": "I'm trying to eat slowly and savor it.",
+          "ipa": "/aɪm ˈtraɪɪŋ tə iːt ˈsloʊli ænd ˈseɪvər ɪt./",
+          "pr": "아임 트라잉 터 잇 슬로울리 앤 세이버 잇.",
+          "tip": "savor는 '맛이나 순간을 천천히 음미하다'라는 뜻의 세련된 원어민 동사예요.",
+          "as": 57.074,
+          "ae": 59.494,
+          "blocks": [
+            {
+              "as": 57.084,
+              "ae": 58.63,
+              "en": "I'm trying to eat slowly"
+            },
+            {
+              "as": 58.631,
+              "ae": 59.454,
+              "en": "and savor it."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 달걀을 풀고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6352.66,
+          "e": 6356.79,
+          "text": "I'm beating the egg.",
+          "ipa": "/aɪm ˈbiːtɪŋ ði ɛɡ./",
+          "pr": "아임 비링 디 에그.",
+          "tip": "beat the egg는 '달걀을 (휘저어) 풀다'라는 뜻의 요리·식사 브이로그 필수 표현이에요.",
+          "as": 59.786,
+          "ae": 61.081,
+          "blocks": [
+            {
+              "as": 59.796,
+              "ae": 61.041,
+              "en": "I'm beating the egg."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "패티를 푼 달걀물에 찍어 먹어 볼게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6356.09,
+          "e": 6361.23,
+          "text": "I'm dipping the patty into the egg mixture.",
+          "ipa": "/aɪm ˈdɪpɪŋ ðə ˈpæti ˈɪntə ði ɛɡ ˈmɪkstʃər./",
+          "pr": "아임 디핑 더 패리 인투 디 에그 믹스처.",
+          "tip": "dip A into B는 'A를 B에 콕 찍어(담가) 먹다'라는 뜻으로 스키야키 스타일에도 써요.",
+          "as": 61.658,
+          "ae": 63.941,
+          "blocks": [
+            {
+              "as": 61.668,
+              "ae": 62.839,
+              "en": "I'm dipping the patty"
+            },
+            {
+              "as": 62.84,
+              "ae": 63.901,
+              "en": "into the egg mixture."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이건 진짜 제 인생에서 먹어본 최고의 식사 중 하나일지도 몰라요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6361.78,
+          "e": 6368.61,
+          "text": "This might be one of the top meals I've ever had in my life.",
+          "ipa": "/ðɪs maɪt bi wʌn əv ðə tɑp miːlz aɪv ˈɛvər hæd ɪn maɪ laɪf./",
+          "pr": "디스 마잇 비 워너브 더 탑 밀즈 아이브 에버 해딘 마이 라이프.",
+          "tip": "one of the top ~ I've ever had는 '살면서 먹어본 역대급 ~ 중 하나'라는 극찬이에요.",
+          "as": 64.25,
+          "ae": 67.383,
+          "blocks": [
+            {
+              "as": 64.26,
+              "ae": 65.543,
+              "en": "This might be one of the top"
+            },
+            {
+              "as": 65.544,
+              "ae": 67.343,
+              "en": "meals I've ever had in my life."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "과장하는 게 아니라 진짜 그 정도로 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6367.91,
+          "e": 6373.04,
+          "text": "I'm not being dramatic. It's that good.",
+          "ipa": "/aɪm nɑt ˈbiːɪŋ drəˈmætɪk | ɪts ðæt ɡʊd/",
+          "pr": "아임 낫 비잉 드러매릭, 잇츠 댓 굿",
+          "tip": "'that good'은 '그 정도로 맛있다'는 강조 표현이고 dramatic의 t는 플랩 발음됩니다.",
+          "as": 67.682,
+          "ae": 70.365,
+          "blocks": [
+            {
+              "as": 67.692,
+              "ae": 69.12,
+              "en": "I'm not being dramatic."
+            },
+            {
+              "as": 69.402,
+              "ae": 70.325,
+              "en": "It's that good."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 먹은 거 좀 걸어서 소화시켜야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6370.1,
+          "e": 6374.21,
+          "text": "I got to walk this off.",
+          "ipa": "/aɪ ˈɡɑtə ˈwɔk ðɪs ɔf/",
+          "pr": "아이 가러 웍 디스 오프",
+          "tip": "'walk ~ off'는 걸어서 칼로리·포만감을 빼다는 뜻이고 got to는 '가러'로 연음됩니다.",
+          "as": 70.658,
+          "ae": 72.128,
+          "blocks": [
+            {
+              "as": 70.668,
+              "ae": 72.088,
+              "en": "I got to walk this off."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배가 완전 남산만 해졌어요. 그래도 진짜 맛있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6373.51,
+          "e": 6377.33,
+          "text": "I have a food baby now. So good, though.",
+          "ipa": "/aɪ hæv ə ˈfud ˌbeɪbi naʊ | soʊ ˈɡʊd ðoʊ/",
+          "pr": "아이 해버 푸드 베이비 나우. 쏘 굿 도우",
+          "tip": "'food baby'는 배부르게 먹어 나온 배를 뜻하는 재치 있는 슬랭, 문미 though는 '그래도'입니다.",
+          "as": 72.53,
+          "ae": 75.475,
+          "blocks": [
+            {
+              "as": 72.54,
+              "ae": 74.068,
+              "en": "I have a food baby now."
+            },
+            {
+              "as": 74.35,
+              "ae": 75.435,
+              "en": "So good, though."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 여기는 SNS에서 난리 난 이유가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6376.63,
+          "e": 6380.62,
+          "text": "Really, this place is viral for a reason.",
+          "ipa": "/ˈrɪli | ðɪs pleɪs ɪz ˈvaɪrəl fɔr ə ˈrizən/",
+          "pr": "릴리, 디스 플레이시즈 바이럴 포러 리즌",
+          "tip": "'be viral for a reason'은 '유명한 데는 다 이유가 있다'는 뜻이고 for a는 '포러'로 이어집니다.",
+          "as": 75.77,
+          "ae": 78.29,
+          "blocks": [
+            {
+              "as": 75.78,
+              "ae": 76.366,
+              "en": "Really,"
+            },
+            {
+              "as": 76.378,
+              "ae": 77.451,
+              "en": "this place is viral"
+            },
+            {
+              "as": 77.452,
+              "ae": 78.25,
+              "en": "for a reason."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 이 동네 마음에 들어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6379.92,
+          "e": 6380.9,
+          "text": "We like this area.",
+          "ipa": "/wi laɪk ðɪs ˈɛriə/",
+          "pr": "위 라익 디스 에어리어",
+          "tip": "'area'는 동네·구역을 두루 가리키며 강세는 첫 음절 '에어'에 둡니다.",
+          "as": 78.602,
+          "ae": 79.897,
+          "blocks": [
+            {
+              "as": 78.612,
+              "ae": 79.857,
+              "en": "We like this area."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸어 다니면서 구경하기 참 좋은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6380.2,
+          "e": 6382.63,
+          "text": "It's a nice place to walk around.",
+          "ipa": "/ɪts ə ˈnaɪs pleɪs tə ˈwɔk əˈraʊnd/",
+          "pr": "잇처 나이스 플레이스 터 워커라운드",
+          "tip": "'walk around'는 '이리저리 거닐다'로, place 뒤 to부정사가 '걷기 좋은 곳'을 만듭니다.",
+          "as": 80.474,
+          "ae": 82.507,
+          "blocks": [
+            {
+              "as": 80.484,
+              "ae": 81.48,
+              "en": "It's a nice place"
+            },
+            {
+              "as": 81.481,
+              "ae": 82.467,
+              "en": "to walk around."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기가 좀 트렌디하고 힙한 분위기인 것 같아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6381.93,
+          "e": 6389.36,
+          "text": "It seems kind of trendy and hipster here.",
+          "ipa": "/ɪt simz ˈkaɪndə ˈtrɛndi ən ˈhɪpstər hɪr/",
+          "pr": "잇 심즈 카이너 트렌디 앤 힙스터 히어",
+          "tip": "'kind of'는 회화에서 '카이너'로 축약되며 '좀 ~한 느낌이다'로 톤을 부드럽게 해줍니다.",
+          "as": 82.802,
+          "ae": 85.147,
+          "blocks": [
+            {
+              "as": 82.812,
+              "ae": 84.158,
+              "en": "It seems kind of trendy"
+            },
+            {
+              "as": 84.159,
+              "ae": 85.107,
+              "en": "and hipster here."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신사나 아쿠아가 떠오르는 느낌이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6385.7,
+          "e": 6391.68,
+          "text": "Reminds me of Shinsa or Aqua.",
+          "ipa": "/rɪˈmaɪndz mi əv ˈʃɪnsə ɔr ˈɑkwə/",
+          "pr": "리마인즈 미 어브 신사 오어 아쿠아",
+          "tip": "주어 It이 생략된 'Reminds me of ~'는 '~가 떠오르네'라는 일상 구어 패턴입니다.",
+          "as": 85.442,
+          "ae": 87.725,
+          "blocks": [
+            {
+              "as": 85.452,
+              "ae": 87.685,
+              "en": "Reminds me of Shinsa or Aqua."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조용한데도 로컬 가게들이 많아서 정말 매력적이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6388.66,
+          "e": 6395.79,
+          "text": "It's quiet, but there's a lot of local stores here, which is really cool.",
+          "ipa": "/ɪts ˈkwaɪət | bət ðɛrz ə ˈlɑt əv ˈloʊkəl stɔrz hɪr | wɪtʃ ɪz ˈrɪli kul/",
+          "pr": "잇츠 콰이엇, 벗 데얼저 라러브 로컬 스토얼즈 히어, 위치 이즈 릴리 쿨",
+          "tip": "관계절 ', which is really cool'로 앞 문장 전체를 받아 '그래서 진짜 멋지다'고 덧붙입니다.",
+          "as": 88.034,
+          "ae": 92.517,
+          "blocks": [
+            {
+              "as": 88.044,
+              "ae": 88.972,
+              "en": "It's quiet,"
+            },
+            {
+              "as": 89.142,
+              "ae": 90.415,
+              "en": "but there's a lot of local"
+            },
+            {
+              "as": 90.416,
+              "ae": 91.129,
+              "en": "stores here,"
+            },
+            {
+              "as": 91.154,
+              "ae": 92.477,
+              "en": "which is really cool."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "날씨가 좀 더 좋았더라면 좋았을 텐데요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.09,
+          "e": 6400.24,
+          "text": "I wish that we had had better weather.",
+          "ipa": "/aɪ ˈwɪʃ ðət wi hæd hæd ˈbɛtər ˈwɛðər/",
+          "pr": "아이 위시 댓 위 해드 해드 베러 웨더",
+          "tip": "'I wish + had p.p.'는 과거의 아쉬움을 나타내며 better의 tt는 플랩 '러'로 발음됩니다.",
+          "as": 92.81,
+          "ae": 94.78,
+          "blocks": [
+            {
+              "as": 92.82,
+              "ae": 94.74,
+              "en": "I wish that we had had better weather."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "더 많이 구경할 수 있었을 텐데 아쉽네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.78,
+          "e": 6400.52,
+          "text": "Could have explored more.",
+          "ipa": "/ˈkʊdəv ɪkˈsplɔrd mɔr/",
+          "pr": "쿠더브 익스플로드 모어",
+          "tip": "'Could have p.p.'는 '~할 수도 있었을 텐데'라는 뜻이며 could have는 '쿠더브'로 약화됩니다.",
+          "as": 95.09,
+          "ae": 96.535,
+          "blocks": [
+            {
+              "as": 95.1,
+              "ae": 96.495,
+              "en": "Could have explored more."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 일본 정말 꼭 와 보세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6401.54,
+          "e": 6406.02,
+          "text": "Oh, come to Japan.",
+          "ipa": "/oʊ | ˈkʌm tə dʒəˈpæn/",
+          "pr": "오, 컴 터 재팬",
+          "tip": "동사원형으로 시작하는 권유문으로, 전치사 to는 약화되어 '터'처럼 짧게 발음됩니다.",
+          "as": 96.962,
+          "ae": 98.52,
+          "blocks": [
+            {
+              "as": 96.972,
+              "ae": 98.48,
+              "en": "Oh, come to Japan."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그분들 진짜 유쾌하셨어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6405.32,
+          "e": 6409.05,
+          "text": "Yeah, they were funny.",
+          "ipa": "/jæ | ðeɪ wər ˈfʌni/",
+          "pr": "예, 데이 워 퍼니",
+          "tip": "'they were'에서 were는 비강세일 때 '워'로 가볍게 지나가며 funny에 강세를 둡니다.",
+          "as": 98.834,
+          "ae": 100.492,
+          "blocks": [
+            {
+              "as": 98.844,
+              "ae": 100.452,
+              "en": "Yeah, they were funny."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 정말 기분 좋은 소통이었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6408.35,
+          "e": 6411.84,
+          "text": "That was a cool interaction.",
+          "ipa": "/ðæt wəz ə kul ˌɪntərˈækʃən/",
+          "pr": "댓 워저 쿨 이너랙션",
+          "tip": "'interaction'의 nt는 미국식 회화에서 t가 탈락해 '이너랙션'처럼 들리기도 합니다.",
+          "as": 100.802,
+          "ae": 102.46,
+          "blocks": [
+            {
+              "as": 100.812,
+              "ae": 102.42,
+              "en": "That was a cool interaction."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사람이 꽉 찼네요. 지금 저희 친구 KJ랑 같이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6414.1,
+          "e": 6430.45,
+          "text": "Packed. We're with our friend KJ right now.",
+          "ipa": "/pækt | wɪr wɪð aʊr frɛnd ˌkeɪˈdʒeɪ raɪt naʊ/",
+          "pr": "팩ㅌ. 위어 위드 아우어 프렌드 케이제이 라잇 나우",
+          "tip": "'packed'는 사람이 꽉 찼다는 뜻이며 'with our friend'로 동행 친구를 소개합니다.",
+          "as": 102.77,
+          "ae": 105.64,
+          "blocks": [
+            {
+              "as": 102.78,
+              "ae": 103.345,
+              "en": "Packed."
+            },
+            {
+              "as": 103.628,
+              "ae": 104.926,
+              "en": "We're with our friend KJ"
+            },
+            {
+              "as": 104.927,
+              "ae": 105.6,
+              "en": "right now."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리포니아에서 처음 만났는데 지금 도쿄에서 다시 만나서 현지 최고 맛집 바들을 다 소개해 주고 있어요. 안녕하세요. 건배!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6429.75,
+          "e": 6441.8,
+          "text": "We first met him in California and now we found him in Tokyo and he's showing us all the best local bars. Hey guys. Cheers.",
+          "ipa": "/wi fɜrst mɛt ɪm ɪn ˌkælɪˈfɔrnjə ən naʊ wi faʊnd ɪm ɪn ˈtoʊkioʊ | ən hiz ˈʃoʊɪŋ əs ɔl ðə bɛst ˈloʊkəl bɑrz | heɪ ɡaɪz | tʃɪrz/",
+          "pr": "위 퍼스트 메림 인 캘리포니아 앤 나우 위 파운딤 인 도쿄, 앤 히즈 쇼잉 어스 올 더 베스트 로컬 바즈. 헤이 가이즈. 치얼즈",
+          "tip": "'met him'과 'found him'은 h가 약화돼 각각 '메림', '파운딤'처럼 자연스럽게 이어집니다.",
+          "as": 105.938,
+          "ae": 114.971,
+          "blocks": [
+            {
+              "as": 105.948,
+              "ae": 106.906,
+              "en": "We first met him"
+            },
+            {
+              "as": 106.907,
+              "ae": 108.806,
+              "en": "in California and now we found"
+            },
+            {
+              "as": 108.807,
+              "ae": 109.726,
+              "en": "him in Tokyo"
+            },
+            {
+              "as": 109.883,
+              "ae": 111.119,
+              "en": "and he's showing us all"
+            },
+            {
+              "as": 111.12,
+              "ae": 112.526,
+              "en": "the best local bars."
+            },
+            {
+              "as": 112.808,
+              "ae": 113.688,
+              "en": "Hey guys."
+            },
+            {
+              "as": 113.971,
+              "ae": 114.931,
+              "en": "Cheers."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그게 그렇게 먹기 흔치 않은 음식인 줄 몰랐어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6445.38,
+          "e": 6453.8,
+          "text": "I didn't know it was like so uncommon to eat.",
+          "ipa": "/aɪ ˈdɪdənt noʊ ɪt wəz laɪk soʊ ʌnˈkɑmən tə it/",
+          "pr": "아이 디든 노 잇 워즈 라익 쏘 언커먼 터 잇",
+          "tip": "'didn't know'에서 t는 탈락해 '디든 노'로 소리 나며 'like'는 말할 때 넣는 추임새입니다.",
+          "as": 115.274,
+          "ae": 117.919,
+          "blocks": [
+            {
+              "as": 115.284,
+              "ae": 116.492,
+              "en": "I didn't know it was like"
+            },
+            {
+              "as": 116.493,
+              "ae": 117.879,
+              "en": "so uncommon to eat."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "해 본 적 없는데… 완전 별난 유튜버 느낌 아시죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6449.86,
+          "e": 6463.56,
+          "text": "I've never—crazy YouTuber, you know.",
+          "ipa": "/aɪv ˈnɛvər | ˈkreɪzi ˈjutubər jə noʊ/",
+          "pr": "아이브 네버… 크레이지 유튜버 유 노우",
+          "tip": "문장 끝 'you know'는 약화되어 '여 노우'처럼 들리며 '알잖아/있잖아'라는 호응 추임새입니다.",
+          "as": 118.226,
+          "ae": 120.534,
+          "blocks": [
+            {
+              "as": 118.236,
+              "ae": 120.494,
+              "en": "I've never crazy YouTuber, you know."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "두부라니. 와, 이건 진짜 차원이 다르네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6459.86,
+          "e": 6468.21,
+          "text": "Tofu. Okay, that's next level.",
+          "ipa": "/ˈtoʊfu | oʊˈkeɪ ðæts nɛkst ˈlɛvəl/",
+          "pr": "토우푸. 오케이, 댓츠 넥스트 레벨",
+          "tip": "'that's next level'은 '차원이 다르다/진짜 대박이다'라는 감탄 슬랭이고 t는 약하게 납니다.",
+          "as": 120.842,
+          "ae": 123.625,
+          "blocks": [
+            {
+              "as": 120.852,
+              "ae": 121.567,
+              "en": "Tofu."
+            },
+            {
+              "as": 121.85,
+              "ae": 122.367,
+              "en": "Okay,"
+            },
+            {
+              "as": 122.55,
+              "ae": 123.585,
+              "en": "that's next level."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "아, 얘 최근에 산낙지도 먹어 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6467.51,
+          "e": 6474.55,
+          "text": "Oh, she recently had live octopus, too.",
+          "ipa": "/oʊ | ʃi ˈrisəntli hæd laɪv ˈɑktəpəs tu/",
+          "pr": "오, 쉬 리슨틀리 해드 라이브 악터퍼스 투",
+          "tip": "'live octopus'는 산낙지를 뜻하며 이때 live는 형용사로 '라이브(/laɪv/)'로 읽습니다.",
+          "as": 123.938,
+          "ae": 126.596,
+          "blocks": [
+            {
+              "as": 123.948,
+              "ae": 126.556,
+              "en": "Oh, she recently had live octopus, too."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 먹었어요. 진짜 재밌는 경험이었죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6469.78,
+          "e": 6479.79,
+          "text": "I did. Yeah, that was fun.",
+          "ipa": "/aɪ ˈdɪd | jæ ðæt wəz ˈfʌn/",
+          "pr": "아이 디드. 예, 댓 워즈 펀",
+          "tip": "앞 문장의 had를 대동사 'I did'로 짧게 받아 '맞아, 먹어 봤어'라고 자연스럽게 대답합니다.",
+          "as": 126.89,
+          "ae": 129.523,
+          "blocks": [
+            {
+              "as": 126.9,
+              "ae": 127.553,
+              "en": "I did."
+            },
+            {
+              "as": 127.835,
+              "ae": 128.49,
+              "en": "Yeah,"
+            },
+            {
+              "as": 128.535,
+              "ae": 129.483,
+              "en": "that was fun."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly2_37_ja.mp3",
+      "audioDuration": 203.74,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "인사해 봐. 누가 간식을 꺼내니까 바로 가버렸네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6259.78,
+          "e": 6269.36,
+          "text": "こんにちは。誰かがおやつを出したら、どこかへ行ってしまいましたね。",
+          "ipa": "こんにちは。だれかが おやつを だしたら、どこかへ いって しまいましたね。",
+          "pr": "콘니치와. 다레카가 오야츠오 다시타라, 도코카에 잇테 시마이마시타네.",
+          "tip": "おやつを出す(간식을 꺼내다)와 〜てしまう(~해버리다) 구어 표현을 익혀보세요.",
+          "as": 0.125,
+          "ae": 5.57,
+          "blocks": [
+            {
+              "as": 0.135,
+              "ae": 0.913,
+              "en": "こんにちは。"
+            },
+            {
+              "as": 1.72,
+              "ae": 3.45,
+              "en": "誰かがおやつを出したら、"
+            },
+            {
+              "as": 3.67,
+              "ae": 5.53,
+              "en": "どこかへ行ってしまいましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 너무 재밌었다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6264.98,
+          "e": 6268.35,
+          "text": "すごく楽しかったです。",
+          "ipa": "すごく たのしかったです。",
+          "pr": "스고쿠 타노시캇타데스.",
+          "tip": "과거의 즐거움을 표현할 때 楽しかった에 すごく를 붙여 강조할 수 있어요.",
+          "as": 6.387,
+          "ae": 8.095,
+          "blocks": [
+            {
+              "as": 6.387,
+              "ae": 8.095,
+              "en": "すごく楽しかったです。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 충전 제대로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6267.65,
+          "e": 6271.68,
+          "text": "わんちゃんたちにたっぷり癒やされました。",
+          "ipa": "わんちゃんたちに たっぷり いやされました。",
+          "pr": "완찬타치니 탓푸리 이야사레마시타.",
+          "tip": "癒やされる(치유되다, 힐링되다)는 귀여운 동물을 보고 기분이 좋아질 때 자주 써요.",
+          "as": 8.931,
+          "ae": 11.576,
+          "blocks": [
+            {
+              "as": 8.941,
+              "ae": 9.987,
+              "en": "わんちゃんたちに"
+            },
+            {
+              "as": 9.988,
+              "ae": 11.536,
+              "en": "たっぷり癒やされました。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유일한 문제는 다 집으로 데려가고 싶다는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6268.66,
+          "e": 6274.48,
+          "text": "唯一の問題は、みんなお家に連れて帰りたくなることですね。",
+          "ipa": "ゆいいつの もんだいは、みんな おうちに つれて かえりたく なる ことですね。",
+          "pr": "유이이츠노 몬다이와, 민나 오우치니 츠레테 카에리타쿠 나루 코토데스네.",
+          "tip": "連れて帰る(데리고 돌아가다)에 〜たくなる(~하고 싶어지다)를 붙인 자연스러운 표현이에요.",
+          "as": 12.411,
+          "ae": 17.231,
+          "blocks": [
+            {
+              "as": 12.421,
+              "ae": 13.849,
+              "en": "唯一の問題は、"
+            },
+            {
+              "as": 14.119,
+              "ae": 15.485,
+              "en": "みんなお家に連れて"
+            },
+            {
+              "as": 15.487,
+              "ae": 17.191,
+              "en": "帰りたくなることですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 진짜 너무 키우고 싶다. 언젠가는 꼭.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6273.78,
+          "e": 6279.24,
+          "text": "すごく犬を飼いたいです。いつか飼えるといいな。",
+          "ipa": "すごく いぬを かいたいです。いつか かえると いいな。",
+          "pr": "스고쿠 이누오 카이타이데스. 이츠카 카에루토 이이나.",
+          "tip": "반려동물을 키우다는 飼う(かう)를 쓰고, いつか〜といいな로 바람을 나타내요.",
+          "as": 18.051,
+          "ae": 22.271,
+          "blocks": [
+            {
+              "as": 18.061,
+              "ae": 19.939,
+              "en": "すごく犬を飼いたいです。"
+            },
+            {
+              "as": 20.783,
+              "ae": 22.231,
+              "en": "いつか飼えるといいな。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이틀 전쯤에 예약을 해둬서 엄청 기대됐거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6280.26,
+          "e": 6285.81,
+          "text": "2日ほど前に予約していたので、すごくワクワクしていました。",
+          "ipa": "ふつかほど まえに よやくして いたので、すごく わくわくして いました。",
+          "pr": "후츠카호도 마에니 요야쿠시테 이타노데, 스고쿠 와쿠와쿠시테 이마시타.",
+          "tip": "2일은 ににち가 아니라 고유어인 ふつか(후츠카)로 읽는 점에 꼭 유의하세요.",
+          "as": 23.091,
+          "ae": 27.548,
+          "blocks": [
+            {
+              "as": 23.101,
+              "ae": 25.428,
+              "en": "2日ほど前に予約していたので、"
+            },
+            {
+              "as": 25.648,
+              "ae": 27.508,
+              "en": "すごくワクワクしていました。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 시부야 지점은 아예 예약이 꽉 차 있더라고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6285.11,
+          "e": 6287.76,
+          "text": "はい。渋谷店はもう予約がいっぱいみたいです。",
+          "ipa": "はい。しぶやてんは もう よやくが いっぱい みたいです。",
+          "pr": "하이. 시부야텐와 모우 요야쿠가 잇파이 미타이데스.",
+          "tip": "지점명은 '지명+店(てん)'으로 말하고, 予約がいっぱい(예약이 꽉 차다)로 표현해요.",
+          "as": 28.358,
+          "ae": 32.716,
+          "blocks": [
+            {
+              "as": 28.369,
+              "ae": 31.382,
+              "en": "はい。渋谷店はもう予約が"
+            },
+            {
+              "as": 31.385,
+              "ae": 32.676,
+              "en": "いっぱいみたいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거긴 예약 잡는 게 거의 불가능에 가깝다고 들었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6287.06,
+          "e": 6289.54,
+          "text": "予約を取るのはほとんど不可能だって聞きました。",
+          "ipa": "よやくを とるのは ほとんど ふかのうだって ききました。",
+          "pr": "요야쿠오 토루노와 호톤도 후카노우닷테 키키마시타.",
+          "tip": "예약을 '잡다'는 予約を取る(とる)라고 하며, 〜だって聞きました로 전해 들은 말을 전해요.",
+          "as": 33.555,
+          "ae": 37.087,
+          "blocks": [
+            {
+              "as": 33.565,
+              "ae": 35.373,
+              "en": "予約を取るのはほとんど"
+            },
+            {
+              "as": 35.374,
+              "ae": 37.047,
+              "en": "不可能だって聞きました。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우와, 그럼 예약 없이 현장 웨이팅으로 오신 거예요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6288.84,
+          "e": 6292.96,
+          "text": "わあ、じゃあ予約なしでそのまま来たんですか。",
+          "ipa": "わあ、じゃあ よやくなしで そのまま きたんですか。",
+          "pr": "와아, 자아 요야쿠나시데 소노마마 키탄데스카.",
+          "tip": "予約なし(예약 없이)와 そのまま(그대로, 별도 절차 없이)는 식당 대화에서 자주 써요.",
+          "as": 37.923,
+          "ae": 41.03,
+          "blocks": [
+            {
+              "as": 37.933,
+              "ae": 39.541,
+              "en": "わあ、じゃあ予約なしで"
+            },
+            {
+              "as": 39.542,
+              "ae": 40.99,
+              "en": "そのまま来たんですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "엄청 운이 좋네요. 저도 그렇게 생각해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6291.46,
+          "e": 6295.48,
+          "text": "すごくラッキーですね。私もそう思います。",
+          "ipa": "すごく ラッキーですね。わたしも そう おもいます。",
+          "pr": "스고쿠 락키데스네. 와타시모 소우 오모이마스.",
+          "tip": "そう思います(그렇게 생각해요)는 상대 의견에 부드럽게 동의하는 기본 표현이에요.",
+          "as": 41.859,
+          "ae": 45.929,
+          "blocks": [
+            {
+              "as": 41.869,
+              "ae": 43.446,
+              "en": "すごくラッキーですね。"
+            },
+            {
+              "as": 44.254,
+              "ae": 45.889,
+              "en": "私もそう思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 첫 입은 소스나 양념 없이 그대로 먹어보라고 하더라고요. 헐, 이게 뭐야? 육즙이 엄청나요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6294.78,
+          "e": 6319.22,
+          "text": "はい。最初はソースや薬味をつけずにそのまま食べるのがおすすめだそうです。えっ、何これ？すごくジューシーです。",
+          "ipa": "はい。さいしょは ソースや やくみを つけずに そのまま たべるのが おすすめだ そうです。えっ、なにこれ？すごく ジューシーです。",
+          "pr": "하이. 사이쇼와 소우스야 야쿠미오 츠케즈니 소노마마 타베루노가 오스스메다 소우데스. 엣, 나니코레? 스고쿠 주시데스.",
+          "tip": "〜ずに(하지 않고)와 そのまま(그대로)는 일본 맛집에서 먹는 법을 설명할 때 단골로 나와요.",
+          "as": 46.742,
+          "ae": 57.35,
+          "blocks": [
+            {
+              "as": 46.752,
+              "ae": 50.38,
+              "en": "はい。最初はソースや薬味をつけずに"
+            },
+            {
+              "as": 50.475,
+              "ae": 52.88,
+              "en": "そのまま食べるのがおすすめだそうです。"
+            },
+            {
+              "as": 53.737,
+              "ae": 55.017,
+              "en": "えっ、何これ？"
+            },
+            {
+              "as": 55.825,
+              "ae": 57.31,
+              "en": "すごくジューシーです。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "풍미도 진짜 대박이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6318.52,
+          "e": 6320.0,
+          "text": "お肉の旨味もすごくしっかりしていますね。",
+          "ipa": "おにくの うまみも すごく しっかりして いますね。",
+          "pr": "오니쿠노 우마미모 스고쿠 싯카리시테 이마스네.",
+          "tip": "旨味(うまみ, 감칠맛)와 しっかりしている(맛이 꽉 차 있다)는 맛 묘사의 핵심이에요.",
+          "as": 58.216,
+          "ae": 61.361,
+          "blocks": [
+            {
+              "as": 58.227,
+              "ae": 59.897,
+              "en": "お肉の旨味もすごく"
+            },
+            {
+              "as": 59.898,
+              "ae": 61.322,
+              "en": "しっかりしていますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아무 소스도 안 찍었는데도요. 그리고 버섯이랑 달걀도 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6319.3,
+          "e": 6325.0,
+          "text": "ソースがなくても本当に美味しいです。それにキノコや卵もありますね。",
+          "ipa": "ソースが なくても ほんとうに おいしいです。それに キノコや たまごも ありますね。",
+          "pr": "소우스가 나쿠테모 혼토우니 오이시이데스. 소레니 키노코야 타마고모 아리마스네.",
+          "tip": "〜がなくても(~가 없어도)와 それに(게다가)는 식재료나 곁들임 메뉴를 소개할 때 유용해요.",
+          "as": 62.187,
+          "ae": 68.032,
+          "blocks": [
+            {
+              "as": 62.197,
+              "ae": 63.93,
+              "en": "ソースがなくても本当に"
+            },
+            {
+              "as": 63.931,
+              "ae": 64.799,
+              "en": "美味しいです。"
+            },
+            {
+              "as": 65.607,
+              "ae": 67.992,
+              "en": "それにキノコや卵もありますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 겉보기엔 되게 수수하고 심플해 보이는데 완전 풍미 폭탄이에요. 진짜 미쳤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6327.22,
+          "e": 6339.68,
+          "text": "見た目はすごくシンプルなのに、口の中で旨味が爆発します。本当に絶品です。",
+          "ipa": "みためは すごく シンプルなのに、くちの なかで うまみが ばくはつします。ほんとうに ぜっぴんです。",
+          "pr": "미타메와 스고쿠 심푸루나노니, 쿠치노 나카데 우마미가 바쿠하츠시마스. 혼토우니 젯핀데스.",
+          "tip": "見た目(겉모습)와 〜なのに(~인데도), 絶品(일품, 최고 맛집)은 음식 리뷰 필수 어휘예요.",
+          "as": 68.859,
+          "ae": 75.904,
+          "blocks": [
+            {
+              "as": 68.869,
+              "ae": 70.922,
+              "en": "見た目はすごくシンプルなのに、"
+            },
+            {
+              "as": 71.104,
+              "ae": 73.434,
+              "en": "口の中で旨味が爆発します。"
+            },
+            {
+              "as": 74.242,
+              "ae": 75.864,
+              "en": "本当に絶品です。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "단연코 지금까지 도쿄에서 먹은 것 중에 제일 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6336.9,
+          "e": 6344.44,
+          "text": "間違いなく、これまで東京で食べた中で一番お気に入りです。",
+          "ipa": "まちがいなく、これまで とうきょうで たべた なかで いちばん おきにいりです。",
+          "pr": "마치가이나쿠, 코레마데 토우쿄우데 타베타 나카데 이치방 오키니이리데스.",
+          "tip": "間違いなく(틀림없이, 단연코)와 これまで〜た中で一番(지금까지 중 최고) 패턴을 익히세요.",
+          "as": 76.731,
+          "ae": 81.676,
+          "blocks": [
+            {
+              "as": 76.741,
+              "ae": 77.756,
+              "en": "間違いなく、"
+            },
+            {
+              "as": 77.989,
+              "ae": 80.027,
+              "en": "これまで東京で食べた中で"
+            },
+            {
+              "as": 80.038,
+              "ae": 81.636,
+              "en": "一番お気に入りです。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "간 무랑 새콤한 소스를 곁들여 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6344.1,
+          "e": 6349.94,
+          "text": "大根おろしとさっぱりしたポン酢を加えてみました。",
+          "ipa": "だいこんおろしと さっぱりした ぽんずを くわえて みました。",
+          "pr": "다이콘오로시토 삿파리시타 폰즈오 쿠와에테 미마시타.",
+          "tip": "加える(더하다, 추가하다)에 〜てみる(~해 보다)를 붙여 토핑을 곁들인 느낌을 살려요.",
+          "as": 82.515,
+          "ae": 86.085,
+          "blocks": [
+            {
+              "as": 82.525,
+              "ae": 84.396,
+              "en": "大根おろしとさっぱりした"
+            },
+            {
+              "as": 84.397,
+              "ae": 86.045,
+              "en": "ポン酢を加えてみました。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "천천히 음미하면서 먹으려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6349.24,
+          "e": 6354.8,
+          "text": "ゆっくり味わいながら食べるようにしています。",
+          "ipa": "ゆっくり あじわいながら たべる ように しています。",
+          "pr": "윳쿠리 아지와이나가라 타베루 요우니 시테 이마스.",
+          "tip": "味わう(음미하다)에 〜ながら(~하면서)와 〜ようにしている(~하려 하다)를 결합했어요.",
+          "as": 86.907,
+          "ae": 89.827,
+          "blocks": [
+            {
+              "as": 86.917,
+              "ae": 88.306,
+              "en": "ゆっくり味わいながら"
+            },
+            {
+              "as": 88.308,
+              "ae": 89.787,
+              "en": "食べるようにしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 달걀을 풀고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6352.66,
+          "e": 6356.79,
+          "text": "今、卵を溶いているところです。",
+          "ipa": "いま、たまごを といて いる ところです。",
+          "pr": "이마, 타마고오 토이테 이루 토코로데스.",
+          "tip": "달걀을 풀다는 卵を溶く(とく)라고 하며, 〜ているところ로 '마침 ~하는 중'을 나타내요.",
+          "as": 90.689,
+          "ae": 93.259,
+          "blocks": [
+            {
+              "as": 90.689,
+              "ae": 93.259,
+              "en": "今、卵を溶いているところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "패티를 푼 달걀물에 찍어 먹어 볼게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6356.09,
+          "e": 6361.23,
+          "text": "ハンバーグを溶き卵にくぐらせてみます。",
+          "ipa": "はんばーぐを ときたまごに くぐらせて みます。",
+          "pr": "함바구오 토키타마고니 쿠구라세테 미마스.",
+          "tip": "溶き卵にくぐらせる(푼 달걀에 적시다)는 일본식 함바그·스키야키에서 꼭 나오는 표현이에요.",
+          "as": 94.083,
+          "ae": 96.891,
+          "blocks": [
+            {
+              "as": 94.093,
+              "ae": 95.664,
+              "en": "ハンバーグを溶き卵に"
+            },
+            {
+              "as": 95.665,
+              "ae": 96.851,
+              "en": "くぐらせてみます。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이건 진짜 제 인생에서 먹어본 최고의 식사 중 하나일지도 몰라요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6361.78,
+          "e": 6368.61,
+          "text": "これは本当に、人生で食べた中でトップクラスの一食かもしれません。",
+          "ipa": "これは ほんとうに、じんせいで たべた なかで トップクラスの いっしょくかも しれません。",
+          "pr": "코레와 혼토우니, 진세이데 타베타 나카데 톳푸쿠라스노 잇쇼쿠카모 시레마센.",
+          "tip": "人生で〜(인생에서)와 〜かもしれません(~일지도 모른다)로 여운 있는 극찬을 표현해요.",
+          "as": 97.745,
+          "ae": 103.052,
+          "blocks": [
+            {
+              "as": 97.754,
+              "ae": 98.919,
+              "en": "これは本当に、"
+            },
+            {
+              "as": 99.165,
+              "ae": 100.657,
+              "en": "人生で食べた中で"
+            },
+            {
+              "as": 100.69,
+              "ae": 103.012,
+              "en": "トップクラスの一食かもしれません。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "과장하는 게 아니라 진짜 그 정도로 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6367.91,
+          "e": 6373.04,
+          "text": "大げさじゃなくて、本当においしいんです。",
+          "ipa": "おおげさ じゃなくて、ほんとうに おいしい んです。",
+          "pr": "오오게사 자나쿠테, 혼토오니 오이시인 데스.",
+          "tip": "'大げさ(おおげさ)'는 '과장'이라는 뜻으로, じゃなくて로 연결해 부정을 말합니다.",
+          "as": 103.913,
+          "ae": 107.058,
+          "blocks": [
+            {
+              "as": 103.922,
+              "ae": 105.138,
+              "en": "大げさじゃなくて、"
+            },
+            {
+              "as": 105.345,
+              "ae": 107.018,
+              "en": "本当においしいんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 먹은 거 좀 걸어서 소화시켜야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6370.1,
+          "e": 6374.21,
+          "text": "食べてすぐなので、歩いてカロリーを消費しなきゃ。",
+          "ipa": "たべて すぐ なので、あるいて かろりー を しょうひ しなきゃ。",
+          "pr": "타베테 스구 나노데, 아루이테 카로리오 쇼오히 시나캬.",
+          "tip": "'〜しなきゃ'는 '〜しなければならない'의 회화적 축약으로 '~해야겠다'는 뜻입니다.",
+          "as": 107.883,
+          "ae": 111.678,
+          "blocks": [
+            {
+              "as": 107.893,
+              "ae": 109.158,
+              "en": "食べてすぐなので、"
+            },
+            {
+              "as": 109.403,
+              "ae": 111.638,
+              "en": "歩いてカロリーを消費しなきゃ。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배가 완전 남산만 해졌어요. 그래도 진짜 맛있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6373.51,
+          "e": 6377.33,
+          "text": "お腹がぽっこり出ちゃいました。でも本当においしいです。",
+          "ipa": "おなか が ぽっこり でちゃいました。でも ほんとうに おいしい です。",
+          "pr": "오나카가 폿코리 데차이마시타. 데모 혼토오니 오이시이 데스.",
+          "tip": "'ぽっこり'는 배가 볼록 나온 의태어이고, '〜てしまう'의 회화형 '〜ちゃう'가 쓰였습니다.",
+          "as": 112.553,
+          "ae": 117.223,
+          "blocks": [
+            {
+              "as": 112.562,
+              "ae": 114.49,
+              "en": "お腹がぽっこり出ちゃいました。"
+            },
+            {
+              "as": 115.298,
+              "ae": 117.183,
+              "en": "でも本当においしいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 여기는 SNS에서 난리 난 이유가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6376.63,
+          "e": 6380.62,
+          "text": "本当に、ここはバズるだけの理由がありますね。",
+          "ipa": "ほんとうに、ここ は ばずる だけ の りゆう が あります ね。",
+          "pr": "혼토오니, 코코와 바즈루 다케노 리유우가 아리마스 네.",
+          "tip": "'バズる'는 SNS에서 입소문 나다, '〜だけの理由がある'는 '~할 만한 이유가 있다는 뜻입니다.",
+          "as": 118.059,
+          "ae": 121.517,
+          "blocks": [
+            {
+              "as": 118.069,
+              "ae": 120.69,
+              "en": "本当に、ここはバズるだけの理由が"
+            },
+            {
+              "as": 120.691,
+              "ae": 121.477,
+              "en": "ありますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 이 동네 마음에 들어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6379.92,
+          "e": 6380.9,
+          "text": "私たち、このエリアが気に入りました。",
+          "ipa": "わたしたち、この えりあ が きに いりました。",
+          "pr": "와타시타치, 코노 에리아가 키니 이리마시타.",
+          "tip": "'気に入る(きにいる)'는 '마음에 들다'는 핵심 동사로 여행 감상 표현에 자주 씁니다.",
+          "as": 122.355,
+          "ae": 125.375,
+          "blocks": [
+            {
+              "as": 122.355,
+              "ae": 125.375,
+              "en": "私たち、このエリアが気に入りました。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸어 다니면서 구경하기 참 좋은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6380.2,
+          "e": 6382.63,
+          "text": "ぶらぶら歩くのにちょうどいい場所ですね。",
+          "ipa": "ぶらぶら あるく のに ちょうど いい ばしょ です ね。",
+          "pr": "부라부라 아루쿠 노니 초오도 이이 바쇼 데스 네.",
+          "tip": "'ぶらぶら歩く'는 '천천히 어슬렁거리며 걷다'는 뜻의 자연스러운 산책 표현입니다.",
+          "as": 126.195,
+          "ae": 129.015,
+          "blocks": [
+            {
+              "as": 126.205,
+              "ae": 127.461,
+              "en": "ぶらぶら歩くのに"
+            },
+            {
+              "as": 127.467,
+              "ae": 128.975,
+              "en": "ちょうどいい場所ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기가 좀 트렌디하고 힙한 분위기인 것 같아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6381.93,
+          "e": 6389.36,
+          "text": "この辺りはちょっとトレンディでヒップな雰囲気ですね。",
+          "ipa": "この あたり は ちょっと とれんでぃ で ひっぷ な ふんいき です ね。",
+          "pr": "코노 아타리와 촛토 토렌디 데 힙푸 나 훈이키 데스 네.",
+          "tip": "'雰囲気(ふんいき)'는 '분위기'라는 뜻으로, 'ふいんき'가 아닌 'ふんいき' 발음에 주의하세요.",
+          "as": 129.881,
+          "ae": 133.763,
+          "blocks": [
+            {
+              "as": 129.891,
+              "ae": 132.038,
+              "en": "この辺りはちょっとトレンディで"
+            },
+            {
+              "as": 132.063,
+              "ae": 133.723,
+              "en": "ヒップな雰囲気ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신사나 아쿠아가 떠오르는 느낌이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6385.7,
+          "e": 6391.68,
+          "text": "なんだか新沙とかアクアを思い出しますね。",
+          "ipa": "なんだか しんさ とか あくあ を おもいだします ね。",
+          "pr": "난다카 신사 토카 아쿠아오 오모이다시마스 네.",
+          "tip": "'〜を思い出す(おもいだす)'는 어떤 장소를 보고 다른 곳이 떠오를 때 쓰는 표현입니다.",
+          "as": 134.595,
+          "ae": 137.528,
+          "blocks": [
+            {
+              "as": 134.605,
+              "ae": 136.376,
+              "en": "なんだか新沙とかアクアを"
+            },
+            {
+              "as": 136.377,
+              "ae": 137.488,
+              "en": "思い出しますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조용한데도 로컬 가게들이 많아서 정말 매력적이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6388.66,
+          "e": 6395.79,
+          "text": "静かだけどローカルなお店がたくさんあって、すごく素敵ですね。",
+          "ipa": "しずか だけど ろーかる な おみせ が たくさん あって、すごく すてき です ね。",
+          "pr": "시즈카 다케도 로오카루 나 오미세가 타쿠상 앗테, 스고쿠 스테키 데스 네.",
+          "tip": "'〜だけど'로 대조를 이어가고 'たくさんあって'로 가게가 많다는 점을 자연스럽게 연결합니다.",
+          "as": 138.363,
+          "ae": 143.008,
+          "blocks": [
+            {
+              "as": 138.373,
+              "ae": 140.369,
+              "en": "静かだけどローカルなお店が"
+            },
+            {
+              "as": 140.37,
+              "ae": 141.376,
+              "en": "たくさんあって、"
+            },
+            {
+              "as": 141.596,
+              "ae": 142.968,
+              "en": "すごく素敵ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "날씨가 좀 더 좋았더라면 좋았을 텐데요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.09,
+          "e": 6400.24,
+          "text": "もう少し天気が良かったらなあと思います。",
+          "ipa": "もう すこし てんき が よかったら なあ と おもいます。",
+          "pr": "모오 스코시 텐키가 요캇타라 나아 토 오모이마스.",
+          "tip": "'〜たらなあ'는 지나간 일이나 상황에 대한 아쉬움·바람을 부드럽게 나타내는 말투입니다.",
+          "as": 143.835,
+          "ae": 146.705,
+          "blocks": [
+            {
+              "as": 143.845,
+              "ae": 144.978,
+              "en": "もう少し天気が"
+            },
+            {
+              "as": 144.979,
+              "ae": 146.665,
+              "en": "良かったらなあと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "더 많이 구경할 수 있었을 텐데 아쉽네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.78,
+          "e": 6400.52,
+          "text": "もっとあちこち散策できたのになあ。",
+          "ipa": "もっと あちこち さんさく できた のに なあ。",
+          "pr": "못토 아치코치 산사쿠 데키타 노니 나아.",
+          "tip": "'〜できたのに'는 '할 수 있었는데 아쉽다'는 뉘앙스로 문미 'なあ'와 잘 어울립니다.",
+          "as": 147.531,
+          "ae": 150.051,
+          "blocks": [
+            {
+              "as": 147.531,
+              "ae": 150.051,
+              "en": "もっとあちこち散策できたのになあ。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 일본 정말 꼭 와 보세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6401.54,
+          "e": 6406.02,
+          "text": "ああ、ぜひ日本に来てくださいね。",
+          "ipa": "ああ、ぜひ にほん に きて ください ね。",
+          "pr": "아아, 제히 니혼 니 키테 쿠다사이 네.",
+          "tip": "'ぜひ 〜てください'는 '부디/꼭 ~해 주세요'라는 정중하고 따뜻한 권유 표현입니다.",
+          "as": 150.867,
+          "ae": 153.525,
+          "blocks": [
+            {
+              "as": 150.867,
+              "ae": 153.525,
+              "en": "ああ、ぜひ日本に来てくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그분들 진짜 유쾌하셨어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6405.32,
+          "e": 6409.05,
+          "text": "はい、みなさんすごく面白かったです。",
+          "ipa": "はい、みなさん すごく おもしろかった です。",
+          "pr": "하이, 미나상 스고쿠 오모시로캇타 데스.",
+          "tip": "'面白い(おもしろい)'는 '재미있다/유쾌하다'로, 과거형 '面白かったです'로 회상합니다.",
+          "as": 154.347,
+          "ae": 157.255,
+          "blocks": [
+            {
+              "as": 154.347,
+              "ae": 157.255,
+              "en": "はい、みなさんすごく面白かったです。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 정말 기분 좋은 소통이었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6408.35,
+          "e": 6411.84,
+          "text": "今のやり取り、すごく素敵でしたね。",
+          "ipa": "いま の やりとり、すごく すてき でした ね。",
+          "pr": "이마 노 야리토리, 스고쿠 스테키 데시타 네.",
+          "tip": "'やり取り(やりとり)'는 주고받는 대화나 교류를 뜻하는 매우 유용한 일상 명사입니다.",
+          "as": 158.129,
+          "ae": 160.911,
+          "blocks": [
+            {
+              "as": 158.139,
+              "ae": 159.179,
+              "en": "今のやり取り、"
+            },
+            {
+              "as": 159.361,
+              "ae": 160.871,
+              "en": "すごく素敵でしたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사람이 꽉 찼네요. 지금 저희 친구 KJ랑 같이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6414.1,
+          "e": 6430.45,
+          "text": "混んでますね。今、友達のKJと一緒にいます。",
+          "ipa": "こんでます ね。いま、ともだち の けーじぇー と いっしょ に います。",
+          "pr": "콘데마스 네. 이마, 토모다치 노 케이제이 토 잇쇼 니 이마스.",
+          "tip": "'混む(こむ)'는 장소가 붐빈다는 동사이며 '〜と一緒(いっしょ)にいる'는 함께 있다는 뜻입니다.",
+          "as": 161.789,
+          "ae": 166.597,
+          "blocks": [
+            {
+              "as": 161.799,
+              "ae": 163.939,
+              "en": "混んでますね。今、"
+            },
+            {
+              "as": 164.197,
+              "ae": 166.557,
+              "en": "友達のKJと一緒にいます。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리포니아에서 처음 만났는데 지금 도쿄에서 다시 만나서 현지 최고 맛집 바들을 다 소개해 주고 있어요. 안녕하세요. 건배!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6429.75,
+          "e": 6441.8,
+          "text": "カリフォルニアで初めて会って、今東京で再会して地元の最高のバーを案内してくれてます。どうも。乾杯！",
+          "ipa": "かりふぉるにあ で はじめて あって、いま とうきょう で さいかい して じもと の さいこう の ばー を あんない して くれてます。どうも。かんぱい！",
+          "pr": "카리포루니아 데 하지메테 앗테, 이마 토오쿄오 데 사이카이 시테 지모토 노 사이코오 노 바아오 안나이 시테 쿠레테마스. 도오모. 칸파이!",
+          "tip": "'案内(あんない)してくれる'는 상대방이 고맙게 나를 안내해 준다는 수혜 표현입니다.",
+          "as": 167.477,
+          "ae": 177.285,
+          "blocks": [
+            {
+              "as": 167.487,
+              "ae": 169.39,
+              "en": "カリフォルニアで初めて会って、"
+            },
+            {
+              "as": 169.535,
+              "ae": 172.758,
+              "en": "今東京で再会して地元の最高のバーを"
+            },
+            {
+              "as": 172.759,
+              "ae": 177.245,
+              "en": "案内してくれてます。どうも。乾杯！"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그게 그렇게 먹기 흔치 않은 음식인 줄 몰랐어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6445.38,
+          "e": 6453.8,
+          "text": "それがそんなに珍しい食べ物だとは知りませんでした。",
+          "ipa": "それ が そんなに めずらしい たべもの だ とは しりません でした。",
+          "pr": "소레가 손나니 메즈라시이 타베모노 다 토와 시리마센 데시타.",
+          "tip": "'珍しい(めずらしい)'는 '드물다/희귀하다', '〜とは知らなかった'는 '~인 줄 몰랐다'입니다.",
+          "as": 178.107,
+          "ae": 181.915,
+          "blocks": [
+            {
+              "as": 178.117,
+              "ae": 180.68,
+              "en": "それがそんなに珍しい食べ物だとは"
+            },
+            {
+              "as": 180.685,
+              "ae": 181.875,
+              "en": "知りませんでした。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "해 본 적 없는데… 완전 별난 유튜버 느낌 아시죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6449.86,
+          "e": 6463.56,
+          "text": "食べたことないんですが…ちょっとクレイジーなユーチューバーって感じですよね。",
+          "ipa": "たべた こと ない んです が…ちょっと くれいじー な ゆーちゅーばー って かんじ です よ ね。",
+          "pr": "타베타 코토 나인데스 가… 촛토 쿠레이지이 나 유우추우바아 앗테 칸지 데스 요 네.",
+          "tip": "'〜って感じ'는 '~라는 느낌'이라는 뜻으로 가볍게 묘사할 때 자주 쓰는 회화 표현입니다.",
+          "as": 182.739,
+          "ae": 187.809,
+          "blocks": [
+            {
+              "as": 182.749,
+              "ae": 184.982,
+              "en": "食べたことないんですが…ちょっと"
+            },
+            {
+              "as": 184.983,
+              "ae": 187.769,
+              "en": "クレイジーなユーチューバーって感じですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "두부라니. 와, 이건 진짜 차원이 다르네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6459.86,
+          "e": 6468.21,
+          "text": "豆腐ですか。おお、これはレベルが違いますね。",
+          "ipa": "とうふ です か。おお、これ は れべる が ちがいます ね。",
+          "pr": "토오후 데스 카. 오오, 코레와 레베루가 치가이마스 네.",
+          "tip": "'レベルが違う'는 '수준/차원이 다르다'는 뜻으로 감탄할 때 그대로 쓸 수 있습니다.",
+          "as": 188.643,
+          "ae": 192.801,
+          "blocks": [
+            {
+              "as": 188.653,
+              "ae": 190.806,
+              "en": "豆腐ですか。おお、"
+            },
+            {
+              "as": 190.876,
+              "ae": 192.761,
+              "en": "これはレベルが違いますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "아, 얘 최근에 산낙지도 먹어 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6467.51,
+          "e": 6474.55,
+          "text": "あ、彼女、最近サンナクチ（生きたタコ）も食べたんですよ。",
+          "ipa": "あ、かのじょ、さいきん さんなくち（いきた たこ）も たべた んです よ。",
+          "pr": "아, 카노조, 사이킨 산나쿠치(이키타 타코)모 타베탄 데스 요.",
+          "tip": "'生きたタコ'는 살아 있는 문어·낙지를 뜻하며, 말 끝에 '〜んですよ'로 설명을 강조합니다.",
+          "as": 193.61,
+          "ae": 198.305,
+          "blocks": [
+            {
+              "as": 193.62,
+              "ae": 196.973,
+              "en": "あ、彼女、最近サンナクチ（生きた"
+            },
+            {
+              "as": 196.973,
+              "ae": 198.265,
+              "en": "タコ）も食べたんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 먹었어요. 진짜 재밌는 경험이었죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6469.78,
+          "e": 6479.79,
+          "text": "はい、食べました。すごく楽しかったです。",
+          "ipa": "はい、たべました。すごく たのしかった です。",
+          "pr": "하이, 타베마시타. 스고쿠 타노시캇타 데스.",
+          "tip": "앞 사람의 말에 맞춰 동사를 반복해 'はい、食べました'라고 대답하는 것이 자연스럽습니다.",
+          "as": 199.035,
+          "ae": 202.98,
+          "blocks": [
+            {
+              "as": 199.045,
+              "ae": 200.485,
+              "en": "はい、食べました。"
+            },
+            {
+              "as": 201.293,
+              "ae": 202.94,
+              "en": "すごく楽しかったです。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly2_37_zh.mp3",
+      "audioDuration": 158.4,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "인사해 봐. 누가 간식을 꺼내니까 바로 가버렸네.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6259.78,
+          "e": 6269.36,
+          "text": "打个招呼吧。有人拿出零食，它就跑过去了。",
+          "ipa": "Dǎ ge zhāohu ba. Yǒurén ná chū língshí, tā jiù pǎo guòqù le.",
+          "pr": "다 거 자오후 바. 여우런 나 추 링스, 타 지우 파오 궈취 러.",
+          "tip": "打个招呼(인사하다)와 拿出(꺼내다)는 일상 브이로그에서 자주 쓰는 표현이에요.",
+          "as": 0.05,
+          "ae": 4.232,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.15,
+              "en": "打个招呼吧。"
+            },
+            {
+              "as": 1.633,
+              "ae": 2.925,
+              "en": "有人拿出零食，"
+            },
+            {
+              "as": 3.02,
+              "ae": 4.192,
+              "en": "它就跑过去了。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 너무 재밌었다.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6264.98,
+          "e": 6268.35,
+          "text": "真是太好玩了。",
+          "ipa": "Zhēn shì tài hǎowán le.",
+          "pr": "전 스 타이 하오완 러.",
+          "tip": "真是太~了는 감정을 강조해 '정말 너무 ~하다'라고 감탄할 때 자주 써요.",
+          "as": 4.73,
+          "ae": 6.1,
+          "blocks": [
+            {
+              "as": 4.73,
+              "ae": 6.1,
+              "en": "真是太好玩了。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 충전 제대로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6267.65,
+          "e": 6271.68,
+          "text": "吸狗吸了个够，太治愈了。",
+          "ipa": "Xī gǒu xī le ge gòu, tài zhìyù le.",
+          "pr": "시 거우 시 러 거 거우, 타이 즈위 러.",
+          "tip": "吸狗(강아지를 보며 힐링하다)와 ~了个够(실컷 ~하다)는 젊은 층이 즐겨 쓰는 표현이에요.",
+          "as": 6.602,
+          "ae": 8.972,
+          "blocks": [
+            {
+              "as": 6.612,
+              "ae": 7.789,
+              "en": "吸狗吸了个够，"
+            },
+            {
+              "as": 7.947,
+              "ae": 8.932,
+              "en": "太治愈了。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "유일한 문제는 다 집으로 데려가고 싶다는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6268.66,
+          "e": 6274.48,
+          "text": "唯一的问题就是，我真想把它们全都带回家。",
+          "ipa": "Wéiyī de wèntí jiùshì, wǒ zhēn xiǎng bǎ tāmen quándōu dài huíjiā.",
+          "pr": "웨이이 더 원티 지우쓰, 워 전 샹 바 타먼 취앤더우 따이 후이지아.",
+          "tip": "把~带回家는 '대상을 집으로 데려가다'라는 뜻의 把자문 필수 여행·일상 패턴이에요.",
+          "as": 9.458,
+          "ae": 13.441,
+          "blocks": [
+            {
+              "as": 9.468,
+              "ae": 10.833,
+              "en": "唯一的问题就是，"
+            },
+            {
+              "as": 11.028,
+              "ae": 13.4,
+              "en": "我真想把它们全都带回家。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "강아지 진짜 너무 키우고 싶다. 언젠가는 꼭.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6273.78,
+          "e": 6279.24,
+          "text": "好想养一只狗啊。也许以后会有机会吧。",
+          "ipa": "Hǎo xiǎng yǎng yī zhī gǒu a. Yěxǔ yǐhòu huì yǒu jīhuì ba.",
+          "pr": "하오 샹 양 이 즈 거우 아. 예쉬 이허우 후이 여우 지후이 바.",
+          "tip": "반려동물을 키우다는 养(yǎng)을 쓰며, 한 마리 양사는 只(zhī)를 사용해요.",
+          "as": 13.946,
+          "ae": 17.691,
+          "blocks": [
+            {
+              "as": 13.956,
+              "ae": 15.371,
+              "en": "好想养一只狗啊。"
+            },
+            {
+              "as": 15.854,
+              "ae": 17.651,
+              "en": "也许以后会有机会吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이틀 전쯤에 예약을 해둬서 엄청 기대됐거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6280.26,
+          "e": 6285.81,
+          "text": "大概两天前就订好位子了，所以一直很期待。",
+          "ipa": "Dàgài liǎng tiān qián jiù dìnghǎo wèizi le, suǒyǐ yīzhí hěn qīdài.",
+          "pr": "따가이 량 티앤 치앤 지우 띵하오 웨이즈 러, 쑤어이 이즈 헌 치다이.",
+          "tip": "订位子(자리를 예약하다)와 期待(기대하다)는 인기 맛집 방문 시 자주 쓰여요.",
+          "as": 18.194,
+          "ae": 22.039,
+          "blocks": [
+            {
+              "as": 18.204,
+              "ae": 20.319,
+              "en": "大概两天前就订好位子了，"
+            },
+            {
+              "as": 20.552,
+              "ae": 21.999,
+              "en": "所以一直很期待。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 시부야 지점은 아예 예약이 꽉 차 있더라고요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6285.11,
+          "e": 6287.76,
+          "text": "对啊。涩谷那家好像已经完全订满了。",
+          "ipa": "Duì a. Sègǔ nà jiā hǎoxiàng yǐjīng wánquán dìngmǎn le.",
+          "pr": "뚜이 아. 써구 나 지아 하오샹 이징 완취앤 띵만 러.",
+          "tip": "시부야는 涩谷(Sègǔ)라고 하며, 订满(예약이 다 차다)은 매장 예약 시 필수 단어예요.",
+          "as": 22.538,
+          "ae": 26.333,
+          "blocks": [
+            {
+              "as": 22.538,
+              "ae": 26.333,
+              "en": "对啊。涩谷那家好像已经完全订满了。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거긴 예약 잡는 게 거의 불가능에 가깝다고 들었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6287.06,
+          "e": 6289.54,
+          "text": "听说那边几乎根本订不到位置。",
+          "ipa": "Tīngshuō nàbiān jīhū gēnběn dìngbudào wèizhi.",
+          "pr": "팅슈어 나비앤 지후 건번 띵부따오 웨이즈.",
+          "tip": "订不到(예약할 수 없다)처럼 '동사+不到'는 상황이 안 되어 성사되지 않음을 나타내요.",
+          "as": 26.834,
+          "ae": 29.442,
+          "blocks": [
+            {
+              "as": 26.834,
+              "ae": 29.442,
+              "en": "听说那边几乎根本订不到位置。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우와, 그럼 예약 없이 현장 웨이팅으로 오신 거예요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6288.84,
+          "e": 6292.96,
+          "text": "哇，那你是没预约直接过来排队的吗？",
+          "ipa": "Wa, nà nǐ shì méi yùyuē zhíjiē guòlái páiduì de ma?",
+          "pr": "와, 나 니 스 메이 위위에 즈지에 궈라이 파이뚜이 더 마?",
+          "tip": "没预约(예약 없이) 直接过来(바로 오다)는 워크인 상황을 자연스럽게 묻는 표현이에요.",
+          "as": 29.954,
+          "ae": 33.374,
+          "blocks": [
+            {
+              "as": 29.964,
+              "ae": 32.16,
+              "en": "哇，那你是没预约直接"
+            },
+            {
+              "as": 32.161,
+              "ae": 33.334,
+              "en": "过来排队的吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "엄청 운이 좋네요. 저도 그렇게 생각해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6291.46,
+          "e": 6295.48,
+          "text": "运气真好啊。我也这么觉得。",
+          "ipa": "Yùnqì zhēn hǎo a. Wǒ yě zhème juéde.",
+          "pr": "윈치 전 하오 아. 워 예 저머 쥐에더.",
+          "tip": "我也这么觉得(나도 그렇게 생각해)는 일상 회화에서 맞장구칠 때 아주 자주 쓰여요.",
+          "as": 33.866,
+          "ae": 36.724,
+          "blocks": [
+            {
+              "as": 33.876,
+              "ae": 35.029,
+              "en": "运气真好啊。"
+            },
+            {
+              "as": 35.511,
+              "ae": 36.684,
+              "en": "我也这么觉得。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 첫 입은 소스나 양념 없이 그대로 먹어보라고 하더라고요. 헐, 이게 뭐야? 육즙이 엄청나요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6294.78,
+          "e": 6319.22,
+          "text": "嗯。店家说第一口最好不加任何酱汁或调料直接吃。天哪，怎么这么好吃？肉汁太足了。",
+          "ipa": "Ǹg. Diànjiā shuō dì-yī kǒu zuìhǎo bù jiā rènhé jiàngzhī huò tiáoliào zhíjiē chī. Tiānna, zěnme zhème hǎochī? Ròuzhī tài zú le.",
+          "pr": "응. 띠앤지아 슈어 띠이 커우 쭈이하오 부 지아 런허 짱즈 후어 탸오랴오 즈지에 츠. 티앤나, 전머 저머 하오츠? 러우즈 타이 주 러.",
+          "tip": "不加任何调料(어떤 양념도 넣지 않고)와 肉汁太足了(육즙이 엄청나다)로 먹방을 표현해요.",
+          "as": 37.25,
+          "ae": 46.62,
+          "blocks": [
+            {
+              "as": 37.26,
+              "ae": 40.249,
+              "en": "嗯。店家说第一口最好不加"
+            },
+            {
+              "as": 40.251,
+              "ae": 43.587,
+              "en": "任何酱汁或调料直接吃。天哪，"
+            },
+            {
+              "as": 43.758,
+              "ae": 44.825,
+              "en": "怎么这么好吃？"
+            },
+            {
+              "as": 45.32,
+              "ae": 46.58,
+              "en": "肉汁太足了。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "풍미도 진짜 대박이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6318.52,
+          "e": 6320.0,
+          "text": "而且香味也特别浓郁。",
+          "ipa": "Érqiě xiāngwèi yě tèbié nóngyù.",
+          "pr": "얼치에 샹웨이 예 터비에 농위.",
+          "tip": "香味浓郁(향과 풍미가 진하다)는 음식의 깊은 맛을 칭찬할 때 자주 쓰는 표현이에요.",
+          "as": 47.114,
+          "ae": 49.259,
+          "blocks": [
+            {
+              "as": 47.114,
+              "ae": 49.259,
+              "en": "而且香味也特别浓郁。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아무 소스도 안 찍었는데도요. 그리고 버섯이랑 달걀도 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6319.3,
+          "e": 6325.0,
+          "text": "就算不加任何酱汁也超香。还有蘑菇和鸡蛋呢。",
+          "ipa": "Jiùsuàn bù jiā rènhé jiàngzhī yě chāo xiāng. Hái yǒu mógu hé jīdàn ne.",
+          "pr": "지우쑤앤 부 지아 런허 짱즈 예 차오 샹. 하이 여우 모구 허 지단 너.",
+          "tip": "就算不加~(설령 ~를 넣지 않아도)와 还有~(게다가 ~도 있다)로 음식 구성을 자연스럽게 말해요.",
+          "as": 49.778,
+          "ae": 54.436,
+          "blocks": [
+            {
+              "as": 49.788,
+              "ae": 52.303,
+              "en": "就算不加任何酱汁也超香。"
+            },
+            {
+              "as": 52.773,
+              "ae": 54.396,
+              "en": "还有蘑菇和鸡蛋呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 겉보기엔 되게 수수하고 심플해 보이는데 완전 풍미 폭탄이에요. 진짜 미쳤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6327.22,
+          "e": 6339.68,
+          "text": "天哪，看着这么朴素简单，吃起来简直是味道大爆发。真的太绝了。",
+          "ipa": "Tiānna, kànzhe zhème pǔsù jiǎndān, chī qǐlái jiǎnzhí shì wèidào dà bàofā. Zhēn de tài jué le.",
+          "pr": "티앤나, 칸저 저머 푸쑤 지앤단, 츠 치라이 지앤즈 스 웨이따오 따 빠오파. 전 더 타이 쥐에 러.",
+          "tip": "看着~(보기에는 ~)와 吃起来~(먹어보니 ~)를 대비해 겉과 다른 반전 맛을 표현해요.",
+          "as": 54.938,
+          "ae": 61.208,
+          "blocks": [
+            {
+              "as": 54.948,
+              "ae": 57.151,
+              "en": "天哪，看着这么朴素简单，"
+            },
+            {
+              "as": 57.321,
+              "ae": 59.526,
+              "en": "吃起来简直是味道大爆发。"
+            },
+            {
+              "as": 60.008,
+              "ae": 61.168,
+              "en": "真的太绝了。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "단연코 지금까지 도쿄에서 먹은 것 중에 제일 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6336.9,
+          "e": 6344.44,
+          "text": "毫无疑问，这是我目前为止在东京吃过最喜欢的一顿。",
+          "ipa": "Háowú yíwèn, zhè shì wǒ mùqián wéizhǐ zài Dōngjīng chīguò zuì xǐhuan de yī dùn.",
+          "pr": "하오우 이원, 저 스 워 무치앤 웨이즈 짜이 똥징 츠궈 쭈이 시환 더 이 둔.",
+          "tip": "毫无疑问(의심할 여지 없이)와 目前为止(지금까지)로 최고의 경험을 강조할 수 있어요.",
+          "as": 61.706,
+          "ae": 66.276,
+          "blocks": [
+            {
+              "as": 61.716,
+              "ae": 62.556,
+              "en": "毫无疑问，"
+            },
+            {
+              "as": 62.851,
+              "ae": 64.799,
+              "en": "这是我目前为止在东京"
+            },
+            {
+              "as": 64.8,
+              "ae": 66.236,
+              "en": "吃过最喜欢的一顿。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "간 무랑 새콤한 소스를 곁들여 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6344.1,
+          "e": 6349.94,
+          "text": "我又加了萝卜泥和酸甜清爽的酱汁。",
+          "ipa": "Wǒ yòu jiā le luóboní hé suāntián qīngshuǎng de jiàngzhī.",
+          "pr": "워 여우 지아 러 루어보니 허 쑤앤티앤 칭솽 더 짱즈.",
+          "tip": "萝卜泥(갈아 만든 무, 무즙)와 清爽(상큼하고 깔끔한)은 일식 고기 요리에서 자주 써요.",
+          "as": 66.77,
+          "ae": 69.903,
+          "blocks": [
+            {
+              "as": 66.78,
+              "ae": 68.338,
+              "en": "我又加了萝卜泥和"
+            },
+            {
+              "as": 68.339,
+              "ae": 69.862,
+              "en": "酸甜清爽的酱汁。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "천천히 음미하면서 먹으려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6349.24,
+          "e": 6354.8,
+          "text": "我在尽量慢慢吃，好好品尝它的味道。",
+          "ipa": "Wǒ zài jǐnliàng mànmàn chī, hǎohǎo pǐncháng tā de wèidào.",
+          "pr": "워 짜이 진량 만만 츠, 하오하오 핀창 타 더 웨이따오.",
+          "tip": "尽量(최대한, 가급적)과 品尝(음미하다, 맛보다)는 미식 브이로그의 핵심 단어예요.",
+          "as": 70.394,
+          "ae": 73.714,
+          "blocks": [
+            {
+              "as": 70.404,
+              "ae": 71.894,
+              "en": "我在尽量慢慢吃，"
+            },
+            {
+              "as": 72.101,
+              "ae": 73.674,
+              "en": "好好品尝它的味道。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 달걀을 풀고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6352.66,
+          "e": 6356.79,
+          "text": "我现在正在打鸡蛋。",
+          "ipa": "Wǒ xiànzài zhèngzài dǎ jīdàn.",
+          "pr": "워 시앤짜이 정짜이 다 지단.",
+          "tip": "달걀을 풀거나 저을 때는 打鸡蛋(dǎ jīdàn) 또는 搅鸡蛋(jiǎo jīdàn)을 써요.",
+          "as": 74.234,
+          "ae": 75.979,
+          "blocks": [
+            {
+              "as": 74.234,
+              "ae": 75.979,
+              "en": "我现在正在打鸡蛋。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "패티를 푼 달걀물에 찍어 먹어 볼게요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6356.09,
+          "e": 6361.23,
+          "text": "把肉饼蘸进蛋液里尝尝。",
+          "ipa": "Bǎ ròubǐng zhànjìn dànyè lǐ chángchang.",
+          "pr": "바 러우빙 잔진 딴예 리 창창.",
+          "tip": "蘸(zhàn)은 '소스에 찍다/담그다'라는 뜻이고, 蛋液(dànyè)는 '푼 달걀물'을 말해요.",
+          "as": 76.49,
+          "ae": 78.748,
+          "blocks": [
+            {
+              "as": 76.49,
+              "ae": 78.748,
+              "en": "把肉饼蘸进蛋液里尝尝。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이건 진짜 제 인생에서 먹어본 최고의 식사 중 하나일지도 몰라요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6361.78,
+          "e": 6368.61,
+          "text": "这可能是我这辈子吃过最棒的几顿饭之一了。",
+          "ipa": "Zhè kěnéng shì wǒ zhè bèizi chīguò zuì bàng de jǐ dùn fàn zhī yī le.",
+          "pr": "저 커넝 스 워 저 베이즈 츠궈 쭈이 빵 더 지 둔 판 즈 이 러.",
+          "tip": "这辈子(평생, 이번 생에)와 ~之一(~중의 하나)는 인생 맛집을 극찬할 때 완벽한 조합이에요.",
+          "as": 79.274,
+          "ae": 82.894,
+          "blocks": [
+            {
+              "as": 79.284,
+              "ae": 81.235,
+              "en": "这可能是我这辈子吃过"
+            },
+            {
+              "as": 81.238,
+              "ae": 82.854,
+              "en": "最棒的几顿饭之一了。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "과장하는 게 아니라 진짜 그 정도로 맛있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6367.91,
+          "e": 6373.04,
+          "text": "真不是我夸张，是真的那么好吃。",
+          "ipa": "zhēn bú shì wǒ kuāzhāng, shì zhēn de nàme hǎochī.",
+          "pr": "전 부 스 워 콰장, 스 전 더 너머 하오츠.",
+          "tip": "'不是…夸张'은 '과장이 아니다', '那么好吃'은 '그 정도로 맛있다'는 구어 강조입니다.",
+          "as": 83.402,
+          "ae": 86.147,
+          "blocks": [
+            {
+              "as": 83.412,
+              "ae": 84.627,
+              "en": "真不是我夸张，"
+            },
+            {
+              "as": 84.797,
+              "ae": 86.107,
+              "en": "是真的那么好吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 먹은 거 좀 걸어서 소화시켜야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6370.1,
+          "e": 6374.21,
+          "text": "我得走一走消消食。",
+          "ipa": "wǒ děi zǒu yi zǒu xiāo xiao shí.",
+          "pr": "워 데이 저우 이 저우 샤오 샤오 스.",
+          "tip": "'消食(xiāoshí)'는 음식을 소화시키다는 뜻이며 V一V 중첩으로 가벼운 동작을 나타냅니다.",
+          "as": 86.666,
+          "ae": 88.424,
+          "blocks": [
+            {
+              "as": 86.666,
+              "ae": 88.424,
+              "en": "我得走一走消消食。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배가 완전 남산만 해졌어요. 그래도 진짜 맛있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6373.51,
+          "e": 6377.33,
+          "text": "吃得肚子都鼓起来了。不过真的好好吃。",
+          "ipa": "chī de dùzi dōu gǔ qǐlái le. búguò zhēn de hǎo hǎochī.",
+          "pr": "츠 더 두즈 떠우 구 치라이 러. 부궈 전 더 하오 하오츠.",
+          "tip": "'吃得…'은 정도보어로 먹은 결과를 말하며 '鼓起来'는 배가 볼록해졌다는 표현입니다.",
+          "as": 88.946,
+          "ae": 92.616,
+          "blocks": [
+            {
+              "as": 88.956,
+              "ae": 90.659,
+              "en": "吃得肚子都鼓起来了。"
+            },
+            {
+              "as": 91.129,
+              "ae": 92.576,
+              "en": "不过真的好好吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진짜 여기는 SNS에서 난리 난 이유가 있네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6376.63,
+          "e": 6380.62,
+          "text": "说真的，这家店会火是有原因的。",
+          "ipa": "shuō zhēn de, zhè jiā diàn huì huǒ shì yǒu yuányīn de.",
+          "pr": "숴 전 더, 저 쟈 뎬 후이 훠 스 여우 위안인 더.",
+          "tip": "'会火'는 '인기가 많아지다/뜨다'는 뜻이고 '是有原因的'는 이유를 강조하는 구문입니다.",
+          "as": 93.122,
+          "ae": 96.317,
+          "blocks": [
+            {
+              "as": 93.122,
+              "ae": 96.317,
+              "en": "说真的，这家店会火是有原因的。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 이 동네 마음에 들어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6379.92,
+          "e": 6380.9,
+          "text": "我们很喜欢这一带。",
+          "ipa": "wǒmen hěn xǐhuan zhè yídài.",
+          "pr": "워먼 헌 시환 저 이다이.",
+          "tip": "'这一带(zhè yídài)'는 '이 일대/이 동네'라는 뜻으로 장소를 자연스럽게 가리킵니다.",
+          "as": 96.818,
+          "ae": 98.313,
+          "blocks": [
+            {
+              "as": 96.818,
+              "ae": 98.313,
+              "en": "我们很喜欢这一带。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸어 다니면서 구경하기 참 좋은 곳이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6380.2,
+          "e": 6382.63,
+          "text": "这里挺适合散步逛逛的。",
+          "ipa": "zhèlǐ tǐng shìhé sànbù guàngguang de.",
+          "pr": "저리 팅 스허 싼부 광광 더.",
+          "tip": "'适合…(shìhé)'는 '~하기 알맞다', '逛逛'은 가볍게 구경하며 거닌다는 뜻입니다.",
+          "as": 98.81,
+          "ae": 100.905,
+          "blocks": [
+            {
+              "as": 98.81,
+              "ae": 100.905,
+              "en": "这里挺适合散步逛逛的。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기가 좀 트렌디하고 힙한 분위기인 것 같아요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6381.93,
+          "e": 6389.36,
+          "text": "感觉这一片儿挺潮、挺文艺的。",
+          "ipa": "gǎnjué zhè yípiànr tǐng cháo, tǐng wényì de.",
+          "pr": "간쥐에 저 이뺸얼 팅 차오, 팅 원이 더.",
+          "tip": "'潮(cháo)'는 '트렌디하고 힙하다', '文艺(wényì)'는 '감성적·힙스터풍이다'라는 뜻입니다.",
+          "as": 101.402,
+          "ae": 103.984,
+          "blocks": [
+            {
+              "as": 101.412,
+              "ae": 102.889,
+              "en": "感觉这一片儿挺潮、"
+            },
+            {
+              "as": 102.984,
+              "ae": 103.945,
+              "en": "挺文艺的。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신사나 아쿠아가 떠오르는 느낌이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6385.7,
+          "e": 6391.68,
+          "text": "让我想起新沙或者Aqua那边。",
+          "ipa": "ràng wǒ xiǎngqǐ Xīnshā huòzhě Aqua nàbiān.",
+          "pr": "랑 워 샹치 신사 훠저 아쿠아 나볜.",
+          "tip": "'让我想起…'은 '나로 하여금 ~를 떠올리게 하다'로 영어 Reminds me of와 짝을 이룹니다.",
+          "as": 104.498,
+          "ae": 107.118,
+          "blocks": [
+            {
+              "as": 104.508,
+              "ae": 106.204,
+              "en": "让我想起新沙或者"
+            },
+            {
+              "as": 106.205,
+              "ae": 107.078,
+              "en": "Aqua那边。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조용한데도 로컬 가게들이 많아서 정말 매력적이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6388.66,
+          "e": 6395.79,
+          "text": "这里挺安静的，但有很多本地小店，特别酷。",
+          "ipa": "zhèlǐ tǐng ānjìng de, dàn yǒu hěn duō běndì xiǎodiàn, tèbié kù.",
+          "pr": "저리 팅 안징 더, 단 여우 헌 둬 번디 샤오뎬, 터비에 쿠.",
+          "tip": "'本地小店'은 '로컬 가게들'을 뜻하고 '特别酷'는 젊은 세대의 '정말 쿨하다'는 감탄입니다.",
+          "as": 107.642,
+          "ae": 111.537,
+          "blocks": [
+            {
+              "as": 107.652,
+              "ae": 108.842,
+              "en": "这里挺安静的，"
+            },
+            {
+              "as": 109.075,
+              "ae": 111.497,
+              "en": "但有很多本地小店，特别酷。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "날씨가 좀 더 좋았더라면 좋았을 텐데요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.09,
+          "e": 6400.24,
+          "text": "真希望当时天气能好一点。",
+          "ipa": "zhēn xīwàng dāngshí tiānqì néng hǎo yìdiǎn.",
+          "pr": "전 시왕 당스 톈치 넝 하오 이뎬.",
+          "tip": "'真希望…'은 '정말 ~했으면 좋았을 텐데'라는 아쉬움이나 바람을 표현할 때 씁니다.",
+          "as": 112.034,
+          "ae": 114.304,
+          "blocks": [
+            {
+              "as": 112.034,
+              "ae": 114.304,
+              "en": "真希望当时天气能好一点。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "더 많이 구경할 수 있었을 텐데 아쉽네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6395.78,
+          "e": 6400.52,
+          "text": "本来还能再多逛逛的。",
+          "ipa": "běnlái hái néng zài duō guàngguang de.",
+          "pr": "번라이 하이 넝 짜이 둬 광광 더.",
+          "tip": "'本来…的'는 '원래는 ~할 수 있었는데'라는 과거의 아쉬움을 자연스럽게 드러냅니다.",
+          "as": 114.818,
+          "ae": 116.838,
+          "blocks": [
+            {
+              "as": 114.818,
+              "ae": 116.838,
+              "en": "本来还能再多逛逛的。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 일본 정말 꼭 와 보세요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6401.54,
+          "e": 6406.02,
+          "text": "啊，一定要来日本玩呀。",
+          "ipa": "a, yídìng yào lái Rìběn wán ya.",
+          "pr": "아, 이딩 야오 라이 르번 완 야.",
+          "tip": "'一定要…呀'는 친근하게 '꼭 ~하세요'라고 권할 때 쓰는 자연스러운 구어체입니다.",
+          "as": 117.338,
+          "ae": 119.496,
+          "blocks": [
+            {
+              "as": 117.338,
+              "ae": 119.496,
+              "en": "啊，一定要来日本玩呀。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그분들 진짜 유쾌하셨어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6405.32,
+          "e": 6409.05,
+          "text": "是啊，他们人挺搞笑的。",
+          "ipa": "shì a, tāmen rén tǐng gǎoxiào de.",
+          "pr": "스 아, 타먼 런 팅 가오샤오 더.",
+          "tip": "'搞笑(gǎoxiào)'는 '웃기고 유쾌하다'는 뜻으로 사람 성격을 말할 때 '人挺…'을 씁니다.",
+          "as": 120.002,
+          "ae": 122.147,
+          "blocks": [
+            {
+              "as": 120.002,
+              "ae": 122.147,
+              "en": "是啊，他们人挺搞笑的。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 정말 기분 좋은 소통이었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6408.35,
+          "e": 6411.84,
+          "text": "刚才那段互动真的挺有意思的。",
+          "ipa": "gāngcái nà duàn hùdòng zhēn de tǐng yǒuyìsi de.",
+          "pr": "강차이 나 돤 후동 전 더 팅 여우이스 더.",
+          "tip": "'互动(hùdòng)'은 '소통/교류'라는 뜻으로 브이로그에서 현지인과의 만남에 자주 씁니다.",
+          "as": 122.642,
+          "ae": 125.212,
+          "blocks": [
+            {
+              "as": 122.642,
+              "ae": 125.212,
+              "en": "刚才那段互动真的挺有意思的。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사람이 꽉 찼네요. 지금 저희 친구 KJ랑 같이 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6414.1,
+          "e": 6430.45,
+          "text": "人挤爆了。我们现在跟朋友KJ在一起。",
+          "ipa": "rén jǐ bào le. wǒmen xiànzài gēn péngyou KJ zài yìqǐ.",
+          "pr": "런 지 바오 러. 워먼 셴짜이 건 펑여우 케이제이 짜이 이치.",
+          "tip": "'挤爆了(jǐbào le)'는 사람이 터질 듯이 많다는 구어 표현이고 '跟…在一起'는 동행 표현입니다.",
+          "as": 125.714,
+          "ae": 129.697,
+          "blocks": [
+            {
+              "as": 125.724,
+              "ae": 126.689,
+              "en": "人挤爆了。"
+            },
+            {
+              "as": 127.172,
+              "ae": 129.657,
+              "en": "我们现在跟朋友KJ在一起。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "캘리포니아에서 처음 만났는데 지금 도쿄에서 다시 만나서 현지 최고 맛집 바들을 다 소개해 주고 있어요. 안녕하세요. 건배!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6429.75,
+          "e": 6441.8,
+          "text": "我们最初是在加州认识他的，现在在东京又碰上了，他正带我们去当地最棒的酒吧。嗨大家好。干杯！",
+          "ipa": "wǒmen zuìchū shì zài Jiāzhōu rènshi tā de, xiànzài zài Dōngjīng yòu pèngshàng le, tā zhèng dài wǒmen qù dāngdì zuì bàng de jiǔbā. hēi dàjiā hǎo. gānbēi!",
+          "pr": "워먼 쭈이추 스 짜이 쟈저우 런스 타 더, 셴짜이 짜이 둥징 여우 펑상 러, 타 정 다이 워먼 취 당디 쭈이 방 더 지우바. 헤이 다쟈 하오. 간베이!",
+          "tip": "'最初是在…认识的'는 처음 만난 곳을 강조하는 是…的 구문이고 '碰上'은 우연히/반갑게 마주치다입니다.",
+          "as": 130.178,
+          "ae": 139.923,
+          "blocks": [
+            {
+              "as": 130.188,
+              "ae": 132.541,
+              "en": "我们最初是在加州认识他的，"
+            },
+            {
+              "as": 132.823,
+              "ae": 134.616,
+              "en": "现在在东京又碰上了，"
+            },
+            {
+              "as": 134.886,
+              "ae": 137.178,
+              "en": "他正带我们去当地最棒的酒吧。"
+            },
+            {
+              "as": 137.673,
+              "ae": 139.883,
+              "en": "嗨大家好。干杯！"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그게 그렇게 먹기 흔치 않은 음식인 줄 몰랐어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6445.38,
+          "e": 6453.8,
+          "text": "我都不知道这东西这么少见。",
+          "ipa": "wǒ dōu bù zhīdào zhè dōngxi zhème shǎojiàn.",
+          "pr": "워 떠우 부 즈다오 저 둥시 저머 샤오졘.",
+          "tip": "'都不知道'에서 都는 의외감을 강조해 '전혀 몰랐다'는 어감을 살려 줍니다.",
+          "as": 140.402,
+          "ae": 142.885,
+          "blocks": [
+            {
+              "as": 140.402,
+              "ae": 142.885,
+              "en": "我都不知道这东西这么少见。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "해 본 적 없는데… 완전 별난 유튜버 느낌 아시죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6449.86,
+          "e": 6463.56,
+          "text": "我从来没……就是那种疯狂的油管博主，你懂的。",
+          "ipa": "wǒ cónglái méi…… jiùshì nà zhǒng fēngkuáng de Yóuguǎn bózhǔ, nǐ dǒng de.",
+          "pr": "워 충라이 메이…… 지우스 나 중 펑쾅 더 여우관 보주, 니 둥 더.",
+          "tip": "'油管博主'는 유튜브 크리에이터, '你懂的'는 영어 'you know'에 해당하는 구어입니다.",
+          "as": 143.402,
+          "ae": 147.422,
+          "blocks": [
+            {
+              "as": 143.412,
+              "ae": 144.795,
+              "en": "我从来没……就是"
+            },
+            {
+              "as": 144.796,
+              "ae": 147.382,
+              "en": "那种疯狂的油管博主，你懂的。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "두부라니. 와, 이건 진짜 차원이 다르네요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6459.86,
+          "e": 6468.21,
+          "text": "豆腐啊。哇，这真是高一个档次了。",
+          "ipa": "dòufu a. wa, zhè zhēn shì gāo yí ge dàngcì le.",
+          "pr": "더우푸 아. 와, 저 전 스 가오 이 거 당츠 러.",
+          "tip": "'高一个档次'는 '한 단계 위다/차원이 다르다'라는 뜻으로 음식이나 품질 칭찬에 좋습니다.",
+          "as": 147.914,
+          "ae": 151.397,
+          "blocks": [
+            {
+              "as": 147.924,
+              "ae": 149.527,
+              "en": "豆腐啊。哇，"
+            },
+            {
+              "as": 149.746,
+              "ae": 151.357,
+              "en": "这真是高一个档次了。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "친구",
+          "gender": "m",
+          "ko": "아, 얘 최근에 산낙지도 먹어 봤어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6467.51,
+          "e": 6474.55,
+          "text": "哦，她最近还吃了活章鱼呢。",
+          "ipa": "ò, tā zuìjìn hái chī le huó zhāngyú ne.",
+          "pr": "어, 타 쭈이진 하이 츠 러 훠 장위 너.",
+          "tip": "'活章鱼'는 살아 있는 낙지/문어를 뜻하고, 문미 '呢'는 놀라운 사실을 덧붙이는 어감입니다.",
+          "as": 151.898,
+          "ae": 154.456,
+          "blocks": [
+            {
+              "as": 151.898,
+              "ae": 154.456,
+              "en": "哦，她最近还吃了活章鱼呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 먹었어요. 진짜 재밌는 경험이었죠.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 6469.78,
+          "e": 6479.79,
+          "text": "对，吃了。挺有意思的。",
+          "ipa": "duì, chī le. tǐng yǒuyìsi de.",
+          "pr": "뛔이, 츠 러. 팅 여우이스 더.",
+          "tip": "중국어는 영어의 대동사 did 대신 본동사 '吃了'를 반복해 간결하게 긍정 답변을 합니다.",
+          "as": 155.258,
+          "ae": 157.953,
+          "blocks": [
+            {
+              "as": 155.258,
+              "ae": 157.953,
+              "en": "对，吃了。挺有意思的。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

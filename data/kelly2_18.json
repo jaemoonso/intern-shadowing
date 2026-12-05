@@ -1,0 +1,2866 @@
+{
+  "id": "kelly2_18",
+  "series": "kelly2",
+  "part": "kelly2_p05",
+  "title": "브라이덜 파티 브이로그 (1/3)",
+  "desc": "서울로 가서 친구 브라이덜 파티 케이크·간식·풍선을 준비하는 브이로그 구간",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly2_18_en.mp3",
+      "audioDuration": 120.86,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "친구 서프라이즈 브라이덜 파티를 열어 주러 서울에 가요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2609.94,
+          "e": 2615.84,
+          "text": "Seoul to throw my friend a surprise bachelorette party.",
+          "ipa": "/soʊl tə θroʊ maɪ frɛnd ə sərˈpraɪz ˌbætʃəˈrɛt ˈpɑrti/",
+          "pr": "소울 터 쓰로우 마이 프렌더 서프라이즈 배철러렛 파리",
+          "tip": "throw a party는 '파티를 열다'라는 필수 표현이에요. friend a는 연음으로 '프렌더'처럼 굴려 발음해요.",
+          "as": 0.05,
+          "ae": 3.408,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.498,
+              "en": "Seoul to throw my friend"
+            },
+            {
+              "as": 1.502,
+              "ae": 3.368,
+              "en": "a surprise bachelorette party."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기차표를 충분히 미리 예매하지 못해서 서서 가야 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2615.14,
+          "e": 2623.72,
+          "text": "I didn't buy my train ticket far enough in advance, so I have to stand.",
+          "ipa": "/aɪ ˈdɪdnt baɪ maɪ treɪn ˈtɪkət fɑr ɪˈnʌf ɪn ədˈvæns | soʊ aɪ hæf tə stænd/",
+          "pr": "아이 디든 바이 마이 트레인 티켙 파 이너핀 어드밴스 소우 아이 해프터 스탠드",
+          "tip": "in advance는 '미리', have to는 '해야 한다'로 '해프터'처럼 약화·연음해 발음해요.",
+          "as": 3.698,
+          "ae": 7.468,
+          "blocks": [
+            {
+              "as": 3.708,
+              "ae": 4.841,
+              "en": "I didn't buy my train"
+            },
+            {
+              "as": 4.842,
+              "ae": 6.144,
+              "en": "ticket far enough in advance,"
+            },
+            {
+              "as": 6.155,
+              "ae": 7.428,
+              "en": "so I have to stand."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "교훈을 얻었어요. 다음에는 미리미리 잘 챙겨야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2623.02,
+          "e": 2628.8,
+          "text": "Lesson learned. Next time, I'll be more on top of things.",
+          "ipa": "/ˈlɛsən lɜrnd | nɛkst taɪm | aɪl bi mɔr ɑn ˈtɑp əv θɪŋz/",
+          "pr": "레슨 런드 넥스타임 아일 비 모어 온 타퍼브 씽즈",
+          "tip": "Lesson learned는 '좋은 교훈을 얻었다', on top of things는 '일을 빈틈없이 챙기다'예요.",
+          "as": 7.778,
+          "ae": 11.473,
+          "blocks": [
+            {
+              "as": 7.788,
+              "ae": 8.866,
+              "en": "Lesson learned."
+            },
+            {
+              "as": 9.148,
+              "ae": 9.873,
+              "en": "Next time,"
+            },
+            {
+              "as": 9.898,
+              "ae": 10.384,
+              "en": "I'll be more"
+            },
+            {
+              "as": 10.385,
+              "ae": 11.433,
+              "en": "on top of things."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "특권이네요. 서울에 도착했고, 첫 번째 일정은 예비 신부 일리를 위해 주문한 케이크를 픽업하는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2626.9,
+          "e": 2640.53,
+          "text": "the privilege. I made it to Seoul, and the first thing on my agenda is to pick up a cake that I ordered for Illy, the bride-to-be.",
+          "ipa": "/ðə ˈprɪvlɪdʒ | aɪ meɪd ɪt tə soʊl ænd ðə fɜrst θɪŋ ɑn maɪ əˈdʒɛndə ɪz tə pɪk ʌp ə keɪk ðæt aɪ ˈɔrdərd fər ˈɪli ðə ˈbraɪd tə bi/",
+          "pr": "더 프리빌리지 아이 메이딧 터 소울 앤 더 퍼스트 씽 온 마이 어젠더 이즈 터 피컵 어 케잌 댓 아이 오더드 포 일리 더 브라이드 터 비",
+          "tip": "made it to는 '~에 무사히 도착하다', bride-to-be는 '예비 신부'를 뜻하는 유용한 표현이에요.",
+          "as": 11.786,
+          "ae": 19.319,
+          "blocks": [
+            {
+              "as": 11.796,
+              "ae": 12.686,
+              "en": "the privilege."
+            },
+            {
+              "as": 12.969,
+              "ae": 14.199,
+              "en": "I made it to Seoul,"
+            },
+            {
+              "as": 14.369,
+              "ae": 15.054,
+              "en": "and the first thing"
+            },
+            {
+              "as": 15.055,
+              "ae": 16.417,
+              "en": "on my agenda is to pick"
+            },
+            {
+              "as": 16.418,
+              "ae": 17.004,
+              "en": "up a cake"
+            },
+            {
+              "as": 17.005,
+              "ae": 18.186,
+              "en": "that I ordered for Illy,"
+            },
+            {
+              "as": 18.393,
+              "ae": 19.279,
+              "en": "the bride-to-be."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번 서프라이즈를 같이 알고 있는 친구 리나가 베이커리에서 저를 만나기로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2639.83,
+          "e": 2646.84,
+          "text": "My friend Lena, who's in on the surprise, is going to meet me at the bakery.",
+          "ipa": "/maɪ frɛnd ˈlinə | huz ɪn ɑn ðə sərˈpraɪz | ɪz ˈɡənə mit mi æt ðə ˈbeɪkəri/",
+          "pr": "마이 프렌 리나 후즈 인 온 더 서프라이즈 이즈 거너 밋 미 앳 더 베이커리",
+          "tip": "be in on ~은 '비밀·계획에 같이 끼어 있다'는 뜻이고, going to는 '거너'로 줄여 발음해요.",
+          "as": 19.61,
+          "ae": 24.043,
+          "blocks": [
+            {
+              "as": 19.62,
+              "ae": 20.718,
+              "en": "My friend Lena,"
+            },
+            {
+              "as": 20.742,
+              "ae": 21.985,
+              "en": "who's in on the surprise,"
+            },
+            {
+              "as": 22.28,
+              "ae": 23.166,
+              "en": "is going to meet me"
+            },
+            {
+              "as": 23.167,
+              "ae": 24.003,
+              "en": "at the bakery."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 아직 캐리어를 끌고 있어서 리나가 도와주기로 했어요. 와우, 케이크 확보 완료!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2646.14,
+          "e": 2659.68,
+          "text": "She's going to give me a hand because I've still got my suitcase with me. Wow. Cake secured.",
+          "ipa": "/ʃiz ˈɡənə ɡɪv mi ə hænd bɪˈkɔz aɪv stɪl ɡɑt maɪ ˈsutˌkeɪs wɪð mi | waʊ | keɪk sɪˈkjʊrd/",
+          "pr": "쉬즈 거너 기브 미어 핸드 비커즈 아이브 스틸 갓 마이 수트케이스 위드 미 와우 케잌 시큐어드",
+          "tip": "give someone a hand는 '도움을 주다', Cake secured는 '케이크 확보 완료'라는 재치 있는 말이에요.",
+          "as": 24.338,
+          "ae": 30.196,
+          "blocks": [
+            {
+              "as": 24.348,
+              "ae": 25.281,
+              "en": "She's going to give me"
+            },
+            {
+              "as": 25.282,
+              "ae": 26.644,
+              "en": "a hand because I've still"
+            },
+            {
+              "as": 26.645,
+              "ae": 27.876,
+              "en": "got my suitcase with me."
+            },
+            {
+              "as": 28.158,
+              "ae": 28.813,
+              "en": "Wow."
+            },
+            {
+              "as": 29.096,
+              "ae": 30.156,
+              "en": "Cake secured."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "구세주 리나 등장!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2658.98,
+          "e": 2663.68,
+          "text": "Lena to the rescue.",
+          "ipa": "/ˈlinə tə ðə ˈrɛskju/",
+          "pr": "리나 터 더 레스큐",
+          "tip": "'(이름) to the rescue!'는 위기 상황에서 누군가 구세주처럼 도와줄 때 쓰는 관용구예요.",
+          "as": 30.506,
+          "ae": 31.864,
+          "blocks": [
+            {
+              "as": 30.516,
+              "ae": 31.824,
+              "en": "Lena to the rescue."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 내가 들어줄까?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2662.58,
+          "e": 2667.6,
+          "text": "Do you want me to carry this?",
+          "ipa": "/du jə wɑnt mi tə ˈkæri ðɪs/",
+          "pr": "두 여 원 미 터 캐리 디스",
+          "tip": "Do you want me to~?는 '내가 ~해줄까?'라고 상대에게 도움을 제안할 때 가장 많이 써요.",
+          "as": 32.378,
+          "ae": 33.773,
+          "blocks": [
+            {
+              "as": 32.388,
+              "ae": 32.846,
+              "en": "Do you want me"
+            },
+            {
+              "as": 32.847,
+              "ae": 33.733,
+              "en": "to carry this?"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고마워. 어제부터 날씨가 좀 추워진 것 같아.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2663.94,
+          "e": 2673.12,
+          "text": "Thanks. It got a little bit, like, cold yesterday.",
+          "ipa": "/θæŋks | ɪt ɡɑt ə ˈlɪtəl bɪt laɪk koʊld ˈjɛstərdeɪ/",
+          "pr": "땡스 잇 가러 리를 빗 라잌 콜드 예스터데이",
+          "tip": "got a little은 '가러 리를'처럼 t가 플랩T로 약해져 부드럽게 굴러가는 연음이 포인트예요.",
+          "as": 34.25,
+          "ae": 37.82,
+          "blocks": [
+            {
+              "as": 34.26,
+              "ae": 34.938,
+              "en": "Thanks."
+            },
+            {
+              "as": 35.22,
+              "ae": 36.788,
+              "en": "It got a little bit, like,"
+            },
+            {
+              "as": 36.82,
+              "ae": 37.78,
+              "en": "cold yesterday."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "케이크 공개! 곧 결혼하니까 '파티의 주인공' 대신 '파티의 새 신부(wife of the party)'라고 적혀 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2668.98,
+          "e": 2679.29,
+          "text": "Cake reveal. Instead of 'life of the party,' it says 'wife of the party' since she's getting married.",
+          "ipa": "/keɪk rɪˈvil | ɪnˈstɛd əv laɪf əv ðə ˈpɑrti | ɪt sɛz waɪf əv ðə ˈpɑrti sɪns ʃiz ˈɡɛtɪŋ ˈmærid/",
+          "pr": "케잌 리빌 인스테더브 라이퍼브 더 파리 잇 세즈 와이퍼브 더 파리 신스 쉬즈 게링 매리드",
+          "tip": "life of the party(파티의 분위기 메이커)를 결혼에 맞춰 wife로 바꾼 센스 있는 언어유희예요.",
+          "as": 38.114,
+          "ae": 44.034,
+          "blocks": [
+            {
+              "as": 38.124,
+              "ae": 39.039,
+              "en": "Cake reveal."
+            },
+            {
+              "as": 39.322,
+              "ae": 40.976,
+              "en": "Instead of 'life of the party,'"
+            },
+            {
+              "as": 41.172,
+              "ae": 42.636,
+              "en": "it says 'wife of the party'"
+            },
+            {
+              "as": 42.642,
+              "ae": 43.994,
+              "en": "since she's getting married."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 귀엽죠. 지금 간식을 사러 마트에 가는 길이고, 그다음엔 샴페인을 사러 주류 매장에 갈 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2678.59,
+          "e": 2690.24,
+          "text": "So cute. We're on our way to a grocery store to buy some snacks, and then we're heading to a liquor store to get some champagne.",
+          "ipa": "/soʊ kjut | wɪr ɑn aʊər weɪ tu ə ˈɡroʊsəri stɔr tə baɪ sʌm snæks | ænd ðɛn wɪr ˈhɛdɪŋ tu ə ˈlɪkər stɔr tə ɡɛt sʌm ʃæmˈpeɪn/",
+          "pr": "소우 큐트 위어 온 아워 웨이 투어 그로서리 스토어 터 바이 섬 스낵스 앤 덴 위어 헤딩 투어 리커 스토어 터 겟 섬 샴페인",
+          "tip": "on our way to ~는 '~로 가는 길에', heading to ~는 '~로 향하고 있다'라는 이동 핵심 표현이에요.",
+          "as": 44.33,
+          "ae": 51.212,
+          "blocks": [
+            {
+              "as": 44.34,
+              "ae": 45.267,
+              "en": "So cute."
+            },
+            {
+              "as": 45.55,
+              "ae": 46.223,
+              "en": "We're on our way"
+            },
+            {
+              "as": 46.224,
+              "ae": 47.173,
+              "en": "to a grocery store"
+            },
+            {
+              "as": 47.174,
+              "ae": 48.167,
+              "en": "to buy some snacks,"
+            },
+            {
+              "as": 48.312,
+              "ae": 49.123,
+              "en": "and then we're heading"
+            },
+            {
+              "as": 49.124,
+              "ae": 49.948,
+              "en": "to a liquor store"
+            },
+            {
+              "as": 49.949,
+              "ae": 51.172,
+              "en": "to get some champagne."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 밤에 샴페인 좀 터뜨려 볼 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2688.18,
+          "e": 2692.02,
+          "text": "We're going to pop some bottles tonight.",
+          "ipa": "/wɪr ˈɡənə pɑp sʌm ˈbɑtəlz təˈnaɪt/",
+          "pr": "위어 거너 팝 섬 바를즈 터나잇",
+          "tip": "pop some bottles는 샴페인 등을 펑 터뜨리며 제대로 파티를 즐긴다는 신나는 표현이에요.",
+          "as": 51.506,
+          "ae": 53.326,
+          "blocks": [
+            {
+              "as": 51.516,
+              "ae": 53.286,
+              "en": "We're going to pop some bottles tonight."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우후! 집 꾸밀 파티 장식을 좀 사 와서 지금 풍선을 불고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2691.32,
+          "e": 2706.64,
+          "text": "Woohoo! We bought some decorations for the house, so I'm blowing up some balloons.",
+          "ipa": "/ˈwuhu | wi bɔt sʌm ˌdɛkəˈreɪʃənz fər ðə haʊs | soʊ aɪm ˈbloʊɪŋ ʌp sʌm bəˈlunz/",
+          "pr": "우후 위 벗 섬 데커레이션즈 포 더 하우스 소우 아임 블로잉 업 섬 벌룬즈",
+          "tip": "blow up은 풍선 등에 바람을 불어 넣는다는 뜻이고, decorations는 '장식 소품'이에요.",
+          "as": 53.618,
+          "ae": 58.701,
+          "blocks": [
+            {
+              "as": 53.628,
+              "ae": 54.355,
+              "en": "Woohoo!"
+            },
+            {
+              "as": 54.638,
+              "ae": 55.961,
+              "en": "We bought some decorations"
+            },
+            {
+              "as": 55.962,
+              "ae": 56.668,
+              "en": "for the house,"
+            },
+            {
+              "as": 56.701,
+              "ae": 58.661,
+              "en": "so I'm blowing up some balloons."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "망고가 풍선 다 터뜨리는 거 아니에요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2705.14,
+          "e": 2708.72,
+          "text": "Is Mango going to pop them?",
+          "ipa": "/ɪz ˈmæŋɡoʊ ˈɡənə pɑp ðəm/",
+          "pr": "이즈 망고 거너 팝 뎀",
+          "tip": "pop은 '풍선 등을 터뜨리다'라는 뜻도 있고, going to는 역시 '거너'로 빠르게 발음해요.",
+          "as": 58.994,
+          "ae": 60.577,
+          "blocks": [
+            {
+              "as": 59.004,
+              "ae": 59.837,
+              "en": "Is Mango going"
+            },
+            {
+              "as": 59.838,
+              "ae": 60.537,
+              "en": "to pop them?"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 아뇨, 절대 안 그래요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2708.02,
+          "e": 2712.32,
+          "text": "No, no, no, no.",
+          "ipa": "/noʊ noʊ noʊ noʊ/",
+          "pr": "노우 노우 노우 노우",
+          "tip": "No를 여러 번 빠르게 반복해 '아니야, 절대 그럴 일 없어'라고 강하게 부인하는 리액션이에요.",
+          "as": 60.89,
+          "ae": 62.598,
+          "blocks": [
+            {
+              "as": 60.9,
+              "ae": 62.558,
+              "en": "No, no, no, no."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 하나만 터뜨려 보고는 무서워서 도망갈걸요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2709.46,
+          "e": 2717.52,
+          "text": "She'll pop one and then be scared of them.",
+          "ipa": "/ʃɪl pɑp wʌn ænd ðɛn bi skɛrd əv ðəm/",
+          "pr": "쉴 팝 원 앤 덴 비 스케어더브 뎀",
+          "tip": "be scared of ~는 '~을 무서워하다'라는 기본 표현이고, scared of는 '스케어더브'로 연음해요.",
+          "as": 62.906,
+          "ae": 65.163,
+          "blocks": [
+            {
+              "as": 62.916,
+              "ae": 63.912,
+              "en": "She'll pop one"
+            },
+            {
+              "as": 63.913,
+              "ae": 65.123,
+              "en": "and then be scared of them."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "로우가 풍선이랑 파티 장식 줄을 매달고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2713.94,
+          "e": 2719.52,
+          "text": "Lo is hanging the balloons and streamers.",
+          "ipa": "/loʊ ɪz ˈhæŋɪŋ ðə bəˈlunz ən ˈstrimərz/",
+          "pr": "로우 이즈 행잉 더 벌룬즈 앤 스트리머즈",
+          "tip": "hang balloons and streamers는 파티용 풍선과 장식 리본을 매단다는 표현이에요.",
+          "as": 65.474,
+          "ae": 67.857,
+          "blocks": [
+            {
+              "as": 65.484,
+              "ae": 66.942,
+              "en": "Lo is hanging the balloons"
+            },
+            {
+              "as": 66.943,
+              "ae": 67.817,
+              "en": "and streamers."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "팀워크 최고죠. 일리가 지금 오고 있는데 우리는 아직 집 치우고 모든 걸 준비하는 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2718.82,
+          "e": 2728.67,
+          "text": "Teamwork. Illy is on her way, and we are still trying to clean up the house and get everything ready.",
+          "ipa": "/ˈtimˌwɜrk | ˈɪli ɪz ɑn hɜr weɪ ən wi ər stɪl ˈtraɪɪŋ tə klin ʌp ðə haʊs ən ɡɛt ˈɛvriˌθɪŋ ˈrɛdi/",
+          "pr": "팀웤. 일리 이즈 언 어 웨이, 앤 위 얼 스틸 트라잉 터 클린 업 더 하우스 앤 겟 에브리씽 레디",
+          "tip": "on her way는 '오는 중', get everything ready는 '모든 걸 준비하다'라는 뜻이에요.",
+          "as": 68.162,
+          "ae": 74.307,
+          "blocks": [
+            {
+              "as": 68.172,
+              "ae": 68.987,
+              "en": "Teamwork."
+            },
+            {
+              "as": 69.27,
+              "ae": 70.45,
+              "en": "Illy is on her way,"
+            },
+            {
+              "as": 70.545,
+              "ae": 71.73,
+              "en": "and we are still trying"
+            },
+            {
+              "as": 71.731,
+              "ae": 72.761,
+              "en": "to clean up the house"
+            },
+            {
+              "as": 72.763,
+              "ae": 74.267,
+              "en": "and get everything ready."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 시간을 좀 벌어보려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2727.97,
+          "e": 2731.56,
+          "text": "So, I'm trying to buy us time.",
+          "ipa": "/soʊ aɪm ˈtraɪɪŋ tə baɪ əs taɪm/",
+          "pr": "쏘우, 아임 트라잉 터 바이 어스 타임",
+          "tip": "buy (someone) time은 '시간을 벌다'라는 뜻으로, trying to는 '트라잉 터'로 약화돼요.",
+          "as": 74.618,
+          "ae": 76.776,
+          "blocks": [
+            {
+              "as": 74.628,
+              "ae": 76.736,
+              "en": "So, I'm trying to buy us time."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배고프다고 편의점에 들러서 간식 좀 사다 달라고 부탁했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2730.86,
+          "e": 2739.16,
+          "text": "I asked her to go to the convenience store to buy me some snacks because I'm hungry.",
+          "ipa": "/aɪ æskt hɜr tə ɡoʊ tə ðə kənˈvinjəns stɔr tə baɪ mi səm snæks bɪˈkʌz aɪm ˈhʌŋɡri/",
+          "pr": "아이 애스트 얼 터 고우 터 더 컨비니언스 스토어 터 바이 미 썸 스낵스 비커즈 아임 헝그리",
+          "tip": "ask + 사람 + to부정사는 '~에게 ...해달라고 부탁하다'라는 필수 회화 패턴이에요.",
+          "as": 77.066,
+          "ae": 81.374,
+          "blocks": [
+            {
+              "as": 77.076,
+              "ae": 77.822,
+              "en": "I asked her to go"
+            },
+            {
+              "as": 77.823,
+              "ae": 78.059,
+              "en": "to the convenience store"
+            },
+            {
+              "as": 78.06,
+              "ae": 79.197,
+              "en": "to buy me some snacks"
+            },
+            {
+              "as": 79.198,
+              "ae": 81.334,
+              "en": "because I'm hungry."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 어떤 간식이 있는지 보여주려고 저한테 영상통화까지 걸었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2738.46,
+          "e": 2743.09,
+          "text": "She even video chatted me to show me which snacks are available.",
+          "ipa": "/ʃi ˈivən ˈvɪdioʊ ˌtʃætɪd mi tə ʃoʊ mi wɪtʃ snæks ər əˈveɪləbəl/",
+          "pr": "쉬 이븐 비디오 채리드 미 터 쇼우 미 위치 스낵스 얼 어베일러블",
+          "tip": "video chat (someone)은 '영상통화하다'이며 chatted의 t는 모음 사이에서 '리'처럼 플랩T로 발음돼요.",
+          "as": 81.674,
+          "ae": 85.082,
+          "blocks": [
+            {
+              "as": 81.684,
+              "ae": 83.042,
+              "en": "She even video chatted me"
+            },
+            {
+              "as": 83.043,
+              "ae": 83.58,
+              "en": "to show me"
+            },
+            {
+              "as": 83.581,
+              "ae": 85.042,
+              "en": "which snacks are available."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간을 조금이라도 더 끌려고 일부러 까다롭게 고르는 척하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2742.39,
+          "e": 2749.46,
+          "text": "I'm trying to be picky just to take up some more time.",
+          "ipa": "/aɪm ˈtraɪɪŋ tə bi ˈpɪki dʒʌst tə teɪk ʌp səm mɔr taɪm/",
+          "pr": "아임 트라잉 터 비 피키 저스트 터 테잌 업 썸 모어 타임",
+          "tip": "be picky는 '까다롭게 굴다', take up time은 '시간을 잡아먹다/끌다'라는 표현이에요.",
+          "as": 85.394,
+          "ae": 88.114,
+          "blocks": [
+            {
+              "as": 85.404,
+              "ae": 86.587,
+              "en": "I'm trying to be picky"
+            },
+            {
+              "as": 86.588,
+              "ae": 88.074,
+              "en": "just to take up some more time."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미안, 나... 그리고 잠시 후.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2748.76,
+          "e": 2752.28,
+          "text": "Sorry, I... A few moments later.",
+          "ipa": "/ˈsɑri aɪ | ə fju ˈmoʊmənts ˈleɪtər/",
+          "pr": "쏘리, 아이... 어 퓨 모우먼츠 레이러",
+          "tip": "a few moments later는 브이로그 화면 전환 자막에서 '잠시 후'를 뜻할 때 단골로 쓰여요.",
+          "as": 88.418,
+          "ae": 91.188,
+          "blocks": [
+            {
+              "as": 88.428,
+              "ae": 89.293,
+              "en": "Sorry, I..."
+            },
+            {
+              "as": 89.576,
+              "ae": 91.148,
+              "en": "A few moments later."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심장이 막 쿵쾅거려요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2753.38,
+          "e": 2757.15,
+          "text": "My heart is racing.",
+          "ipa": "/maɪ hɑrt ɪz ˈreɪsɪŋ/",
+          "pr": "마이 하르 이즈 레이싱",
+          "tip": "heart is racing은 긴장되거나 설레서 '심장이 쿵쾅거린다'고 말할 때 쓰는 핵심 표현이에요.",
+          "as": 91.49,
+          "ae": 93.135,
+          "blocks": [
+            {
+              "as": 91.5,
+              "ae": 93.095,
+              "en": "My heart is racing."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "긴장되네요. 간식이랑 다 사서 들어왔어요!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2756.45,
+          "e": 2767.1,
+          "text": "I'm nervous. I come with the snacks and everything.",
+          "ipa": "/aɪm ˈnɜrvəs | aɪ kʌm wɪð ðə snæks ən ˈɛvriˌθɪŋ/",
+          "pr": "아임 너버스. 아이 컴 위드 더 스낵스 앤 에브리씽",
+          "tip": "and everything은 문장 끝에 붙어 '~랑 다 챙겨서'처럼 말을 자연스럽게 마무리해요.",
+          "as": 93.434,
+          "ae": 96.892,
+          "blocks": [
+            {
+              "as": 93.444,
+              "ae": 94.447,
+              "en": "I'm nervous."
+            },
+            {
+              "as": 94.729,
+              "ae": 95.977,
+              "en": "I come with the snacks"
+            },
+            {
+              "as": 95.978,
+              "ae": 96.852,
+              "en": "and everything."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "어머, 얘들아! 말도 안 돼!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2766.4,
+          "e": 2773.05,
+          "text": "Hey, girl! No way!",
+          "ipa": "/heɪ ɡɜrl | noʊ weɪ/",
+          "pr": "헤이, 걸! 노우 웨이!",
+          "tip": "No way!는 서프라이즈를 보고 믿기지 않을 때 '설마! 진짜로?'라는 뜻으로 외치는 감탄사예요.",
+          "as": 97.202,
+          "ae": 99.197,
+          "blocks": [
+            {
+              "as": 97.212,
+              "ae": 98.115,
+              "en": "Hey, girl!"
+            },
+            {
+              "as": 98.397,
+              "ae": 99.157,
+              "en": "No way!"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "나, 난 사실 올해는 그냥 넘어가는 줄...",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2775.3,
+          "e": 2782.0,
+          "text": "I—I—I thought... actually, this year...",
+          "ipa": "/aɪ aɪ aɪ θɔt | ˈæktʃuəli ðɪs jɪr/",
+          "pr": "아이 아이 아이 썯... 액츄얼리, 디스 이어...",
+          "tip": "말을 더듬다 actually로 화제를 돌리는 실제 회화 리듬이며, thought는 t 약화로 '썯'에 가깝게 발음돼요.",
+          "as": 99.506,
+          "ae": 102.714,
+          "blocks": [
+            {
+              "as": 99.516,
+              "ae": 101.206,
+              "en": "I I I thought..."
+            },
+            {
+              "as": 101.426,
+              "ae": 102.674,
+              "en": "actually, this year..."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네 미니 브라이덜 파티야!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2778.02,
+          "e": 2783.32,
+          "text": "It's your mini bachelorette party!",
+          "ipa": "/ɪts jʊr ˈmɪni ˌbætʃələˈrɛt ˈpɑrti/",
+          "pr": "이츠 유어 미니 배철러렛 파리!",
+          "tip": "bachelorette party는 결혼을 앞둔 신부와 친구들이 여는 처녀 파티이며 party는 '파리'로 플랩T 발음해요.",
+          "as": 103.034,
+          "ae": 105.029,
+          "blocks": [
+            {
+              "as": 103.044,
+              "ae": 104.989,
+              "en": "It's your mini bachelorette party!"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 기쁨의 눈물이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2783.54,
+          "e": 2787.36,
+          "text": "This is happy tears.",
+          "ipa": "/ðɪs ɪz ˈhæpi tɪrz/",
+          "pr": "디스 이즈 해피 티어즈",
+          "tip": "happy tears는 감동해서 흘리는 '기쁨의 눈물'을 뜻하는 아주 따뜻한 영어 표현이에요.",
+          "as": 105.338,
+          "ae": 106.771,
+          "blocks": [
+            {
+              "as": 105.348,
+              "ae": 106.731,
+              "en": "This is happy tears."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어머, 다행이다. 그래서 내가 아까 그렇게 성가시게 군 거였어.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2784.74,
+          "e": 2788.13,
+          "text": "Oh, good. That's why I was being so annoying.",
+          "ipa": "/oʊ ɡʊd | ðæts waɪ aɪ wəz ˈbiɪŋ soʊ əˈnɔɪɪŋ/",
+          "pr": "오우, 굿. 댓츠 와이 아이 워즈 비잉 쏘우 어노잉",
+          "tip": "be being + 형용사는 '일시적으로 ~하게 굴다'라는 뉘앙스로, 일부러 귀찮게 굴었음을 강조해요.",
+          "as": 107.21,
+          "ae": 110.33,
+          "blocks": [
+            {
+              "as": 107.22,
+              "ae": 108.06,
+              "en": "Oh, good."
+            },
+            {
+              "as": 108.343,
+              "ae": 109.478,
+              "en": "That's why I was being"
+            },
+            {
+              "as": 109.479,
+              "ae": 110.29,
+              "en": "so annoying."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간 끌고 있었거든.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2787.43,
+          "e": 2791.19,
+          "text": "I was buying time.",
+          "ipa": "/aɪ wəz ˈbaɪɪŋ taɪm/",
+          "pr": "아이 워즈 바잉 타임",
+          "tip": "was buying time은 과거진행형으로 '아까 시간 끌고 있었거든'이라고 설명할 때 써요.",
+          "as": 110.642,
+          "ae": 112.012,
+          "blocks": [
+            {
+              "as": 110.652,
+              "ae": 111.972,
+              "en": "I was buying time."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 눈치채거나 기대한 거 있었어?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2790.49,
+          "e": 2791.79,
+          "text": "Did you expect anything?",
+          "ipa": "/dɪdʒu ɪkˈspɛkt ˈɛniˌθɪŋ/",
+          "pr": "디쥬 익스펙트 애니씽?",
+          "tip": "Did you는 구어체에서 연음되어 '디쥬'로 짧게 들리며, expect anything은 '뭔가 눈치챘어?'라는 뜻이에요.",
+          "as": 112.514,
+          "ae": 113.922,
+          "blocks": [
+            {
+              "as": 112.524,
+              "ae": 113.882,
+              "en": "Did you expect anything?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "혹시 케이크 사 오나 싶긴 했는데, 내 생일이 한 달 전쯤이었어서 '설마 안 사 오겠지' 했거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2791.09,
+          "e": 2799.28,
+          "text": "I thought maybe you'll buy a cake, but I was like, \"I hope they don't,\" because my birthday has been like a month ago.",
+          "ipa": "/aɪ θɔt ˈmeɪbi jʊl baɪ ə keɪk | bʌt aɪ wəz laɪk aɪ hoʊp ðeɪ doʊnt | bɪˈkʌz maɪ ˈbɜrθdeɪ həz bɪn laɪk ə mʌnθ əˈɡoʊ/",
+          "pr": "아이 썯 메이비 율 바이 어 케잌, 버라이 워즈 라잌, 아이 호우프 데이 돈트, 비커즈 마이 벌쓰데이 해즈 빈 라잌 어 먼쓰 어고우",
+          "tip": "I was like는 '내 속마음이 ~했어'처럼 생각·말을 인용할 때 원어민이 가장 많이 쓰는 표현이에요.",
+          "as": 114.386,
+          "ae": 120.606,
+          "blocks": [
+            {
+              "as": 114.396,
+              "ae": 115.579,
+              "en": "I thought maybe you'll buy"
+            },
+            {
+              "as": 115.58,
+              "ae": 116.161,
+              "en": "a cake,"
+            },
+            {
+              "as": 116.306,
+              "ae": 117.181,
+              "en": "but I was like,"
+            },
+            {
+              "as": 117.206,
+              "ae": 118.579,
+              "en": "\"I hope they don't,\" because"
+            },
+            {
+              "as": 118.58,
+              "ae": 119.81,
+              "en": "my birthday has been like"
+            },
+            {
+              "as": 119.812,
+              "ae": 120.566,
+              "en": "a month ago."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly2_18_ja.mp3",
+      "audioDuration": 174.29,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "친구 서프라이즈 브라이덜 파티를 열어 주러 서울에 가요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2609.94,
+          "e": 2615.84,
+          "text": "友達のサプライズ・バチェロレッテ・パーティーを開くためにソウルへ向かいます。",
+          "ipa": "ともだち の さぷらいず ばちぇろれって ぱーてぃー を ひらく ため に そうる へ むかいます",
+          "pr": "토모다치노 사프라이즈 바체로렛테 파티오 히라쿠 타메니 소우루에 무카이마스",
+          "tip": "'パーティーを開く(히라쿠)'는 파티를 연다는 자연스러운 표현이에요. へ는 조사로 '에'로 읽습니다.",
+          "as": 0.075,
+          "ae": 5.633,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 3.431,
+              "en": "友達のサプライズ・バチェロレッテ・パーティーを"
+            },
+            {
+              "as": 3.432,
+              "ae": 5.593,
+              "en": "開くためにソウルへ向かいます。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기차표를 충분히 미리 예매하지 못해서 서서 가야 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2615.14,
+          "e": 2623.72,
+          "text": "電車のチケットを十分に前もって買わなかったので、立って行くしかありません。",
+          "ipa": "でんしゃ の ちけっと を じゅうぶん に まえもって かわなかった ので たって いく しか ありません",
+          "pr": "덴샤노 치켓토오 주분니 마에못테 카와나캇타노데 탓테 이쿠 시카 아리마센",
+          "tip": "'前もって(마에못테)'는 '미리', '〜しかありません'은 '~할 수밖에 없어요'라는 유용한 표현이에요.",
+          "as": 6.459,
+          "ae": 11.829,
+          "blocks": [
+            {
+              "as": 6.469,
+              "ae": 8.252,
+              "en": "電車のチケットを十分に"
+            },
+            {
+              "as": 8.253,
+              "ae": 9.922,
+              "en": "前もって買わなかったので、"
+            },
+            {
+              "as": 10.154,
+              "ae": 11.789,
+              "en": "立って行くしかありません。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "교훈을 얻었어요. 다음에는 미리미리 잘 챙겨야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2623.02,
+          "e": 2628.8,
+          "text": "いい教訓になりました。次はもっとしっかり準備しておきます。",
+          "ipa": "いい きょうくん に なりました つぎ は もっと しっかり じゅんび して おきます",
+          "pr": "이이 쿄쿤니 나리마시타 츠기와 못토 싯카리 준비시테 오키마스",
+          "tip": "'いい教訓になりました'는 '좋은 교훈이 됐어요'란 뜻이고, '〜ておきます'는 미리 해둔다는 표현이에요.",
+          "as": 12.651,
+          "ae": 17.796,
+          "blocks": [
+            {
+              "as": 12.661,
+              "ae": 14.289,
+              "en": "いい教訓になりました。"
+            },
+            {
+              "as": 15.096,
+              "ae": 16.457,
+              "en": "次はもっとしっかり"
+            },
+            {
+              "as": 16.458,
+              "ae": 17.756,
+              "en": "準備しておきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "특권이네요. 서울에 도착했고, 첫 번째 일정은 예비 신부 일리를 위해 주문한 케이크를 픽업하는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2626.9,
+          "e": 2640.53,
+          "text": "やっとソウルに着きました。まず最初の予定は、花嫁になるイリーのために注文したケーキを取りに行くことです。",
+          "ipa": "やっと そうる に つきました まず さいしょ の よてい は はなよめ に なる いりー の ため に ちゅうもん した けーき を とり に いく こと です",
+          "pr": "얏토 소우루니 츠키마시타 마즈 사이쇼노 요테이와 하나요메니 나루 이리노 타메니 추몬시타 케키오 토리니 이쿠 코토데스",
+          "tip": "'取りに行く(토리니 이쿠)'는 '찾으러 가다/픽업하러 가다'로 여행과 일상에서 자주 써요.",
+          "as": 18.627,
+          "ae": 27.535,
+          "blocks": [
+            {
+              "as": 18.637,
+              "ae": 20.415,
+              "en": "やっとソウルに着きました。"
+            },
+            {
+              "as": 21.222,
+              "ae": 22.877,
+              "en": "まず最初の予定は、"
+            },
+            {
+              "as": 23.109,
+              "ae": 24.895,
+              "en": "花嫁になるイリーのために"
+            },
+            {
+              "as": 24.896,
+              "ae": 27.494,
+              "en": "注文したケーキを取りに行くことです。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번 서프라이즈를 같이 알고 있는 친구 리나가 베이커리에서 저를 만나기로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2639.83,
+          "e": 2646.84,
+          "text": "サプライズの仲間である友達のレナが、ベーカリーで会うことになっています。",
+          "ipa": "さぷらいず の なかま で ある ともだち の れな が べーかりー で あう こと に なっています",
+          "pr": "사프라이즈노 나카마데 아루 토모다치노 레나가 베카리데 아우 코토니 낫테이마스",
+          "tip": "'〜ことになっています'는 '~하기로 되어 있다'라는 예정 설명에 자주 쓰는 브이로그 표현이에요.",
+          "as": 28.371,
+          "ae": 33.641,
+          "blocks": [
+            {
+              "as": 28.381,
+              "ae": 29.702,
+              "en": "サプライズの仲間で"
+            },
+            {
+              "as": 29.703,
+              "ae": 31.096,
+              "en": "ある友達のレナが、"
+            },
+            {
+              "as": 31.378,
+              "ae": 32.702,
+              "en": "ベーカリーで会うことに"
+            },
+            {
+              "as": 32.703,
+              "ae": 33.601,
+              "en": "なっています。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 아직 캐리어를 끌고 있어서 리나가 도와주기로 했어요. 와우, 케이크 확보 완료!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2646.14,
+          "e": 2659.68,
+          "text": "まだスーツケースを持っているので、彼女が手伝ってくれます。わあ、ケーキを無事ゲットしました。",
+          "ipa": "まだ すーつけーす を もっている ので かのじょ が てつだって くれます わあ けーき を ぶじ げっと しました",
+          "pr": "마다 스츠케스오 못테이루노데 카노조가 테츠닷테 쿠레마스 와아 케키오 부지 겟토 시마시타",
+          "tip": "'手伝ってくれます(테츠닷테 쿠레마스)'는 상대가 나를 도와준다는 고마움이 담긴 표현이에요.",
+          "as": 34.467,
+          "ae": 42.074,
+          "blocks": [
+            {
+              "as": 34.477,
+              "ae": 36.654,
+              "en": "まだスーツケースを持っているので、"
+            },
+            {
+              "as": 36.862,
+              "ae": 39.942,
+              "en": "彼女が手伝ってくれます。わあ、"
+            },
+            {
+              "as": 40.149,
+              "ae": 42.034,
+              "en": "ケーキを無事ゲットしました。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "구세주 리나 등장!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2658.98,
+          "e": 2663.68,
+          "text": "レナが助けに来てくれました。",
+          "ipa": "れな が たすけ に きて くれました",
+          "pr": "레나가 타스케니 키테 쿠레마시타",
+          "tip": "'助けに来る(타스케니 쿠루)'는 도와주러 온다는 뜻으로 '〜てくれました'를 붙여 고마움을 표현해요.",
+          "as": 42.891,
+          "ae": 44.986,
+          "blocks": [
+            {
+              "as": 42.891,
+              "ae": 44.986,
+              "en": "レナが助けに来てくれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 내가 들어줄까?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2662.58,
+          "e": 2667.6,
+          "text": "これ、私が持ちましょうか。",
+          "ipa": "これ わたし が もちましょう か",
+          "pr": "코레 와타시가 모치마쇼카",
+          "tip": "'持ちましょうか(모치마쇼카)'처럼 '동사 ます형+ましょうか'는 '제가 ~할까요?'라는 친절한 제안이에요.",
+          "as": 45.869,
+          "ae": 47.914,
+          "blocks": [
+            {
+              "as": 45.869,
+              "ae": 47.914,
+              "en": "これ、私が持ちましょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고마워. 어제부터 날씨가 좀 추워진 것 같아.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2663.94,
+          "e": 2673.12,
+          "text": "ありがとう。昨日からちょっと寒くなりましたね。",
+          "ipa": "ありがとう きのう から ちょっと さむく なりました ね",
+          "pr": "아리가토 키노카라 촛토 사무쿠 나리마시타네",
+          "tip": "'寒くなりました(사무쿠 나리마시타)'는 추워졌다는 변화 표현이고, ね로 공감을 유도해요.",
+          "as": 48.784,
+          "ae": 52.829,
+          "blocks": [
+            {
+              "as": 48.794,
+              "ae": 49.622,
+              "en": "ありがとう。"
+            },
+            {
+              "as": 50.467,
+              "ae": 52.789,
+              "en": "昨日からちょっと寒くなりましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "케이크 공개! 곧 결혼하니까 '파티의 주인공' 대신 '파티의 새 신부(wife of the party)'라고 적혀 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2668.98,
+          "e": 2679.29,
+          "text": "ケーキのお披露目です。もうすぐ結婚するので、パーティーの主役ならぬ『パーティーの奥さん』って書いてあります。",
+          "ipa": "けーき の おひろめ です もうすぐ けっこん する ので ぱーてぃー の しゅやく ならぬ ぱーてぃー の おくさん って かいて あります",
+          "pr": "케키노 오히로메데스 모스구 켓콘스루노데 파티노 슈야쿠 나라누 파티노 오쿠산테 카이테 아리마스",
+          "tip": "'お披露目(오히로메)'는 처음 공개·소개를 뜻하고, '〜って書いてあります'는 '~라고 쓰여 있어요'예요.",
+          "as": 53.704,
+          "ae": 61.987,
+          "blocks": [
+            {
+              "as": 53.714,
+              "ae": 55.167,
+              "en": "ケーキのお披露目です。"
+            },
+            {
+              "as": 55.974,
+              "ae": 57.642,
+              "en": "もうすぐ結婚するので、"
+            },
+            {
+              "as": 57.887,
+              "ae": 60.11,
+              "en": "パーティーの主役ならぬ『パーティーの"
+            },
+            {
+              "as": 60.111,
+              "ae": 61.947,
+              "en": "奥さん』って書いてあります。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 귀엽죠. 지금 간식을 사러 마트에 가는 길이고, 그다음엔 샴페인을 사러 주류 매장에 갈 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2678.59,
+          "e": 2690.24,
+          "text": "すごく可愛いですよね。今お菓子を買いにスーパーへ向かっていて、そのあとシャンパンを買いにお酒屋さんへ行きます。",
+          "ipa": "すごく かわいい です よ ね いま おかし を かい に すーぱー へ むかっていて そのあと しゃんぱん を かい に おさけやさん へ いきます",
+          "pr": "스고쿠 카와이데스요네 이마 오카시오 카이니 스파에 무캇테이테 소노아토 샴판오 카이니 오사케야산에 이키마스",
+          "tip": "'〜を買いに(카이니)'는 '~를 사러'라는 목적 표현으로, 뒤에 行く(가다)를 붙여 바로 써요.",
+          "as": 62.811,
+          "ae": 71.818,
+          "blocks": [
+            {
+              "as": 62.821,
+              "ae": 64.511,
+              "en": "すごく可愛いですよね。"
+            },
+            {
+              "as": 65.356,
+              "ae": 66.66,
+              "en": "今お菓子を買いに"
+            },
+            {
+              "as": 66.662,
+              "ae": 68.173,
+              "en": "スーパーへ向かっていて、"
+            },
+            {
+              "as": 68.431,
+              "ae": 70.215,
+              "en": "そのあとシャンパンを買いに"
+            },
+            {
+              "as": 70.219,
+              "ae": 71.778,
+              "en": "お酒屋さんへ行きます。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 밤에 샴페인 좀 터뜨려 볼 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2688.18,
+          "e": 2692.02,
+          "text": "今夜はシャンパンをたくさん開けて盛り上がります。",
+          "ipa": "こんや は しゃんぱん を たくさん あけて もりあがります",
+          "pr": "콘야와 샴판오 타쿠산 아케테 모리아가리마스",
+          "tip": "'盛り上がります(모리아가리마스)'는 신나게 분위기를 띄우고 즐긴다는 파티 필수 동사예요.",
+          "as": 72.688,
+          "ae": 76.008,
+          "blocks": [
+            {
+              "as": 72.698,
+              "ae": 74.107,
+              "en": "今夜はシャンパンを"
+            },
+            {
+              "as": 74.108,
+              "ae": 75.968,
+              "en": "たくさん開けて盛り上がります。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우후! 집 꾸밀 파티 장식을 좀 사 와서 지금 풍선을 불고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2691.32,
+          "e": 2706.64,
+          "text": "わーい！お部屋の飾り付けを買ってきたので、今風船を膨らませています。",
+          "ipa": "わーい おへや の かざりつけ を かって きた ので いま ふうせん を ふくらませて います",
+          "pr": "와이 오헤야노 카자리츠케오 캇테 키타노데 이마 후센오 후쿠라마세테 이마스",
+          "tip": "'膨らませています(후쿠라마세테 이마스)'는 풍선을 부풀리고 있다는 현재진행형 표현이에요.",
+          "as": 76.827,
+          "ae": 82.984,
+          "blocks": [
+            {
+              "as": 76.837,
+              "ae": 80.514,
+              "en": "わーい！お部屋の飾り付けを買ってきたので、"
+            },
+            {
+              "as": 80.734,
+              "ae": 82.944,
+              "en": "今風船を膨らませています。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "망고가 풍선 다 터뜨리는 거 아니에요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2705.14,
+          "e": 2708.72,
+          "text": "マンゴーが風船を割っちゃわないですかね。",
+          "ipa": "まんごー が ふうせん を わっちゃわない です か ね",
+          "pr": "망고가 후센오 왓차와나이데스카네",
+          "tip": "'割っちゃわない(왓차와나이)'는 '터뜨려 버리지 않을까'라는 걱정·추측의 구어체 표현이에요.",
+          "as": 83.811,
+          "ae": 86.568,
+          "blocks": [
+            {
+              "as": 83.821,
+              "ae": 85.104,
+              "en": "マンゴーが風船を"
+            },
+            {
+              "as": 85.105,
+              "ae": 86.528,
+              "en": "割っちゃわないですかね。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 아뇨, 절대 안 그래요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2708.02,
+          "e": 2712.32,
+          "text": "いえいえ、そんなことはないですよ。",
+          "ipa": "いえいえ そんな こと は ない です よ",
+          "pr": "이에이에 손나 코토와 나이데스요",
+          "tip": "'そんなことはないですよ'는 '그렇지 않아요/그럴 일 없어요'라고 부드럽게 부인하는 말이에요.",
+          "as": 87.387,
+          "ae": 90.057,
+          "blocks": [
+            {
+              "as": 87.397,
+              "ae": 88.137,
+              "en": "いえいえ、"
+            },
+            {
+              "as": 88.394,
+              "ae": 90.017,
+              "en": "そんなことはないですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 하나만 터뜨려 보고는 무서워서 도망갈걸요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2709.46,
+          "e": 2717.52,
+          "text": "1個だけ割ったら、びっくりして怖がると思います。",
+          "ipa": "いっこ だけ わったら びっくり して こわがる と おもいます",
+          "pr": "잇코다케 왓타라 빗쿠리시테 코와가루토 오모이마스",
+          "tip": "'怖がる(코와가루)'는 제3자가 무서워하는 모습을 나타낼 때 '怖い' 대신 쓰는 동사예요.",
+          "as": 90.928,
+          "ae": 94.436,
+          "blocks": [
+            {
+              "as": 90.938,
+              "ae": 92.103,
+              "en": "1個だけ割ったら、"
+            },
+            {
+              "as": 92.336,
+              "ae": 94.396,
+              "en": "びっくりして怖がると思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "로우가 풍선이랑 파티 장식 줄을 매달고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2713.94,
+          "e": 2719.52,
+          "text": "ローが風船とパーティー用のリボンを飾っています。",
+          "ipa": "ろー が ふうせん と ぱーてぃーよう の りぼん を かざって います",
+          "pr": "로오 가 후우센 토 파아티이요오 노 리본 오 카잣테 이마스",
+          "tip": "「飾っています」는 장식을 달아 꾸미고 있는 진행 상태를 자연스럽게 전해요.",
+          "as": 95.259,
+          "ae": 98.891,
+          "blocks": [
+            {
+              "as": 95.269,
+              "ae": 96.94,
+              "en": "ローが風船とパーティー"
+            },
+            {
+              "as": 96.941,
+              "ae": 98.851,
+              "en": "用のリボンを飾っています。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "팀워크 최고죠. 일리가 지금 오고 있는데 우리는 아직 집 치우고 모든 걸 준비하는 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2718.82,
+          "e": 2728.67,
+          "text": "チームワークですね。イリーが向かっていますが、まだ家を片付けて準備中です。",
+          "ipa": "ちーむわーく ですね いりー が むかって いますが まだ いえ を かたづけて じゅんびちゅう です",
+          "pr": "치이무와아쿠 데스네. 이리이 가 무캇테 이마스가 마다 이에 오 카타즈케테 준비추우 데스",
+          "tip": "「向かっています」는 상대가 이쪽으로 이동 중이거나 오고 있을 때 자주 써요.",
+          "as": 99.76,
+          "ae": 106.243,
+          "blocks": [
+            {
+              "as": 99.77,
+              "ae": 101.123,
+              "en": "チームワークですね。"
+            },
+            {
+              "as": 101.93,
+              "ae": 103.498,
+              "en": "イリーが向かっていますが、"
+            },
+            {
+              "as": 103.78,
+              "ae": 106.203,
+              "en": "まだ家を片付けて準備中です。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 시간을 좀 벌어보려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2727.97,
+          "e": 2731.56,
+          "text": "なので、少し時間を稼ごうとしています。",
+          "ipa": "なので すこし じかん を かせごう と して います",
+          "pr": "나노데 스코시 지칸 오 카세고오 토 시테 이마스",
+          "tip": "「時間を稼ぐ」는 '시간을 벌다'라는 관용 표현으로 의지형「〜ようとする」와 잘 어울려요.",
+          "as": 107.067,
+          "ae": 110.287,
+          "blocks": [
+            {
+              "as": 107.067,
+              "ae": 110.287,
+              "en": "なので、少し時間を稼ごうとしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배고프다고 편의점에 들러서 간식 좀 사다 달라고 부탁했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2730.86,
+          "e": 2739.16,
+          "text": "お腹が空いたからコンビニでお菓子を買ってきてとお願いしました。",
+          "ipa": "おなか が すいた から こんびに で おかし を かって きて と おねがい しました",
+          "pr": "오나카 가 스이타 카라 콘비니 데 오카시 오 캇테 키테 토 오네가이 시마시타",
+          "tip": "「〜てきてとお願いする」는 '~해 와 달라고 부탁하다'라는 자연스러운 구어체 표현이에요.",
+          "as": 111.16,
+          "ae": 115.28,
+          "blocks": [
+            {
+              "as": 111.17,
+              "ae": 113.416,
+              "en": "お腹が空いたからコンビニでお菓子を"
+            },
+            {
+              "as": 113.417,
+              "ae": 115.24,
+              "en": "買ってきてとお願いしました。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 어떤 간식이 있는지 보여주려고 저한테 영상통화까지 걸었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2738.46,
+          "e": 2743.09,
+          "text": "どんなお菓子があるか見せるために、ビデオ通話までしてくれました。",
+          "ipa": "どんな おかし が ある か みせる ため に びでおつうわ まで して くれました",
+          "pr": "돈나 오카시 가 아루 카 미세루 타메 니 비디오츠우와 마데 시테 쿠레마시타",
+          "tip": "「〜までしてくれました」는 '심지어 ~까지 해 주었다'며 고마움이나 놀람을 강조해요.",
+          "as": 116.115,
+          "ae": 120.61,
+          "blocks": [
+            {
+              "as": 116.125,
+              "ae": 118.29,
+              "en": "どんなお菓子があるか見せるために、"
+            },
+            {
+              "as": 118.572,
+              "ae": 120.57,
+              "en": "ビデオ通話までしてくれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간을 조금이라도 더 끌려고 일부러 까다롭게 고르는 척하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2742.39,
+          "e": 2749.46,
+          "text": "もう少し時間を稼ぐために、わざと選り好みしているところです。",
+          "ipa": "もう すこし じかん を かせぐ ため に わざと えりごのみ して いる ところ です",
+          "pr": "모오 스코시 지칸 오 카세구 타메 니 와자토 에리고노미 시테 이루 토코로 데스",
+          "tip": "「選り好みする」는 입맛이나 취향대로 까다롭게 고른다는 뜻의 생생한 일상 표현이에요.",
+          "as": 121.443,
+          "ae": 126.15,
+          "blocks": [
+            {
+              "as": 121.453,
+              "ae": 123.555,
+              "en": "もう少し時間を稼ぐために、"
+            },
+            {
+              "as": 123.825,
+              "ae": 126.11,
+              "en": "わざと選り好みしているところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미안, 나... 그리고 잠시 후.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2748.76,
+          "e": 2752.28,
+          "text": "ごめん、私… そして少し時間が経ちました。",
+          "ipa": "ごめん わたし そして すこし じかん が たちました",
+          "pr": "고멘, 와타시... 소시테 스코시 지칸 가 타치마시타",
+          "tip": "「時間が経つ」는 시간이 흐르다라는 뜻으로 브이로그 장면 전환 멘트로 쓰기 좋아요.",
+          "as": 126.987,
+          "ae": 131.432,
+          "blocks": [
+            {
+              "as": 126.987,
+              "ae": 131.432,
+              "en": "ごめん、私… そして少し時間が経ちました。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심장이 막 쿵쾅거려요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2753.38,
+          "e": 2757.15,
+          "text": "心臓がバクバクしています。",
+          "ipa": "しんぞう が ばくばく して います",
+          "pr": "신조오 가 바쿠바쿠 시테 이마스",
+          "tip": "「バクバクする」는 긴장이나 흥분으로 심장이 거세게 뛰는 소리를 나타내는 의태어예요.",
+          "as": 132.267,
+          "ae": 134.387,
+          "blocks": [
+            {
+              "as": 132.267,
+              "ae": 134.387,
+              "en": "心臓がバクバクしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "긴장되네요. 간식이랑 다 사서 들어왔어요!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2756.45,
+          "e": 2767.1,
+          "text": "緊張しますね。お菓子とかいろいろ買ってきましたよ。",
+          "ipa": "きんちょう しますね おかし とか いろいろ かって きましたよ",
+          "pr": "킨초오 시마스네. 오카시 토카 이로이로 캇테 키마시타요",
+          "tip": "「〜とかいろいろ」는 구체적인 물건 외에 다른 것들도 함께 챙겼음을 부드럽게 표현해요.",
+          "as": 135.256,
+          "ae": 139.601,
+          "blocks": [
+            {
+              "as": 135.266,
+              "ae": 136.456,
+              "en": "緊張しますね。"
+            },
+            {
+              "as": 137.301,
+              "ae": 138.75,
+              "en": "お菓子とかいろいろ買って"
+            },
+            {
+              "as": 138.751,
+              "ae": 139.561,
+              "en": "きましたよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "어머, 얘들아! 말도 안 돼!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2766.4,
+          "e": 2773.05,
+          "text": "ねえみんな！うそでしょ！",
+          "ipa": "ねえ みんな うそ でしょ",
+          "pr": "네에 민나! 우소 데쇼!",
+          "tip": "「うそでしょ！」는 깜짝 놀라 믿기지 않을 때 남녀노소 자주 쓰는 자연스러운 감탄사예요.",
+          "as": 140.464,
+          "ae": 142.984,
+          "blocks": [
+            {
+              "as": 140.474,
+              "ae": 141.252,
+              "en": "ねえみんな！"
+            },
+            {
+              "as": 142.109,
+              "ae": 142.944,
+              "en": "うそでしょ！"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "나, 난 사실 올해는 그냥 넘어가는 줄...",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2775.3,
+          "e": 2782.0,
+          "text": "私、実は今年はもうないのかと思ってて…。",
+          "ipa": "わたし じつは ことし は もう ない の か と おもってて",
+          "pr": "와타시, 지쓰와 코토시 와 모오 나이 노 카 토 오못테테...",
+          "tip": "「〜かと思ってて」는 '사실 ~인 줄 알았는데'라며 말끝을 흐릴 때 자연스럽게 쓰여요.",
+          "as": 143.848,
+          "ae": 147.381,
+          "blocks": [
+            {
+              "as": 143.858,
+              "ae": 145.692,
+              "en": "私、実は今年は"
+            },
+            {
+              "as": 145.693,
+              "ae": 147.341,
+              "en": "もうないのかと思ってて…。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네 미니 브라이덜 파티야!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2778.02,
+          "e": 2783.32,
+          "text": "あなたのミニ・バチェロレッテパーティーだよ！",
+          "ipa": "あなた の みに ばちぇろれってぱーてぃー だ よ",
+          "pr": "아나타 노 미니 바체로렛테 파아티이 다 요!",
+          "tip": "「バチェロレッテパーティー」는 결혼 전 신부의 친구들이 여는 축하 파티를 뜻하는 외래어예요.",
+          "as": 148.24,
+          "ae": 151.023,
+          "blocks": [
+            {
+              "as": 148.25,
+              "ae": 150.096,
+              "en": "あなたのミニ・バチェロレッテ"
+            },
+            {
+              "as": 150.097,
+              "ae": 150.983,
+              "en": "パーティーだよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 기쁨의 눈물이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2783.54,
+          "e": 2787.36,
+          "text": "これ、うれし涙です。",
+          "ipa": "これ うれしなみだ です",
+          "pr": "코레, 우레시나미다 데스",
+          "tip": "「うれし涙」는 감동이나 기쁨으로 흐르는 눈물을 뜻하는 간결하고 예쁜 일본어 표현이에요.",
+          "as": 151.888,
+          "ae": 153.733,
+          "blocks": [
+            {
+              "as": 151.888,
+              "ae": 153.733,
+              "en": "これ、うれし涙です。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어머, 다행이다. 그래서 내가 아까 그렇게 성가시게 군 거였어.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2784.74,
+          "e": 2788.13,
+          "text": "あ、よかった。だからあんなに面倒なことを言ってたんだよ。",
+          "ipa": "あ よかった だから あんなに めんどうな こと を いってた ん だ よ",
+          "pr": "아, 요캇타. 다카라 안나니 멘도오나 코토 오 잇테탄 다 요",
+          "tip": "「だから〜んだよ」는 앞서 했던 행동의 진짜 이유를 밝히며 설명할 때 자주 쓰는 구어체예요.",
+          "as": 154.613,
+          "ae": 159.445,
+          "blocks": [
+            {
+              "as": 154.623,
+              "ae": 155.675,
+              "en": "あ、よかった。"
+            },
+            {
+              "as": 156.483,
+              "ae": 158.406,
+              "en": "だからあんなに面倒なことを"
+            },
+            {
+              "as": 158.407,
+              "ae": 159.405,
+              "en": "言ってたんだよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간 끌고 있었거든.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2787.43,
+          "e": 2791.19,
+          "text": "時間稼ぎしてたんだよ。",
+          "ipa": "じかんかせぎ してた ん だ よ",
+          "pr": "지칸카세기 시테탄 다 요",
+          "tip": "「時間稼ぎ」는 '시간 벌기/시간 끌기'라는 명사로 「する」를 붙여 가볍게 말할 수 있어요.",
+          "as": 160.275,
+          "ae": 162.045,
+          "blocks": [
+            {
+              "as": 160.275,
+              "ae": 162.045,
+              "en": "時間稼ぎしてたんだよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 눈치채거나 기대한 거 있었어?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2790.49,
+          "e": 2791.79,
+          "text": "何か予想してた？",
+          "ipa": "なにか よそう してた",
+          "pr": "나니카 요소오 시테타?",
+          "tip": "「何か予想してた？」는 '뭔가 짐작이나 기대하고 있었어?'라고 가볍게 묻는 회화체예요.",
+          "as": 162.867,
+          "ae": 164.387,
+          "blocks": [
+            {
+              "as": 162.867,
+              "ae": 164.387,
+              "en": "何か予想してた？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "혹시 케이크 사 오나 싶긴 했는데, 내 생일이 한 달 전쯤이었어서 '설마 안 사 오겠지' 했거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2791.09,
+          "e": 2799.28,
+          "text": "ケーキくらい買うかなと思ったんですけど、誕生日も一か月くらい前だったし「買わないでほしいな」って思ってたんです。",
+          "ipa": "けーき くらい かう かな と おもった ん です けど たんじょうび も いっかげつ くらい まえ だった し かわないで ほしい な って おもってた ん です",
+          "pr": "케에키 쿠라이 카우 카나 토 오못탄 데스케도, 탄조오비 모 잇카게츠 쿠라이 마에 닷타 시 카와나이데 호시이 나 앗테 오못테탄 데스",
+          "tip": "「〜ないでほしいなと思ってて」는 마음속 바람을 부드럽게 인용해 전하는 회화 표현이에요.",
+          "as": 165.256,
+          "ae": 173.526,
+          "blocks": [
+            {
+              "as": 165.266,
+              "ae": 166.575,
+              "en": "ケーキくらい買うかなと"
+            },
+            {
+              "as": 166.576,
+              "ae": 167.719,
+              "en": "思ったんですけど、"
+            },
+            {
+              "as": 167.976,
+              "ae": 171.462,
+              "en": "誕生日も一か月くらい前だったし「買わないで"
+            },
+            {
+              "as": 171.463,
+              "ae": 173.486,
+              "en": "ほしいな」って思ってたんです。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly2_18_zh.mp3",
+      "audioDuration": 138.82,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "친구 서프라이즈 브라이덜 파티를 열어 주러 서울에 가요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2609.94,
+          "e": 2615.84,
+          "text": "我去首尔给朋友办一个惊喜单身派对。",
+          "ipa": "Wǒ qù Shǒu'ěr gěi péngyou bàn yí gè jīngxǐ dānshēn pàiduì.",
+          "pr": "워 취 서우얼 게이 펑여우 반 이거 징시 단선 파이뛔이",
+          "tip": "'办派对(반 파이뛔이)'는 파티를 연다는 뜻이고, '惊喜(징시)'는 서프라이즈라는 일상 필수 단어예요.",
+          "as": 0.05,
+          "ae": 3.295,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.693,
+              "en": "我去首尔给朋友办"
+            },
+            {
+              "as": 1.694,
+              "ae": 3.255,
+              "en": "一个惊喜单身派对。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "기차표를 충분히 미리 예매하지 못해서 서서 가야 해요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2615.14,
+          "e": 2623.72,
+          "text": "我没提前买好火车票，所以只能站着去了。",
+          "ipa": "Wǒ méi tíqián mǎihǎo huǒchēpiào, suǒyǐ zhǐnéng zhànzhe qù le.",
+          "pr": "워 메이 티치엔 마이 하오 훠처피아오, 숴이 즈넝 잔저 취 러",
+          "tip": "'提前(티치엔)'은 '미리', '只能(즈넝)~'은 '어쩔 수 없이 ~하다'로 여행 중 자주 쓰여요.",
+          "as": 3.794,
+          "ae": 7.264,
+          "blocks": [
+            {
+              "as": 3.804,
+              "ae": 5.606,
+              "en": "我没提前买好火车票，"
+            },
+            {
+              "as": 5.801,
+              "ae": 7.224,
+              "en": "所以只能站着去了。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "교훈을 얻었어요. 다음에는 미리미리 잘 챙겨야겠어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2623.02,
+          "e": 2628.8,
+          "text": "吸取教训了。下次我一定早点把事情安排好。",
+          "ipa": "Xīqǔ jiàoxun le. Xià cì wǒ yídìng zǎodiǎn bǎ shìqing ānpái hǎo.",
+          "pr": "시취 지아오쉰 러. 시아츠 워 이딩 자오디엔 바 스칭 안파이 하오",
+          "tip": "'吸取教训(시취 지아오쉰)'은 '교훈을 얻다'라는 관용구로 실수 뒤에 바로 쓰기 좋아요.",
+          "as": 7.778,
+          "ae": 12.21,
+          "blocks": [
+            {
+              "as": 7.788,
+              "ae": 9.04,
+              "en": "吸取教训了。"
+            },
+            {
+              "as": 9.511,
+              "ae": 12.17,
+              "en": "下次我一定早点把事情安排好。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "특권이네요. 서울에 도착했고, 첫 번째 일정은 예비 신부 일리를 위해 주문한 케이크를 픽업하는 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2626.9,
+          "e": 2640.53,
+          "text": "终于到首尔了，我今天的第一件事就是去拿给准新娘伊莉订的蛋糕。",
+          "ipa": "Zhōngyú dào Shǒu'ěr le, wǒ jīntiān de dì-yī jiàn shì jiùshì qù ná gěi zhǔnxīnniáng Yīlì dìng de dàngāo.",
+          "pr": "종위 다오 서우얼 러, 워 진티엔 더 디이 지엔 스 지우쓰 취 나 게이 준신니앙 이리 딩 더 단가오",
+          "tip": "'准新娘(준신니앙)'은 예비 신부라는 뜻이고, '去拿(취 나)'는 물건을 가지러 간다는 표현이에요.",
+          "as": 12.722,
+          "ae": 18.342,
+          "blocks": [
+            {
+              "as": 12.732,
+              "ae": 13.91,
+              "en": "终于到首尔了，"
+            },
+            {
+              "as": 14.18,
+              "ae": 16.14,
+              "en": "我今天的第一件事就是去"
+            },
+            {
+              "as": 16.141,
+              "ae": 18.302,
+              "en": "拿给准新娘伊莉订的蛋糕。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번 서프라이즈를 같이 알고 있는 친구 리나가 베이커리에서 저를 만나기로 했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2639.83,
+          "e": 2646.84,
+          "text": "一起参与这个惊喜计划的朋友莉娜，一会儿会在面包店和我碰面。",
+          "ipa": "Yìqǐ cānyù zhège jīngxǐ jìhuà de péngyou Lìnà, yíhuìr huì zài miànbāodiàn hé wǒ pèngmiàn.",
+          "pr": "이치 찬위 저거 징시 지화 더 펑여우 리나, 이후얼 훼이 짜이 미엔바오디엔 허 워 펑미엔",
+          "tip": "'碰面(펑미엔)'은 누군가와 만나다(합류하다)라는 뜻의 자연스러운 중국어 회화 표현이에요.",
+          "as": 18.842,
+          "ae": 24.187,
+          "blocks": [
+            {
+              "as": 18.852,
+              "ae": 20.398,
+              "en": "一起参与这个惊喜"
+            },
+            {
+              "as": 20.399,
+              "ae": 21.642,
+              "en": "计划的朋友莉娜，"
+            },
+            {
+              "as": 21.849,
+              "ae": 24.147,
+              "en": "一会儿会在面包店和我碰面。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 아직 캐리어를 끌고 있어서 리나가 도와주기로 했어요. 와우, 케이크 확보 완료!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2646.14,
+          "e": 2659.68,
+          "text": "因为我还拖着行李箱，她会来帮我一把。哇，蛋糕顺利拿到手了。",
+          "ipa": "Yīnwèi wǒ hái tuōzhe xínglixiāng, tā huì lái bāng wǒ yì bǎ. Wā, dàngāo shùnlì nádào shǒu le.",
+          "pr": "인웨이 워 하이 투어저 싱리시앙, 타 훼이 라이 방 워 이 바. 와, 단가오 슌리 나다오 서우 러",
+          "tip": "'帮一把(방 이 바)'는 손 좀 빌려주다/도와주다, '拿到手(나다오 서우)'는 손에 넣었다는 뜻이에요.",
+          "as": 24.698,
+          "ae": 30.693,
+          "blocks": [
+            {
+              "as": 24.708,
+              "ae": 26.598,
+              "en": "因为我还拖着行李箱，"
+            },
+            {
+              "as": 26.818,
+              "ae": 28.911,
+              "en": "她会来帮我一把。哇，"
+            },
+            {
+              "as": 29.143,
+              "ae": 30.653,
+              "en": "蛋糕顺利拿到手了。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "구세주 리나 등장!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2658.98,
+          "e": 2663.68,
+          "text": "莉娜真是我的救星。",
+          "ipa": "Lìnà zhēn shì wǒ de jiùxīng.",
+          "pr": "리나 전 쓰 워 더 지우싱",
+          "tip": "'救星(지우싱)'은 어려운 순간에 나타난 구세주·해결사라는 뜻으로 친근하게 자주 써요.",
+          "as": 31.202,
+          "ae": 32.86,
+          "blocks": [
+            {
+              "as": 31.202,
+              "ae": 32.86,
+              "en": "莉娜真是我的救星。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 내가 들어줄까?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2662.58,
+          "e": 2667.6,
+          "text": "这个要我帮你拿吗？",
+          "ipa": "Zhège yào wǒ bāng nǐ ná ma?",
+          "pr": "저거 야오 워 방 니 나 마",
+          "tip": "'要我帮你~吗?(야오 워 방 니 ~ 마)'는 '내가 ~해줄까?'라고 상대에게 물어보는 필수 회화예요.",
+          "as": 33.386,
+          "ae": 34.944,
+          "blocks": [
+            {
+              "as": 33.386,
+              "ae": 34.944,
+              "en": "这个要我帮你拿吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고마워. 어제부터 날씨가 좀 추워진 것 같아.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2663.94,
+          "e": 2673.12,
+          "text": "谢谢。昨天好像一下子变冷了一点。",
+          "ipa": "Xièxie. Zuótiān hǎoxiàng yíxiàzi biàn lěng le yìdiǎn.",
+          "pr": "시에시에. 주오티엔 하오시앙 이시아즈 비엔 렁 러 이디엔",
+          "tip": "'变冷了一点(비엔 렁 러 이디엔)'은 '조금 추워졌다'로 날씨 변화를 말할 때 딱 맞아요.",
+          "as": 35.45,
+          "ae": 38.983,
+          "blocks": [
+            {
+              "as": 35.45,
+              "ae": 38.983,
+              "en": "谢谢。昨天好像一下子变冷了一点。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "케이크 공개! 곧 결혼하니까 '파티의 주인공' 대신 '파티의 새 신부(wife of the party)'라고 적혀 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2668.98,
+          "e": 2679.29,
+          "text": "蛋糕揭晓啦！因为她要结婚了，上面写的不是派对主角，而是‘派对新娘’。",
+          "ipa": "Dàngāo jiēxiǎo la! Yīnwèi tā yào jiéhūn le, shàngmiàn xiě de bú shì pàiduì zhǔjué, érshì ‘pàiduì xīnniáng’.",
+          "pr": "단가오 지에시아오 라! 인웨이 타 야오 지에훈 러, 샹미엔 시에 더 부쓰 파이뛔이 주쥐에, 얼쓰 파이뛔이 신니앙",
+          "tip": "'不是~，而是~(부쓰 ~, 얼쓰 ~)'는 '~가 아니라 ~다'라는 대비 설명에 유용한 구문이에요.",
+          "as": 39.506,
+          "ae": 46.688,
+          "blocks": [
+            {
+              "as": 39.516,
+              "ae": 40.643,
+              "en": "蛋糕揭晓啦！"
+            },
+            {
+              "as": 41.113,
+              "ae": 42.731,
+              "en": "因为她要结婚了，"
+            },
+            {
+              "as": 43.001,
+              "ae": 45.218,
+              "en": "上面写的不是派对主角，"
+            },
+            {
+              "as": 45.338,
+              "ae": 46.648,
+              "en": "而是‘派对新娘’。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 귀엽죠. 지금 간식을 사러 마트에 가는 길이고, 그다음엔 샴페인을 사러 주류 매장에 갈 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2678.59,
+          "e": 2690.24,
+          "text": "太可爱了。我们现在正去超市买点零食，然后去酒水店买点香槟。",
+          "ipa": "Tài kě'ài le. Wǒmen xiànzài zhèng qù chāoshì mǎi diǎn língshí, ránhòu qù jiǔshuǐdiàn mǎi diǎn xiāngbīn.",
+          "pr": "타이 커아이 러. 워먼 시엔짜이 정 취 차오쓰 마이 디엔 링쓰, 란허우 취 지우쉐이디엔 마이 디엔 시앙빈",
+          "tip": "'正去~(정 취)'는 마침 ~하러 가는 중이라는 뜻이고, '买点(마이 디엔)'은 '~을 좀 사다'예요.",
+          "as": 47.21,
+          "ae": 53.467,
+          "blocks": [
+            {
+              "as": 47.22,
+              "ae": 48.185,
+              "en": "太可爱了。"
+            },
+            {
+              "as": 48.655,
+              "ae": 51.147,
+              "en": "我们现在正去超市买点零食，"
+            },
+            {
+              "as": 51.342,
+              "ae": 53.427,
+              "en": "然后去酒水店买点香槟。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 밤에 샴페인 좀 터뜨려 볼 거예요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2688.18,
+          "e": 2692.02,
+          "text": "今晚我们要好好开几瓶酒庆祝一下。",
+          "ipa": "Jīnwǎn wǒmen yào hǎohāo kāi jǐ píng jiǔ qìngzhù yíxià.",
+          "pr": "진완 워먼 야오 하오하오 카이 지 핑 지우 칭주 이시아",
+          "tip": "'开几瓶酒(카이 지 핑 지우)'는 술을 몇 병 딴다는 뜻이고, '庆祝一下'는 축하하자는 말이에요.",
+          "as": 53.978,
+          "ae": 56.873,
+          "blocks": [
+            {
+              "as": 53.988,
+              "ae": 55.49,
+              "en": "今晚我们要好好开"
+            },
+            {
+              "as": 55.49,
+              "ae": 56.833,
+              "en": "几瓶酒庆祝一下。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우후! 집 꾸밀 파티 장식을 좀 사 와서 지금 풍선을 불고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2691.32,
+          "e": 2706.64,
+          "text": "呜呼！我们买了一些装饰品布置房间，现在我正在吹气球呢。",
+          "ipa": "Wūhū! Wǒmen mǎile yìxiē zhuāngshìpǐn bùzhì fángjiān, xiànzài wǒ zhèngzài chuī qìqiú ne.",
+          "pr": "우후! 워먼 마이러 이시에 주앙스핀 부즈 팡지엔, 시엔짜이 워 정짜이 춰이 치치우 너",
+          "tip": "'吹气球(춰이 치치우)'는 풍선을 불다, '装饰品(주앙스핀)'은 파티 장식 소품이라는 뜻이에요.",
+          "as": 57.386,
+          "ae": 62.856,
+          "blocks": [
+            {
+              "as": 57.396,
+              "ae": 60.761,
+              "en": "呜呼！我们买了一些装饰品布置房间，"
+            },
+            {
+              "as": 61.006,
+              "ae": 62.816,
+              "en": "现在我正在吹气球呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "망고가 풍선 다 터뜨리는 거 아니에요?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2705.14,
+          "e": 2708.72,
+          "text": "芒果不会把气球都弄破吧？",
+          "ipa": "Mángguǒ bú huì bǎ qìqiú dōu nòngpò ba?",
+          "pr": "망궈 부 훼이 바 치치우 더우 넝포 바",
+          "tip": "'不会~吧？(부 훼이 ~ 바)'는 '설마 ~하진 않겠지?'라고 걱정 반 장난 반으로 물을 때 써요.",
+          "as": 63.362,
+          "ae": 65.62,
+          "blocks": [
+            {
+              "as": 63.362,
+              "ae": 65.62,
+              "en": "芒果不会把气球都弄破吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 아뇨, 절대 안 그래요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2708.02,
+          "e": 2712.32,
+          "text": "不会不会，绝对不会的。",
+          "ipa": "Bú huì bú huì, juéduì bú huì de.",
+          "pr": "부 훼이 부 훼이, 쥐에뛔이 부 훼이 더",
+          "tip": "'不会不会(부 훼이 부 훼이)'처럼 동사를 반복하면 '절대 안 그래요'라는 친근한 부정이 돼요.",
+          "as": 66.122,
+          "ae": 68.255,
+          "blocks": [
+            {
+              "as": 66.132,
+              "ae": 66.997,
+              "en": "不会不会，"
+            },
+            {
+              "as": 67.142,
+              "ae": 68.215,
+              "en": "绝对不会的。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 하나만 터뜨려 보고는 무서워서 도망갈걸요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2709.46,
+          "e": 2717.52,
+          "text": "她顶多弄破一个，然后就会吓得不敢靠近了。",
+          "ipa": "Tā dǐngduō nòngpò yí gè, ránhòu jiù huì xià de bù gǎn kàojìn le.",
+          "pr": "타 딩둬 넝포 이거, 란허우 지우 훼이 시아 더 부 간 카오진 러",
+          "tip": "'顶多(딩둬)'는 '기껏해야', '吓得(시아 더)~'는 '무서워서 ~하다'라는 생생한 표현이에요.",
+          "as": 68.762,
+          "ae": 72.482,
+          "blocks": [
+            {
+              "as": 68.772,
+              "ae": 70.2,
+              "en": "她顶多弄破一个，"
+            },
+            {
+              "as": 70.432,
+              "ae": 72.442,
+              "en": "然后就会吓得不敢靠近了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "로우가 풍선이랑 파티 장식 줄을 매달고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2713.94,
+          "e": 2719.52,
+          "text": "洛正在挂气球和彩带呢。",
+          "ipa": "Luò zhèngzài guà qìqiú hé cǎidài ne.",
+          "pr": "루어 쩡짜이 과 치치우 허 차이따이 너",
+          "tip": "「正在〜呢」는 지금 막 무언가를 하고 있는 진행 상황을 생생하게 표현해요.",
+          "as": 72.986,
+          "ae": 75.306,
+          "blocks": [
+            {
+              "as": 72.986,
+              "ae": 75.306,
+              "en": "洛正在挂气球和彩带呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "팀워크 최고죠. 일리가 지금 오고 있는데 우리는 아직 집 치우고 모든 걸 준비하는 중이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2718.82,
+          "e": 2728.67,
+          "text": "真是团队合作。伊莉已经在路上了，我们还在收拾屋子准备东西呢。",
+          "ipa": "Zhēn shì tuánduì hézuò. Yīlì yǐjīng zài lùshang le, wǒmen hái zài shōushi wūzi zhǔnbèi dōngxi ne.",
+          "pr": "쩐 쓰 투안뚜이 허쭈어. 이리 이징 짜이 루샹 러, 워먼 하이 짜이 서우쓰 우즈 준베이 뚱시 너",
+          "tip": "「在路上了」는 '이미 출발해서 오는 중이다'라는 뜻으로 일상에서 아주 자주 쓰여요.",
+          "as": 75.818,
+          "ae": 81.788,
+          "blocks": [
+            {
+              "as": 75.828,
+              "ae": 77.218,
+              "en": "真是团队合作。"
+            },
+            {
+              "as": 77.713,
+              "ae": 79.255,
+              "en": "伊莉已经在路上了，"
+            },
+            {
+              "as": 79.488,
+              "ae": 81.748,
+              "en": "我们还在收拾屋子准备东西呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 시간을 좀 벌어보려고 하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2727.97,
+          "e": 2731.56,
+          "text": "所以，我想方设法帮大家争取点时间。",
+          "ipa": "Suǒyǐ, wǒ xiǎngfāngshèfǎ bāng dàjiā zhēngqǔ diǎn shíjiān.",
+          "pr": "수어이, 워 샹팡써파 빵 따지아 쩡취 디앤 쓰지앤",
+          "tip": "「争取时间」은 '시간을 벌다/확보하다'라는 뜻으로 일상과 회화 모두에서 유용해요.",
+          "as": 82.298,
+          "ae": 85.943,
+          "blocks": [
+            {
+              "as": 82.298,
+              "ae": 85.943,
+              "en": "所以，我想方设法帮大家争取点时间。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "배고프다고 편의점에 들러서 간식 좀 사다 달라고 부탁했어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2730.86,
+          "e": 2739.16,
+          "text": "我跟她说我饿了，让她顺便去便利店帮我买点零食。",
+          "ipa": "Wǒ gēn tā shuō wǒ è le, ràng tā shùnbiàn qù biànlìdiàn bāng wǒ mǎi diǎn língshí.",
+          "pr": "워 껀 타 슈어 워 어 러, 랑 타 쒼비앤 취 비앤리띠앤 빵 워 마이 디앤 링쓰",
+          "tip": "「顺便」은 '가는 길에/겸사겸사'라는 뜻으로 심부름을 부탁할 때 자연스럽게 쓰여요.",
+          "as": 86.45,
+          "ae": 91.195,
+          "blocks": [
+            {
+              "as": 86.46,
+              "ae": 88.062,
+              "en": "我跟她说我饿了，"
+            },
+            {
+              "as": 88.333,
+              "ae": 89.838,
+              "en": "让她顺便去便利店"
+            },
+            {
+              "as": 89.87,
+              "ae": 91.155,
+              "en": "帮我买点零食。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 어떤 간식이 있는지 보여주려고 저한테 영상통화까지 걸었어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2738.46,
+          "e": 2743.09,
+          "text": "她甚至还跟我视频通话，给我看店里都有哪些零食。",
+          "ipa": "Tā shènzhì hái gēn wǒ shìpín tōnghuà, gěi wǒ kàn diànlǐ dōu yǒu nǎxiē língshí.",
+          "pr": "타 썬쯔 하이 껀 워 쓰핀 통화, 게이 워 칸 띠앤리 떠우 여우 나시에 링쓰",
+          "tip": "「甚至还〜」는 '심지어 ~까지도 했다'라는 의미로 예상 밖의 행동을 강조할 때 써요.",
+          "as": 91.706,
+          "ae": 96.264,
+          "blocks": [
+            {
+              "as": 91.716,
+              "ae": 93.606,
+              "en": "她甚至还跟我视频通话，"
+            },
+            {
+              "as": 93.826,
+              "ae": 96.224,
+              "en": "给我看店里都有哪些零食。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간을 조금이라도 더 끌려고 일부러 까다롭게 고르는 척하고 있어요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2742.39,
+          "e": 2749.46,
+          "text": "为了多拖延点时间，我故意挑三拣四的。",
+          "ipa": "Wèile duō tuōyán diǎn shíjiān, wǒ gùyì tiāosānjiǎnsì de.",
+          "pr": "웨이러 뚜어 투어이앤 디앤 쓰지앤, 워 꾸이 티아오싼지앤쓰 더",
+          "tip": "「挑三拣四」는 이것저것 까다롭게 고른다는 뜻의 성어로, 구어에서 아주 자연스러워요.",
+          "as": 96.77,
+          "ae": 100.127,
+          "blocks": [
+            {
+              "as": 96.78,
+              "ae": 98.295,
+              "en": "为了多拖延点时间，"
+            },
+            {
+              "as": 98.453,
+              "ae": 100.087,
+              "en": "我故意挑三拣四的。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미안, 나... 그리고 잠시 후.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2748.76,
+          "e": 2752.28,
+          "text": "不好意思，我…… 过了一会儿。",
+          "ipa": "Bùhǎoyìsi, wǒ... Guòle yíhuìr.",
+          "pr": "뿌하오이쓰, 워... 꾸어러 이후얼",
+          "tip": "「过了一会儿」는 '잠시 시간이 지난 뒤'를 나타내어 영상 전환 설명에 딱 맞아요.",
+          "as": 100.634,
+          "ae": 103.429,
+          "blocks": [
+            {
+              "as": 100.644,
+              "ae": 101.522,
+              "en": "不好意思，"
+            },
+            {
+              "as": 101.679,
+              "ae": 103.389,
+              "en": "我…… 过了一会儿。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심장이 막 쿵쾅거려요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2753.38,
+          "e": 2757.15,
+          "text": "我心跳得飞快。",
+          "ipa": "Wǒ xīntiào de fēikuài.",
+          "pr": "워 신티아오 더 페이콰이",
+          "tip": "「跳得飞快」는 심장 박동이 매우 빠를 때 쓰는 생동감 있는 정도 보어 표현이에요.",
+          "as": 103.946,
+          "ae": 105.316,
+          "blocks": [
+            {
+              "as": 103.946,
+              "ae": 105.316,
+              "en": "我心跳得飞快。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "긴장되네요. 간식이랑 다 사서 들어왔어요!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2756.45,
+          "e": 2767.1,
+          "text": "好紧张啊。我把零食什么的都买回来了。",
+          "ipa": "Hǎo jǐnzhāng a. Wǒ bǎ língshí shénmede dōu mǎi huílai le.",
+          "pr": "하오 진장 아. 워 바 링쓰 썬머더 떠우 마이 후이라이 러",
+          "tip": "「〜什么的」는 열거한 것 외에 이것저것을 아우르는 구어체 표현으로 아주 많이 써요.",
+          "as": 105.842,
+          "ae": 109.812,
+          "blocks": [
+            {
+              "as": 105.852,
+              "ae": 106.892,
+              "en": "好紧张啊。"
+            },
+            {
+              "as": 107.374,
+              "ae": 109.772,
+              "en": "我把零食什么的都买回来了。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "어머, 얘들아! 말도 안 돼!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2766.4,
+          "e": 2773.05,
+          "text": "天哪，姐妹！不会吧！",
+          "ipa": "Tiān na, jiěmèi! Búhuì ba!",
+          "pr": "티앤 나, 지에메이! 부후이 바!",
+          "tip": "「不会吧！」는 놀라운 광경을 보고 '설마 진짜야?'라고 반응할 때 가장 흔히 써요.",
+          "as": 110.306,
+          "ae": 113.026,
+          "blocks": [
+            {
+              "as": 110.306,
+              "ae": 113.026,
+              "en": "天哪，姐妹！不会吧！"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "나, 난 사실 올해는 그냥 넘어가는 줄...",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2775.3,
+          "e": 2782.0,
+          "text": "我、我本来以为今年其实……",
+          "ipa": "Wǒ, wǒ běnlái yǐwéi jīnnián qíshí...",
+          "pr": "워, 워 번라이 이웨이 진니앤 치쓰...",
+          "tip": "「本来以为〜」는 '원래는 ~라고 생각했었다(그런데 아니었다)'를 나타낼 때 필수예요.",
+          "as": 113.522,
+          "ae": 116.004,
+          "blocks": [
+            {
+              "as": 113.522,
+              "ae": 116.004,
+              "en": "我、我本来以为今年其实……"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네 미니 브라이덜 파티야!",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2778.02,
+          "e": 2783.32,
+          "text": "这是给你的迷你婚前单身派对！",
+          "ipa": "Zhè shì gěi nǐ de míní hūnqián dānshēn pàiduì!",
+          "pr": "쩌 쓰 게이 니 더 미니 훈치앤 딴썬 파이뚜이!",
+          "tip": "「婚前单身派对」는 결혼 전에 여는 브라이덜·배철러렛 파티를 뜻하는 정확한 중국어 표현이에요.",
+          "as": 116.498,
+          "ae": 119.168,
+          "blocks": [
+            {
+              "as": 116.498,
+              "ae": 119.168,
+              "en": "这是给你的迷你婚前单身派对！"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "이거 기쁨의 눈물이에요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2783.54,
+          "e": 2787.36,
+          "text": "这是幸福的眼泪啊。",
+          "ipa": "Zhè shì xìngfú de yǎnlèi a.",
+          "pr": "쩌 쓰 싱푸 더 이앤레이 아",
+          "tip": "「幸福的眼泪」는 기쁘고 감동해서 나오는 눈물을 뜻하며 감탄사 「啊」와 잘 어울려요.",
+          "as": 119.666,
+          "ae": 121.323,
+          "blocks": [
+            {
+              "as": 119.666,
+              "ae": 121.323,
+              "en": "这是幸福的眼泪啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어머, 다행이다. 그래서 내가 아까 그렇게 성가시게 군 거였어.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2784.74,
+          "e": 2788.13,
+          "text": "啊，太好了。所以我刚才才故意那么磨人的。",
+          "ipa": "A, tài hǎo le. Suǒyǐ wǒ gāngcái cái gùyì nàme mórén de.",
+          "pr": "아, 타이 하오 러. 수어이 워 깡차이 차이 꾸이 나머 모런 더",
+          "tip": "「磨人」은 귀찮게 굴거나 성가시게 매달린다는 뜻의 친근한 구어 표현이에요.",
+          "as": 121.826,
+          "ae": 126.209,
+          "blocks": [
+            {
+              "as": 121.836,
+              "ae": 123.138,
+              "en": "啊，太好了。"
+            },
+            {
+              "as": 123.621,
+              "ae": 126.168,
+              "en": "所以我刚才才故意那么磨人的。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시간 끌고 있었거든.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2787.43,
+          "e": 2791.19,
+          "text": "我当时是在拖时间呢。",
+          "ipa": "Wǒ dāngshí shì zài tuō shíjiān ne.",
+          "pr": "워 땅쓰 쓰 짜이 투어 쓰지앤 너",
+          "tip": "「拖时间」은 일상 회화에서 '시간을 끌다'를 가장 짧고 자연스럽게 말하는 표현이에요.",
+          "as": 126.698,
+          "ae": 128.78,
+          "blocks": [
+            {
+              "as": 126.698,
+              "ae": 128.78,
+              "en": "我当时是在拖时间呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 눈치채거나 기대한 거 있었어?",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2790.49,
+          "e": 2791.79,
+          "text": "你之前有猜到什么吗？",
+          "ipa": "Nǐ zhīqián yǒu cāidào shénme ma?",
+          "pr": "니 쯔치앤 여우 차이따오 썬머 마?",
+          "tip": "「有猜到〜吗？」는 과거에 눈치채거나 예상한 적이 있는지 물을 때 자연스러워요.",
+          "as": 129.29,
+          "ae": 131.06,
+          "blocks": [
+            {
+              "as": 129.29,
+              "ae": 131.06,
+              "en": "你之前有猜到什么吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "친구",
+          "gender": "f",
+          "ko": "혹시 케이크 사 오나 싶긴 했는데, 내 생일이 한 달 전쯤이었어서 '설마 안 사 오겠지' 했거든요.",
+          "vid": "7OX8Q5fGt5Y",
+          "s": 2791.09,
+          "e": 2799.28,
+          "text": "我还以为你们可能会买个蛋糕呢，但我想着我生日都过去一个月了，希望你们别买。",
+          "ipa": "Wǒ hái yǐwéi nǐmen kěnéng huì mǎi ge dàngāo ne, dàn wǒ xiǎngzhe wǒ shēngrì dōu guòqù yí ge yuè le, xīwàng nǐmen bié mǎi.",
+          "pr": "워 하이 이웨이 니먼 커넝 후이 마이 거 딴까오 너, 딴 워 샹쩌 워 썽르 떠우 꾸어취 이 거 위에 러, 시왕 니먼 비에 마이",
+          "tip": "「我还以为〜呢」는 '나는 ~할 줄 알았지'라는 뜻으로 뜻밖의 상황에서 속마음을 전할 때 써요.",
+          "as": 131.57,
+          "ae": 138.365,
+          "blocks": [
+            {
+              "as": 131.58,
+              "ae": 132.983,
+              "en": "我还以为你们可能"
+            },
+            {
+              "as": 132.983,
+              "ae": 134.07,
+              "en": "会买个蛋糕呢，"
+            },
+            {
+              "as": 134.39,
+              "ae": 135.653,
+              "en": "但我想着我生日"
+            },
+            {
+              "as": 135.678,
+              "ae": 136.92,
+              "en": "都过去一个月了，"
+            },
+            {
+              "as": 137.19,
+              "ae": 138.325,
+              "en": "希望你们别买。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
