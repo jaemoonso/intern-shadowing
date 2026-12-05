@@ -1,0 +1,3794 @@
+{
+  "id": "kelly3_02",
+  "series": "kelly3",
+  "part": "kelly3_p01",
+  "title": "미국 드라이브스루 주문하기 (2/5)",
+  "desc": "미국 카페 드라이브스루에서 음료와 푸드를 주문하고 시럽 옵션을 커스텀하는 구간입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly3_02_en.mp3",
+      "audioDuration": 149.71,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 잠깐 시간 좀 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 189.49,
+          "e": 191.65,
+          "text": "Um, could I please get a minute?",
+          "ipa": "/ʌm, kʊd aɪ pliz ɡɛt ə ˈmɪnət/",
+          "pr": "엄, 쿠다이 플리즈 게러 미닛?",
+          "tip": "'Could I get a minute?'는 주문 전 메뉴를 볼 시간이 필요할 때 쓰는 정중한 표현입니다.",
+          "as": 0.05,
+          "ae": 2.02,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.98,
+              "en": "Um, could I please get a minute?"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 190.95,
+          "e": 193.75,
+          "text": "All right. Thank you.",
+          "ipa": "/ɔl ˈraɪt. ˈθæŋk ju/",
+          "pr": "올 라잇. 땡큐.",
+          "tip": "'All right'은 '네, 알겠습니다'로 가볍게 답할 때 쓰며 끝의 t는 약하게 발음합니다.",
+          "as": 2.33,
+          "ae": 4.137,
+          "blocks": [
+            {
+              "as": 2.34,
+              "ae": 3.055,
+              "en": "All right."
+            },
+            {
+              "as": 3.337,
+              "ae": 4.098,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 주문할 준비된 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 193.05,
+          "e": 195.12,
+          "text": "Okay, I think we're ready.",
+          "ipa": "/oʊˈkeɪ, aɪ θɪŋk wɪr ˈrɛdi/",
+          "pr": "오케이, 아이 띵크 위얼 레디.",
+          "tip": "'I think we're ready'는 메뉴 결정을 마치고 주문할 준비가 됐음을 알리는 말입니다.",
+          "as": 4.442,
+          "ae": 6.149,
+          "blocks": [
+            {
+              "as": 4.452,
+              "ae": 6.109,
+              "en": "Okay, I think we're ready."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "오늘 어떤 걸로 드릴까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 194.42,
+          "e": 196.22,
+          "text": "What can I get for you today?",
+          "ipa": "/wʌt kən aɪ ˈɡɛt fər ju təˈdeɪ/",
+          "pr": "왓 커나이 겟 퍼 유 투데이?",
+          "tip": "'What can I get for you?'는 직원이 주문을 받을 때 가장 흔히 쓰는 인사말입니다.",
+          "as": 6.458,
+          "ae": 7.703,
+          "blocks": [
+            {
+              "as": 6.468,
+              "ae": 7.026,
+              "en": "What can I get"
+            },
+            {
+              "as": 7.027,
+              "ae": 7.663,
+              "en": "for you today?"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아이스 바닐라 라떼 한 잔 주시겠어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 195.52,
+          "e": 199.33,
+          "text": "Can I please get one iced vanilla latte?",
+          "ipa": "/kən aɪ pliz ɡɛt wʌn aɪst vəˈnɪlə ˈlɑteɪ/",
+          "pr": "커나이 플리즈 겟 원 아이스트 버닐러 라테?",
+          "tip": "'Can I please get ~?'는 카페에서 음료를 주문할 때 가장 자연스럽고 공손한 패턴입니다.",
+          "as": 8.33,
+          "ae": 10.375,
+          "blocks": [
+            {
+              "as": 8.34,
+              "ae": 9.286,
+              "en": "Can I please get one"
+            },
+            {
+              "as": 9.287,
+              "ae": 10.335,
+              "en": "iced vanilla latte?"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아이스 바닐라 라떼 한 잔이요.",
+          "vid": "QzhAnx1odzs",
+          "s": 198.63,
+          "e": 202.16,
+          "text": "One iced vanilla latte.",
+          "ipa": "/wʌn aɪst vəˈnɪlə ˈlɑteɪ/",
+          "pr": "원 아이스트 버닐러 라테.",
+          "tip": "직원이 주문 내역을 복창할 때는 맞는지 귀 기울여 듣고 다음 질문에 답하면 됩니다.",
+          "as": 10.682,
+          "ae": 12.127,
+          "blocks": [
+            {
+              "as": 10.692,
+              "ae": 12.087,
+              "en": "One iced vanilla latte."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "물론이죠. 사이즈는 어떻게 할까요? 톨로 주세요. 네.",
+          "vid": "QzhAnx1odzs",
+          "s": 199.78,
+          "e": 203.46,
+          "text": "Most certainly. What size is it? Tall, please. Okay.",
+          "ipa": "/moʊst ˈsɜrtənli. wʌt saɪz ɪz ɪt? tɔl, pliz. oʊˈkeɪ/",
+          "pr": "모스트 설튼리. 왓 사이지짓? 톨, 플리즈. 오케이.",
+          "tip": "'What size is it?'에 맞춰 원하는 컵 사이즈 뒤에 'please'만 붙이면 깔끔합니다.",
+          "as": 12.554,
+          "ae": 17.061,
+          "blocks": [
+            {
+              "as": 12.564,
+              "ae": 13.466,
+              "en": "Most certainly."
+            },
+            {
+              "as": 13.749,
+              "ae": 14.666,
+              "en": "What size is it?"
+            },
+            {
+              "as": 14.949,
+              "ae": 16.154,
+              "en": "Tall, please."
+            },
+            {
+              "as": 16.436,
+              "ae": 17.021,
+              "en": "Okay."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거기에 휘핑크림도 추가할 수 있을까요? 휘핑크림이요. 네, 가능합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 202.76,
+          "e": 207.91,
+          "text": "Is it possible to get whipped cream on that as well? Whipped cream. Sure.",
+          "ipa": "/ɪz ɪt ˈpɑsəbəl tə ɡɛt wɪpt krim ɑn ðæt æz wɛl? wɪpt krim. ʃʊr/",
+          "pr": "이지트 파서블 투 겟 휩트 크림 온 댓 애즈 웰? 휩트 크림. 슈얼.",
+          "tip": "'Is it possible to get ~?'는 토핑이나 옵션을 조심스럽게 추가 요청할 때 좋습니다.",
+          "as": 17.354,
+          "ae": 21.799,
+          "blocks": [
+            {
+              "as": 17.364,
+              "ae": 18.185,
+              "en": "Is it possible"
+            },
+            {
+              "as": 18.186,
+              "ae": 18.897,
+              "en": "to get whipped cream"
+            },
+            {
+              "as": 18.898,
+              "ae": 19.616,
+              "en": "on that as well?"
+            },
+            {
+              "as": 19.899,
+              "ae": 20.816,
+              "en": "Whipped cream."
+            },
+            {
+              "as": 21.099,
+              "ae": 21.759,
+              "en": "Sure."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 에그 화이트 바이트도 하나 주문할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 207.21,
+          "e": 212.25,
+          "text": "And I'll do an order of the egg white bites.",
+          "ipa": "/ænd aɪl du ən ˈɔrdər əv ði ɛɡ waɪt baɪts/",
+          "pr": "앤 아일 두 언 오더러브 디 에그 와잇 바이츠.",
+          "tip": "'I'll do an order of ~'는 푸드 메뉴 1인분(1개)을 추가 주문할 때 쓰는 원어민 표현입니다.",
+          "as": 22.106,
+          "ae": 24.426,
+          "blocks": [
+            {
+              "as": 22.116,
+              "ae": 23.212,
+              "en": "And I'll do an order"
+            },
+            {
+              "as": 23.213,
+              "ae": 24.386,
+              "en": "of the egg white bites."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "에그 화이트 바이트 하나요.",
+          "vid": "QzhAnx1odzs",
+          "s": 211.55,
+          "e": 212.75,
+          "text": "Order of the egg white bites.",
+          "ipa": "/ˈɔrdər əv ði ɛɡ waɪt baɪts/",
+          "pr": "오더러브 디 에그 와잇 바이츠.",
+          "tip": "'order of'에서 r과 o가 연음되어 '오더러브'처럼 들리니 드라이브스루에서 잘 캐치하세요.",
+          "as": 24.722,
+          "ae": 26.304,
+          "blocks": [
+            {
+              "as": 24.732,
+              "ae": 26.264,
+              "en": "Order of the egg white bites."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그리고 아이스 말차 라떼도 하나 할게요. 사이즈는요? 네, 뭐라고요? 사이즈요?",
+          "vid": "QzhAnx1odzs",
+          "s": 212.05,
+          "e": 220.48,
+          "text": "Yep. And I will also do an iced matcha latte. What size is this? I'm sorry? Size?",
+          "ipa": "/jɛp. ænd aɪ wɪl ˈɔlsoʊ du ən aɪst ˈmɑtʃə ˈlɑteɪ. wʌt saɪz ɪz ðɪs? aɪm ˈsɑri? saɪz/",
+          "pr": "옙. 앤 아이 윌 올소 두 언 아이스트 마차 라테. 왓 사이지즈 디스? 암 쏘리? 사이즈?",
+          "tip": "'I'm sorry?'를 끝을 올려 말하면 '죄송하지만 다시 한번 말씀해 주시겠어요?'라는 뜻입니다.",
+          "as": 26.618,
+          "ae": 33.675,
+          "blocks": [
+            {
+              "as": 26.628,
+              "ae": 27.218,
+              "en": "Yep."
+            },
+            {
+              "as": 27.5,
+              "ae": 28.599,
+              "en": "And I will also do"
+            },
+            {
+              "as": 28.6,
+              "ae": 30.018,
+              "en": "an iced matcha latte."
+            },
+            {
+              "as": 30.3,
+              "ae": 31.468,
+              "en": "What size is this?"
+            },
+            {
+              "as": 31.75,
+              "ae": 32.555,
+              "en": "I'm sorry?"
+            },
+            {
+              "as": 32.838,
+              "ae": 33.635,
+              "en": "Size?"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 음, 그것도 똑같이 톨 사이즈로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 219.78,
+          "e": 224.63,
+          "text": "Oh. Um, I'll do a tall for that as well.",
+          "ipa": "/oʊ. ʌm, aɪl du ə tɔl fər ðæt æz wɛl/",
+          "pr": "오. 엄, 아일 두 어 톨 퍼 댓 애즈 웰.",
+          "tip": "'I'll do a [사이즈] for that as well'은 이전 음료와 같은 사이즈로 맞출 때 유용합니다.",
+          "as": 33.986,
+          "ae": 36.981,
+          "blocks": [
+            {
+              "as": 33.996,
+              "ae": 34.448,
+              "en": "Oh."
+            },
+            {
+              "as": 34.731,
+              "ae": 35.423,
+              "en": "Um,"
+            },
+            {
+              "as": 35.456,
+              "ae": 36.142,
+              "en": "I'll do a tall"
+            },
+            {
+              "as": 36.143,
+              "ae": 36.941,
+              "en": "for that as well."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 슈가프리 바닐라 시럽도 있나요? 네, 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 223.93,
+          "e": 227.31,
+          "text": "Do you have sugar-free vanilla syrup? Yes, I do.",
+          "ipa": "/du ju hæv ˈʃʊɡər fri vəˈnɪlə ˈsɪrəp? jɛs, aɪ du/",
+          "pr": "두 유 해브 슈거 프리 버닐러 시럽? 예스, 아이 두.",
+          "tip": "'Do you have ~?'로 원하는 커스텀 재료가 매장에 있는지 먼저 확인하는 질문 패턴입니다.",
+          "as": 37.274,
+          "ae": 40.406,
+          "blocks": [
+            {
+              "as": 37.284,
+              "ae": 39.011,
+              "en": "Do you have sugar-free vanilla syrup?"
+            },
+            {
+              "as": 39.294,
+              "ae": 40.366,
+              "en": "Yes, I do."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그걸로 한 펌프만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 226.61,
+          "e": 229.15,
+          "text": "I'll do one pump of that, please.",
+          "ipa": "/aɪl du wʌn pʌmp əv ðæt, pliz/",
+          "pr": "아일 두 원 펌퍼브 댓, 플리즈.",
+          "tip": "시럽 횟수를 셀 때는 'pump'를 쓰며 'one pump of that'처럼 양을 콕 집어 말합니다.",
+          "as": 40.706,
+          "ae": 42.614,
+          "blocks": [
+            {
+              "as": 40.716,
+              "ae": 41.955,
+              "en": "I'll do one pump of that,"
+            },
+            {
+              "as": 41.957,
+              "ae": 42.573,
+              "en": "please."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "기본 클래식 시럽은 그대로 넣을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 228.45,
+          "e": 229.98,
+          "text": "Are we keeping the classic?",
+          "ipa": "/ɑr wi ˈkipɪŋ ðə ˈklæsɪk/",
+          "pr": "아 위 키핑 더 클래식?",
+          "tip": "'keep the ~'는 기존 레시피에 들어가는 기본 시럽을 그대로 유지할지 묻는 표현입니다.",
+          "as": 42.914,
+          "ae": 44.322,
+          "blocks": [
+            {
+              "as": 42.924,
+              "ae": 44.281,
+              "en": "Are we keeping the classic?"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 네? 기본 클래식 시럽을 그대로 둘까요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 229.28,
+          "e": 234.43,
+          "text": "Um, sorry? You'd like the classic syrup to stay in here, or no syrup?",
+          "ipa": "/ʌm, ˈsɑri? jud laɪk ðə ˈklæsɪk ˈsɪrəp tə steɪ ɪn hɪr, ɔr noʊ ˈsɪrəp/",
+          "pr": "엄, 쏘리? 유드 라익 더 클래식 시럽 투 스테이 인 히얼, 오어 노 시럽?",
+          "tip": "'stay in'은 음료에 그대로 남길지, 'or no'로 뺄지 상대가 되묻는 실전 대화 구문입니다.",
+          "as": 44.786,
+          "ae": 49.481,
+          "blocks": [
+            {
+              "as": 44.796,
+              "ae": 45.961,
+              "en": "Um, sorry?"
+            },
+            {
+              "as": 46.243,
+              "ae": 47.554,
+              "en": "You'd like the classic syrup"
+            },
+            {
+              "as": 47.555,
+              "ae": 48.436,
+              "en": "to stay in here,"
+            },
+            {
+              "as": 48.631,
+              "ae": 49.441,
+              "en": "or no syrup?"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아, 클래식 시럽이요. 원래 아이스 말차 라떼에도 기본으로 들어가거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 233.73,
+          "e": 236.0,
+          "text": "It's classic. That's normally in the iced matcha as well.",
+          "ipa": "/ɪts ˈklæsɪk. ðæts ˈnɔrməli ɪn ði aɪst ˈmɑtʃə æz wɛl/",
+          "pr": "이츠 클래식. 댓츠 노멀리 인 디 아이스트 마차 애즈 웰.",
+          "tip": "'That's normally in ~'은 기본 레시피에 원래 들어가는 재료임을 설명할 때 쓰는 말입니다.",
+          "as": 49.778,
+          "ae": 53.135,
+          "blocks": [
+            {
+              "as": 49.788,
+              "ae": 50.653,
+              "en": "It's classic."
+            },
+            {
+              "as": 50.935,
+              "ae": 52.171,
+              "en": "That's normally in the iced"
+            },
+            {
+              "as": 52.172,
+              "ae": 53.095,
+              "en": "matcha as well."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "클래식 시럽도 그대로 넣으시겠어요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 235.3,
+          "e": 238.01,
+          "text": "Would you like to keep the classic or no?",
+          "ipa": "/wʊd ju laɪk tə kip ðə ˈklæsɪk ɔr noʊ/",
+          "pr": "우주 라익 투 킵 더 클래식 오어 노?",
+          "tip": "질문 끝에 'or no?'를 붙이면 '그렇게 할지 말지'를 짧고 직관적으로 되묻는 표현이 됩니다.",
+          "as": 53.426,
+          "ae": 55.358,
+          "blocks": [
+            {
+              "as": 53.436,
+              "ae": 53.932,
+              "en": "Would you like"
+            },
+            {
+              "as": 53.933,
+              "ae": 55.318,
+              "en": "to keep the classic or no?"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 클래식 시럽은 빼고 바닐라 시럽만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 237.31,
+          "e": 242.0,
+          "text": "No, I'll get rid of the classic and just put in the vanilla.",
+          "ipa": "/noʊ, aɪl ɡɛt rɪd əv ðə ˈklæsɪk ənd dʒʌst pʊt ɪn ðə vəˈnɪlə/",
+          "pr": "노, 아일 겟 리더브 더 클래식 앤 저스트 푸린 더 버닐러.",
+          "tip": "'get rid of ~'는 빼달라고 할 때, 'put in ~'은 대신 넣어달라고 할 때 짝으로 씁니다.",
+          "as": 55.658,
+          "ae": 59.24,
+          "blocks": [
+            {
+              "as": 55.668,
+              "ae": 57.736,
+              "en": "No, I'll get rid of the classic"
+            },
+            {
+              "as": 57.742,
+              "ae": 58.451,
+              "en": "and just put"
+            },
+            {
+              "as": 58.452,
+              "ae": 59.2,
+              "en": "in the vanilla."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "알겠습니다. 더 필요한 건 없으세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 239.62,
+          "e": 243.15,
+          "text": "All right. Anything else?",
+          "ipa": "/ɔl ˈraɪt. ˈɛniθɪŋ ɛls/",
+          "pr": "올 라잇. 애니띵 엘스?",
+          "tip": "'Anything else?'는 '더 주문하실 게 있나요?'라는 뜻으로 주문 마무리 때 항상 나옵니다.",
+          "as": 59.546,
+          "ae": 61.378,
+          "blocks": [
+            {
+              "as": 59.556,
+              "ae": 60.171,
+              "en": "All right."
+            },
+            {
+              "as": 60.453,
+              "ae": 61.338,
+              "en": "Anything else?"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 그게 다예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 242.45,
+          "e": 244.56,
+          "text": "Nope. I think that should be it.",
+          "ipa": "/noʊp. aɪ θɪŋk ðæt ʃʊd bi ɪt/",
+          "pr": "놊. 아이 띵크 댓 슈드 비 잇.",
+          "tip": "'That should be it'은 '이제 다 된 것 같아요'라며 주문을 마무리할 때 원어민이 즐겨 씁니다.",
+          "as": 61.682,
+          "ae": 64.014,
+          "blocks": [
+            {
+              "as": 61.692,
+              "ae": 62.332,
+              "en": "Nope."
+            },
+            {
+              "as": 62.614,
+              "ae": 63.974,
+              "en": "I think that should be it."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "16달러 59센트입니다. 아, 정말 죄송한데요.",
+          "vid": "QzhAnx1odzs",
+          "s": 243.86,
+          "e": 245.82,
+          "text": "$16.59. Oh, I'm so sorry.",
+          "ipa": "/ˈsɪksˈtin ˈfɪfti naɪn. oʊ, aɪm soʊ ˈsɑri/",
+          "pr": "식스틴 피프티 나인. 오, 암 쏘 쏘리.",
+          "tip": "미국에서 금액을 말할 때 달러와 센트를 끊어서 '식스틴 피프티 나인'처럼 읽습니다.",
+          "as": 64.322,
+          "ae": 68.879,
+          "blocks": [
+            {
+              "as": 64.332,
+              "ae": 66.809,
+              "en": "$16.59."
+            },
+            {
+              "as": 67.092,
+              "ae": 67.633,
+              "en": "Oh,"
+            },
+            {
+              "as": 67.636,
+              "ae": 68.839,
+              "en": "I'm so sorry."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 뭐 하나만 바꿔도 될까요? 너무 늦었나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 245.12,
+          "e": 247.75,
+          "text": "Is it too late to switch something?",
+          "ipa": "/ɪz ɪt tu leɪt tə swɪtʃ ˈsʌmθɪŋ/",
+          "pr": "이지트 투 레잇 투 스위치 썸띵?",
+          "tip": "'Is it too late to ~?'는 이미 주문이 들어간 뒤 조심스럽게 변경을 요청할 때 씁니다.",
+          "as": 69.17,
+          "ae": 70.902,
+          "blocks": [
+            {
+              "as": 69.18,
+              "ae": 69.551,
+              "en": "Is it too late"
+            },
+            {
+              "as": 69.552,
+              "ae": 70.862,
+              "en": "to switch something?"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 뭐 바꾸기로 했지?",
+          "vid": "QzhAnx1odzs",
+          "s": 247.05,
+          "e": 250.26,
+          "text": "What are we switching?",
+          "ipa": "/wʌt ər wi ˈswɪtʃɪŋ/",
+          "pr": "왓 어 위 스위칭?",
+          "tip": "‘are’는 약화해 ‘어’로 발음하고, switch는 메뉴·옵션 변경 시 씁니다.",
+          "as": 71.21,
+          "ae": 72.367,
+          "blocks": [
+            {
+              "as": 71.22,
+              "ae": 72.328,
+              "en": "What are we switching?"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크로 바꿀 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 249.56,
+          "e": 254.64,
+          "text": "Can I do almond milk in the matcha latte?",
+          "ipa": "/kæn aɪ du ˈɑːmənd mɪlk ɪn ðə ˈmɑːtʃə ˈlɑːteɪ/",
+          "pr": "캐나이 두 아먼드 밀킨 더 마차 라테이?",
+          "tip": "‘Can I do ~ in …?’는 음료에 우유·시럽 옵션을 추가·변경할 때 자주 씁니다.",
+          "as": 73.082,
+          "ae": 75.302,
+          "blocks": [
+            {
+              "as": 73.092,
+              "ae": 74.163,
+              "en": "Can I do almond milk"
+            },
+            {
+              "as": 74.164,
+              "ae": 75.262,
+              "en": "in the matcha latte?"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크요.",
+          "vid": "QzhAnx1odzs",
+          "s": 250.82,
+          "e": 256.66,
+          "text": "Almond milk in the matcha latte.",
+          "ipa": "/ˈɑːmənd mɪlk ɪn ðə ˈmɑːtʃə ˈlɑːteɪ/",
+          "pr": "아먼드 밀킨 더 마차 라테이.",
+          "tip": "‘milk in’이 연음되어 ‘밀킨’처럼 들리며, 직원이 주문을 복창해 확인합니다.",
+          "as": 75.602,
+          "ae": 77.559,
+          "blocks": [
+            {
+              "as": 75.612,
+              "ae": 77.519,
+              "en": "Almond milk in the matcha latte."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 16달러 50센트입니다. 정말 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 255.96,
+          "e": 258.33,
+          "text": "Okay. $16.50. Thank you so much.",
+          "ipa": "/oʊˈkeɪ sɪksˈtiːn ˈfɪfti θæŋk ju soʊ mʌtʃ/",
+          "pr": "오우케이. 식스틴 피프티. 땡큐 소 머치.",
+          "tip": "미국에선 가격을 ‘달러·센트’ 단위 없이 ‘식스틴 피프티’처럼 두 자리씩 읽습니다.",
+          "as": 77.858,
+          "ae": 82.54,
+          "blocks": [
+            {
+              "as": 77.868,
+              "ae": 78.32,
+              "en": "Okay."
+            },
+            {
+              "as": 78.603,
+              "ae": 80.833,
+              "en": "$16.50."
+            },
+            {
+              "as": 81.115,
+              "ae": 82.5,
+              "en": "Thank you so much."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 스타벅스 주문은 강심장만 할 수 있는 거 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 257.63,
+          "e": 268.44,
+          "text": "No problem. Ordering at Starbucks is not for the weak.",
+          "ipa": "/noʊ ˈprɑːbləm ˈɔːrdərɪŋ æt ˈstɑːrbʌks ɪz nɑːt fər ðə wiːk/",
+          "pr": "노 프라블럼. 오더링 앳 스타벅시즈 낫 퍼 더 위크.",
+          "tip": "‘not for the weak’는 ‘약한 사람용이 아니다’, 즉 꽤 까다롭다는 유머 표현입니다.",
+          "as": 82.85,
+          "ae": 86.433,
+          "blocks": [
+            {
+              "as": 82.86,
+              "ae": 83.825,
+              "en": "No problem."
+            },
+            {
+              "as": 84.108,
+              "ae": 85.731,
+              "en": "Ordering at Starbucks is not"
+            },
+            {
+              "as": 85.732,
+              "ae": 86.392,
+              "en": "for the weak."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 264.74,
+          "e": 271.47,
+          "text": "Hi. Thank you so much.",
+          "ipa": "/haɪ θæŋk ju soʊ mʌtʃ/",
+          "pr": "하이. 땡큐 소 머치.",
+          "tip": "픽업 창구에서 직원을 마주할 땐 가볍게 ‘Hi’로 인사하고 바로 감사를 전합니다.",
+          "as": 86.738,
+          "ae": 88.983,
+          "blocks": [
+            {
+              "as": 86.748,
+              "ae": 87.275,
+              "en": "Hi."
+            },
+            {
+              "as": 87.558,
+              "ae": 88.943,
+              "en": "Thank you so much."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 빨대도 하나 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 270.77,
+          "e": 273.82,
+          "text": "Can I get a straw for this as well?",
+          "ipa": "/kæn aɪ ɡɛt ə strɔː fər ðɪs æz wɛl/",
+          "pr": "캐나이 게러 스트러 퍼 디스 애즈 웰?",
+          "tip": "‘get a’는 플랩T로 ‘게러’처럼 발음되며, ‘as well’은 ‘~도 같이’라는 뜻입니다.",
+          "as": 89.282,
+          "ae": 90.965,
+          "blocks": [
+            {
+              "as": 89.292,
+              "ae": 90.113,
+              "en": "Can I get a straw"
+            },
+            {
+              "as": 90.114,
+              "ae": 90.924,
+              "en": "for this as well?"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 273.12,
+          "e": 277.2,
+          "text": "Thank you. Appreciate it.",
+          "ipa": "/θæŋk ju əˈpriːʃieɪt ɪt/",
+          "pr": "땡큐. 어플리시에이릿.",
+          "tip": "‘(I) appreciate it’은 주어 ‘I’를 생략해 ‘고마워요’를 정중히 말할 때 씁니다.",
+          "as": 91.274,
+          "ae": 93.357,
+          "blocks": [
+            {
+              "as": 91.284,
+              "ae": 92.024,
+              "en": "Thank you."
+            },
+            {
+              "as": 92.306,
+              "ae": 93.317,
+              "en": "Appreciate it."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 보자. 음, 클래식 시럽은 그냥 넣을 걸 그랬나 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 274.18,
+          "e": 283.15,
+          "text": "Let's see. Hmm, maybe I should have kept the classic syrup.",
+          "ipa": "/lɛts siː hm ˈmeɪbi aɪ ʃʊdəv kɛpt ðə ˈklæsɪk ˈsɪrəp/",
+          "pr": "렛츠 씨. 음, 메이비 아이 슈더브 켑트 더 클래식 시럽.",
+          "tip": "‘should have’는 약화해 ‘슈더브’로 들리며, 과거의 선택을 아쉬워할 때 씁니다.",
+          "as": 93.65,
+          "ae": 97.82,
+          "blocks": [
+            {
+              "as": 93.66,
+              "ae": 94.413,
+              "en": "Let's see."
+            },
+            {
+              "as": 94.695,
+              "ae": 95.338,
+              "en": "Hmm,"
+            },
+            {
+              "as": 95.82,
+              "ae": 96.668,
+              "en": "maybe I should have kept"
+            },
+            {
+              "as": 96.669,
+              "ae": 97.78,
+              "en": "the classic syrup."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조금 씁쓸하네요. 살짝 써요.",
+          "vid": "QzhAnx1odzs",
+          "s": 282.45,
+          "e": 286.8,
+          "text": "It's a little bit bitter. A little bit.",
+          "ipa": "/ɪts ə ˈlɪtəl bɪt ˈbɪtər ə ˈlɪtəl bɪt/",
+          "pr": "잇츠 어 리를빗 비터. 어 리를빗.",
+          "tip": "‘little bit’에서 ‘t’가 부드러운 ㄹ(플랩T)로 변해 ‘리를빗’처럼 발음됩니다.",
+          "as": 98.114,
+          "ae": 100.697,
+          "blocks": [
+            {
+              "as": 98.124,
+              "ae": 99.464,
+              "en": "It's a little bit bitter."
+            },
+            {
+              "as": 99.747,
+              "ae": 100.657,
+              "en": "A little bit."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건강한 맛이에요. 자, 이제 여기 휘핑크림 라떼도 한번 먹어볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 286.1,
+          "e": 294.87,
+          "text": "Tastes healthy. All right, let me try your whipped cream latte here.",
+          "ipa": "/teɪsts ˈhɛlθi ɔːl ˈraɪt lɛt mi traɪ jər wɪpt kriːm ˈlɑːteɪ hɪr/",
+          "pr": "테이스트 헬씨. 올 라잇, 레미 트라이 여 윕트 크림 라테이 히어.",
+          "tip": "‘let me’는 회화에서 ‘레미’로 줄어들며, ‘tastes+형용사’는 ‘~한 맛이다’입니다.",
+          "as": 100.994,
+          "ae": 105.102,
+          "blocks": [
+            {
+              "as": 101.004,
+              "ae": 102.069,
+              "en": "Tastes healthy."
+            },
+            {
+              "as": 102.352,
+              "ae": 102.994,
+              "en": "All right,"
+            },
+            {
+              "as": 103.127,
+              "ae": 104.05,
+              "en": "let me try your whipped"
+            },
+            {
+              "as": 104.051,
+              "ae": 105.061,
+              "en": "cream latte here."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 내가 이거 시킨 거 맞지?",
+          "vid": "QzhAnx1odzs",
+          "s": 294.17,
+          "e": 299.37,
+          "text": "Mmm, I ordered this one, right?",
+          "ipa": "/m̩ aɪ ˈɔːrdərd ðɪs wʌn raɪt/",
+          "pr": "음, 아이 오더드 디스 원, 라잇?",
+          "tip": "문장 끝 ‘right?’는 상대의 동의를 장난스럽게 구할 때 자주 붙입니다.",
+          "as": 105.41,
+          "ae": 107.48,
+          "blocks": [
+            {
+              "as": 105.42,
+              "ae": 107.44,
+              "en": "Mmm, I ordered this one, right?"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "네 건 말차 라떼였던 것 같은데.",
+          "vid": "QzhAnx1odzs",
+          "s": 298.67,
+          "e": 302.34,
+          "text": "I think yours was the matcha latte.",
+          "ipa": "/aɪ θɪŋk jʊrz wəz ðə ˈmɑːtʃə ˈlɑːteɪ/",
+          "pr": "아이 띵크 유어즈 워즈 더 마차 라테이.",
+          "tip": "‘yours’는 ‘네 것’이라는 소유대명사로, 앞의 ‘your drink’를 대신 받습니다.",
+          "as": 107.786,
+          "ae": 109.831,
+          "blocks": [
+            {
+              "as": 107.796,
+              "ae": 109.791,
+              "en": "I think yours was the matcha latte."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "분명히 네가 말차 마시고 싶어 했잖아.",
+          "vid": "QzhAnx1odzs",
+          "s": 301.64,
+          "e": 305.78,
+          "text": "I'm pretty sure you wanted the matcha.",
+          "ipa": "/aɪm ˈprɪti ʃʊr ju ˈwɑːntɪd ðə ˈmɑːtʃə/",
+          "pr": "아임 프리티 슈어 유 원티드 더 마차.",
+          "tip": "‘I'm pretty sure’는 ‘꽤 확신해’라는 뜻으로 일상 회화에서 아주 자주 씁니다.",
+          "as": 110.138,
+          "ae": 112.021,
+          "blocks": [
+            {
+              "as": 110.148,
+              "ae": 111.219,
+              "en": "I'm pretty sure you wanted"
+            },
+            {
+              "as": 111.22,
+              "ae": 111.981,
+              "en": "the matcha."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 나 입맛 진짜 괜찮네.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.08,
+          "e": 306.47,
+          "text": "Dang, I got good taste.",
+          "ipa": "/dæŋ aɪ ɡɑːt ɡʊd teɪst/",
+          "pr": "댕, 아이 갓 굿 테이스트.",
+          "tip": "‘Dang’은 놀람·감탄을 나타내는 순한 구어 감탄사이고, ‘good taste’는 ‘좋은 안목’입니다.",
+          "as": 112.322,
+          "ae": 113.98,
+          "blocks": [
+            {
+              "as": 112.332,
+              "ae": 113.94,
+              "en": "Dang, I got good taste."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 한국 스타벅스 커피가 훨씬 더 맛있네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.77,
+          "e": 310.05,
+          "text": "Wow. Korea Starbucks has better coffee.",
+          "ipa": "/waʊ kəˈriːə ˈstɑːrbʌks hæz ˈbɛtər ˈkɔːfi/",
+          "pr": "와우. 코리아 스타벅스 해즈 베러 커피.",
+          "tip": "‘better’는 ‘t’가 플랩T로 발음되어 ‘베러’처럼 들리며 비교급으로 씁니다.",
+          "as": 114.29,
+          "ae": 117.473,
+          "blocks": [
+            {
+              "as": 114.3,
+              "ae": 114.965,
+              "en": "Wow."
+            },
+            {
+              "as": 115.248,
+              "ae": 117.433,
+              "en": "Korea Starbucks has better coffee."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무슨 차이인진 모르겠는데 한국 커피가 훨씬 더 진한 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 309.35,
+          "e": 315.1,
+          "text": "I don't know what it is, but the coffee seems much stronger in Korea.",
+          "ipa": "/aɪ doʊnt noʊ wʌt ɪt ɪz bət ðə ˈkɔːfi siːmz mʌtʃ ˈstrɔːŋɡər ɪn kəˈriːə/",
+          "pr": "아이 돈노 와릿이즈, 벗 더 커피 심즈 머치 스트롱거 인 코리아.",
+          "tip": "‘I don't know what it is’는 ‘이유는 모르겠지만’이라는 뜻의 유용한 덩어리 표현입니다.",
+          "as": 117.77,
+          "ae": 121.865,
+          "blocks": [
+            {
+              "as": 117.78,
+              "ae": 118.958,
+              "en": "I don't know what it is,"
+            },
+            {
+              "as": 119.128,
+              "ae": 120.626,
+              "en": "but the coffee seems much"
+            },
+            {
+              "as": 120.627,
+              "ae": 121.825,
+              "en": "stronger in Korea."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스타벅스 같은 프랜차이즈면 맛이 다 똑같을 줄 알았는데 미국 커피는 되게 연해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 314.4,
+          "e": 325.6,
+          "text": "I thought that at a franchise like Starbucks, it would be the same, but the coffee in America is very weak.",
+          "ipa": "/aɪ θɔːt ðæt æt ə ˈfræntʃaɪz laɪk ˈstɑːrbʌks ɪt wʊd bi ðə seɪm bət ðə ˈkɔːfi ɪn əˈmɛrɪkə ɪz ˈvɛri wiːk/",
+          "pr": "아이 쏫 댓 애러 프랜차이즈 라익 스타벅스 잇 우드 비 더 세임, 벗 더 커피 인 아메리카즈 베리 위크.",
+          "tip": "커피 맛이 연하거나 싱거울 때는 ‘light’보다 ‘weak’를 자연스럽게 씁니다.",
+          "as": 122.162,
+          "ae": 128.419,
+          "blocks": [
+            {
+              "as": 122.172,
+              "ae": 123.718,
+              "en": "I thought that at a franchise"
+            },
+            {
+              "as": 123.719,
+              "ae": 124.612,
+              "en": "like Starbucks,"
+            },
+            {
+              "as": 124.707,
+              "ae": 125.675,
+              "en": "it would be the same,"
+            },
+            {
+              "as": 125.97,
+              "ae": 126.68,
+              "en": "but the coffee"
+            },
+            {
+              "as": 126.681,
+              "ae": 128.38,
+              "en": "in America is very weak."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완전 물 탄 맛이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 322.58,
+          "e": 326.28,
+          "text": "It's very watered down.",
+          "ipa": "/ɪts ˈvɛri ˈwɔːtərd daʊn/",
+          "pr": "잇츠 베리 워러드 다운.",
+          "tip": "‘watered down’은 물 탄 것처럼 음료가 밍밍하다는 원어민 필수 표현입니다.",
+          "as": 128.714,
+          "ae": 130.297,
+          "blocks": [
+            {
+              "as": 128.724,
+              "ae": 130.257,
+              "en": "It's very watered down."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진하고 시원한 한국식 아이스 아메리카노가 그립네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 325.58,
+          "e": 330.24,
+          "text": "I miss a nice strong Korean iced Americano.",
+          "ipa": "/aɪ mɪs ə naɪs strɔːŋ kəˈriːən aɪst əˌmɛrɪˈkɑːnoʊ/",
+          "pr": "아이 미스 어 나이스 스트롱 코리안 아이스트 아메리카노.",
+          "tip": "‘nice strong ~’은 ‘딱 기분 좋게 진한 ~’이라는 뉘앙스로 음식·음료를 묘사합니다.",
+          "as": 130.61,
+          "ae": 133.493,
+          "blocks": [
+            {
+              "as": 130.62,
+              "ae": 131.866,
+              "en": "I miss a nice strong"
+            },
+            {
+              "as": 131.867,
+              "ae": 133.453,
+              "en": "Korean iced Americano."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 아침을 먹긴 했는데, 미국 스타벅스 최고 인기 푸드 메뉴 중 하나가 바로 이 에그 화이트 바이트예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 329.54,
+          "e": 340.4,
+          "text": "I know I just had breakfast, but one of the most popular food items at Starbucks in the US are these egg white bites.",
+          "ipa": "/aɪ noʊ aɪ dʒʌst hæd ˈbrɛkfəst bət wʌn əv ðə moʊst ˈpɑːpjələr fuːd ˈaɪtəmz æt ˈstɑːrbʌks ɪn ðə juˈɛs ɑːr ðiːz ɛɡ waɪt baɪts/",
+          "pr": "아이 노우 아이 저스트 해드 브렉퍼스트, 벗 원어브 더 모스트 파퓰러 푸드 아이템즈 앳 스타벅스 인 더 유에스 아 디즈 에그 화이트 바이츠.",
+          "tip": "‘one of the most popular ~’는 ‘가장 인기 있는 ~ 중 하나’라는 핵심 패턴입니다.",
+          "as": 133.802,
+          "ae": 140.372,
+          "blocks": [
+            {
+              "as": 133.812,
+              "ae": 135.602,
+              "en": "I know I just had breakfast,"
+            },
+            {
+              "as": 135.635,
+              "ae": 136.533,
+              "en": "but one of the most"
+            },
+            {
+              "as": 136.534,
+              "ae": 137.595,
+              "en": "popular food items"
+            },
+            {
+              "as": 137.596,
+              "ae": 138.808,
+              "en": "at Starbucks in the US"
+            },
+            {
+              "as": 138.809,
+              "ae": 140.332,
+              "en": "are these egg white bites."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "노른자를 안 써서 단백질은 가득하고 저지방이라 좀 더 건강하다고 하던데, 이렇게 생겼어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 339.7,
+          "e": 351.49,
+          "text": "They say that they're a little bit healthier since it's full of protein and low fat since they don't use the yolk, but this is what they look like.",
+          "ipa": "/ðeɪ seɪ ðət ðɛr ə ˈlɪtəl bɪt ˈhɛlθiər sɪns ɪts fʊl əv ˈproʊtiːn ənd loʊ fæt sɪns ðeɪ doʊnt juːz ðə joʊk bət ðɪs ɪz wʌt ðeɪ lʊk laɪk/",
+          "pr": "데이 세이 댓 데어 러 리를빗 헬씨어 신스 잇츠 풀러브 프로틴 앤 로우 팻 신스 데이 돈 유즈 더 요크, 벗 디시즈 왓 데이 룩 라익.",
+          "tip": "‘what they look like’는 카메라에 음식을 비추며 ‘생김새가 이렇다’고 소개할 때 씁니다.",
+          "as": 140.666,
+          "ae": 147.586,
+          "blocks": [
+            {
+              "as": 140.676,
+              "ae": 141.897,
+              "en": "They say that they're a little"
+            },
+            {
+              "as": 141.898,
+              "ae": 143.184,
+              "en": "bit healthier since it's full"
+            },
+            {
+              "as": 143.185,
+              "ae": 144.602,
+              "en": "of protein and low fat"
+            },
+            {
+              "as": 144.605,
+              "ae": 145.879,
+              "en": "since they don't use the yolk,"
+            },
+            {
+              "as": 146.049,
+              "ae": 147.546,
+              "en": "but this is what they look like."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 입 먹어 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 350.79,
+          "e": 353.49,
+          "text": "Try a bite.",
+          "ipa": "/traɪ ə baɪt/",
+          "pr": "트라이 어 바이트.",
+          "tip": "‘Try a bite’는 ‘한 입 먹어 봐’라는 뜻으로 음식을 권할 때 간단히 씁니다.",
+          "as": 147.89,
+          "ae": 148.81,
+          "blocks": [
+            {
+              "as": 147.9,
+              "ae": 148.77,
+              "en": "Try a bite."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly3_02_ja.mp3",
+      "audioDuration": 219.86,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 잠깐 시간 좀 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 189.49,
+          "e": 191.65,
+          "text": "えっと、少し時間をもらえますか？",
+          "ipa": "えっと、 すこし じかん を もらえますか？",
+          "pr": "엣토, 스코시 지캉오 모라에마스카?",
+          "tip": "'少し時間をもらえますか'는 메뉴를 고를 때 잠시만 기다려 달라고 정중히 부탁하는 말입니다.",
+          "as": 0.075,
+          "ae": 2.708,
+          "blocks": [
+            {
+              "as": 0.075,
+              "ae": 2.708,
+              "en": "えっと、少し時間をもらえますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 190.95,
+          "e": 193.75,
+          "text": "はい、ありがとうございます。",
+          "ipa": "はい、 ありがとう ございます。",
+          "pr": "하이, 아리가토 고자이마스.",
+          "tip": "'はい、ありがとうございます'는 상대방의 배려에 바로 감사 인사를 건넬 때 쓰는 기본 표현입니다.",
+          "as": 3.531,
+          "ae": 5.563,
+          "blocks": [
+            {
+              "as": 3.531,
+              "ae": 5.563,
+              "en": "はい、ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 주문할 준비된 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 193.05,
+          "e": 195.12,
+          "text": "よし、注文できそうです。",
+          "ipa": "よし、 ちゅうもん できそうです。",
+          "pr": "요시, 추몬 데키소데스.",
+          "tip": "'注文できそうです'는 고르기를 마치고 이제 주문할 수 있겠다는 뜻을 부드럽게 전합니다.",
+          "as": 6.387,
+          "ae": 8.544,
+          "blocks": [
+            {
+              "as": 6.387,
+              "ae": 8.544,
+              "en": "よし、注文できそうです。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "오늘 어떤 걸로 드릴까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 194.42,
+          "e": 196.22,
+          "text": "本日はご注文どうなさいますか？",
+          "ipa": "ほんじつ は ごちゅうもん どう なさいますか？",
+          "pr": "혼지쓰와 고추몬 도 나사이마스카?",
+          "tip": "'ご注文どうなさいますか'는 카페나 식당 직원이 주문을 받을 때 자주 쓰는 정중한 접객어입니다.",
+          "as": 9.338,
+          "ae": 11.733,
+          "blocks": [
+            {
+              "as": 9.338,
+              "ae": 11.733,
+              "en": "本日はご注文どうなさいますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아이스 바닐라 라떼 한 잔 주시겠어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 195.52,
+          "e": 199.33,
+          "text": "アイスバニララテをひとつお願いします。",
+          "ipa": "あいす ばにら らて を ひとつ おねがいします。",
+          "pr": "아이스 바니라 라테오 히토쓰 오네가이시마스.",
+          "tip": "'〜をひとつお願いします'는 개수와 함께 원하는 메뉴를 말할 때 쓰는 만능 주문 표현입니다.",
+          "as": 12.507,
+          "ae": 15.227,
+          "blocks": [
+            {
+              "as": 12.517,
+              "ae": 13.731,
+              "en": "アイスバニララテを"
+            },
+            {
+              "as": 13.733,
+              "ae": 15.187,
+              "en": "ひとつお願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아이스 바닐라 라떼 한 잔이요.",
+          "vid": "QzhAnx1odzs",
+          "s": 198.63,
+          "e": 202.16,
+          "text": "アイスバニララテがおひとつですね。",
+          "ipa": "あいす ばにら らて が おひとつ ですね。",
+          "pr": "아이스 바니라 라테가 오히토쓰데스네.",
+          "tip": "'〜がおひとつですね'는 직원이 손님의 주문을 다시 한번 확인하며 되짚어 줄 때 쓰는 말입니다.",
+          "as": 16.034,
+          "ae": 18.029,
+          "blocks": [
+            {
+              "as": 16.034,
+              "ae": 18.029,
+              "en": "アイスバニララテがおひとつですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "물론이죠. 사이즈는 어떻게 할까요? 톨로 주세요. 네.",
+          "vid": "QzhAnx1odzs",
+          "s": 199.78,
+          "e": 203.46,
+          "text": "かしこまりました。サイズはいかがなさいますか？トールでお願いします。はい。",
+          "ipa": "かしこまりました。 さいず は いかが なさいますか？ とーる で おねがいします。 はい。",
+          "pr": "카시코마리마시타. 사이즈와 이카가 나사이마스카? 토루데 오네가이시마스. 하이.",
+          "tip": "'サイズはいかがなさいますか'는 사이즈를 묻는 표현이며 '〜でお願いします'로 답합니다.",
+          "as": 18.77,
+          "ae": 25.59,
+          "blocks": [
+            {
+              "as": 18.78,
+              "ae": 19.87,
+              "en": "かしこまりました。"
+            },
+            {
+              "as": 20.59,
+              "ae": 22.27,
+              "en": "サイズはいかがなさいますか？"
+            },
+            {
+              "as": 23.002,
+              "ae": 25.55,
+              "en": "トールでお願いします。はい。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거기에 휘핑크림도 추가할 수 있을까요? 휘핑크림이요. 네, 가능합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 202.76,
+          "e": 207.91,
+          "text": "そちらにホイップクリームも乗せられますか？ホイップですね。承知しました。",
+          "ipa": "そちら に ほいっぷくりーむ も のせられますか？ ほいっぷ ですね。 しょうち しました。",
+          "pr": "소치라니 호잇푸쿠리무모 노세라레마스카? 호잇푸데스네. 쇼치시마시타.",
+          "tip": "'〜も乗せられますか'는 토핑이나 휘핑크림을 위에 올릴 수 있는지 물을 때 딱 좋습니다.",
+          "as": 26.355,
+          "ae": 33.062,
+          "blocks": [
+            {
+              "as": 26.365,
+              "ae": 27.498,
+              "en": "そちらにホイップ"
+            },
+            {
+              "as": 27.499,
+              "ae": 29.155,
+              "en": "クリームも乗せられますか？"
+            },
+            {
+              "as": 29.962,
+              "ae": 31.067,
+              "en": "ホイップですね。"
+            },
+            {
+              "as": 31.875,
+              "ae": 33.022,
+              "en": "承知しました。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 에그 화이트 바이트도 하나 주문할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 207.21,
+          "e": 212.25,
+          "text": "あと、エッグホワイトバイツもひとついただきます。",
+          "ipa": "あと、 えっぐほわいとばいつ も ひとつ いただきます。",
+          "pr": "아토, 에그호와이토바이쓰모 히토쓰 이타다키마스.",
+          "tip": "'あと、〜もひとついただきます'는 앞선 주문에 푸드 메뉴를 자연스럽게 덧붙일 때 씁니다.",
+          "as": 33.891,
+          "ae": 37.373,
+          "blocks": [
+            {
+              "as": 33.901,
+              "ae": 35.997,
+              "en": "あと、エッグホワイトバイツも"
+            },
+            {
+              "as": 35.998,
+              "ae": 37.333,
+              "en": "ひとついただきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "에그 화이트 바이트 하나요.",
+          "vid": "QzhAnx1odzs",
+          "s": 211.55,
+          "e": 212.75,
+          "text": "エッグホワイトバイツがおひとつですね。",
+          "ipa": "えっぐほわいとばいつ が おひとつ ですね。",
+          "pr": "에그호와이토바이쓰가 오히토쓰데스네.",
+          "tip": "메뉴명에 '〜がおひとつですね'를 붙이면 직원이 빠짐없이 입력했다는 확인 신호입니다.",
+          "as": 38.186,
+          "ae": 40.343,
+          "blocks": [
+            {
+              "as": 38.196,
+              "ae": 39.379,
+              "en": "エッグホワイトバイツが"
+            },
+            {
+              "as": 39.38,
+              "ae": 40.303,
+              "en": "おひとつですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그리고 아이스 말차 라떼도 하나 할게요. 사이즈는요? 네, 뭐라고요? 사이즈요?",
+          "vid": "QzhAnx1odzs",
+          "s": 212.05,
+          "e": 220.48,
+          "text": "はい。それとアイス抹茶ラテもお願いします。サイズは？すみません？サイズですか？",
+          "ipa": "はい。 それと あいす まっちゃ らて も おねがいします。 さいず は？ すみません？ さいず ですか？",
+          "pr": "하이. 소레토 아이스 맛차 라테모 오네가이시마스. 사이즈와? 스미마센? 사이즈데스카?",
+          "tip": "잘 못 들었을 때는 'すみません？'처럼 끝을 올려 되물으면 상대가 핵심 단어를 다시 말해줍니다.",
+          "as": 41.102,
+          "ae": 50.21,
+          "blocks": [
+            {
+              "as": 41.112,
+              "ae": 43.646,
+              "en": "はい。それとアイス抹茶"
+            },
+            {
+              "as": 43.647,
+              "ae": 44.99,
+              "en": "ラテもお願いします。"
+            },
+            {
+              "as": 45.797,
+              "ae": 46.602,
+              "en": "サイズは？"
+            },
+            {
+              "as": 47.41,
+              "ae": 48.302,
+              "en": "すみません？"
+            },
+            {
+              "as": 49.11,
+              "ae": 50.17,
+              "en": "サイズですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 음, 그것도 똑같이 톨 사이즈로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 219.78,
+          "e": 224.63,
+          "text": "あ、えっと、それも同じくトールサイズでお願いします。",
+          "ipa": "あ、 えっと、 それも おなじく とーるさいず で おねがいします。",
+          "pr": "아, 엣토, 소레모 오나지쿠 토루사이즈데 오네가이시마스.",
+          "tip": "'それも同じく〜'는 앞의 메뉴와 동일한 조건으로 맞춰 달라고 할 때 아주 자연스럽습니다.",
+          "as": 51.064,
+          "ae": 55.034,
+          "blocks": [
+            {
+              "as": 51.074,
+              "ae": 52.052,
+              "en": "あ、えっと、"
+            },
+            {
+              "as": 52.234,
+              "ae": 53.945,
+              "en": "それも同じくトールサイズで"
+            },
+            {
+              "as": 53.946,
+              "ae": 54.994,
+              "en": "お願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 슈가프리 바닐라 시럽도 있나요? 네, 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 223.93,
+          "e": 227.31,
+          "text": "シュガーフリーのバニラシロップはありますか？はい、ございます。",
+          "ipa": "しゅがーふりー の ばにらしろっぷ は ありますか？ はい、 ございます。",
+          "pr": "슈가후리노 바니라시롯푸와 아리마스카? 하이, 고자이마스.",
+          "tip": "'〜はありますか？'는 매장에 특정 시럽이나 옵션이 구비되어 있는지 묻는 기본 질문입니다.",
+          "as": 55.851,
+          "ae": 60.771,
+          "blocks": [
+            {
+              "as": 55.861,
+              "ae": 57.132,
+              "en": "シュガーフリーのバニラ"
+            },
+            {
+              "as": 57.133,
+              "ae": 59.751,
+              "en": "シロップはありますか？はい、"
+            },
+            {
+              "as": 59.896,
+              "ae": 60.731,
+              "en": "ございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그걸로 한 펌프만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 226.61,
+          "e": 229.15,
+          "text": "それをワンプッシュでお願いします。",
+          "ipa": "それ を わんぷっしゅ で おねがいします。",
+          "pr": "소레오 완풋슈데 오네가이시마스.",
+          "tip": "일본 카페에서는 시럽 1펌프를 'ワンプッシュ' 또는 'ワンポンプ'라고 표현해 주문합니다.",
+          "as": 61.587,
+          "ae": 63.894,
+          "blocks": [
+            {
+              "as": 61.587,
+              "ae": 63.894,
+              "en": "それをワンプッシュでお願いします。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "기본 클래식 시럽은 그대로 넣을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 228.45,
+          "e": 229.98,
+          "text": "クラシックシロップはそのままお入れしますか？",
+          "ipa": "くらしっくしろっぷ は そのまま おいれしますか？",
+          "pr": "쿠라싯쿠시롯푸와 소노마마 오이레시마스카?",
+          "tip": "'そのまま'는 '변경 없이 그대로'라는 뜻으로 커스텀 확인 시 직원이 자주 묻는 말입니다.",
+          "as": 64.706,
+          "ae": 67.488,
+          "blocks": [
+            {
+              "as": 64.716,
+              "ae": 65.831,
+              "en": "クラシックシロップは"
+            },
+            {
+              "as": 66.038,
+              "ae": 67.448,
+              "en": "そのままお入れしますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 네? 기본 클래식 시럽을 그대로 둘까요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 229.28,
+          "e": 234.43,
+          "text": "えっと、すみません？クラシックシロップはそのままでよろしいですか、それとも無しにしますか？",
+          "ipa": "えっと、 すみません？ くらしっくしろっぷ は そのまま で よろしい ですか、 それとも なし に しますか？",
+          "pr": "엣토, 스미마센? 쿠라싯쿠시롯푸와 소노마마데 요로시데스카, 소레토모 나시니 시마스카?",
+          "tip": "'〜にしますか、それとも〜'는 두 가지 선택지 중 어느 쪽으로 할지 다시 물어볼 때 씁니다.",
+          "as": 68.234,
+          "ae": 75.029,
+          "blocks": [
+            {
+              "as": 68.244,
+              "ae": 69.871,
+              "en": "えっと、すみません？"
+            },
+            {
+              "as": 70.617,
+              "ae": 71.734,
+              "en": "クラシックシロップは"
+            },
+            {
+              "as": 71.766,
+              "ae": 73.221,
+              "en": "そのままでよろしいですか、"
+            },
+            {
+              "as": 73.504,
+              "ae": 74.989,
+              "en": "それとも無しにしますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아, 클래식 시럽이요. 원래 아이스 말차 라떼에도 기본으로 들어가거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 233.73,
+          "e": 236.0,
+          "text": "クラシックシロップですね。通常アイス抹茶ラテにも入っているものなんです。",
+          "ipa": "くらしっくしろっぷ ですね。 つうじょう あいす まっちゃ らて にも はいっている もの なんです。",
+          "pr": "쿠라싯쿠시롯푸데스네. 쓰조 아이스 맛차 라테니모 하잇테이루 모노난데스.",
+          "tip": "'通常〜にも入っている'는 원래 기본 레시피에 포함되는 재료임을 친절히 안내하는 말입니다.",
+          "as": 75.77,
+          "ae": 81.252,
+          "blocks": [
+            {
+              "as": 75.78,
+              "ae": 77.295,
+              "en": "クラシックシロップですね。"
+            },
+            {
+              "as": 78.04,
+              "ae": 80.12,
+              "en": "通常アイス抹茶ラテにも入って"
+            },
+            {
+              "as": 80.12,
+              "ae": 81.212,
+              "en": "いるものなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "클래식 시럽도 그대로 넣으시겠어요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 235.3,
+          "e": 238.01,
+          "text": "クラシックシロップは残しますか、それとも抜きますか？",
+          "ipa": "くらしっくしろっぷ は のこしますか、 それとも ぬきますか？",
+          "pr": "쿠라싯쿠시롯푸와 노코시마스카, 소레토모 누키마스카?",
+          "tip": "'残す(남기다)'와 '抜く(빼다)'를 대비시키면 시럽이나 토핑 유지 여부를 명확히 묻습니다.",
+          "as": 81.962,
+          "ae": 85.507,
+          "blocks": [
+            {
+              "as": 81.972,
+              "ae": 83.9,
+              "en": "クラシックシロップは残しますか、"
+            },
+            {
+              "as": 84.232,
+              "ae": 85.467,
+              "en": "それとも抜きますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 클래식 시럽은 빼고 바닐라 시럽만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 237.31,
+          "e": 242.0,
+          "text": "いえ、クラシックは抜いて、バニラだけ入れてください。",
+          "ipa": "いえ、 くらしっく は ぬいて、 ばにら だけ いれて ください。",
+          "pr": "이에, 쿠라싯쿠와 누이테, 바니라다케 이레테 쿠다사이.",
+          "tip": "'〜は抜いて、〜だけ入れてください'는 기본 재료를 빼고 원하는 것만 넣는 필수 패턴입니다.",
+          "as": 86.321,
+          "ae": 90.216,
+          "blocks": [
+            {
+              "as": 86.331,
+              "ae": 88.271,
+              "en": "いえ、クラシックは抜いて、"
+            },
+            {
+              "as": 88.591,
+              "ae": 90.176,
+              "en": "バニラだけ入れてください。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "알겠습니다. 더 필요한 건 없으세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 239.62,
+          "e": 243.15,
+          "text": "かしこまりました。他にはよろしいですか？",
+          "ipa": "かしこまりました。 ほか には よろしい ですか？",
+          "pr": "카시코마리마시타. 호카니와 요로시데스카?",
+          "tip": "'他にはよろしいですか'는 직원이 추가 주문이 더 있는지 물을 때 쓰는 자연스러운 표현입니다.",
+          "as": 91.01,
+          "ae": 94.38,
+          "blocks": [
+            {
+              "as": 91.02,
+              "ae": 92.11,
+              "en": "かしこまりました。"
+            },
+            {
+              "as": 92.83,
+              "ae": 94.34,
+              "en": "他にはよろしいですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 그게 다예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 242.45,
+          "e": 244.56,
+          "text": "いいえ、以上で大丈夫です。",
+          "ipa": "いいえ、 いじょう で だいじょうぶ です。",
+          "pr": "이에, 이조데 다이조부데스.",
+          "tip": "'以上で大丈夫です'는 추가 주문 없이 이대로 계산해도 좋다고 알릴 때 딱 좋은 표현입니다.",
+          "as": 95.163,
+          "ae": 97.496,
+          "blocks": [
+            {
+              "as": 95.163,
+              "ae": 97.496,
+              "en": "いいえ、以上で大丈夫です。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "16달러 59센트입니다. 아, 정말 죄송한데요.",
+          "vid": "QzhAnx1odzs",
+          "s": 243.86,
+          "e": 245.82,
+          "text": "16ドル59セントです。あ、すみません。",
+          "ipa": "じゅうろくどる ごじゅうきゅうせんと です。 あ、 すみません。",
+          "pr": "주로쿠도루 고주큐센토데스. 아, 스미마센.",
+          "tip": "미국 현지 금액을 일본어로 말할 때는 '〜ドル〜セント'로 단위를 붙여 자연스럽게 읽습니다.",
+          "as": 98.331,
+          "ae": 102.801,
+          "blocks": [
+            {
+              "as": 98.341,
+              "ae": 101.744,
+              "en": "16ドル59セントです。あ、"
+            },
+            {
+              "as": 101.901,
+              "ae": 102.761,
+              "en": "すみません。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 뭐 하나만 바꿔도 될까요? 너무 늦었나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 245.12,
+          "e": 247.75,
+          "text": "今さらちょっと変更しても大丈夫ですか？",
+          "ipa": "いまさら ちょっと へんこう しても だいじょうぶ ですか？",
+          "pr": "이마사라 촛토 헨코시테모 다이조부데스카?",
+          "tip": "'変更しても大丈夫ですか'는 주문 완료 후 메뉴나 옵션을 바꿀 수 있는지 묻는 핵심 표현입니다.",
+          "as": 103.685,
+          "ae": 106.593,
+          "blocks": [
+            {
+              "as": 103.695,
+              "ae": 105.066,
+              "en": "今さらちょっと変更"
+            },
+            {
+              "as": 105.067,
+              "ae": 106.553,
+              "en": "しても大丈夫ですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 뭐 바꾸기로 했지?",
+          "vid": "QzhAnx1odzs",
+          "s": 247.05,
+          "e": 250.26,
+          "text": "何を変更するんでしたっけ？",
+          "ipa": "なにを へんこう するん でしたっけ？",
+          "pr": "나니오 헹코오 스룬 데시탓케?",
+          "tip": "‘〜んでしたっけ’는 잊었던 내용을 상대에게 가볍게 되물을 때 씁니다.",
+          "as": 107.465,
+          "ae": 109.622,
+          "blocks": [
+            {
+              "as": 107.465,
+              "ae": 109.622,
+              "en": "何を変更するんでしたっけ？"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크로 바꿀 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 249.56,
+          "e": 254.64,
+          "text": "抹茶ラテはアーモンドミルクに変更できますか？",
+          "ipa": "まっちゃ ラテは アーモンド ミルクに へんこう できますか？",
+          "pr": "맛차 라테와 아몬도 미루쿠니 헹코오 데키마스카?",
+          "tip": "일본 카페에서 우유 변경 시 ‘〜に変更できますか’라고 정중히 묻습니다.",
+          "as": 110.451,
+          "ae": 113.734,
+          "blocks": [
+            {
+              "as": 110.461,
+              "ae": 112.357,
+              "en": "抹茶ラテはアーモンドミルクに"
+            },
+            {
+              "as": 112.358,
+              "ae": 113.694,
+              "en": "変更できますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크요.",
+          "vid": "QzhAnx1odzs",
+          "s": 250.82,
+          "e": 256.66,
+          "text": "抹茶ラテ、アーモンドミルクですね。",
+          "ipa": "まっちゃ ラテ、 アーモンド ミルク ですね。",
+          "pr": "맛차 라테, 아몬도 미루쿠 데스네.",
+          "tip": "직원이 주문을 확인하며 되짚을 때 끝에 ‘〜ですね’를 붙여 말합니다.",
+          "as": 114.555,
+          "ae": 117.313,
+          "blocks": [
+            {
+              "as": 114.565,
+              "ae": 115.418,
+              "en": "抹茶ラテ、"
+            },
+            {
+              "as": 115.663,
+              "ae": 117.273,
+              "en": "アーモンドミルクですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 16달러 50센트입니다. 정말 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 255.96,
+          "e": 258.33,
+          "text": "お会計が16ドル50セントになります。ありがとうございます。",
+          "ipa": "おかいけいが じゅうろく ドル ごじゅう セントに なります。 ありがとう ございます。",
+          "pr": "오카이케이가 주우로쿠 도루 고줏센토니 나리마스. 아리가토오 고자이마스.",
+          "tip": "계산 금액 안내 시 ‘お会計が〜になります’가 가장 흔한 점원 표현입니다.",
+          "as": 118.131,
+          "ae": 123.414,
+          "blocks": [
+            {
+              "as": 118.141,
+              "ae": 120.017,
+              "en": "お会計が16ドル50"
+            },
+            {
+              "as": 120.02,
+              "ae": 121.156,
+              "en": "セントになります。"
+            },
+            {
+              "as": 122.001,
+              "ae": 123.374,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 스타벅스 주문은 강심장만 할 수 있는 거 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 257.63,
+          "e": 268.44,
+          "text": "いえいえ。スタバの注文はなかなか難易度が高いですね。",
+          "ipa": "いえいえ。 スタバの ちゅうもんは なかなか なんいどが たかい ですね。",
+          "pr": "이에이에. 스타바노 추우몬와 나카나카 난이도가 타카이 데스네.",
+          "tip": "‘スタバ’는 일본에서 스타벅스를 부르는 일상적인 줄임말입니다.",
+          "as": 124.289,
+          "ae": 129.146,
+          "blocks": [
+            {
+              "as": 124.299,
+              "ae": 125.039,
+              "en": "いえいえ。"
+            },
+            {
+              "as": 125.846,
+              "ae": 127.055,
+              "en": "スタバの注文は"
+            },
+            {
+              "as": 127.059,
+              "ae": 129.106,
+              "en": "なかなか難易度が高いですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 264.74,
+          "e": 271.47,
+          "text": "こんにちは。どうもありがとうございます。",
+          "ipa": "こんにちは。 どうも ありがとう ございます。",
+          "pr": "콘니치와. 도오모 아리가토오 고자이마스.",
+          "tip": "음료를 건네받을 때 ‘どうもありがとうございます’로 정중히 인사합니다.",
+          "as": 130.013,
+          "ae": 133.446,
+          "blocks": [
+            {
+              "as": 130.023,
+              "ae": 130.801,
+              "en": "こんにちは。"
+            },
+            {
+              "as": 131.608,
+              "ae": 133.406,
+              "en": "どうもありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 빨대도 하나 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 270.77,
+          "e": 273.82,
+          "text": "こちらにもストローを1本いただけますか？",
+          "ipa": "こちらにも ストローを いっぽん いただけますか？",
+          "pr": "코치라니모 스토로오오 잇폰 이타다케마스카?",
+          "tip": "빨대처럼 가늘고 긴 물건을 셀 때는 조수사 ‘本(ほん/ぽん)’을 씁니다.",
+          "as": 134.333,
+          "ae": 137.266,
+          "blocks": [
+            {
+              "as": 134.343,
+              "ae": 135.676,
+              "en": "こちらにもストローを"
+            },
+            {
+              "as": 135.677,
+              "ae": 137.226,
+              "en": "1本いただけますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 273.12,
+          "e": 277.2,
+          "text": "ありがとうございます。助かります。",
+          "ipa": "ありがとう ございます。 たすかります。",
+          "pr": "아리가토오 고자이마스. 타스카리마스.",
+          "tip": "도움을 받았을 때 ‘助かります’를 덧붙이면 ‘덕분에 살았어요/고마워요’ 느낌이 됩니다.",
+          "as": 138.137,
+          "ae": 141.332,
+          "blocks": [
+            {
+              "as": 138.147,
+              "ae": 139.499,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 140.344,
+              "ae": 141.292,
+              "en": "助かります。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 보자. 음, 클래식 시럽은 그냥 넣을 걸 그랬나 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 274.18,
+          "e": 283.15,
+          "text": "どれどれ。んー、クラシックシロップは入れたままにすればよかったかも。",
+          "ipa": "どれどれ。 んー、 クラシック シロップは いれたままに すれば よかった かも。",
+          "pr": "도레도레. 응-, 쿠라식쿠 시롭푸와 이레타마마니 스레바 요캇타 카모.",
+          "tip": "‘〜すればよかった’는 지나간 일에 대해 ‘~할 걸 그랬다’며 후회할 때 씁니다.",
+          "as": 142.155,
+          "ae": 147.638,
+          "blocks": [
+            {
+              "as": 142.165,
+              "ae": 144.055,
+              "en": "どれどれ。んー、"
+            },
+            {
+              "as": 144.25,
+              "ae": 145.548,
+              "en": "クラシックシロップは"
+            },
+            {
+              "as": 145.549,
+              "ae": 147.598,
+              "en": "入れたままにすればよかったかも。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조금 씁쓸하네요. 살짝 써요.",
+          "vid": "QzhAnx1odzs",
+          "s": 282.45,
+          "e": 286.8,
+          "text": "ちょっと苦いですね。ほんの少し。",
+          "ipa": "ちょっと にがい ですね。 ほんの すこし。",
+          "pr": "촛토 니가이 데스네. 혼노 스코시.",
+          "tip": "‘ほんの少し’는 ‘정말 아주 조금’이라는 뜻으로 정도를 부드럽게 줄여 줍니다.",
+          "as": 148.505,
+          "ae": 151.812,
+          "blocks": [
+            {
+              "as": 148.515,
+              "ae": 149.867,
+              "en": "ちょっと苦いですね。"
+            },
+            {
+              "as": 150.675,
+              "ae": 151.772,
+              "en": "ほんの少し。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건강한 맛이에요. 자, 이제 여기 휘핑크림 라떼도 한번 먹어볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 286.1,
+          "e": 294.87,
+          "text": "ヘルシーな味ですね。よし、こっちのホイップクリームラテも飲んでみます。",
+          "ipa": "ヘルシーな あじ ですね。 よし、 こっちの ホイップ クリーム ラテも のんでみます。",
+          "pr": "헤루시이나 아지 데스네. 요시, 콧치노 호입푸 쿠리이무 라테모 논데미마스.",
+          "tip": "음료를 시식할 때는 먹어보다(食べてみる) 대신 ‘飲んでみます’를 씁니다.",
+          "as": 152.643,
+          "ae": 158.463,
+          "blocks": [
+            {
+              "as": 152.653,
+              "ae": 155.418,
+              "en": "ヘルシーな味ですね。よし、"
+            },
+            {
+              "as": 155.688,
+              "ae": 156.711,
+              "en": "こっちのホイップ"
+            },
+            {
+              "as": 156.712,
+              "ae": 158.423,
+              "en": "クリームラテも飲んでみます。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 내가 이거 시킨 거 맞지?",
+          "vid": "QzhAnx1odzs",
+          "s": 294.17,
+          "e": 299.37,
+          "text": "んー、私が頼んだのってこっちでしたよね？",
+          "ipa": "んー、 わたしが たのんだのって こっち でしたよね？",
+          "pr": "응-, 와타시가 타논다놋테 콧치 데시타요네?",
+          "tip": "‘〜でしたよね’는 이미 알고 있는 사실이나 장난스러운 확인을 구할 때 씁니다.",
+          "as": 159.266,
+          "ae": 162.511,
+          "blocks": [
+            {
+              "as": 159.266,
+              "ae": 162.511,
+              "en": "んー、私が頼んだのってこっちでしたよね？"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "네 건 말차 라떼였던 것 같은데.",
+          "vid": "QzhAnx1odzs",
+          "s": 298.67,
+          "e": 302.34,
+          "text": "あなたのは抹茶ラテだったと思いますよ。",
+          "ipa": "あなたの は まっちゃ ラテ だったと おもいますよ。",
+          "pr": "아나타노와 맛차 라테 닷타토 오모이마스요.",
+          "tip": "‘〜だったと思います’로 상대의 말에 단정 짓지 않고 부드럽게 반박합니다.",
+          "as": 163.322,
+          "ae": 165.855,
+          "blocks": [
+            {
+              "as": 163.332,
+              "ae": 164.585,
+              "en": "あなたのは抹茶ラテ"
+            },
+            {
+              "as": 164.585,
+              "ae": 165.815,
+              "en": "だったと思いますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "분명히 네가 말차 마시고 싶어 했잖아.",
+          "vid": "QzhAnx1odzs",
+          "s": 301.64,
+          "e": 305.78,
+          "text": "たしか抹茶が飲みたかったはずですよ。",
+          "ipa": "たしか まっちゃが のみたかった はずですよ。",
+          "pr": "타시카 맛차가 노미타캇타 하즈데스요.",
+          "tip": "‘たしか〜はず’는 기억을 되짚으며 ‘분명 ~일 거예요’라고 확신할 때 씁니다.",
+          "as": 166.562,
+          "ae": 168.857,
+          "blocks": [
+            {
+              "as": 166.572,
+              "ae": 167.389,
+              "en": "たしか抹茶が"
+            },
+            {
+              "as": 167.407,
+              "ae": 168.817,
+              "en": "飲みたかったはずですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 나 입맛 진짜 괜찮네.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.08,
+          "e": 306.47,
+          "text": "わあ、私ってなかなかセンスいいですね。",
+          "ipa": "わあ、 わたしって なかなか センス いい ですね。",
+          "pr": "와아, 와타싯테 나카나카 센스 이이 데스네.",
+          "tip": "‘センスいい’는 음식 선택이나 취향이 좋다고 칭찬·자화자찬할 때 잘 씁니다.",
+          "as": 169.587,
+          "ae": 172.632,
+          "blocks": [
+            {
+              "as": 169.587,
+              "ae": 172.632,
+              "en": "わあ、私ってなかなかセンスいいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 한국 스타벅스 커피가 훨씬 더 맛있네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.77,
+          "e": 310.05,
+          "text": "わあ、韓国のスタバのほうがコーヒーはおいしいですね。",
+          "ipa": "わあ、 かんこくの スタバの ほうが コーヒーは おいしい ですね。",
+          "pr": "와아, 칸코쿠노 스타바노 호오가 코오히이와 오이시이 데스네.",
+          "tip": "비교 대상을 강조해 말할 때 ‘〜のほうが’를 쓰면 자연스럽게 우위가 드러납니다.",
+          "as": 173.451,
+          "ae": 177.484,
+          "blocks": [
+            {
+              "as": 173.461,
+              "ae": 175.675,
+              "en": "わあ、韓国のスタバのほうが"
+            },
+            {
+              "as": 175.677,
+              "ae": 177.444,
+              "en": "コーヒーはおいしいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무슨 차이인진 모르겠는데 한국 커피가 훨씬 더 진한 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 309.35,
+          "e": 315.1,
+          "text": "理由はよく分からないんですが、韓国のコーヒーのほうがずっと濃い気がします。",
+          "ipa": "りゆうは よく わからないんですが、 かんこくの コーヒーの ほうが ずっと こい きが します。",
+          "pr": "리유우와 요쿠 와카라나인데스가, 칸코쿠노 코오히이노 호오가 즛토 코이 키가 시마스.",
+          "tip": "커피·맛이 진하다고 할 때는 ‘濃い(こい)’를, 연할 때는 ‘薄い(うすい)’를 씁니다.",
+          "as": 178.299,
+          "ae": 183.832,
+          "blocks": [
+            {
+              "as": 178.309,
+              "ae": 180.399,
+              "en": "理由はよく分からないんですが、"
+            },
+            {
+              "as": 180.644,
+              "ae": 182.305,
+              "en": "韓国のコーヒーのほうが"
+            },
+            {
+              "as": 182.306,
+              "ae": 183.792,
+              "en": "ずっと濃い気がします。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스타벅스 같은 프랜차이즈면 맛이 다 똑같을 줄 알았는데 미국 커피는 되게 연해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 314.4,
+          "e": 325.6,
+          "text": "スタバみたいなチェーン店なら同じ味だと思っていたんですが、アメリカのコーヒーはかなり薄いですね。",
+          "ipa": "スタバ みたいな チェーンてん なら おなじ あじだと おもって いたんですが、 アメリカの コーヒーは かなり うすい ですね。",
+          "pr": "스타바 미타이나 체엔텐 나라 오나지 아지다토 오못테 이탄데스가, 아메리카노 코오히이와 카나리 우스이 데스네.",
+          "tip": "프랜차이즈 매장은 일본어로 ‘チェーン店(체엔텐)’이라고 흔히 부릅니다.",
+          "as": 184.659,
+          "ae": 191.692,
+          "blocks": [
+            {
+              "as": 184.669,
+              "ae": 186.433,
+              "en": "スタバみたいなチェーン店なら"
+            },
+            {
+              "as": 186.435,
+              "ae": 188.784,
+              "en": "同じ味だと思っていたんですが、"
+            },
+            {
+              "as": 188.892,
+              "ae": 190.262,
+              "en": "アメリカのコーヒーは"
+            },
+            {
+              "as": 190.268,
+              "ae": 191.652,
+              "en": "かなり薄いですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완전 물 탄 맛이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 322.58,
+          "e": 326.28,
+          "text": "すごく水っぽいです。",
+          "ipa": "すごく みずっぽい です。",
+          "pr": "스고쿠 미즛포이 데스.",
+          "tip": "‘水っぽい’는 음료나 요리에 물기가 많아 싱겁고 밍밍할 때 쓰는 형용사입니다.",
+          "as": 192.507,
+          "ae": 194.14,
+          "blocks": [
+            {
+              "as": 192.507,
+              "ae": 194.14,
+              "en": "すごく水っぽいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진하고 시원한 한국식 아이스 아메리카노가 그립네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 325.58,
+          "e": 330.24,
+          "text": "ガツンと濃い韓国のアイスアメリカーノが恋しいです。",
+          "ipa": "ガツンと こい かんこくの アイス アメリカーノが こいしい です。",
+          "pr": "가츤토 코이 칸코쿠노 아이스 아메리카아노가 코이시이 데스.",
+          "tip": "‘恋しい(こいしい)’는 고향 음식이나 그리운 것이 간절히 생각날 때 씁니다.",
+          "as": 194.955,
+          "ae": 198.75,
+          "blocks": [
+            {
+              "as": 194.965,
+              "ae": 196.873,
+              "en": "ガツンと濃い韓国のアイス"
+            },
+            {
+              "as": 196.874,
+              "ae": 198.71,
+              "en": "アメリカーノが恋しいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 아침을 먹긴 했는데, 미국 스타벅스 최고 인기 푸드 메뉴 중 하나가 바로 이 에그 화이트 바이트예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 329.54,
+          "e": 340.4,
+          "text": "さっき朝ごはんを食べたばかりなんですが、アメリカのスタバで一番人気のフードのひとつがこのエッグホワイトバイツなんです。",
+          "ipa": "さっき あさごはんを たべた ばかり なんですが、 アメリカの スタバで いちばん にんきの フードの ひとつが この エッグ ホワイト バイツ なんです。",
+          "pr": "삿키 아사고항오 타베타 바카리 난데스가, 아메리카노 스타바데 이치방 닌키노 후우도노 히토츠가 코노 엑구 호와이토 바이츠 난데스.",
+          "tip": "‘〜たばかり’는 ‘막 ~했다’라는 뜻으로 방금 끝낸 행동을 강조할 때 씁니다.",
+          "as": 199.587,
+          "ae": 208.032,
+          "blocks": [
+            {
+              "as": 199.597,
+              "ae": 200.843,
+              "en": "さっき朝ごはんを"
+            },
+            {
+              "as": 200.844,
+              "ae": 202.375,
+              "en": "食べたばかりなんですが、"
+            },
+            {
+              "as": 202.482,
+              "ae": 205.789,
+              "en": "アメリカのスタバで一番人気のフードのひとつが"
+            },
+            {
+              "as": 205.807,
+              "ae": 207.992,
+              "en": "このエッグホワイトバイツなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "노른자를 안 써서 단백질은 가득하고 저지방이라 좀 더 건강하다고 하던데, 이렇게 생겼어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 339.7,
+          "e": 351.49,
+          "text": "卵黄を使わないので高タンパク・低脂肪でちょっとヘルシーらしいんですが、見た目はこんな感じです。",
+          "ipa": "らんおうを つかわないので こうタンパク・ ていしぼうで ちょっと ヘルシー らしいんですが、 みためは こんな かんじ です。",
+          "pr": "란오오오 츠카와나이노데 코오탄파쿠 테이시보오데 촛토 헤루시이 라시인데스가, 미타메와 콘나 칸지 데스.",
+          "tip": "‘見た目はこんな感じです’는 브이로그에서 음식·물건 외관을 보여줄 때 씁니다.",
+          "as": 208.851,
+          "ae": 216.396,
+          "blocks": [
+            {
+              "as": 208.861,
+              "ae": 212.505,
+              "en": "卵黄を使わないので高タンパク・低脂肪で"
+            },
+            {
+              "as": 212.509,
+              "ae": 214.464,
+              "en": "ちょっとヘルシーらしいんですが、"
+            },
+            {
+              "as": 214.571,
+              "ae": 216.356,
+              "en": "見た目はこんな感じです。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 입 먹어 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 350.79,
+          "e": 353.49,
+          "text": "一口食べてみてください。",
+          "ipa": "ひとくち たべてみて ください。",
+          "pr": "히토쿠치 타베테미테 쿠다사이.",
+          "tip": "‘一口(ひとくち)’는 ‘한 입’이라는 뜻으로 시식을 권할 때 자주 씁니다.",
+          "as": 217.227,
+          "ae": 219.11,
+          "blocks": [
+            {
+              "as": 217.227,
+              "ae": 219.11,
+              "en": "一口食べてみてください。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly3_02_zh.mp3",
+      "audioDuration": 171.24,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 잠깐 시간 좀 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 189.49,
+          "e": 191.65,
+          "text": "嗯，可以稍微等我一下吗？",
+          "ipa": "Èn, kěyǐ shāowēi děng wǒ yīxià ma?",
+          "pr": "언, 커이 샤오웨이 덩 워 이샤 마?",
+          "tip": "'稍微等我一下'는 '잠깐만 기다려 주세요'라는 뜻으로, 주문 전 시간을 벌 때 아주 유용합니다.",
+          "as": 0.05,
+          "ae": 2.17,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 2.17,
+              "en": "嗯，可以稍微等我一下吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 190.95,
+          "e": 193.75,
+          "text": "好的，谢谢。",
+          "ipa": "Hǎode, xièxie.",
+          "pr": "하오더, 셰셰.",
+          "tip": "'好的，谢谢'는 알겠다고 답하며 감사함을 전하는 가장 자연스럽고 기본적인 구어체 인사입니다.",
+          "as": 2.666,
+          "ae": 4.123,
+          "blocks": [
+            {
+              "as": 2.666,
+              "ae": 4.123,
+              "en": "好的，谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 주문할 준비된 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 193.05,
+          "e": 195.12,
+          "text": "好，我觉得我们准备好了。",
+          "ipa": "Hǎo, wǒ juéde wǒmen zhǔnbèi hǎo le.",
+          "pr": "하오, 워 줴더 워먼 준베이 하오 러.",
+          "tip": "'准备好'는 '준비가 끝나다'라는 뜻으로, 주문이나 출발 준비 완료를 알릴 때 자주 씁니다.",
+          "as": 4.634,
+          "ae": 7.117,
+          "blocks": [
+            {
+              "as": 4.634,
+              "ae": 7.117,
+              "en": "好，我觉得我们准备好了。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "오늘 어떤 걸로 드릴까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 194.42,
+          "e": 196.22,
+          "text": "您今天想点什么？",
+          "ipa": "Nín jīntiān xiǎng diǎn shénme?",
+          "pr": "닌 진톈 샹 뎬 선머?",
+          "tip": "'想点什么'는 '무엇을 주문하시겠어요?'라는 뜻으로 매장에서 직원이 가장 많이 쓰는 말입니다.",
+          "as": 7.61,
+          "ae": 9.043,
+          "blocks": [
+            {
+              "as": 7.61,
+              "ae": 9.043,
+              "en": "您今天想点什么？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아이스 바닐라 라떼 한 잔 주시겠어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 195.52,
+          "e": 199.33,
+          "text": "请给我来一杯冰香草拿铁。",
+          "ipa": "Qǐng gěi wǒ lái yī bēi bīng xiāngcǎo nátiě.",
+          "pr": "칭 게이 워 라이 이 베이 빙 샹차오 나톄.",
+          "tip": "'请给我来一杯~'는 카페에서 음료를 한 잔 주문할 때 가장 매끄럽고 공손한 표현입니다.",
+          "as": 9.866,
+          "ae": 12.136,
+          "blocks": [
+            {
+              "as": 9.866,
+              "ae": 12.136,
+              "en": "请给我来一杯冰香草拿铁。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아이스 바닐라 라떼 한 잔이요.",
+          "vid": "QzhAnx1odzs",
+          "s": 198.63,
+          "e": 202.16,
+          "text": "好的，一杯冰香草拿铁。",
+          "ipa": "Hǎode, yī bēi bīng xiāngcǎo nátiě.",
+          "pr": "하오더, 이 베이 빙 샹차오 나톄.",
+          "tip": "중국 매장에서도 직원이 '好的'를 붙여 주문한 음료와 수량을 복창해 확인하곤 합니다.",
+          "as": 12.65,
+          "ae": 15.02,
+          "blocks": [
+            {
+              "as": 12.65,
+              "ae": 15.02,
+              "en": "好的，一杯冰香草拿铁。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "물론이죠. 사이즈는 어떻게 할까요? 톨로 주세요. 네.",
+          "vid": "QzhAnx1odzs",
+          "s": 199.78,
+          "e": 203.46,
+          "text": "好的。请问要什么杯型？我要中杯，谢谢。好的。",
+          "ipa": "Hǎode. Qǐngwèn yào shénme bēixíng? Wǒ yào zhōngbēi, xièxie. Hǎode.",
+          "pr": "하오더. 칭원 야오 선머 베이싱? 워 야오 중베이, 셰셰. 하오더.",
+          "tip": "스타벅스 기준 톨(Tall) 사이즈는 중국어로 보통 '中杯(zhōngbēi)'라고 부릅니다.",
+          "as": 15.842,
+          "ae": 21.974,
+          "blocks": [
+            {
+              "as": 15.852,
+              "ae": 18.729,
+              "en": "好的。请问要什么杯型？"
+            },
+            {
+              "as": 19.224,
+              "ae": 21.934,
+              "en": "我要中杯，谢谢。好的。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "거기에 휘핑크림도 추가할 수 있을까요? 휘핑크림이요. 네, 가능합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 202.76,
+          "e": 207.91,
+          "text": "那杯可以再加一份奶油吗？加奶油，没问题。",
+          "ipa": "Nà bēi kěyǐ zài jiā yī fèn nǎiyóu ma? Jiā nǎiyóu, méi wèntí.",
+          "pr": "나 베이 커이 자이 자 이 펀 나이요우 마? 자 나이요우, 메이 원티.",
+          "tip": "'可以再加~吗？'는 음료에 토핑이나 샷을 추가로 넣을 수 있는지 묻는 핵심 표현입니다.",
+          "as": 22.778,
+          "ae": 27.073,
+          "blocks": [
+            {
+              "as": 22.788,
+              "ae": 26.09,
+              "en": "那杯可以再加一份奶油吗？加奶油，"
+            },
+            {
+              "as": 26.248,
+              "ae": 27.033,
+              "en": "没问题。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 에그 화이트 바이트도 하나 주문할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 207.21,
+          "e": 212.25,
+          "text": "再来一份蛋白烘蛋。",
+          "ipa": "Zài lái yī fèn dànbái hōngdàn.",
+          "pr": "자이 라이 이 펀 단바이 훙단.",
+          "tip": "'再来一份~'는 음식을 하나 더 추가할 때 쓰는 말로, '一份'은 음식 1인분 단위입니다.",
+          "as": 27.578,
+          "ae": 29.248,
+          "blocks": [
+            {
+              "as": 27.578,
+              "ae": 29.248,
+              "en": "再来一份蛋白烘蛋。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "에그 화이트 바이트 하나요.",
+          "vid": "QzhAnx1odzs",
+          "s": 211.55,
+          "e": 212.75,
+          "text": "一份蛋白烘蛋。",
+          "ipa": "Yī fèn dànbái hōngdàn.",
+          "pr": "이 펀 단바이 훙단.",
+          "tip": "드라이브스루나 카운터에서 직원이 양사('一份')와 메뉴를 복창해 주면 주문 확인 완료입니다.",
+          "as": 29.762,
+          "ae": 31.157,
+          "blocks": [
+            {
+              "as": 29.762,
+              "ae": 31.157,
+              "en": "一份蛋白烘蛋。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 그리고 아이스 말차 라떼도 하나 할게요. 사이즈는요? 네, 뭐라고요? 사이즈요?",
+          "vid": "QzhAnx1odzs",
+          "s": 212.05,
+          "e": 220.48,
+          "text": "对。我还想要一杯冰抹茶拿铁。要多大杯？不好意思？杯型？",
+          "ipa": "Duì. Wǒ hái xiǎng yào yī bēi bīng mǒchá nátiě. Yào duō dà bēi? Bù hǎoyìsi? Bēixíng?",
+          "pr": "뛔이. 워 하이 샹 야오 이 베이 빙 모차 나톄. 야오 뚜어 다 베이? 부 하오이쓰? 베이싱?",
+          "tip": "음성이나 안내를 놓쳤을 때 '不好意思？'라고 반문하면 공손하게 다시 들을 수 있습니다.",
+          "as": 31.97,
+          "ae": 39.29,
+          "blocks": [
+            {
+              "as": 31.98,
+              "ae": 35.133,
+              "en": "对。我还想要一杯冰抹茶拿铁。"
+            },
+            {
+              "as": 35.615,
+              "ae": 36.633,
+              "en": "要多大杯？"
+            },
+            {
+              "as": 37.115,
+              "ae": 39.25,
+              "en": "不好意思？杯型？"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 음, 그것도 똑같이 톨 사이즈로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 219.78,
+          "e": 224.63,
+          "text": "哦，嗯，那杯我也一样要中杯。",
+          "ipa": "Ó, èn, nà bēi wǒ yě yīyàng yào zhōngbēi.",
+          "pr": "오, 언, 나 베이 워 예 이양 야오 중베이.",
+          "tip": "'也一样~'는 '마찬가지로 ~하다'라는 뜻으로, 이전과 같은 옵션을 고를 때 편리합니다.",
+          "as": 39.794,
+          "ae": 42.776,
+          "blocks": [
+            {
+              "as": 39.794,
+              "ae": 42.776,
+              "en": "哦，嗯，那杯我也一样要中杯。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 슈가프리 바닐라 시럽도 있나요? 네, 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 223.93,
+          "e": 227.31,
+          "text": "你们有无糖香草糖浆吗？有的。",
+          "ipa": "Nǐmen yǒu wútáng xiāngcǎo tángjiāng ma? Yǒu de.",
+          "pr": "니먼 요우 우탕 샹차오 탕장 마? 요우 더.",
+          "tip": "'你们有~吗？'는 매장에 특정 재료나 메뉴가 있는지 확인할 때 가장 많이 쓰는 표현입니다.",
+          "as": 43.274,
+          "ae": 46.444,
+          "blocks": [
+            {
+              "as": 43.274,
+              "ae": 46.444,
+              "en": "你们有无糖香草糖浆吗？有的。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그걸로 한 펌프만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 226.61,
+          "e": 229.15,
+          "text": "请帮我加一泵那个。",
+          "ipa": "Qǐng bāng wǒ jiā yī bèng nàge.",
+          "pr": "칭 방 워 자 이 벙 나거.",
+          "tip": "중국 카페에서도 시럽 1펌프는 '一泵(yī bèng)'이라고 하며 '加一泵'으로 주문합니다.",
+          "as": 46.946,
+          "ae": 48.528,
+          "blocks": [
+            {
+              "as": 46.946,
+              "ae": 48.528,
+              "en": "请帮我加一泵那个。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "기본 클래식 시럽은 그대로 넣을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 228.45,
+          "e": 229.98,
+          "text": "原味糖浆还保留吗？",
+          "ipa": "Yuánwèi tángjiāng hái bǎoliú ma?",
+          "pr": "위안웨이 탕장 하이 바오류 마?",
+          "tip": "'保留'는 기존 레시피 재료를 빼지 않고 '그대로 유지하다'라는 뜻으로 쓰입니다.",
+          "as": 49.034,
+          "ae": 50.729,
+          "blocks": [
+            {
+              "as": 49.034,
+              "ae": 50.729,
+              "en": "原味糖浆还保留吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "음, 네? 기본 클래식 시럽을 그대로 둘까요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 229.28,
+          "e": 234.43,
+          "text": "嗯，不好意思？您是还要保留原味糖浆，还是不要？",
+          "ipa": "Èn, bù hǎoyìsi? Nín shì hái yào bǎoliú yuánwèi tángjiāng, háishi bùyào?",
+          "pr": "언, 부 하오이쓰? 닌 스 하이 야오 바오류 위안웨이 탕장, 하이스 부야오?",
+          "tip": "'是~，还是~？'는 둘 중 하나를 선택하도록 재확인할 때 쓰는 대표적인 의문문입니다.",
+          "as": 51.53,
+          "ae": 56.562,
+          "blocks": [
+            {
+              "as": 51.54,
+              "ae": 53.18,
+              "en": "嗯，不好意思？"
+            },
+            {
+              "as": 53.662,
+              "ae": 55.455,
+              "en": "您是还要保留原味糖浆，"
+            },
+            {
+              "as": 55.75,
+              "ae": 56.522,
+              "en": "还是不要？"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "아, 클래식 시럽이요. 원래 아이스 말차 라떼에도 기본으로 들어가거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 233.73,
+          "e": 236.0,
+          "text": "是原味糖浆，冰抹茶拿铁里平时默认也是会加的。",
+          "ipa": "Shì yuánwèi tángjiāng, bīng mǒchá nátiě lǐ píngshí mòrèn yěshì huì jiā de.",
+          "pr": "스 위안웨이 탕장, 빙 모차 나톄 리 핑스 모런 예스 후이 자 더.",
+          "tip": "'平时默认也会加'는 '평소 기본 설정상 들어간다'는 뜻으로 레시피를 설명할 때 유용합니다.",
+          "as": 57.386,
+          "ae": 62.081,
+          "blocks": [
+            {
+              "as": 57.396,
+              "ae": 58.586,
+              "en": "是原味糖浆，"
+            },
+            {
+              "as": 58.906,
+              "ae": 60.654,
+              "en": "冰抹茶拿铁里平时"
+            },
+            {
+              "as": 60.655,
+              "ae": 62.041,
+              "en": "默认也是会加的。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "클래식 시럽도 그대로 넣으시겠어요, 아니면 뺄까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 235.3,
+          "e": 238.01,
+          "text": "您还要加原味糖浆吗？",
+          "ipa": "Nín hái yào jiā yuánwèi tángjiāng ma?",
+          "pr": "닌 하이 야오 자 위안웨이 탕장 마?",
+          "tip": "'还要加~吗？'는 기존 재료를 계속 추가할지 짧게 재확인할 때 쓰기 좋은 표현입니다.",
+          "as": 62.882,
+          "ae": 64.814,
+          "blocks": [
+            {
+              "as": 62.882,
+              "ae": 64.814,
+              "en": "您还要加原味糖浆吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 클래식 시럽은 빼고 바닐라 시럽만 넣어 주세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 237.31,
+          "e": 242.0,
+          "text": "不用了，帮我去掉原味糖浆，只加香草糖浆就行。",
+          "ipa": "Bùyòng le, bāng wǒ qùdiào yuánwèi tángjiāng, zhǐ jiā xiāngcǎo tángjiāng jiù xíng.",
+          "pr": "부융 러, 방 워 취댜오 위안웨이 탕장, 즈 자 샹차오 탕장 지우 싱.",
+          "tip": "'去掉~，只加~'는 기존 시럽이나 토핑을 빼고 원하는 재료만 넣어 달라는 핵심 구문입니다.",
+          "as": 65.618,
+          "ae": 70.013,
+          "blocks": [
+            {
+              "as": 65.628,
+              "ae": 68.093,
+              "en": "不用了，帮我去掉原味糖浆，"
+            },
+            {
+              "as": 68.238,
+              "ae": 69.973,
+              "en": "只加香草糖浆就行。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "알겠습니다. 더 필요한 건 없으세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 239.62,
+          "e": 243.15,
+          "text": "好的，还需要别的吗？",
+          "ipa": "Hǎode, hái xūyào biéde ma?",
+          "pr": "하오더, 하이 쉬야오 비에더 마?",
+          "tip": "'还需要别的吗？'는 '다른 것도 더 필요하신가요?'라는 뜻의 대표적인 주문 마무리 질문입니다.",
+          "as": 70.514,
+          "ae": 72.546,
+          "blocks": [
+            {
+              "as": 70.514,
+              "ae": 72.546,
+              "en": "好的，还需要别的吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아니요, 그게 다예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 242.45,
+          "e": 244.56,
+          "text": "不用了，就这些吧。",
+          "ipa": "Bùyòng le, jiù zhèxiē ba.",
+          "pr": "부융 러, 지우 저셰 바.",
+          "tip": "'就这些吧'는 '이걸로 끝이에요/전부예요'라는 뜻으로 주문을 마칠 때 가장 많이 씁니다.",
+          "as": 73.346,
+          "ae": 75.103,
+          "blocks": [
+            {
+              "as": 73.346,
+              "ae": 75.103,
+              "en": "不用了，就这些吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "16달러 59센트입니다. 아, 정말 죄송한데요.",
+          "vid": "QzhAnx1odzs",
+          "s": 243.86,
+          "e": 245.82,
+          "text": "一共16美元59美分。啊，不好意思。",
+          "ipa": "Yīgòng shíliù měiyuán wǔshíjiǔ měifēn. Ā, bù hǎoyìsi.",
+          "pr": "이궁 스류 메이위안 우스지우 메이펀. 아, 부 하오이쓰.",
+          "tip": "미국 달러는 '美元(měiyuán)', 센트는 '美分(měifēn)'으로 구분해 읽으면 정확합니다.",
+          "as": 75.602,
+          "ae": 79.909,
+          "blocks": [
+            {
+              "as": 75.612,
+              "ae": 78.764,
+              "en": "一共16美元59美分。啊，"
+            },
+            {
+              "as": 78.947,
+              "ae": 79.869,
+              "en": "不好意思。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 뭐 하나만 바꿔도 될까요? 너무 늦었나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 245.12,
+          "e": 247.75,
+          "text": "现在换一样东西还来得及吗？",
+          "ipa": "Xiànzài huàn yī yàng dōngxi hái láidejí ma?",
+          "pr": "셴자이 환 이 양 둥시 하이 라이더지 마?",
+          "tip": "'还来得及吗？'는 '아직 늦지 않았나요?/지금 바꿔도 되나요?'라는 뜻의 만능 회화 표현입니다.",
+          "as": 80.402,
+          "ae": 82.909,
+          "blocks": [
+            {
+              "as": 80.402,
+              "ae": 82.909,
+              "en": "现在换一样东西还来得及吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 뭐 바꾸기로 했지?",
+          "vid": "QzhAnx1odzs",
+          "s": 247.05,
+          "e": 250.26,
+          "text": "我们要换哪个来着？",
+          "ipa": "wǒmen yào huàn nǎge láizhe?",
+          "pr": "워먼 야오 환 나거 라이저?",
+          "tip": "문장 끝 ‘来着(láizhe)’는 기억이 가물가물할 때 ‘~였지?’ 하고 묻습니다.",
+          "as": 83.402,
+          "ae": 84.972,
+          "blocks": [
+            {
+              "as": 83.402,
+              "ae": 84.972,
+              "en": "我们要换哪个来着？"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크로 바꿀 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 249.56,
+          "e": 254.64,
+          "text": "抹茶拿铁可以换成杏仁奶吗？",
+          "ipa": "mǒchá nátiě kěyǐ huànchéng xìngrénnǎi ma?",
+          "pr": "모차 나티에 커이 환청 싱런나이 마?",
+          "tip": "‘换成(huànchéng)+재료’는 기존 재료를 다른 것으로 바꿔 달라고 할 때 씁니다.",
+          "as": 85.49,
+          "ae": 88.135,
+          "blocks": [
+            {
+              "as": 85.49,
+              "ae": 88.135,
+              "en": "抹茶拿铁可以换成杏仁奶吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "말차 라떼에 아몬드 밀크요.",
+          "vid": "QzhAnx1odzs",
+          "s": 250.82,
+          "e": 256.66,
+          "text": "抹茶拿铁加杏仁奶，好的。",
+          "ipa": "mǒchá nátiě jiā xìngrénnǎi, hǎode.",
+          "pr": "모차 나티에 지아 싱런나이, 하오더.",
+          "tip": "음료 옵션을 추가·반영해 복창할 때 ‘加(jiā)+옵션’으로 간단히 확인합니다.",
+          "as": 88.634,
+          "ae": 91.104,
+          "blocks": [
+            {
+              "as": 88.634,
+              "ae": 91.104,
+              "en": "抹茶拿铁加杏仁奶，好的。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 16달러 50센트입니다. 정말 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 255.96,
+          "e": 258.33,
+          "text": "好的，一共16块5，非常感谢。",
+          "ipa": "hǎode, yígòng shíliù kuài wǔ, fēicháng gǎnxiè.",
+          "pr": "하오더, 이공 스리우 콰이 우, 페이창 간시에.",
+          "tip": "구어체에서 달러/위안은 ‘块(kuài)’, 소수점 첫째 자리는 숫자로 읽습니다.",
+          "as": 91.61,
+          "ae": 94.792,
+          "blocks": [
+            {
+              "as": 91.62,
+              "ae": 93.61,
+              "en": "好的，一共16块5，"
+            },
+            {
+              "as": 93.78,
+              "ae": 94.752,
+              "en": "非常感谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 스타벅스 주문은 강심장만 할 수 있는 거 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 257.63,
+          "e": 268.44,
+          "text": "不客气。在星巴克点单可真不是一般人能应付的。",
+          "ipa": "bú kèqi. zài Xīngbākè diǎndān kě zhēn bú shì yìbānrén néng yìngfu de.",
+          "pr": "부 커치. 짜이 싱바커 디엔단 커 전 부 스 이반런 넝 잉푸 더.",
+          "tip": "‘点单(diǎndān)’은 카페나 식당에서 메뉴를 주문한다는 실용 표현입니다.",
+          "as": 95.306,
+          "ae": 99.976,
+          "blocks": [
+            {
+              "as": 95.316,
+              "ae": 98.468,
+              "en": "不客气。在星巴克点单可真"
+            },
+            {
+              "as": 98.468,
+              "ae": 99.936,
+              "en": "不是一般人能应付的。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 264.74,
+          "e": 271.47,
+          "text": "你好，太谢谢啦。",
+          "ipa": "nǐhǎo, tài xièxie la.",
+          "pr": "니하오, 타이 시에시에 라.",
+          "tip": "끝에 어기사 ‘啦(la)’를 붙이면 감사 인사가 훨씬 밝고 친근하게 들립니다.",
+          "as": 100.49,
+          "ae": 102.122,
+          "blocks": [
+            {
+              "as": 100.49,
+              "ae": 102.122,
+              "en": "你好，太谢谢啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이거 빨대도 하나 주실 수 있을까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 270.77,
+          "e": 273.82,
+          "text": "可以也给我一根吸管吗？",
+          "ipa": "kěyǐ yě gěi wǒ yì gēn xīguǎn ma?",
+          "pr": "커이 예 게이 워 이 건 시관 마?",
+          "tip": "‘一根吸管(yì gēn xīguǎn)’은 빨대 한 개를 요청할 때 쓰는 양사 표현입니다.",
+          "as": 102.626,
+          "ae": 104.708,
+          "blocks": [
+            {
+              "as": 102.626,
+              "ae": 104.708,
+              "en": "可以也给我一根吸管吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 273.12,
+          "e": 277.2,
+          "text": "谢谢你，太感谢了。",
+          "ipa": "xièxie nǐ, tài gǎnxiè le.",
+          "pr": "시에시에 니, 타이 간시에 러.",
+          "tip": "‘太感谢了’는 가벼운 ‘谢谢’보다 한층 더 진심 어린 감사를 전할 때 씁니다.",
+          "as": 105.218,
+          "ae": 107.113,
+          "blocks": [
+            {
+              "as": 105.218,
+              "ae": 107.113,
+              "en": "谢谢你，太感谢了。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어디 보자. 음, 클래식 시럽은 그냥 넣을 걸 그랬나 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 274.18,
+          "e": 283.15,
+          "text": "让我尝尝。嗯，早知道就保留经典糖浆了。",
+          "ipa": "ràng wǒ chángchang. ng, zǎo zhīdào jiù bǎoliú jīngdiǎn tángjiāng le.",
+          "pr": "랑 워 창창. 응, 짜오 즈다오 지우 바오리우 징디엔 탕지앙 러.",
+          "tip": "‘早知道就…了’는 ‘이럴 줄 알았으면 ~할 걸’이라며 아쉬움을 표현하는 구문입니다.",
+          "as": 107.594,
+          "ae": 111.901,
+          "blocks": [
+            {
+              "as": 107.604,
+              "ae": 109.444,
+              "en": "让我尝尝。嗯，"
+            },
+            {
+              "as": 109.664,
+              "ae": 111.861,
+              "en": "早知道就保留经典糖浆了。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "조금 씁쓸하네요. 살짝 써요.",
+          "vid": "QzhAnx1odzs",
+          "s": 282.45,
+          "e": 286.8,
+          "text": "有一点点苦，真的就一点点。",
+          "ipa": "yǒu yìdiǎndiǎn kǔ, zhēnde jiù yìdiǎndiǎn.",
+          "pr": "요우 이디엔디엔 커, 전더 지우 이디엔디엔.",
+          "tip": "‘有一点点+형용사’는 부정적이거나 아쉬운 맛을 ‘조금 ~하다’로 표현합니다.",
+          "as": 112.394,
+          "ae": 114.851,
+          "blocks": [
+            {
+              "as": 112.404,
+              "ae": 113.506,
+              "en": "有一点点苦，"
+            },
+            {
+              "as": 113.664,
+              "ae": 114.811,
+              "en": "真的就一点点。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건강한 맛이에요. 자, 이제 여기 휘핑크림 라떼도 한번 먹어볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 286.1,
+          "e": 294.87,
+          "text": "喝起来很健康。好，我来尝尝你这杯鲜奶油拿铁。",
+          "ipa": "hē qǐlái hěn jiànkāng. hǎo, wǒ lái chángchang nǐ zhè bēi xiānnǎiyóu nátiě.",
+          "pr": "허 치라이 헌 지엔캉. 하오, 워 라이 창창 니 저 베이 시엔나이요우 나티에.",
+          "tip": "‘喝起来(hē qǐlái)’는 ‘마셔 보니(맛이) ~하다’라는 자연스러운 시식 표현입니다.",
+          "as": 115.37,
+          "ae": 120.215,
+          "blocks": [
+            {
+              "as": 115.38,
+              "ae": 117.67,
+              "en": "喝起来很健康。好，"
+            },
+            {
+              "as": 117.927,
+              "ae": 120.175,
+              "en": "我来尝尝你这杯鲜奶油拿铁。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 내가 이거 시킨 거 맞지?",
+          "vid": "QzhAnx1odzs",
+          "s": 294.17,
+          "e": 299.37,
+          "text": "嗯，我点的就是这杯吧？",
+          "ipa": "ng, wǒ diǎn de jiùshì zhè bēi ba?",
+          "pr": "응, 워 디엔 더 지우스 저 베이 바?",
+          "tip": "문장 끝 ‘吧(ba)’는 ‘~지?’ 하고 추측이나 확인을 구하는 어조사입니다.",
+          "as": 120.722,
+          "ae": 122.792,
+          "blocks": [
+            {
+              "as": 120.722,
+              "ae": 122.792,
+              "en": "嗯，我点的就是这杯吧？"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "네 건 말차 라떼였던 것 같은데.",
+          "vid": "QzhAnx1odzs",
+          "s": 298.67,
+          "e": 302.34,
+          "text": "我觉得你点的应该是抹茶拿铁吧。",
+          "ipa": "wǒ juéde nǐ diǎn de yīnggāi shì mǒchá nátiě ba.",
+          "pr": "워 쥐에더 니 디엔 더 잉가이 스 모차 나티에 바.",
+          "tip": "‘我觉得…应该是…’는 ‘내 생각엔 ~인 것 같은데’라며 부드럽게 짚어 줍니다.",
+          "as": 123.29,
+          "ae": 126.397,
+          "blocks": [
+            {
+              "as": 123.3,
+              "ae": 125.165,
+              "en": "我觉得你点的应该"
+            },
+            {
+              "as": 125.165,
+              "ae": 126.357,
+              "en": "是抹茶拿铁吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "분명히 네가 말차 마시고 싶어 했잖아.",
+          "vid": "QzhAnx1odzs",
+          "s": 301.64,
+          "e": 305.78,
+          "text": "我记得你明明说想喝抹茶的。",
+          "ipa": "wǒ jìde nǐ míngmíng shuō xiǎng hē mǒchá de.",
+          "pr": "워 지더 니 밍밍 슈오 시앙 허 모차 더.",
+          "tip": "‘明明(míngmíng)’은 ‘분명히’라는 뜻으로 상대 주장을 재치 있게 짚을 때 씁니다.",
+          "as": 127.202,
+          "ae": 129.747,
+          "blocks": [
+            {
+              "as": 127.202,
+              "ae": 129.747,
+              "en": "我记得你明明说想喝抹茶的。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 나 입맛 진짜 괜찮네.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.08,
+          "e": 306.47,
+          "text": "哇，我的品味还真不错嘛。",
+          "ipa": "wā, wǒ de pǐnwèi hái zhēn búcuò ma.",
+          "pr": "와, 워 더 핀웨이 하이 전 부추오 마.",
+          "tip": "‘品味(pǐnwèi)’는 취향·안목·입맛을 뜻하며 ‘不错’와 함께 자주 쓰입니다.",
+          "as": 130.538,
+          "ae": 132.946,
+          "blocks": [
+            {
+              "as": 130.538,
+              "ae": 132.946,
+              "en": "哇，我的品味还真不错嘛。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 한국 스타벅스 커피가 훨씬 더 맛있네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 305.77,
+          "e": 310.05,
+          "text": "哇，还是韩国星巴克的咖啡更好喝。",
+          "ipa": "wā, háishì Hánguó Xīngbākè de kāfēi gèng hǎohē.",
+          "pr": "와, 하이스 한궈 싱바커 더 카페이 겅 하오허.",
+          "tip": "‘还是(háishì)…更…’은 비교해 보니 ‘역시 ~쪽이 더 ~하다’라는 구문입니다.",
+          "as": 133.442,
+          "ae": 136.874,
+          "blocks": [
+            {
+              "as": 133.442,
+              "ae": 136.874,
+              "en": "哇，还是韩国星巴克的咖啡更好喝。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "무슨 차이인진 모르겠는데 한국 커피가 훨씬 더 진한 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 309.35,
+          "e": 315.1,
+          "text": "我也不知道为什么，感觉韩国的咖啡明显浓很多。",
+          "ipa": "wǒ yě bù zhīdào wèishénme, gǎnjué Hánguó de kāfēi míngxiǎn nóng hěnduō.",
+          "pr": "워 예 부 즈다오 웨이선머, 간쥐에 한궈 더 카페이 밍시엔 농 헌두오.",
+          "tip": "맛이나 향이 진할 때는 ‘浓(nóng)’을, 연하고 밍밍할 때는 ‘淡(dàn)’을 씁니다.",
+          "as": 137.354,
+          "ae": 141.612,
+          "blocks": [
+            {
+              "as": 137.364,
+              "ae": 138.692,
+              "en": "我也不知道为什么，"
+            },
+            {
+              "as": 138.936,
+              "ae": 141.572,
+              "en": "感觉韩国的咖啡明显浓很多。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스타벅스 같은 프랜차이즈면 맛이 다 똑같을 줄 알았는데 미국 커피는 되게 연해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 314.4,
+          "e": 325.6,
+          "text": "我本来以为像星巴克这种连锁店味道都一样，结果美国的咖啡好淡啊。",
+          "ipa": "wǒ běnlái yǐwéi xiàng Xīngbākè zhèzhǒng liánsuǒdiàn wèidào dōu yíyàng, jiéguǒ Měiguó de kāfēi hǎo dàn a.",
+          "pr": "워 번라이 이웨이 시앙 싱바커 저종 리엔수오디엔 웨이다오 도우 이양, 지에구오 메이궈 더 카페이 하오 단 아.",
+          "tip": "‘本来以为…结果…’는 ‘원래 ~인 줄 알았는데 알고 보니 ~다’라는 대비 구문입니다.",
+          "as": 142.13,
+          "ae": 148.125,
+          "blocks": [
+            {
+              "as": 142.14,
+              "ae": 144.143,
+              "en": "我本来以为像星巴克这"
+            },
+            {
+              "as": 144.143,
+              "ae": 145.905,
+              "en": "种连锁店味道都一样，"
+            },
+            {
+              "as": 146.188,
+              "ae": 148.085,
+              "en": "结果美国的咖啡好淡啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "완전 물 탄 맛이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 322.58,
+          "e": 326.28,
+          "text": "感觉像掺了很多水一样。",
+          "ipa": "gǎnjué xiàng chānle hěn duō shuǐ yíyàng.",
+          "pr": "간쥐에 시앙 찬러 헌 두오 수이 이양.",
+          "tip": "‘掺水(chānshuǐ)’는 음료에 물을 타서 묽어졌다는 뜻의 실생활 표현입니다.",
+          "as": 148.634,
+          "ae": 150.667,
+          "blocks": [
+            {
+              "as": 148.634,
+              "ae": 150.667,
+              "en": "感觉像掺了很多水一样。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "진하고 시원한 한국식 아이스 아메리카노가 그립네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 325.58,
+          "e": 330.24,
+          "text": "好想念韩国那种又冰又浓的美式咖啡啊。",
+          "ipa": "hǎo xiǎngniàn Hánguó nàzhǒng yòu bīng yòu nóng de měishì kāfēi a.",
+          "pr": "하오 시앙니엔 한궈 나종 요우 빙 요우 농 더 메이스 카페이 아.",
+          "tip": "‘又A又B’는 ‘A이기도 하고 B이기도 한’이라는 뜻으로 두 특성을 나란히 강조합니다.",
+          "as": 151.178,
+          "ae": 154.748,
+          "blocks": [
+            {
+              "as": 151.188,
+              "ae": 153.164,
+              "en": "好想念韩国那种又冰"
+            },
+            {
+              "as": 153.167,
+              "ae": 154.708,
+              "en": "又浓的美式咖啡啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 아침을 먹긴 했는데, 미국 스타벅스 최고 인기 푸드 메뉴 중 하나가 바로 이 에그 화이트 바이트예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 329.54,
+          "e": 340.4,
+          "text": "虽然我刚吃过早饭，但美国星巴克最受欢迎的餐点之一就是这个蛋白小蛋堡。",
+          "ipa": "suīrán wǒ gāng chīguò zǎofàn, dàn Měiguó Xīngbākè zuì shòu huānyíng de cāndiǎn zhīyī jiùshì zhège dànbái xiǎo dànbǎo.",
+          "pr": "수이란 워 강 츠구오 짜오판, 단 메이궈 싱바커 쭈이 쇼우 환잉 더 찬디엔 즈이 지우스 저거 단바이 샤오 단바오.",
+          "tip": "‘最受欢迎的…之一’는 ‘가장 인기 있는 ~ 중 하나’라는 소개 단골 표현입니다.",
+          "as": 155.258,
+          "ae": 161.903,
+          "blocks": [
+            {
+              "as": 155.268,
+              "ae": 156.908,
+              "en": "虽然我刚吃过早饭，"
+            },
+            {
+              "as": 157.166,
+              "ae": 159.626,
+              "en": "但美国星巴克最受欢迎的餐点"
+            },
+            {
+              "as": 159.627,
+              "ae": 161.863,
+              "en": "之一就是这个蛋白小蛋堡。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "노른자를 안 써서 단백질은 가득하고 저지방이라 좀 더 건강하다고 하던데, 이렇게 생겼어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 339.7,
+          "e": 351.49,
+          "text": "据说因为不用蛋黄，高蛋白又低脂，会更健康一点，大家看它就长这样。",
+          "ipa": "jùshuō yīnwèi bú yòng dànhuáng, gāo dànbái yòu dīzhī, huì gèng jiànkāng yìdiǎn, dàjiā kàn tā jiù zhǎng zhèyàng.",
+          "pr": "쥐슈오 인웨이 부 용 단황, 가오 단바이 요우 디즈, 후이 겅 지엔캉 이디엔, 다지아 칸 타 지우 장 저양.",
+          "tip": "사물의 생김새를 카메라에 비추며 말할 때 ‘就长这样(지우 장 저양)’을 씁니다.",
+          "as": 162.41,
+          "ae": 168.905,
+          "blocks": [
+            {
+              "as": 162.42,
+              "ae": 164.298,
+              "en": "据说因为不用蛋黄，"
+            },
+            {
+              "as": 164.455,
+              "ae": 165.723,
+              "en": "高蛋白又低脂，"
+            },
+            {
+              "as": 165.943,
+              "ae": 167.185,
+              "en": "会更健康一点，"
+            },
+            {
+              "as": 167.405,
+              "ae": 168.865,
+              "en": "大家看它就长这样。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 입 먹어 봐요.",
+          "vid": "QzhAnx1odzs",
+          "s": 350.79,
+          "e": 353.49,
+          "text": "尝一口吧。",
+          "ipa": "cháng yì kǒu ba.",
+          "pr": "창 이 코우 바.",
+          "tip": "‘尝一口(cháng yì kǒu)’는 ‘한 입 맛봐’라는 가볍고 다정한 권유 표현입니다.",
+          "as": 169.418,
+          "ae": 170.476,
+          "blocks": [
+            {
+              "as": 169.418,
+              "ae": 170.476,
+              "en": "尝一口吧。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3814 @@
+{
+  "id": "kelly3_36",
+  "series": "kelly3",
+  "part": "kelly3_p10",
+  "title": "그랜드캐니언 헬기 투어 (3/3)",
+  "desc": "그랜드캐니언 셔틀을 놓쳤지만 바비큐 점심을 주문하고 절벽 끝에서 아찔한 풍경을 즐깁니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly3_36_en.mp3",
+      "audioDuration": 145.39,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "힘을 좀 줘야겠네요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6546.49,
+          "e": 6551.22,
+          "text": "Got to put some muscle into it. There we go.",
+          "ipa": "/ɡɑːt tə pʊt səm ˈmʌsəl ˈɪntuː ɪt. ðer wi ɡoʊ./",
+          "pr": "가러 풋 썸 머쓸 인투 잇. 데어 위 고우.",
+          "tip": "put some muscle into it은 '힘을 좀 주다', There we go는 '됐다!'라는 뜻이에요.",
+          "as": 0.05,
+          "ae": 2.795,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.143,
+              "en": "Got to put some muscle"
+            },
+            {
+              "as": 1.144,
+              "ae": 1.688,
+              "en": "into it."
+            },
+            {
+              "as": 1.97,
+              "ae": 2.755,
+              "en": "There we go."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어, 제 1센트 동전이네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6550.52,
+          "e": 6553.8,
+          "text": "Oh, it's my penny.",
+          "ipa": "/oʊ, ɪts maɪ ˈpɛni./",
+          "pr": "오우, 잇츠 마이 페니.",
+          "tip": "penny는 미국 1센트 동전으로, 관광지 기념 동전 압착기에서도 자주 써요.",
+          "as": 3.098,
+          "ae": 4.556,
+          "blocks": [
+            {
+              "as": 3.108,
+              "ae": 4.516,
+              "en": "Oh, it's my penny."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 방금 버스를 놓쳤어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6553.46,
+          "e": 6558.04,
+          "text": "We just missed the bus.",
+          "ipa": "/wi dʒʌst mɪst ðə bʌs./",
+          "pr": "위 저스트 미스트 더 버스.",
+          "tip": "just missed는 '방금 아슬아슬하게 놓쳤다'는 뜻으로 교통수단에 자주 쓰여요.",
+          "as": 4.97,
+          "ae": 6.428,
+          "blocks": [
+            {
+              "as": 4.98,
+              "ae": 6.388,
+              "en": "We just missed the bus."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아마 저 버스를 따라잡을 거예요. 알겠어요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6557.86,
+          "e": 6566.12,
+          "text": "So probably catch up to the bus. Okay. Thank you.",
+          "ipa": "/soʊ ˈprɑːbəbli kætʃ ʌp tə ðə bʌs. oʊˈkeɪ. θæŋk juː./",
+          "pr": "쏘우 프라버블리 캐쳡 터 더 버스. 오우케이. 땡큐.",
+          "tip": "catch up to ~는 '뒤처졌다가 ~를 따라잡다'라는 뜻의 유용한 구동사예요.",
+          "as": 6.842,
+          "ae": 10.624,
+          "blocks": [
+            {
+              "as": 6.852,
+              "ae": 8.148,
+              "en": "So probably catch up"
+            },
+            {
+              "as": 8.149,
+              "ae": 8.817,
+              "en": "to the bus."
+            },
+            {
+              "as": 9.1,
+              "ae": 9.542,
+              "en": "Okay."
+            },
+            {
+              "as": 9.825,
+              "ae": 10.585,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "천만에요. 곧 따라잡을 겁니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6565.42,
+          "e": 6568.17,
+          "text": "You're welcome. We'll catch up.",
+          "ipa": "/jʊr ˈwɛlkəm. wiːl kætʃ ʌp./",
+          "pr": "유어 웰컴. 윌 캐쳡.",
+          "tip": "catch up은 '뒤따라가서 만나다'뿐 아니라 '안부를 나누다'라는 뜻도 있어요.",
+          "as": 10.922,
+          "ae": 12.805,
+          "blocks": [
+            {
+              "as": 10.932,
+              "ae": 11.684,
+              "en": "You're welcome."
+            },
+            {
+              "as": 11.967,
+              "ae": 12.764,
+              "en": "We'll catch up."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 문제없을 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6567.47,
+          "e": 6571.6,
+          "text": "Yeah, we'll be fine.",
+          "ipa": "/jæ, wiːl bi faɪn./",
+          "pr": "예, 윌 비 파인.",
+          "tip": "We'll be fine은 걱정되는 상황에서 '우리 괜찮을 거야'라고 안심시킬 때 써요.",
+          "as": 13.106,
+          "ae": 14.664,
+          "blocks": [
+            {
+              "as": 13.116,
+              "ae": 14.624,
+              "en": "Yeah, we'll be fine."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례지만, 우리 여기서 버스 타기로 한 거 기억나세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6569.22,
+          "e": 6574.16,
+          "text": "Excuse me. Do you guys remember if we're meeting the bus here?",
+          "ipa": "/ɪkˈskjuːz miː. dʒə ɡaɪz rɪˈmɛmbər ɪf wɪr ˈmiːtɪŋ ðə bʌs hɪr?/",
+          "pr": "익스큐즈 미. 저 가이즈 리멤버 이프 위어 미링 더 버스 히어?",
+          "tip": "Do you remember if ~?는 '~인지 기억나세요?'라고 정중히 확인할 때 좋아요.",
+          "as": 14.978,
+          "ae": 18.548,
+          "blocks": [
+            {
+              "as": 14.988,
+              "ae": 16.078,
+              "en": "Excuse me."
+            },
+            {
+              "as": 16.36,
+              "ae": 17.271,
+              "en": "Do you guys remember"
+            },
+            {
+              "as": 17.272,
+              "ae": 18.508,
+              "en": "if we're meeting the bus here?"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 방금 저쪽으로 꺾어 들어왔네요. 완벽해요. 안녕하세요! 잘 지내셨어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6573.46,
+          "e": 6578.93,
+          "text": "The bus has just turned off. Perfect. Hello. Hi. How are you?",
+          "ipa": "/ðə bʌs hæz dʒʌst tɜːrnd ɔːf. ˈpɜːrfɪkt. həˈloʊ. haɪ. haʊ ɑːr juː?/",
+          "pr": "더 버스 해즈 저스트 턴도프. 퍼펙트. 헬로우. 하이. 하우 아 유?",
+          "tip": "turn off는 차량이 샛길로 '꺾어 들어가다'라는 뜻으로도 쓰여요.",
+          "as": 18.842,
+          "ae": 24.325,
+          "blocks": [
+            {
+              "as": 18.852,
+              "ae": 20.455,
+              "en": "The bus has just turned off."
+            },
+            {
+              "as": 20.737,
+              "ae": 21.517,
+              "en": "Perfect."
+            },
+            {
+              "as": 21.8,
+              "ae": 22.43,
+              "en": "Hello."
+            },
+            {
+              "as": 22.712,
+              "ae": 23.23,
+              "en": "Hi."
+            },
+            {
+              "as": 23.512,
+              "ae": 24.285,
+              "en": "How are you?"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 그쪽은 어떠세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.23,
+          "e": 6579.31,
+          "text": "Good. How are you?",
+          "ipa": "/ɡʊd. haʊ ɑːr juː?/",
+          "pr": "굿. 하우 아 유?",
+          "tip": "안부 인사에 Good, how are you?로 짧고 경쾌하게 되묻는 건 원어민 기본 패턴이에요.",
+          "as": 24.626,
+          "ae": 26.184,
+          "blocks": [
+            {
+              "as": 24.636,
+              "ae": 25.088,
+              "en": "Good."
+            },
+            {
+              "as": 25.371,
+              "ae": 26.143,
+              "en": "How are you?"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "저도 좋아요, 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.61,
+          "e": 6581.89,
+          "text": "I'm good, thank you, honey.",
+          "ipa": "/aɪm ɡʊd, θæŋk juː, ˈhʌni./",
+          "pr": "아임 굿, 땡큐, 허니.",
+          "tip": "미국 서비스직 직원들은 친근함의 표시로 손님에게 honey, sweetie를 자주 써요.",
+          "as": 26.498,
+          "ae": 28.243,
+          "blocks": [
+            {
+              "as": 26.508,
+              "ae": 28.203,
+              "en": "I'm good, thank you, honey."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 치킨으로 주세요. 여기도 치킨으로요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.19,
+          "e": 6584.24,
+          "text": "Thank you. Chicken, please. Chicken as well.",
+          "ipa": "/θæŋk juː. ˈtʃɪkɪn, pliːz. ˈtʃɪkɪn æz wɛl./",
+          "pr": "땡큐. 치킨, 플리즈. 치킨 애즈 웰.",
+          "tip": "일행이 같은 메뉴를 추가 주문할 때는 ~ as well이나 Make that two를 써보세요.",
+          "as": 28.538,
+          "ae": 31.995,
+          "blocks": [
+            {
+              "as": 28.548,
+              "ae": 29.288,
+              "en": "Thank you."
+            },
+            {
+              "as": 29.57,
+              "ae": 30.701,
+              "en": "Chicken, please."
+            },
+            {
+              "as": 30.983,
+              "ae": 31.955,
+              "en": "Chicken as well."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "여기 위에서 시간 잘 보내고 계신가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.7,
+          "e": 6585.6,
+          "text": "How are you guys enjoying your time up here?",
+          "ipa": "/haʊ ɑːr juː ɡaɪz ɪnˈdʒɔɪɪŋ jʊr taɪm ʌp hɪr?/",
+          "pr": "하우 아 유 가이즈 인조잉 유어 타임 업 히어?",
+          "tip": "up here는 고지대나 전망대 같은 높은 장소에 있을 때 자연스럽게 붙이는 표현이에요.",
+          "as": 32.306,
+          "ae": 34.301,
+          "blocks": [
+            {
+              "as": 32.316,
+              "ae": 33.387,
+              "en": "How are you guys enjoying"
+            },
+            {
+              "as": 33.388,
+              "ae": 34.261,
+              "en": "your time up here?"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 정말 너무 좋아요. 정말 아름답지 않나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6584.9,
+          "e": 6587.92,
+          "text": "Oh, we're loving it. Isn't it beautiful?",
+          "ipa": "/oʊ, wɪr ˈlʌvɪŋ ɪt. ˈɪzənt ɪt ˈbjuːtɪfəl?/",
+          "pr": "오우, 위어 러빙 잇. 이즌잇 뷰티풀?",
+          "tip": "loving it처럼 상태동사 love를 진행형으로 쓰면 지금 이 순간의 생생한 감동을 강조해요.",
+          "as": 34.61,
+          "ae": 37.555,
+          "blocks": [
+            {
+              "as": 34.62,
+              "ae": 36.11,
+              "en": "Oh, we're loving it."
+            },
+            {
+              "as": 36.392,
+              "ae": 37.515,
+              "en": "Isn't it beautiful?"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "정말 멋지죠. 여기 처음 오신 거예요, 두 번째인가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6585.3,
+          "e": 6588.37,
+          "text": "It's gorgeous. Your first time or second time?",
+          "ipa": "/ɪts ˈɡɔːrdʒəs. jʊr fɜːrst taɪm ɔːr ˈsɛkənd taɪm?/",
+          "pr": "잇츠 고저스. 유어 퍼스트 타임 오어 세컨드 타임?",
+          "tip": "gorgeous는 풍경·음식·사람 모두에 쓰는 극찬 표현으로 '기막히게 멋지다'란 뜻이에요.",
+          "as": 37.85,
+          "ae": 41.32,
+          "blocks": [
+            {
+              "as": 37.86,
+              "ae": 38.95,
+              "en": "It's gorgeous."
+            },
+            {
+              "as": 39.233,
+              "ae": 40.146,
+              "en": "Your first time"
+            },
+            {
+              "as": 40.158,
+              "ae": 41.28,
+              "en": "or second time?"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 두 번째인데 아주 오래전이었고 다른 시기였어요. 사우스림 쪽이었거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6587.67,
+          "e": 6595.0,
+          "text": "Um, second time, but it was a long time ago, and we were at a different time. The South Rim.",
+          "ipa": "/ʌm, ˈsɛkənd taɪm, bʌt ɪt wəz ə lɔːŋ taɪm əˈɡoʊ, ænd wi wɜːr æt ə ˈdɪfrənt taɪm. ðə saʊθ rɪm./",
+          "pr": "엄, 세컨드 타임, 벗 잇 워즈 어 롱 타임 어고우, 앤 위 워 애러 디프런트 타임. 더 사우스 림.",
+          "tip": "그랜드캐니언은 South Rim, West Rim처럼 구역에 Rim(절벽 가장자리)을 붙여 불러요.",
+          "as": 41.618,
+          "ae": 48.151,
+          "blocks": [
+            {
+              "as": 41.628,
+              "ae": 43.48,
+              "en": "Um, second time,"
+            },
+            {
+              "as": 43.663,
+              "ae": 44.574,
+              "en": "but it was a long"
+            },
+            {
+              "as": 44.575,
+              "ae": 45.203,
+              "en": "time ago,"
+            },
+            {
+              "as": 45.208,
+              "ae": 46.781,
+              "en": "and we were at a different time."
+            },
+            {
+              "as": 47.063,
+              "ae": 48.111,
+              "en": "The South Rim."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 저도 그 말에 동의해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6594.3,
+          "e": 6595.99,
+          "text": "Yeah. I think I agree.",
+          "ipa": "/jæ. aɪ θɪŋk aɪ əˈɡriː./",
+          "pr": "예. 아이 띵크 아이 어그리.",
+          "tip": "I think I agree는 상대 말에 부드럽게 공감하며 '저도 동의하는 편이에요'라는 뉘앙스예요.",
+          "as": 48.458,
+          "ae": 50.753,
+          "blocks": [
+            {
+              "as": 48.468,
+              "ae": 49.045,
+              "en": "Yeah."
+            },
+            {
+              "as": 49.328,
+              "ae": 50.713,
+              "en": "I think I agree."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 바로 전망 맛집 점심이죠. 정말 믿기지 않을 만큼 멋져요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6595.29,
+          "e": 6600.6,
+          "text": "Talk about lunch with a view. This is incredible.",
+          "ipa": "/tɔːk əˈbaʊt lʌntʃ wɪð ə vjuː. ðɪs ɪz ɪnˈkrɛdəbəl./",
+          "pr": "토커바웃 런치 위더 뷰. 디시즈 인크레더블.",
+          "tip": "Talk about ~!는 '~이야말로 정말 대단하네!'라며 감탄할 때 쓰는 구어체 관용표현이에요.",
+          "as": 51.05,
+          "ae": 54.208,
+          "blocks": [
+            {
+              "as": 51.06,
+              "ae": 51.968,
+              "en": "Talk about lunch"
+            },
+            {
+              "as": 51.969,
+              "ae": 52.675,
+              "en": "with a view."
+            },
+            {
+              "as": 52.957,
+              "ae": 54.167,
+              "en": "This is incredible."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "바비큐를 좀 받아왔고, 밥 먹으면서 이 풍경을 온전히 만끽하려고 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6599.9,
+          "e": 6606.26,
+          "text": "We've got some barbecue and we're going to just take it all in while we eat.",
+          "ipa": "/wiːv ɡɑːt səm ˈbɑːrbɪkjuː ænd wɪr ˈɡoʊɪŋ tə dʒʌst teɪk ɪt ɔːl ɪn waɪl wi iːt./",
+          "pr": "위브 갓 썸 바비큐 앤 위어 거너 저스트 테이킷 올 인 와일 위 잇.",
+          "tip": "take it all in은 눈앞의 풍경이나 분위기를 '마음껏 만끽하고 눈에 담다'라는 뜻이에요.",
+          "as": 54.506,
+          "ae": 58.251,
+          "blocks": [
+            {
+              "as": 54.516,
+              "ae": 55.823,
+              "en": "We've got some barbecue"
+            },
+            {
+              "as": 55.827,
+              "ae": 56.524,
+              "en": "and we're going"
+            },
+            {
+              "as": 56.525,
+              "ae": 57.349,
+              "en": "to just take it all"
+            },
+            {
+              "as": 57.35,
+              "ae": 58.211,
+              "en": "in while we eat."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 여기서 제 한계를 시험하고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6605.56,
+          "e": 6610.54,
+          "text": "I'm testing my limits here.",
+          "ipa": "/aɪm ˈtɛstɪŋ maɪ ˈlɪmɪts hɪr./",
+          "pr": "아임 테스팅 마이 리밋츠 히어.",
+          "tip": "test one's limits는 고소공포나 두려움을 무릅쓰고 '내 한계를 시험하다'라는 표현이에요.",
+          "as": 58.562,
+          "ae": 60.22,
+          "blocks": [
+            {
+              "as": 58.572,
+              "ae": 60.179,
+              "en": "I'm testing my limits here."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "절벽 가장자리로 점점 더 가까이 가고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6609.84,
+          "e": 6613.62,
+          "text": "Getting closer and closer to the edge.",
+          "ipa": "/ˈɡɛtɪŋ ˈkloʊsər ænd ˈkloʊsər tə ði ɛdʒ./",
+          "pr": "게링 클로우서 앤 클로우서 터 디 엣지.",
+          "tip": "비교급 + and + 비교급(closer and closer)은 '점점 더 ~해지다'라는 점층 표현이에요.",
+          "as": 60.53,
+          "ae": 63.038,
+          "blocks": [
+            {
+              "as": 60.54,
+              "ae": 62.273,
+              "en": "Getting closer and closer"
+            },
+            {
+              "as": 62.274,
+              "ae": 62.998,
+              "en": "to the edge."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 완전 깎아지른 낭떠러지예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6612.92,
+          "e": 6614.32,
+          "text": "It's a total drop-off.",
+          "ipa": "/ɪts ə ˈtoʊtəl ˈdrɑːp ɔːf./",
+          "pr": "잇츠 어 토럴 드라포프.",
+          "tip": "drop-off는 지형이 갑자기 깎여 내려간 '수직 낭떠러지/급경사'를 가리키는 명사예요.",
+          "as": 63.338,
+          "ae": 64.783,
+          "blocks": [
+            {
+              "as": 63.348,
+              "ae": 64.743,
+              "en": "It's a total drop-off."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서는 발을 정말 단단히 딛고 서 있는지 확인해야 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6613.62,
+          "e": 6617.45,
+          "text": "I need to make sure I'm very surefooted here.",
+          "ipa": "/aɪ niːd tə meɪk ʃʊr aɪm ˈvɛri ˈʃʊrfʊtɪd hɪr./",
+          "pr": "아이 니드 터 메익 슈어 아임 베리 슈어푸티드 히어.",
+          "tip": "surefooted는 미끄러운 바위나 절벽 위에서도 '발걸음이 흔들림 없이 안정적인'이란 뜻이에요.",
+          "as": 65.21,
+          "ae": 67.718,
+          "blocks": [
+            {
+              "as": 65.22,
+              "ae": 66.241,
+              "en": "I need to make sure"
+            },
+            {
+              "as": 66.242,
+              "ae": 67.678,
+              "en": "I'm very surefooted here."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "발이 걸려서 절벽 끝에서 떨어지고 싶진 않거든요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6616.75,
+          "e": 6621.07,
+          "text": "I don't want to trip and fall off the edge. There you go.",
+          "ipa": "/aɪ doʊnt ˈwɑːnə trɪp ænd fɔːl ɔːf ði ɛdʒ. ðer juː ɡoʊ./",
+          "pr": "아이 돈 워너 트립 앤 폴 오프 디 엣지. 데어 유 고우.",
+          "tip": "trip은 '발이 걸려 넘어지다', fall off ~는 '~에서 떨어지다'라는 뜻이에요.",
+          "as": 68.018,
+          "ae": 71.476,
+          "blocks": [
+            {
+              "as": 68.028,
+              "ae": 68.586,
+              "en": "I don't want"
+            },
+            {
+              "as": 68.587,
+              "ae": 69.811,
+              "en": "to trip and fall off"
+            },
+            {
+              "as": 69.812,
+              "ae": 70.381,
+              "en": "the edge."
+            },
+            {
+              "as": 70.663,
+              "ae": 71.436,
+              "en": "There you go."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 다들 가신 건가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6620.37,
+          "e": 6623.71,
+          "text": "Is that why they're gone?",
+          "ipa": "/ɪz ðæt waɪ ðɛr ɡɔn/",
+          "pr": "이즈 댓 와이 데얼 곤?",
+          "tip": "'Is that why ~?'는 '그래서 ~한 거예요?'라는 원인을 묻는 표현이에요.",
+          "as": 71.786,
+          "ae": 72.956,
+          "blocks": [
+            {
+              "as": 71.796,
+              "ae": 72.916,
+              "en": "Is that why they're gone?"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 저기 있네요. 네, 우리 일행은 다 갔어요. 그래서 저희도 이제 출발해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6623.01,
+          "e": 6627.78,
+          "text": "Oh, there. Yeah, our people left. So, we're leaving.",
+          "ipa": "/oʊ ðɛr | jɛə | ˈaʊər ˈpipəl lɛft | soʊ wɪr ˈlivɪŋ/",
+          "pr": "오 데얼. 예아, 아우얼 피플 레프트. 소 위얼 리빙.",
+          "tip": "'our people'은 '우리 일행'이라는 뜻이고, 'we're leaving'은 '이제 가려던 참이야'예요.",
+          "as": 73.658,
+          "ae": 77.891,
+          "blocks": [
+            {
+              "as": 73.668,
+              "ae": 74.358,
+              "en": "Oh, there."
+            },
+            {
+              "as": 74.641,
+              "ae": 75.108,
+              "en": "Yeah,"
+            },
+            {
+              "as": 75.191,
+              "ae": 76.246,
+              "en": "our people left."
+            },
+            {
+              "as": 76.528,
+              "ae": 77.851,
+              "en": "So, we're leaving."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "10달러예요. 근데 완전 괜찮네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6627.08,
+          "e": 6629.4,
+          "text": "10 bucks. But it's tight.",
+          "ipa": "/tɛn bʌks | bət ɪts taɪt/",
+          "pr": "텐 벅스. 버릿츠 타잇.",
+          "tip": "'bucks'는 달러(dollars)의 구어체 표현이고, 'But it's'는 '버릿츠'로 연음돼요.",
+          "as": 78.194,
+          "ae": 80.164,
+          "blocks": [
+            {
+              "as": 78.204,
+              "ae": 79.032,
+              "en": "10 bucks."
+            },
+            {
+              "as": 79.314,
+              "ae": 80.124,
+              "en": "But it's tight."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋네요. 얼마예요? 10달러요. 사세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6628.7,
+          "e": 6635.32,
+          "text": "Oh, nice. How much? 10. Get it.",
+          "ipa": "/oʊ naɪs | haʊ mʌtʃ | tɛn | ˈɡɛɾɪt/",
+          "pr": "오 나이스. 하우 머치? 텐. 게릿.",
+          "tip": "'Get it.'은 'get'의 't'가 모음 사이에서 플랩되어 '게릿'처럼 가볍게 발음돼요.",
+          "as": 80.474,
+          "ae": 84.007,
+          "blocks": [
+            {
+              "as": 80.484,
+              "ae": 81.374,
+              "en": "Oh, nice."
+            },
+            {
+              "as": 81.657,
+              "ae": 82.487,
+              "en": "How much?"
+            },
+            {
+              "as": 82.769,
+              "ae": 83.274,
+              "en": "10."
+            },
+            {
+              "as": 83.419,
+              "ae": 83.967,
+              "en": "Get it."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 자, 갑니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6634.62,
+          "e": 6640.08,
+          "text": "Yes. Here we go.",
+          "ipa": "/jɛs | hɪr wi ɡoʊ/",
+          "pr": "예스. 히얼 위 고우.",
+          "tip": "'Here we go.'는 무언가를 시작하거나 물건을 건네받으며 '자, 간다/여기 있네' 할 때 써요.",
+          "as": 84.314,
+          "ae": 86.159,
+          "blocks": [
+            {
+              "as": 84.324,
+              "ae": 85.014,
+              "en": "Yes."
+            },
+            {
+              "as": 85.297,
+              "ae": 86.119,
+              "en": "Here we go."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아까 거기 대고 소리 질렀던 게 그거였군요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6636.02,
+          "e": 6641.86,
+          "text": "That's what you were yelling at.",
+          "ipa": "/ðæts wʌt ju wər ˈjɛlɪŋ æt/",
+          "pr": "댓츠 왓 유 워 옐링 앳.",
+          "tip": "'That's what ~'은 '그게 바로 ~한 거야'라는 뜻으로, 'were'는 약하게 '워'로 발음해요.",
+          "as": 86.45,
+          "ae": 87.933,
+          "blocks": [
+            {
+              "as": 86.46,
+              "ae": 87.893,
+              "en": "That's what you were yelling at."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배! 건배! 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6641.16,
+          "e": 6645.24,
+          "text": "Cheers. Cheers. Thank you so much.",
+          "ipa": "/tʃɪrz | tʃɪrz | ˈθæŋk ju soʊ mʌtʃ/",
+          "pr": "치얼스. 치얼스. 땡큐 쏘 머치.",
+          "tip": "'Cheers'는 건배할 때뿐만 아니라 '고마워요/수고하세요'라는 가벼운 인사로도 쓰여요.",
+          "as": 88.322,
+          "ae": 92.192,
+          "blocks": [
+            {
+              "as": 88.332,
+              "ae": 89.272,
+              "en": "Cheers."
+            },
+            {
+              "as": 89.555,
+              "ae": 90.485,
+              "en": "Cheers."
+            },
+            {
+              "as": 90.767,
+              "ae": 92.152,
+              "en": "Thank you so much."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "감사합니다. 좋은 밤 보내세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6644.54,
+          "e": 6646.38,
+          "text": "Thank you. Have a good night.",
+          "ipa": "/ˈθæŋk ju | hæv ə ɡʊd naɪt/",
+          "pr": "땡큐. 해버 굿 나잇.",
+          "tip": "'Have a'는 '해버'로 부드럽게 이어지고, 저녁 인사로 'Have a good night'를 자주 써요.",
+          "as": 92.498,
+          "ae": 94.343,
+          "blocks": [
+            {
+              "as": 92.508,
+              "ae": 93.123,
+              "en": "Thank you."
+            },
+            {
+              "as": 93.406,
+              "ae": 94.303,
+              "en": "Have a good night."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 방금 그랜드캐니언에서의 멋진 하루를 마치고 돌아왔어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6645.68,
+          "e": 6652.5,
+          "text": "We just got back from our amazing day at the Grand Canyon.",
+          "ipa": "/wi dʒʌst ɡɑt bæk frʌm ˈaʊər əˈmeɪzɪŋ deɪ æt ðə ɡrænd ˈkænjən/",
+          "pr": "위 저스트 갓 백 프럼 아우얼 어메이징 데이 앳 더 그랜드 캐니언.",
+          "tip": "'just got back from ~'은 '방금 ~에서 돌아왔다'는 뜻으로 여행 브이로그 단골 표현이에요.",
+          "as": 94.634,
+          "ae": 98.204,
+          "blocks": [
+            {
+              "as": 94.644,
+              "ae": 95.583,
+              "en": "We just got back"
+            },
+            {
+              "as": 95.585,
+              "ae": 96.888,
+              "en": "from our amazing day"
+            },
+            {
+              "as": 96.892,
+              "ae": 98.164,
+              "en": "at the Grand Canyon."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "호텔에서 잠깐 쉬었다가 지금 저녁을 먹고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6651.8,
+          "e": 6658.09,
+          "text": "We rested for a little while in our hotel, and now we are having some dinner.",
+          "ipa": "/wi ˈrɛstɪd fɔr ə ˈlɪɾəl waɪl ɪn ˈaʊər hoʊˈtɛl | ənd naʊ wi ər ˈhævɪŋ sʌm ˈdɪnər/",
+          "pr": "위 레스티드 포러 리를 와일 인 아우얼 호텔, 앤 나우 위얼 해빙 썸 디널.",
+          "tip": "'for a little while'은 '잠깐 동안'이라는 뜻이며 '포러 리를 와일'로 자연스럽게 이어져요.",
+          "as": 98.498,
+          "ae": 102.468,
+          "blocks": [
+            {
+              "as": 98.508,
+              "ae": 99.629,
+              "en": "We rested for a little"
+            },
+            {
+              "as": 99.63,
+              "ae": 100.648,
+              "en": "while in our hotel,"
+            },
+            {
+              "as": 100.856,
+              "ae": 101.754,
+              "en": "and now we are having"
+            },
+            {
+              "as": 101.755,
+              "ae": 102.428,
+              "en": "some dinner."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가장 기억에 남는 순간이 뭐였어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6657.39,
+          "e": 6659.81,
+          "text": "What was the most memorable moment?",
+          "ipa": "/wʌt wʌz ðə moʊst ˈmɛmərəbəl ˈmoʊmənt/",
+          "pr": "왓 워즈 더 모스트 메모러블 모우먼트?",
+          "tip": "'most memorable moment'는 '가장 기억에 남는 순간'으로, 여행 소감을 물을 때 딱이에요.",
+          "as": 102.77,
+          "ae": 104.715,
+          "blocks": [
+            {
+              "as": 102.78,
+              "ae": 104.675,
+              "en": "What was the most memorable moment?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "당연히 아무래도 헬리콥터 탄 거겠죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 6659.11,
+          "e": 6661.14,
+          "text": "Obviously, would probably have to be the helicopter ride.",
+          "ipa": "/ˈɑbviəsli | wʊd ˈprɑbəbli hæv tə bi ðə ˈhɛlɪˌkɑptər raɪd/",
+          "pr": "아비어슬리, 웃 프라버블리 해브 터 비 더 헬리콥터 라이드.",
+          "tip": "'would have to be ~'는 '아무래도 ~일 것 같다'라는 완곡한 선택 표현이고 'have to'는 '해브 터'예요.",
+          "as": 105.026,
+          "ae": 108.234,
+          "blocks": [
+            {
+              "as": 105.036,
+              "ae": 105.835,
+              "en": "Obviously,"
+            },
+            {
+              "as": 105.846,
+              "ae": 108.194,
+              "en": "would probably have to be the helicopter ride."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "협곡 아래 바닥까지 내려갔던 거요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6660.44,
+          "e": 6663.55,
+          "text": "Going down to the bottom of the canyon.",
+          "ipa": "/ˈɡoʊɪŋ daʊn tə ðə ˈbɑɾəm əv ðə ˈkænjən/",
+          "pr": "고잉 다운 터 더 바럼 오브 더 캐니언.",
+          "tip": "'bottom'의 't'는 유성음 사이에서 플랩되어 '바텀'보다 부드러운 '바럼'처럼 들려요.",
+          "as": 108.53,
+          "ae": 110.75,
+          "blocks": [
+            {
+              "as": 108.54,
+              "ae": 109.861,
+              "en": "Going down to the bottom"
+            },
+            {
+              "as": 109.862,
+              "ae": 110.71,
+              "en": "of the canyon."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저한테는 버킷리스트 중 하나였거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6662.85,
+          "e": 6665.74,
+          "text": "For me, it was a bucket list item.",
+          "ipa": "/fɔr mi | ɪt wʌz ə ˈbʌkɪt lɪst ˈaɪɾəm/",
+          "pr": "포 미, 잇 워즈 어 버킷 리스트 아이럼.",
+          "tip": "'bucket list item'은 '죽기 전에 꼭 해보고 싶은 목록 중 하나'이며 'item'은 '아이럼'이에요.",
+          "as": 111.05,
+          "ae": 113.42,
+          "blocks": [
+            {
+              "as": 111.06,
+              "ae": 111.725,
+              "en": "For me,"
+            },
+            {
+              "as": 111.933,
+              "ae": 113.38,
+              "en": "it was a bucket list item."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 가장 사랑하는 사람들과 그걸 함께할 수 있어서 정말 특별했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6665.04,
+          "e": 6671.08,
+          "text": "So getting to do that with the people I love the most was really special.",
+          "ipa": "/soʊ ˈɡɛɾɪŋ tə du ðæt wɪð ðə ˈpipəl aɪ lʌv ðə moʊst wʌz ˈrɪli ˈspɛʃəl/",
+          "pr": "쏘 게링 터 두 댓 윗 더 피플 아이 러브 더 모스트 워즈 릴리 스페셜.",
+          "tip": "'getting to + 동사'는 '~할 기회를 얻는 것'이란 뉘앙스로, '게링 터'처럼 이어 발음해요.",
+          "as": 113.714,
+          "ae": 117.572,
+          "blocks": [
+            {
+              "as": 113.724,
+              "ae": 114.62,
+              "en": "So getting to do"
+            },
+            {
+              "as": 114.621,
+              "ae": 115.72,
+              "en": "that with the people I love"
+            },
+            {
+              "as": 115.721,
+              "ae": 117.532,
+              "en": "the most was really special."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "멋지네요. 그리고 사실 꼭 말하고 싶은 게, 저는 그 코미디언이 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6670.38,
+          "e": 6678.37,
+          "text": "Amazing. And actually, I have to say, I really liked the comedian.",
+          "ipa": "/əˈmeɪzɪŋ | ənd ˈæktʃuəli | aɪ hæv tə seɪ | aɪ ˈrɪli laɪkt ðə kəˈmidiən/",
+          "pr": "어메이징. 앤 액추얼리, 아이 해브 터 세이, 아이 릴리 라이크트 더 커미디언.",
+          "tip": "'I have to say'는 '솔직히 말해야겠는데'라는 추임새로, 화제를 전환할 때 자주 써요.",
+          "as": 117.866,
+          "ae": 122.599,
+          "blocks": [
+            {
+              "as": 117.876,
+              "ae": 118.754,
+              "en": "Amazing."
+            },
+            {
+              "as": 119.036,
+              "ae": 119.902,
+              "en": "And actually,"
+            },
+            {
+              "as": 119.905,
+              "ae": 120.768,
+              "en": "I have to say,"
+            },
+            {
+              "as": 120.786,
+              "ae": 122.559,
+              "en": "I really liked the comedian."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그분 보니까 세스 로건이 떠오르더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6677.67,
+          "e": 6680.23,
+          "text": "He reminded me of Seth Rogen.",
+          "ipa": "/hi rɪˈmaɪndɪd mi əv sɛθ ˈroʊɡən/",
+          "pr": "히 리마인디드 미 오브 세스 로건.",
+          "tip": "'remind A of B'는 'A를 보니 B가 떠오른다'는 뜻으로 '오브'는 약하게 발음해요.",
+          "as": 122.906,
+          "ae": 125.064,
+          "blocks": [
+            {
+              "as": 122.916,
+              "ae": 125.024,
+              "en": "He reminded me of Seth Rogen."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맞아요. 약간 비꼬는 듯한 무표정 유머 감각이 있었는데, 농담이 딱딱 먹히더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6679.53,
+          "e": 6687.57,
+          "text": "Yes. He kind of had a sarcastic, dry sense of humor, but his jokes were landing.",
+          "ipa": "/jɛs | hi ˈkaɪndə hæd ə sɑrˈkæstɪk draɪ sɛns əv ˈhjumər | bət hɪz dʒoʊks wər ˈlændɪŋ/",
+          "pr": "예스. 히 카인다 해더 사캐스틱 드라이 센스 오브 휴멀, 벗 히즈 조욱스 워 랜딩.",
+          "tip": "'jokes were landing'은 '농담이 먹혔다/빵 터졌다'라는 뜻의 원어민 구어 표현이에요.",
+          "as": 125.354,
+          "ae": 131.074,
+          "blocks": [
+            {
+              "as": 125.364,
+              "ae": 126.054,
+              "en": "Yes."
+            },
+            {
+              "as": 126.337,
+              "ae": 128.142,
+              "en": "He kind of had a sarcastic,"
+            },
+            {
+              "as": 128.274,
+              "ae": 129.429,
+              "en": "dry sense of humor,"
+            },
+            {
+              "as": 129.462,
+              "ae": 131.034,
+              "en": "but his jokes were landing."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 단체 투어를 그렇게 좋아하는 편은 아닌데, 이번 그룹 투어는 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6686.87,
+          "e": 6691.93,
+          "text": "I'm usually not huge on group tours, but I enjoyed this group tour.",
+          "ipa": "/aɪm ˈjuʒuəli nɑt hjudʒ ɑn ɡrup tʊrz | bət aɪ ɪnˈdʒɔɪd ðɪs ɡrup tʊr/",
+          "pr": "아임 유주얼리 낫 휴지 온 그룹 투어스, 버라이 인조이드 디스 그룹 투얼.",
+          "tip": "'not huge on ~'은 '~를 별로 안 좋아한다'는 뜻으로, 'but I'는 '버라이'로 연음돼요.",
+          "as": 131.378,
+          "ae": 135.461,
+          "blocks": [
+            {
+              "as": 131.388,
+              "ae": 132.709,
+              "en": "I'm usually not huge"
+            },
+            {
+              "as": 132.71,
+              "ae": 133.641,
+              "en": "on group tours,"
+            },
+            {
+              "as": 133.748,
+              "ae": 135.421,
+              "en": "but I enjoyed this group tour."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하고 편안했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6691.23,
+          "e": 6693.66,
+          "text": "It was very convenient and comfortable.",
+          "ipa": "/ɪt wʌz ˈvɛri kənˈvinjənt ənd ˈkʌmftərbəl/",
+          "pr": "잇 워즈 베리 컨비니언트 앤 컴프터블.",
+          "tip": "'comfortable'은 '컴포터블'이 아니라 '컴프터블(/ˈkʌmftərbəl/)'처럼 3음절로 줄여 발음해요.",
+          "as": 135.77,
+          "ae": 138.128,
+          "blocks": [
+            {
+              "as": 135.78,
+              "ae": 138.088,
+              "en": "It was very convenient and comfortable."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "10점 만점에 10점이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6692.96,
+          "e": 6696.34,
+          "text": "10 out of 10.",
+          "ipa": "/tɛn ˈaʊɾəv tɛn/",
+          "pr": "텐 아우러브 텐.",
+          "tip": "'10 out of 10'은 '10점 만점에 10점'이라는 뜻으로 'out of'는 '아우러브'로 부드럽게 이어져요.",
+          "as": 138.434,
+          "ae": 139.479,
+          "blocks": [
+            {
+              "as": 138.444,
+              "ae": 139.439,
+              "en": "10 out of 10."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아래 고정 댓글도 확인해 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6695.64,
+          "e": 6698.47,
+          "text": "Check out the pinned comment below.",
+          "ipa": "/tʃɛk aʊt ðə pɪnd ˈkɑmɛnt bɪˈloʊ/",
+          "pr": "첵아웃 더 핀드 카멘트 빌로우.",
+          "tip": "'pinned comment'는 유튜브 '고정 댓글'을 말하며, 'Check out'은 '체크해 보세요'예요.",
+          "as": 140.306,
+          "ae": 142.101,
+          "blocks": [
+            {
+              "as": 140.316,
+              "ae": 142.061,
+              "en": "Check out the pinned comment below."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시청해 주셔서 감사합니다, 여러분. 안녕!",
+          "vid": "QzhAnx1odzs",
+          "s": 6697.77,
+          "e": 6701.92,
+          "text": "Thank you for watching, everybody. Goodbye.",
+          "ipa": "/ˈθæŋk ju fər ˈwɑtʃɪŋ ˈɛvribɑdi | ɡʊdˈbaɪ/",
+          "pr": "땡큐 포얼 왓칭, 에브리바디. 굿바이.",
+          "tip": "'Thank you for ~ing'는 '~해 주셔서 감사합니다'로, 영상 마무리 인사의 정석 표현이에요.",
+          "as": 142.394,
+          "ae": 145.139,
+          "blocks": [
+            {
+              "as": 142.404,
+              "ae": 144.082,
+              "en": "Thank you for watching, everybody."
+            },
+            {
+              "as": 144.364,
+              "ae": 145.099,
+              "en": "Goodbye."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly3_36_ja.mp3",
+      "audioDuration": 227.28,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "힘을 좀 줘야겠네요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6546.49,
+          "e": 6551.22,
+          "text": "ちょっと力を入れないといけませんね。よし、できました。",
+          "ipa": "ちょっと ちから を いれない と いけません ね。 よし、 できました。",
+          "pr": "춋토 치카라오 이레나이토 이케마센네. 요시, 데키마시타.",
+          "tip": "力を入れる(힘을 주다)와 できました(다 됐습니다/해냈습니다)를 함께 익혀두세요.",
+          "as": 0.075,
+          "ae": 4.845,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 1.031,
+              "en": "ちょっと力を"
+            },
+            {
+              "as": 1.032,
+              "ae": 3.787,
+              "en": "入れないといけませんね。よし、"
+            },
+            {
+              "as": 3.958,
+              "ae": 4.805,
+              "en": "できました。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어, 제 1센트 동전이네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6550.52,
+          "e": 6553.8,
+          "text": "あ、私のペニーですね。",
+          "ipa": "あ、 わたし の ぺにー です ね。",
+          "pr": "아, 와타시노 페니-데스네.",
+          "tip": "미국 동전 1센트는 ペニー(페니)라고 부르며 가벼운 감탄사 あ와 잘 어울려요.",
+          "as": 5.704,
+          "ae": 7.8,
+          "blocks": [
+            {
+              "as": 5.704,
+              "ae": 7.8,
+              "en": "あ、私のペニーですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 방금 버스를 놓쳤어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6553.46,
+          "e": 6558.04,
+          "text": "ちょうどバスを乗り逃してしまいました。",
+          "ipa": "ちょうど ばす を のりのがして しまいました。",
+          "pr": "쵸-도 바스오 노리노가시테 시마이마시타.",
+          "tip": "乗り逃す(버스를 놓치다)에 〜てしまいました를 붙여 아쉬운 마음을 표현해요.",
+          "as": 8.619,
+          "ae": 11.102,
+          "blocks": [
+            {
+              "as": 8.629,
+              "ae": 9.475,
+              "en": "ちょうどバスを"
+            },
+            {
+              "as": 9.476,
+              "ae": 11.062,
+              "en": "乗り逃してしまいました。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아마 저 버스를 따라잡을 거예요. 알겠어요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6557.86,
+          "e": 6566.12,
+          "text": "たぶんバスに追いつけると思います。分かりました。ありがとうございます。",
+          "ipa": "たぶん ばす に おいつける と おもいます。 わかりました。 ありがとう ございます。",
+          "pr": "타분 바스니 오이츠케루토 오모이마스. 와카리마시타. 아리가토- 고자이마스.",
+          "tip": "追いつく(따라잡다)의 가능형 追いつける(따라잡을 수 있다)를 활용한 표현이에요.",
+          "as": 11.969,
+          "ae": 18.176,
+          "blocks": [
+            {
+              "as": 11.979,
+              "ae": 14.156,
+              "en": "たぶんバスに追いつけると思います。"
+            },
+            {
+              "as": 14.964,
+              "ae": 15.919,
+              "en": "分かりました。"
+            },
+            {
+              "as": 16.764,
+              "ae": 18.136,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "천만에요. 곧 따라잡을 겁니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6565.42,
+          "e": 6568.17,
+          "text": "どういたしまして。すぐ追いつきますよ。",
+          "ipa": "どういたしまして。 すぐ おいつきます よ。",
+          "pr": "도-이타시마시테. 스구 오이츠키마스요.",
+          "tip": "감사 인사에 대한 정중한 대답은 どういたしまして(천만에요)를 가장 많이 써요.",
+          "as": 18.986,
+          "ae": 22.143,
+          "blocks": [
+            {
+              "as": 18.996,
+              "ae": 20.086,
+              "en": "どういたしまして。"
+            },
+            {
+              "as": 20.819,
+              "ae": 22.103,
+              "en": "すぐ追いつきますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 문제없을 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6567.47,
+          "e": 6571.6,
+          "text": "ええ、大丈夫ですよ。",
+          "ipa": "ええ、 だいじょうぶ です よ。",
+          "pr": "에-, 다이죠-부데스요.",
+          "tip": "大丈夫ですよ는 상대를 안심시키며 '괜찮을 거예요'라고 말할 때 자주 써요.",
+          "as": 22.936,
+          "ae": 24.694,
+          "blocks": [
+            {
+              "as": 22.936,
+              "ae": 24.694,
+              "en": "ええ、大丈夫ですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례지만, 우리 여기서 버스 타기로 한 거 기억나세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6569.22,
+          "e": 6574.16,
+          "text": "すみません。ここでバスと合流することになっていたか覚えていますか。",
+          "ipa": "すみません。 ここ で ばす と ごうりゅう する こと に なっていた か おぼえています か。",
+          "pr": "스미마센. 코코데 바스토 고-류- 스루 코토니 낫테이타카 오보에테이마스카.",
+          "tip": "覚えていますか(기억하고 계신가요?)는 일행이나 직원에게 일정을 재확인할 때 좋아요.",
+          "as": 25.515,
+          "ae": 31.097,
+          "blocks": [
+            {
+              "as": 25.525,
+              "ae": 26.415,
+              "en": "すみません。"
+            },
+            {
+              "as": 27.272,
+              "ae": 29.108,
+              "en": "ここでバスと合流することに"
+            },
+            {
+              "as": 29.109,
+              "ae": 31.057,
+              "en": "なっていたか覚えていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 방금 저쪽으로 꺾어 들어왔네요. 완벽해요. 안녕하세요! 잘 지내셨어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6573.46,
+          "e": 6578.93,
+          "text": "バスがちょうど曲がってきたところですね。完璧です。こんにちは、お元気ですか。",
+          "ipa": "ばす が ちょうど まがってきた ところ です ね。 かんぺき です。 こんにちは、 おげんき です か。",
+          "pr": "바스가 쵸-도 마갓테키타 토코로데스네. 칸페키데스. 콘니치와, 오겐키데스카.",
+          "tip": "〜たところです는 '방금 ~한 참이다'라는 뜻으로 바로 직전의 동작을 강조해요.",
+          "as": 31.923,
+          "ae": 39.093,
+          "blocks": [
+            {
+              "as": 31.933,
+              "ae": 33.266,
+              "en": "バスがちょうど曲がって"
+            },
+            {
+              "as": 33.267,
+              "ae": 34.423,
+              "en": "きたところですね。"
+            },
+            {
+              "as": 35.28,
+              "ae": 36.235,
+              "en": "完璧です。"
+            },
+            {
+              "as": 37.043,
+              "ae": 37.873,
+              "en": "こんにちは、"
+            },
+            {
+              "as": 37.943,
+              "ae": 39.053,
+              "en": "お元気ですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 그쪽은 어떠세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.23,
+          "e": 6579.31,
+          "text": "元気ですよ。そちらはいかがですか。",
+          "ipa": "げんき です よ。 そちら は いかが です か。",
+          "pr": "겐키데스요. 소치라와 이카가데스카.",
+          "tip": "상대에게 되물을 때는 そちらはいかがですか(그쪽은 어떠신가요)라고 정중히 말해요.",
+          "as": 39.915,
+          "ae": 43.36,
+          "blocks": [
+            {
+              "as": 39.925,
+              "ae": 40.915,
+              "en": "元気ですよ。"
+            },
+            {
+              "as": 41.722,
+              "ae": 43.32,
+              "en": "そちらはいかがですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "저도 좋아요, 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.61,
+          "e": 6581.89,
+          "text": "私も元気ですよ、ありがとうございます。",
+          "ipa": "わたし も げんき です よ、 ありがとう ございます。",
+          "pr": "와타시모 겐키데스요, 아리가토- 고자이마스.",
+          "tip": "미국식 다정한 호칭 honey는 일본어에서는 굳이 번역하지 않고 정중하게 받아요.",
+          "as": 44.187,
+          "ae": 47.307,
+          "blocks": [
+            {
+              "as": 44.197,
+              "ae": 45.637,
+              "en": "私も元気ですよ、"
+            },
+            {
+              "as": 45.844,
+              "ae": 47.267,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 치킨으로 주세요. 여기도 치킨으로요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.19,
+          "e": 6584.24,
+          "text": "ありがとうございます。チキンをお願いします。こちらもチキンで。",
+          "ipa": "ありがとう ございます。 ちきん を おねがいします。 こちら も ちきん で。",
+          "pr": "아리가토- 고자이마스. 치킨오 오네가이시마스. 코치라모 치킨데.",
+          "tip": "주문 시 こちらも〜で(이쪽도 ~로요)라고 하면 일행과 같은 메뉴를 간편히 시켜요.",
+          "as": 48.16,
+          "ae": 54.018,
+          "blocks": [
+            {
+              "as": 48.17,
+              "ae": 49.523,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 50.33,
+              "ae": 51.873,
+              "en": "チキンをお願いします。"
+            },
+            {
+              "as": 52.73,
+              "ae": 53.978,
+              "en": "こちらもチキンで。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "여기 위에서 시간 잘 보내고 계신가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.7,
+          "e": 6585.6,
+          "text": "こちらでの時間は楽しまれていますか。",
+          "ipa": "こちら で の じかん は たのしまれています か。",
+          "pr": "코치라데노 지칸와 타노시마레테이마스카.",
+          "tip": "楽しまれていますか는 존경어를 써서 손님에게 '즐기고 계신가요'라고 묻는 말이에요.",
+          "as": 54.893,
+          "ae": 57.475,
+          "blocks": [
+            {
+              "as": 54.903,
+              "ae": 56.049,
+              "en": "こちらでの時間は"
+            },
+            {
+              "as": 56.05,
+              "ae": 57.435,
+              "en": "楽しまれていますか。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 정말 너무 좋아요. 정말 아름답지 않나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6584.9,
+          "e": 6587.92,
+          "text": "はい、最高に楽しんでいます。本当にきれいですよね。",
+          "ipa": "はい、 さいこう に たのしんでいます。 ほんとう に きれい です よ ね。",
+          "pr": "하이, 사이코-니 타노신데이마스. 혼토-니 키레-데스요네.",
+          "tip": "最高に楽しんでいます(최고로 즐기고 있습니다)로 강한 만족감을 자연스럽게 드러내요.",
+          "as": 58.299,
+          "ae": 63.244,
+          "blocks": [
+            {
+              "as": 58.309,
+              "ae": 60.686,
+              "en": "はい、最高に楽しんでいます。"
+            },
+            {
+              "as": 61.494,
+              "ae": 63.204,
+              "en": "本当にきれいですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "정말 멋지죠. 여기 처음 오신 거예요, 두 번째인가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6585.3,
+          "e": 6588.37,
+          "text": "素晴らしい景色ですよね。初めてですか、それとも二回目ですか。",
+          "ipa": "すばらしい けしき です よ ね。 はじめて です か、 それとも にかいめ です か。",
+          "pr": "스바라시- 케시키데스요네. 하지메테데스카, 소레토모 니카이메데스카.",
+          "tip": "それとも는 '아니면'이라는 뜻으로 두 가지 선택지를 연결해 물을 때 활용하세요.",
+          "as": 64.083,
+          "ae": 69.691,
+          "blocks": [
+            {
+              "as": 64.093,
+              "ae": 65.92,
+              "en": "素晴らしい景色ですよね。"
+            },
+            {
+              "as": 66.728,
+              "ae": 67.783,
+              "en": "初めてですか、"
+            },
+            {
+              "as": 67.941,
+              "ae": 69.65,
+              "en": "それとも二回目ですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 두 번째인데 아주 오래전이었고 다른 시기였어요. 사우스림 쪽이었거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6587.67,
+          "e": 6595.0,
+          "text": "えっと、二回目なんですが、ずっと前ですし別の時期でした。サウスリムの方です。",
+          "ipa": "えっと、 にかいめ なん です が、 ずっと まえ です し べつ の じき でした。 さうすりむ の ほう です。",
+          "pr": "엣토, 니카이메 난데스가, 즛토 마에데스시 베츠노 지키데시타. 사우스리무노 호-데스.",
+          "tip": "〜んですが는 말을 부드럽게 이어갈 때 쓰며, えっと는 잠시 생각할 때 쓰는 추임새예요.",
+          "as": 70.515,
+          "ae": 77.26,
+          "blocks": [
+            {
+              "as": 70.525,
+              "ae": 72.477,
+              "en": "えっと、二回目なんですが、"
+            },
+            {
+              "as": 72.697,
+              "ae": 74.852,
+              "en": "ずっと前ですし別の時期でした。"
+            },
+            {
+              "as": 75.66,
+              "ae": 77.22,
+              "en": "サウスリムの方です。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 저도 그 말에 동의해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6594.3,
+          "e": 6595.99,
+          "text": "ええ、私もそう思います。",
+          "ipa": "ええ、 わたし も そう おもいます。",
+          "pr": "에-, 와타시모 소- 오모이마스.",
+          "tip": "私もそう思います(저도 그렇게 생각합니다)는 상대 의견에 공감할 때 가장 자연스러워요.",
+          "as": 78.099,
+          "ae": 80.419,
+          "blocks": [
+            {
+              "as": 78.099,
+              "ae": 80.419,
+              "en": "ええ、私もそう思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 바로 전망 맛집 점심이죠. 정말 믿기지 않을 만큼 멋져요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6595.29,
+          "e": 6600.6,
+          "text": "まさに絶景ランチですね。本当に信じられないくらい素敵です。",
+          "ipa": "まさに ぜっけい らんち です ね。 ほんとう に しんじられない くらい すてき です。",
+          "pr": "마사니 젯케- 란치데스네. 혼토-니 신지라레나이 쿠라이 스테키데스.",
+          "tip": "絶景(ぜっけい, 절경)과 信じられないくらい(믿을 수 없을 만큼)로 풍경을 극찬해보세요.",
+          "as": 81.243,
+          "ae": 86.663,
+          "blocks": [
+            {
+              "as": 81.253,
+              "ae": 83.193,
+              "en": "まさに絶景ランチですね。"
+            },
+            {
+              "as": 84.001,
+              "ae": 86.623,
+              "en": "本当に信じられないくらい素敵です。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "바비큐를 좀 받아왔고, 밥 먹으면서 이 풍경을 온전히 만끽하려고 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6599.9,
+          "e": 6606.26,
+          "text": "バーベキューをもらってきたので、食べながらこの景色をじっくり堪能しようと思います。",
+          "ipa": "ばーべきゅー を もらってきた ので、 たべながら この けしき を じっくり たんのう しよう と おもいます。",
+          "pr": "바-베큐-오 모랏테키타노데, 타베나가라 코노 케시키오 짓쿠리 탄노- 시요-토 오모이마스.",
+          "tip": "〜ながら(~하면서)와 堪能する(충분히 만끽하다)를 함께 쓰면 여행 브이로그에 딱 맞아요.",
+          "as": 87.483,
+          "ae": 93.328,
+          "blocks": [
+            {
+              "as": 87.493,
+              "ae": 89.308,
+              "en": "バーベキューをもらってきたので、"
+            },
+            {
+              "as": 89.578,
+              "ae": 91.089,
+              "en": "食べながらこの景色を"
+            },
+            {
+              "as": 91.09,
+              "ae": 93.288,
+              "en": "じっくり堪能しようと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 여기서 제 한계를 시험하고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6605.56,
+          "e": 6610.54,
+          "text": "今ここで自分の限界に挑戦しています。",
+          "ipa": "いま ここ で じぶん の げんかい に ちょうせん しています。",
+          "pr": "이마 코코데 지분노 겐카이니 쵸-센 시테이마스.",
+          "tip": "限界に挑戦する(한계에 도전하다)는 스릴 넘치는 액티비티 상황에서 자주 쓰는 말이에요.",
+          "as": 94.192,
+          "ae": 97.287,
+          "blocks": [
+            {
+              "as": 94.202,
+              "ae": 95.973,
+              "en": "今ここで自分の限界に"
+            },
+            {
+              "as": 95.974,
+              "ae": 97.248,
+              "en": "挑戦しています。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "절벽 가장자리로 점점 더 가까이 가고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6609.84,
+          "e": 6613.62,
+          "text": "どんどん崖の端に近づいています。",
+          "ipa": "どんどん がけ の はし に ちかづいています。",
+          "pr": "돈돈 가케노 하시니 치카즈이테이마스.",
+          "tip": "どんどん(점점 더)과 〜に近づく(~에 가까워지다)로 긴장감 있는 이동을 표현할 수 있어요.",
+          "as": 98.115,
+          "ae": 100.672,
+          "blocks": [
+            {
+              "as": 98.115,
+              "ae": 100.672,
+              "en": "どんどん崖の端に近づいています。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 완전 깎아지른 낭떠러지예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6612.92,
+          "e": 6614.32,
+          "text": "ここ、完全に切り立った断崖ですね。",
+          "ipa": "ここ、 かんぜん に きりたった だんがい です ね。",
+          "pr": "코코, 칸젠니 키리탓타 단가이데스네.",
+          "tip": "切り立った(깎아지른 듯한)는 절벽이나 낭떠러지를 생생하게 묘사하는 유용한 형용사예요.",
+          "as": 101.549,
+          "ae": 104.456,
+          "blocks": [
+            {
+              "as": 101.549,
+              "ae": 104.456,
+              "en": "ここ、完全に切り立った断崖ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서는 발을 정말 단단히 딛고 서 있는지 확인해야 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6613.62,
+          "e": 6617.45,
+          "text": "ここではしっかり足元を確かめて歩かないといけませんね。",
+          "ipa": "ここ では しっかり あしもと を たしかめて あるかない と いけません ね。",
+          "pr": "코코데와 싯카리 아시모토오 타시카메테 아루카나이토 이케마센네.",
+          "tip": "足元を確かめる(발밑을 확인하다)는 등산이나 협곡 여행 시 꼭 알아둘 안전 표현이에요.",
+          "as": 105.341,
+          "ae": 109.323,
+          "blocks": [
+            {
+              "as": 105.351,
+              "ae": 107.609,
+              "en": "ここではしっかり足元を確かめて"
+            },
+            {
+              "as": 107.61,
+              "ae": 109.283,
+              "en": "歩かないといけませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "발이 걸려서 절벽 끝에서 떨어지고 싶진 않거든요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6616.75,
+          "e": 6621.07,
+          "text": "つまずいて崖から落ちたくはないですからね。はい、オッケーです。",
+          "ipa": "つまずいて がけ から おちたく は ない です から ね。 はい、 おっけー です。",
+          "pr": "츠마즈이테 가케카라 오치타쿠와 나이데스카라네. 하이, 옷케-데스.",
+          "tip": "つまずく(발이 걸려 비틀거리다)의 연결형 つまずいて로 위험 상황을 구체화했어요.",
+          "as": 110.139,
+          "ae": 115.359,
+          "blocks": [
+            {
+              "as": 110.149,
+              "ae": 111.382,
+              "en": "つまずいて崖から"
+            },
+            {
+              "as": 111.383,
+              "ae": 114.201,
+              "en": "落ちたくはないですからね。はい、"
+            },
+            {
+              "as": 114.384,
+              "ae": 115.319,
+              "en": "オッケーです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 다들 가신 건가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6620.37,
+          "e": 6623.71,
+          "text": "それで皆さん帰られたんですか？",
+          "ipa": "それで みなさん かえられたんですか？",
+          "pr": "소레데 미나상 카에라레탄데스카?",
+          "tip": "'それで〜んですか'는 앞선 이유를 확인하며 되묻는 자연스러운 회화 표현이에요.",
+          "as": 116.187,
+          "ae": 118.482,
+          "blocks": [
+            {
+              "as": 116.187,
+              "ae": 118.482,
+              "en": "それで皆さん帰られたんですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 저기 있네요. 네, 우리 일행은 다 갔어요. 그래서 저희도 이제 출발해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6623.01,
+          "e": 6627.78,
+          "text": "あ、あそこですね。はい、うちのグループはもう行ったので、私たちも出ますね。",
+          "ipa": "あ、あそこですね。はい、うちの ぐるーぷは もう いったので、わたしたちも でますね。",
+          "pr": "아, 아소코데스네. 하이, 우치노 구루푸와 모오 잇타노데, 와타시타치모 데마스네.",
+          "tip": "'〜ので、〜ますね'로 이유를 부드럽게 말하며 자리를 뜨는 상황을 표현해요.",
+          "as": 119.357,
+          "ae": 125.752,
+          "blocks": [
+            {
+              "as": 119.367,
+              "ae": 121.894,
+              "en": "あ、あそこですね。はい、"
+            },
+            {
+              "as": 122.102,
+              "ae": 124.007,
+              "en": "うちのグループはもう行ったので、"
+            },
+            {
+              "as": 124.252,
+              "ae": 125.712,
+              "en": "私たちも出ますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "10달러예요. 근데 완전 괜찮네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6627.08,
+          "e": 6629.4,
+          "text": "10ドルですよ。でも、すごくいいですね。",
+          "ipa": "じゅうどるですよ。でも、すごく いいですね。",
+          "pr": "주도루데스요. 데모, 스고쿠 이이데스네.",
+          "tip": "가격을 말할 때 '〜ドルです' 뒤에 'でも、すごくいいです'로 장점을 강조해요.",
+          "as": 126.554,
+          "ae": 130.186,
+          "blocks": [
+            {
+              "as": 126.564,
+              "ae": 128.692,
+              "en": "10ドルですよ。でも、"
+            },
+            {
+              "as": 129.049,
+              "ae": 130.147,
+              "en": "すごくいいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋네요. 얼마예요? 10달러요. 사세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6628.7,
+          "e": 6635.32,
+          "text": "おお、いいですね。いくらですか？10ドル。買いましょう。",
+          "ipa": "おお、いいですね。いくらですか？じゅうどる。かいましょう。",
+          "pr": "오오, 이이데스네. 이쿠라데스카? 주도루. 카이마쇼오.",
+          "tip": "'いくらですか'는 가격을 묻는 기본 표현이고, '買いましょう'는 '사자/사요'예요.",
+          "as": 130.985,
+          "ae": 137.43,
+          "blocks": [
+            {
+              "as": 130.995,
+              "ae": 132.347,
+              "en": "おお、いいですね。"
+            },
+            {
+              "as": 133.192,
+              "ae": 134.172,
+              "en": "いくらですか？"
+            },
+            {
+              "as": 134.98,
+              "ae": 135.697,
+              "en": "10ドル。"
+            },
+            {
+              "as": 136.505,
+              "ae": 137.39,
+              "en": "買いましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 자, 갑니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6634.62,
+          "e": 6640.08,
+          "text": "はい、じゃあ行きましょう。",
+          "ipa": "はい、じゃあ いきましょう。",
+          "pr": "하이, 자 이키마쇼오.",
+          "tip": "'じゃあ行きましょう'는 뭔가 시작하거나 출발할 때 '자, 갑시다'라는 자연스러운 말이에요.",
+          "as": 138.267,
+          "ae": 140.1,
+          "blocks": [
+            {
+              "as": 138.267,
+              "ae": 140.1,
+              "en": "はい、じゃあ行きましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아까 거기 대고 소리 질렀던 게 그거였군요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6636.02,
+          "e": 6641.86,
+          "text": "さっき叫んでいたのはそれだったんですね。",
+          "ipa": "さっき さけんでいたのは それだったんですね。",
+          "pr": "삿키 사켄데이타노와 소레닷탄데스네.",
+          "tip": "'〜ていたのはそれだったんですね'는 과거 행동을 뒤늦게 이해하고 '그거였군요' 할 때 써요.",
+          "as": 140.931,
+          "ae": 143.801,
+          "blocks": [
+            {
+              "as": 140.941,
+              "ae": 142.448,
+              "en": "さっき叫んでいたのは"
+            },
+            {
+              "as": 142.452,
+              "ae": 143.761,
+              "en": "それだったんですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배! 건배! 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6641.16,
+          "e": 6645.24,
+          "text": "乾杯、乾杯。本当にありがとうございます。",
+          "ipa": "かんぱい、かんぱい。ほんとうに ありがとうございます。",
+          "pr": "칸파이, 칸파이. 혼토오니 아리가토오 고자이마스.",
+          "tip": "건배는 '乾杯(かんぱい)', 정중한 감사는 '本当にありがとうございます'를 함께 써요.",
+          "as": 144.677,
+          "ae": 148.897,
+          "blocks": [
+            {
+              "as": 144.687,
+              "ae": 146.114,
+              "en": "乾杯、乾杯。"
+            },
+            {
+              "as": 146.922,
+              "ae": 148.857,
+              "en": "本当にありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "감사합니다. 좋은 밤 보내세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6644.54,
+          "e": 6646.38,
+          "text": "ありがとうございます。おやすみなさい。",
+          "ipa": "ありがとうございます。おやすみなさい。",
+          "pr": "아리가토오 고자이마스. 오야스미나사이.",
+          "tip": "밤에 헤어지거나 손님을 배웅할 때 '良い夜を'나 정중한 'おやすみなさい'로 인사해요.",
+          "as": 149.69,
+          "ae": 152.885,
+          "blocks": [
+            {
+              "as": 149.7,
+              "ae": 151.102,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 151.822,
+              "ae": 152.845,
+              "en": "おやすみなさい。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 방금 그랜드캐니언에서의 멋진 하루를 마치고 돌아왔어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6645.68,
+          "e": 6652.5,
+          "text": "グランドキャニオンでの最高の一日から、今戻ってきました。",
+          "ipa": "ぐらんど きゃにおんでの さいこうの いちにちから、いま もどってきました。",
+          "pr": "구란도 캬니온데노 사이코오노 이치니치카라, 이마 모돗테 키마시타.",
+          "tip": "'〜から戻ってきました'는 일정이나 여행지에서 숙소로 막 돌아왔음을 알리는 표현이에요.",
+          "as": 153.651,
+          "ae": 157.933,
+          "blocks": [
+            {
+              "as": 153.661,
+              "ae": 154.882,
+              "en": "グランドキャニオンでの"
+            },
+            {
+              "as": 154.883,
+              "ae": 156.326,
+              "en": "最高の一日から、"
+            },
+            {
+              "as": 156.496,
+              "ae": 157.894,
+              "en": "今戻ってきました。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "호텔에서 잠깐 쉬었다가 지금 저녁을 먹고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6651.8,
+          "e": 6658.09,
+          "text": "ホテルで少し休んで、今晩ごはんを食べているところです。",
+          "ipa": "ほてるで すこし やすんで、いま ばんごはんを たべている ところです。",
+          "pr": "호테루데 스코시 야슨데, 이마 반고한오 타베테이루 토코로데스.",
+          "tip": "'〜ているところです'는 지금 막 '~하고 있는 참이다'라고 현재 진행 상황을 강조할 때 써요.",
+          "as": 158.75,
+          "ae": 163.245,
+          "blocks": [
+            {
+              "as": 158.761,
+              "ae": 160.55,
+              "en": "ホテルで少し休んで、"
+            },
+            {
+              "as": 160.783,
+              "ae": 163.206,
+              "en": "今晩ごはんを食べているところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가장 기억에 남는 순간이 뭐였어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6657.39,
+          "e": 6659.81,
+          "text": "一番思い出に残った瞬間は何でしたか？",
+          "ipa": "いちばん おもいでに のこった しゅんかんは なんでしたか？",
+          "pr": "이치방 오모이데니 노콧타 슌칸와 난데시타카?",
+          "tip": "'思い出に残る(おもいでにのこる)'는 '기억/추억에 남다'라는 뜻의 매우 자연스러운 관용구예요.",
+          "as": 164.117,
+          "ae": 167.262,
+          "blocks": [
+            {
+              "as": 164.127,
+              "ae": 165.185,
+              "en": "一番思い出に"
+            },
+            {
+              "as": 165.186,
+              "ae": 167.222,
+              "en": "残った瞬間は何でしたか？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "당연히 아무래도 헬리콥터 탄 거겠죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 6659.11,
+          "e": 6661.14,
+          "text": "やっぱり、なんといってもヘリコプターに乗ったことですね。",
+          "ipa": "やっぱり、なんといっても へりこぷたーに のったことですね。",
+          "pr": "얏파리, 난토잇테모 헤리코푸타니 놋타 코토데스네.",
+          "tip": "'なんといっても'는 '무엇보다도/역시'라는 뜻으로 가장 좋은 것을 꼽을 때 자주 써요.",
+          "as": 168.099,
+          "ae": 171.906,
+          "blocks": [
+            {
+              "as": 168.109,
+              "ae": 168.799,
+              "en": "やっぱり、"
+            },
+            {
+              "as": 169.044,
+              "ae": 170.717,
+              "en": "なんといってもヘリコプターに"
+            },
+            {
+              "as": 170.718,
+              "ae": 171.867,
+              "en": "乗ったことですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "협곡 아래 바닥까지 내려갔던 거요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6660.44,
+          "e": 6663.55,
+          "text": "キャニオンの底まで降りていったことです。",
+          "ipa": "きゃにおんの そこまで おりていったことです。",
+          "pr": "캬니온노 소코마데 오리테 잇타 코토데스.",
+          "tip": "'降りていく(おりていく)'는 '내려가다'라는 뜻으로 높은 곳에서 아래로 이동할 때 써요.",
+          "as": 172.769,
+          "ae": 175.401,
+          "blocks": [
+            {
+              "as": 172.779,
+              "ae": 174.337,
+              "en": "キャニオンの底まで降りて"
+            },
+            {
+              "as": 174.338,
+              "ae": 175.361,
+              "en": "いったことです。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저한테는 버킷리스트 중 하나였거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6662.85,
+          "e": 6665.74,
+          "text": "私にとっては、バケットリストの一つだったんです。",
+          "ipa": "わたしにとっては、ばけっと りすとの ひとつだったんです。",
+          "pr": "와타시니 톳테와, 바켓토 리스토노 히토츠닷탄데스.",
+          "tip": "'私にとっては'는 '나에게 있어서는'이라는 뜻으로 개인적인 소감을 말할 때 유용해요.",
+          "as": 176.235,
+          "ae": 179.993,
+          "blocks": [
+            {
+              "as": 176.245,
+              "ae": 177.46,
+              "en": "私にとっては、"
+            },
+            {
+              "as": 177.692,
+              "ae": 179.953,
+              "en": "バケットリストの一つだったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 가장 사랑하는 사람들과 그걸 함께할 수 있어서 정말 특별했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6665.04,
+          "e": 6671.08,
+          "text": "だから一番大好きな人たちと一緒にできたのが、本当に特別でした。",
+          "ipa": "だから いちばん だいすきな ひとたちと いっしょに できたのが、ほんとうに とくべつでした。",
+          "pr": "다카라 이치방 다이스키나 히토타치토 잇쇼니 데키타노가, 혼토오니 토쿠베츠데시타.",
+          "tip": "'〜と一緒(いっしょ)にできたのが'는 '~와 함께 할 수 있었던 것이'라는 다정한 소감 표현이에요.",
+          "as": 180.819,
+          "ae": 186.151,
+          "blocks": [
+            {
+              "as": 180.829,
+              "ae": 182.575,
+              "en": "だから一番大好きな人"
+            },
+            {
+              "as": 182.576,
+              "ae": 184.219,
+              "en": "たちと一緒にできたのが、"
+            },
+            {
+              "as": 184.427,
+              "ae": 186.112,
+              "en": "本当に特別でした。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "멋지네요. 그리고 사실 꼭 말하고 싶은 게, 저는 그 코미디언이 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6670.38,
+          "e": 6678.37,
+          "text": "素敵ですね。あと実は、あのコメディアンの方がすごく好きだったんです。",
+          "ipa": "すてきですね。あと じつは、あの こめでぃあんの かたが すごく すきだったんです。",
+          "pr": "스테키데스네. 아토 지츠와, 아노 코메디안노 카타가 스고쿠 스키닷탄데스.",
+          "tip": "'あと実は〜んです'는 앞 이야기에 이어서 '그리고 사실은 ~했어요'라고 덧붙일 때 써요.",
+          "as": 186.987,
+          "ae": 193.144,
+          "blocks": [
+            {
+              "as": 186.997,
+              "ae": 188.025,
+              "en": "素敵ですね。"
+            },
+            {
+              "as": 188.87,
+              "ae": 189.712,
+              "en": "あと実は、"
+            },
+            {
+              "as": 189.919,
+              "ae": 191.525,
+              "en": "あのコメディアンの方が"
+            },
+            {
+              "as": 191.557,
+              "ae": 193.105,
+              "en": "すごく好きだったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그분 보니까 세스 로건이 떠오르더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6677.67,
+          "e": 6680.23,
+          "text": "なんだかセス・ローゲンを思い出しました。",
+          "ipa": "なんだか せす ろーげんを おもいだしました。",
+          "pr": "난다카 세스 로겐오 오모이다시마시타.",
+          "tip": "'〜を思い出す(おもいだす)'는 누군가를 보고 다른 사람이나 기억이 떠오를 때 써요.",
+          "as": 193.971,
+          "ae": 196.879,
+          "blocks": [
+            {
+              "as": 193.981,
+              "ae": 195.752,
+              "en": "なんだかセス・ローゲンを"
+            },
+            {
+              "as": 195.753,
+              "ae": 196.839,
+              "en": "思い出しました。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맞아요. 약간 비꼬는 듯한 무표정 유머 감각이 있었는데, 농담이 딱딱 먹히더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6679.53,
+          "e": 6687.57,
+          "text": "はい、ちょっと皮肉っぽくて淡々としたユーモアがあるんですけど、ジョークがすごくウケてましたね。",
+          "ipa": "はい、ちょっと ひにくっぽくて たんたんとした ゆーもあが あるんですけど、じょーくが すごく うけてましたね。",
+          "pr": "하이, 촛토 히니쿠폿쿠테 탄탄토 시타 유모아가 아룬데스케도, 조쿠가 스고쿠 우케테마시타네.",
+          "tip": "'ジョークがウケる'는 농담이나 개그가 사람들에게 잘 먹혀서 웃음을 끌어냈다는 뜻이에요.",
+          "as": 197.715,
+          "ae": 204.398,
+          "blocks": [
+            {
+              "as": 197.725,
+              "ae": 199.701,
+              "en": "はい、ちょっと皮肉っぽくて"
+            },
+            {
+              "as": 199.704,
+              "ae": 202.028,
+              "en": "淡々としたユーモアがあるんですけど、"
+            },
+            {
+              "as": 202.298,
+              "ae": 204.358,
+              "en": "ジョークがすごくウケてましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 단체 투어를 그렇게 좋아하는 편은 아닌데, 이번 그룹 투어는 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6686.87,
+          "e": 6691.93,
+          "text": "普段はグループツアーがあまり好きじゃないんですけど、今回のツアーは楽しめました。",
+          "ipa": "ふだんは ぐるーぷ つあーが あまり すきじゃないんですけど、こんかいの つあーは たのしめました。",
+          "pr": "후단와 구루푸 츠아가 아마리 스키자나인데스케도, 콘카이노 츠아와 타노시메마시타.",
+          "tip": "'普段は〜あまり好きじゃないんですけど'로 평소 취향을 밝히며 반전 후기를 전해요.",
+          "as": 205.227,
+          "ae": 210.997,
+          "blocks": [
+            {
+              "as": 205.237,
+              "ae": 206.77,
+              "en": "普段はグループツアーが"
+            },
+            {
+              "as": 206.771,
+              "ae": 208.465,
+              "en": "あまり好きじゃないんですけど、"
+            },
+            {
+              "as": 208.697,
+              "ae": 210.957,
+              "en": "今回のツアーは楽しめました。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하고 편안했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6691.23,
+          "e": 6693.66,
+          "text": "すごく便利で快適でした。",
+          "ipa": "すごく べんりで かいてきでした。",
+          "pr": "스고쿠 벤리데 카이테키데시타.",
+          "tip": "'便利で快適(べんりでかいてき)'는 여행 서비스나 숙소를 칭찬할 때 가장 많이 쓰는 짝꿍 표현이에요.",
+          "as": 211.827,
+          "ae": 213.96,
+          "blocks": [
+            {
+              "as": 211.827,
+              "ae": 213.96,
+              "en": "すごく便利で快適でした。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "10점 만점에 10점이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6692.96,
+          "e": 6696.34,
+          "text": "10点満点中10点です。",
+          "ipa": "じゅってん まんてんちゅう じゅってんです。",
+          "pr": "줏텐 만텐추 줏텐데스.",
+          "tip": "'10点満点中10点(じゅってんまんてんちゅうじゅってん)'은 최고 평점을 줄 때 쓰는 표현이에요.",
+          "as": 214.779,
+          "ae": 217.061,
+          "blocks": [
+            {
+              "as": 214.779,
+              "ae": 217.061,
+              "en": "10点満点中10点です。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아래 고정 댓글도 확인해 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6695.64,
+          "e": 6698.47,
+          "text": "下の固定コメントもチェックしてみてくださいね。",
+          "ipa": "したの こてい こめんとも ちぇっくしてみてくださいね。",
+          "pr": "시타노 코테이 코멘토모 첵쿠시테 미테 쿠다사이네.",
+          "tip": "'固定コメント(こていこめんと)'는 '고정 댓글'이며, 'チェックしてみて'로 시청자를 유도해요.",
+          "as": 217.899,
+          "ae": 221.319,
+          "blocks": [
+            {
+              "as": 217.909,
+              "ae": 220.205,
+              "en": "下の固定コメントもチェックして"
+            },
+            {
+              "as": 220.206,
+              "ae": 221.279,
+              "en": "みてくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시청해 주셔서 감사합니다, 여러분. 안녕!",
+          "vid": "QzhAnx1odzs",
+          "s": 6697.77,
+          "e": 6701.92,
+          "text": "皆さん、ご視聴ありがとうございました。バイバイ！",
+          "ipa": "みなさん、ごしちょう ありがとうございました。ばいばい！",
+          "pr": "미나상, 고시초오 아리가토오 고자이마시타. 바이바이!",
+          "tip": "'ご視聴(ごしちょう)ありがとうございました'는 일본 유튜버들이 가장 많이 쓰는 엔딩 인사예요.",
+          "as": 222.147,
+          "ae": 226.53,
+          "blocks": [
+            {
+              "as": 222.157,
+              "ae": 225.06,
+              "en": "皆さん、ご視聴ありがとうございました。"
+            },
+            {
+              "as": 225.867,
+              "ae": 226.49,
+              "en": "バイバイ！"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly3_36_zh.mp3",
+      "audioDuration": 167.66,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "힘을 좀 줘야겠네요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6546.49,
+          "e": 6551.22,
+          "text": "得使点儿劲才行。好了，搞定了。",
+          "ipa": "Děi shǐ diǎnr jìn cái xíng. Hǎo le, gǎodìng le.",
+          "pr": "데이 스 댤 진 차이 싱. 하오 러, 가오딩 러.",
+          "tip": "使劲(shǐjìn)은 '힘을 쓰다', 搞定(gǎodìng)은 '해결하다/끝내다'라는 구어 표현이에요.",
+          "as": 0.05,
+          "ae": 3.47,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 3.47,
+              "en": "得使点儿劲才行。好了，搞定了。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어, 제 1센트 동전이네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6550.52,
+          "e": 6553.8,
+          "text": "哦，这是我的一美分硬币。",
+          "ipa": "Ò, zhè shì wǒ de yì měifēn yìngbì.",
+          "pr": "어, 저 스 워 더 이 메이펀 잉비.",
+          "tip": "一美分(yì měifēn)은 '1센트', 硬币(yìngbì)는 '동전'을 뜻하는 기본 명사예요.",
+          "as": 3.962,
+          "ae": 6.257,
+          "blocks": [
+            {
+              "as": 3.962,
+              "ae": 6.257,
+              "en": "哦，这是我的一美分硬币。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "우리 방금 버스를 놓쳤어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6553.46,
+          "e": 6558.04,
+          "text": "我们刚刚错过那班公交车了。",
+          "ipa": "Wǒmen gānggāng cuòguò nà bān gōngjiāochē le.",
+          "pr": "워먼 강강 춰궈 나 반 궁자오처 러.",
+          "tip": "错过(cuòguò)는 '놓치다', 班(bān)은 버스·비행기 등의 운행 편을 세는 양사예요.",
+          "as": 6.77,
+          "ae": 9.015,
+          "blocks": [
+            {
+              "as": 6.77,
+              "ae": 9.015,
+              "en": "我们刚刚错过那班公交车了。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아마 저 버스를 따라잡을 거예요. 알겠어요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6557.86,
+          "e": 6566.12,
+          "text": "应该能追上那辆巴士。好的，谢谢您。",
+          "ipa": "Yīnggāi néng zhuīshàng nà liàng bāshì. Hǎo de, xièxie nín.",
+          "pr": "잉가이 넝 줴이상 나 량 바스. 하오 더, 셰셰 닌.",
+          "tip": "追上(zhuīshàng)은 '따라잡다'라는 뜻이고, 辆(liàng)은 차량을 세는 양사예요.",
+          "as": 9.506,
+          "ae": 13.438,
+          "blocks": [
+            {
+              "as": 9.506,
+              "ae": 13.438,
+              "en": "应该能追上那辆巴士。好的，谢谢您。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "천만에요. 곧 따라잡을 겁니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6565.42,
+          "e": 6568.17,
+          "text": "不客气，我们会赶上的。",
+          "ipa": "Bú kèqi, wǒmen huì gǎnshàng de.",
+          "pr": "부 커치, 워먼 훼이 간상 더.",
+          "tip": "赶上(gǎnshàng)은 '제시간에 맞추다/따라잡다'라는 뜻으로 교통 상황에서 자주 써요.",
+          "as": 13.946,
+          "ae": 15.991,
+          "blocks": [
+            {
+              "as": 13.946,
+              "ae": 15.991,
+              "en": "不客气，我们会赶上的。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 문제없을 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6567.47,
+          "e": 6571.6,
+          "text": "嗯，我们会没事的。",
+          "ipa": "Ng, wǒmen huì méishì de.",
+          "pr": "응, 워먼 훼이 메이스 더.",
+          "tip": "没事(méishì)는 '별일 없다/괜찮다'라는 뜻으로 안심시킬 때 자주 쓰여요.",
+          "as": 16.802,
+          "ae": 18.522,
+          "blocks": [
+            {
+              "as": 16.802,
+              "ae": 18.522,
+              "en": "嗯，我们会没事的。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "실례지만, 우리 여기서 버스 타기로 한 거 기억나세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6569.22,
+          "e": 6574.16,
+          "text": "打扰一下，你们还记得我们是不是在这儿等巴士吗？",
+          "ipa": "Dǎrǎo yíxià, nǐmen hái jìde wǒmen shì bu shì zài zhèr děng bāshì ma?",
+          "pr": "다라오 이샤, 니먼 하이 지더 워먼 스 부 스 짜이 절 덩 바스 마?",
+          "tip": "打扰一下(dǎrǎo yíxià)는 '실례합니다', 还记得(hái jìde)는 '아직 기억하다'예요.",
+          "as": 19.034,
+          "ae": 23.104,
+          "blocks": [
+            {
+              "as": 19.044,
+              "ae": 19.872,
+              "en": "打扰一下，"
+            },
+            {
+              "as": 20.154,
+              "ae": 21.845,
+              "en": "你们还记得我们是不是"
+            },
+            {
+              "as": 21.848,
+              "ae": 23.064,
+              "en": "在这儿等巴士吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "버스가 방금 저쪽으로 꺾어 들어왔네요. 완벽해요. 안녕하세요! 잘 지내셨어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6573.46,
+          "e": 6578.93,
+          "text": "巴士刚拐进来了。太棒了。你好，最近怎么样？",
+          "ipa": "Bāshì gāng guǎi jìnlái le. Tài bàng le. Nǐ hǎo, zuìjìn zěnmeyàng?",
+          "pr": "바스 강 과이 진라이 러. 타이 방 러. 니 하오, 줴이진 전머양?",
+          "tip": "拐进来(guǎi jìnlái)는 '방향을 꺾어 들어오다'라는 뜻의 방향보어 표현이에요.",
+          "as": 23.618,
+          "ae": 28.538,
+          "blocks": [
+            {
+              "as": 23.628,
+              "ae": 27.368,
+              "en": "巴士刚拐进来了。太棒了。你好，"
+            },
+            {
+              "as": 27.55,
+              "ae": 28.498,
+              "en": "最近怎么样？"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 그쪽은 어떠세요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.23,
+          "e": 6579.31,
+          "text": "挺好的，您呢？",
+          "ipa": "Tǐng hǎo de, nín ne?",
+          "pr": "팅 하오 더, 닌 너?",
+          "tip": "挺好的(tǐng hǎo de)는 '꽤 좋아요', 您呢(nín ne)는 상대에게 되묻는 공손한 표현이에요.",
+          "as": 29.042,
+          "ae": 30.524,
+          "blocks": [
+            {
+              "as": 29.042,
+              "ae": 30.524,
+              "en": "挺好的，您呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "저도 좋아요, 고마워요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6578.61,
+          "e": 6581.89,
+          "text": "我也很好，谢谢你，亲爱的。",
+          "ipa": "Wǒ yě hěn hǎo, xièxie nǐ, qīn'ài de.",
+          "pr": "워 예 헌 하오, 셰셰 니, 친아이 더.",
+          "tip": "亲爱的(qīn'ài de)는 다정한 호칭이지만 중국에서는 주로 친한 사이에서 많이 써요.",
+          "as": 31.034,
+          "ae": 33.742,
+          "blocks": [
+            {
+              "as": 31.034,
+              "ae": 33.742,
+              "en": "我也很好，谢谢你，亲爱的。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 치킨으로 주세요. 여기도 치킨으로요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.19,
+          "e": 6584.24,
+          "text": "谢谢。请给我鸡肉，我也要鸡肉。",
+          "ipa": "Xièxie. Qǐng gěi wǒ jīròu, wǒ yě yào jīròu.",
+          "pr": "셰셰. 칭 게이 워 지러우, 워 예 야오 지러우.",
+          "tip": "请给我~(qǐng gěi wǒ)는 '~를 주세요', 也(yě)를 넣어 같은 메뉴를 추가 주문해요.",
+          "as": 34.25,
+          "ae": 37.72,
+          "blocks": [
+            {
+              "as": 34.26,
+              "ae": 36.487,
+              "en": "谢谢。请给我鸡肉，"
+            },
+            {
+              "as": 36.657,
+              "ae": 37.68,
+              "en": "我也要鸡肉。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "여기 위에서 시간 잘 보내고 계신가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6581.7,
+          "e": 6585.6,
+          "text": "你们在这里玩得开心吗？",
+          "ipa": "Nǐmen zài zhèlǐ wán de kāixīn ma?",
+          "pr": "니먼 짜이 저리 완 더 카이신 마?",
+          "tip": "玩得开心(wán de kāixīn)은 여행지에서 '즐겁게 놀고 있다'는 뜻의 필수 표현이에요.",
+          "as": 38.234,
+          "ae": 40.017,
+          "blocks": [
+            {
+              "as": 38.234,
+              "ae": 40.017,
+              "en": "你们在这里玩得开心吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 정말 너무 좋아요. 정말 아름답지 않나요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6584.9,
+          "e": 6587.92,
+          "text": "嗯，我们太喜欢这儿了。这里是不是很美？",
+          "ipa": "Ng, wǒmen tài xǐhuan zhèr le. Zhèlǐ shì bu shì hěn měi?",
+          "pr": "응, 워먼 타이 시환 절 러. 저리 스 부 스 헌 메이?",
+          "tip": "太~了(tài ~ le)는 '정말 너무 ~하다', 是不是(shì bu shì)는 동의를 구할 때 써요.",
+          "as": 40.514,
+          "ae": 44.272,
+          "blocks": [
+            {
+              "as": 40.524,
+              "ae": 42.327,
+              "en": "嗯，我们太喜欢这儿了。"
+            },
+            {
+              "as": 42.809,
+              "ae": 44.232,
+              "en": "这里是不是很美？"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "정말 멋지죠. 여기 처음 오신 거예요, 두 번째인가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6585.3,
+          "e": 6588.37,
+          "text": "景色太美了。你们是第一次来还是第二次？",
+          "ipa": "Jǐngsè tài měi le. Nǐmen shì dì-yī cì lái háishi dì-èr cì?",
+          "pr": "징써 타이 메이 러. 니먼 스 디이 츠 라이 하이스 디얼 츠?",
+          "tip": "第(dì)+숫자+次(cì)는 '몇 번째'를 나타내며, 还是(háishi)로 선택 의문문을 만들어요.",
+          "as": 44.762,
+          "ae": 48.782,
+          "blocks": [
+            {
+              "as": 44.772,
+              "ae": 45.999,
+              "en": "景色太美了。"
+            },
+            {
+              "as": 46.47,
+              "ae": 48.742,
+              "en": "你们是第一次来还是第二次？"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 두 번째인데 아주 오래전이었고 다른 시기였어요. 사우스림 쪽이었거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6587.67,
+          "e": 6595.0,
+          "text": "嗯，第二次了，不过是很久以前的事了，那时候去的是南缘。",
+          "ipa": "Ng, dì-èr cì le, búguò shì hěn jiǔ yǐqián de shì le, nà shíhou qù de shì Nányuán.",
+          "pr": "응, 디얼 츠 러, 부궈 스 헌 지우 이첸 더 스 러, 나 스허우 취 더 스 난위안.",
+          "tip": "不过(búguò)는 '하지만', 很久以前(hěn jiǔ yǐqián)는 '아주 오래전'이라는 뜻이에요.",
+          "as": 49.274,
+          "ae": 54.457,
+          "blocks": [
+            {
+              "as": 49.284,
+              "ae": 50.599,
+              "en": "嗯，第二次了，"
+            },
+            {
+              "as": 50.857,
+              "ae": 52.537,
+              "en": "不过是很久以前的事了，"
+            },
+            {
+              "as": 52.819,
+              "ae": 54.416,
+              "en": "那时候去的是南缘。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "네, 저도 그 말에 동의해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6594.3,
+          "e": 6595.99,
+          "text": "是啊，我也这么觉得。",
+          "ipa": "Shì a, wǒ yě zhème juéde.",
+          "pr": "스 아, 워 예 저머 줴더.",
+          "tip": "我也这么觉得(wǒ yě zhème juéde)는 '나도 그렇게 생각해'라는 공감 표현이에요.",
+          "as": 54.962,
+          "ae": 56.87,
+          "blocks": [
+            {
+              "as": 54.962,
+              "ae": 56.87,
+              "en": "是啊，我也这么觉得。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이게 바로 전망 맛집 점심이죠. 정말 믿기지 않을 만큼 멋져요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6595.29,
+          "e": 6600.6,
+          "text": "这才是名副其实的景观午餐啊，简直太不可思议了。",
+          "ipa": "Zhè cái shì míngfùqíshí de jǐngguān wǔcān a, jiǎnzhí tài bùkěsīyì le.",
+          "pr": "저 차이 스 밍푸치스 더 징관 우찬 아, 젠즈 타이 부커쓰이 러.",
+          "tip": "不可思议(bùkěsīyì)는 '믿기 어렵다/놀랍다'라는 뜻으로 굉장한 풍경에 쓰기 좋아요.",
+          "as": 57.386,
+          "ae": 61.631,
+          "blocks": [
+            {
+              "as": 57.396,
+              "ae": 59.861,
+              "en": "这才是名副其实的景观午餐啊，"
+            },
+            {
+              "as": 60.031,
+              "ae": 61.591,
+              "en": "简直太不可思议了。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "바비큐를 좀 받아왔고, 밥 먹으면서 이 풍경을 온전히 만끽하려고 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6599.9,
+          "e": 6606.26,
+          "text": "我们拿了些烤肉，打算一边吃一边好好欣赏这片风景。",
+          "ipa": "Wǒmen ná le xiē kǎoròu, dǎsuàn yìbiān chī yìbiān hǎohāo xīnshǎng zhè piàn fēngjǐng.",
+          "pr": "워먼 나 러 셰 카오러우, 다쏸 이뱐 츠 이뱐 하오하오 신상 저 편 펑징.",
+          "tip": "一边~一边~(yìbiān~yìbiān~)은 '한쪽으로는 ~하면서 다른 한쪽으로는 ~하다'예요.",
+          "as": 62.138,
+          "ae": 66.758,
+          "blocks": [
+            {
+              "as": 62.148,
+              "ae": 63.426,
+              "en": "我们拿了些烤肉，"
+            },
+            {
+              "as": 63.658,
+              "ae": 65.062,
+              "en": "打算一边吃一边"
+            },
+            {
+              "as": 65.064,
+              "ae": 66.718,
+              "en": "好好欣赏这片风景。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "지금 여기서 제 한계를 시험하고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6605.56,
+          "e": 6610.54,
+          "text": "我现在这是在挑战自己的极限呢。",
+          "ipa": "Wǒ xiànzài zhè shì zài tiǎozhàn zìjǐ de jíxiàn ne.",
+          "pr": "워 셴짜이 저 스 짜이 탸오잔 쯔지 더 지셴 너.",
+          "tip": "挑战极限(tiǎozhàn jíxiàn)은 '한계에 도전하다'라는 뜻의 자주 쓰이는 동목 구조예요.",
+          "as": 67.274,
+          "ae": 70.244,
+          "blocks": [
+            {
+              "as": 67.284,
+              "ae": 69.035,
+              "en": "我现在这是在挑战"
+            },
+            {
+              "as": 69.038,
+              "ae": 70.204,
+              "en": "自己的极限呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "절벽 가장자리로 점점 더 가까이 가고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6609.84,
+          "e": 6613.62,
+          "text": "越来越靠近悬崖边缘了。",
+          "ipa": "Yuèláiyuè kàojìn xuányá biānyuán le.",
+          "pr": "웨라이웨 카오진 쉬안야 볜위안 러.",
+          "tip": "越来越~(yuèláiyuè)는 '점점 더 ~하다', 靠近(kàojìn)은 '가까이 다가가다'예요.",
+          "as": 70.754,
+          "ae": 72.799,
+          "blocks": [
+            {
+              "as": 70.754,
+              "ae": 72.799,
+              "en": "越来越靠近悬崖边缘了。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 완전 깎아지른 낭떠러지예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6612.92,
+          "e": 6614.32,
+          "text": "这儿完全就是直上直下的悬崖啊。",
+          "ipa": "Zhèr wánquán jiùshì zhíshàng-zhíxià de xuányá a.",
+          "pr": "절 완췐 지우스 즈상즈샤 더 쉬안야 아.",
+          "tip": "直上直下(zhíshàng-zhíxià)는 '수직으로 깎아지른'이라는 뜻의 사자성어예요.",
+          "as": 73.298,
+          "ae": 75.943,
+          "blocks": [
+            {
+              "as": 73.308,
+              "ae": 74.691,
+              "en": "这儿完全就是直上"
+            },
+            {
+              "as": 74.692,
+              "ae": 75.903,
+              "en": "直下的悬崖啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기서는 발을 정말 단단히 딛고 서 있는지 확인해야 해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6613.62,
+          "e": 6617.45,
+          "text": "在这儿我得确保自己脚下站得稳稳的。",
+          "ipa": "Zài zhèr wǒ děi quèbǎo zìjǐ jiǎoxià zhàn de wěnwěn de.",
+          "pr": "짜이 절 워 데이 췌바오 쯔지 자오샤 잔 더 원원 더.",
+          "tip": "确保(quèbǎo)는 '확실히 하다', 站得稳(zhàn de wěn)은 '발을 튼튼히 딛고 서다'예요.",
+          "as": 76.442,
+          "ae": 79.537,
+          "blocks": [
+            {
+              "as": 76.452,
+              "ae": 78.123,
+              "en": "在这儿我得确保自己"
+            },
+            {
+              "as": 78.124,
+              "ae": 79.497,
+              "en": "脚下站得稳稳的。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "발이 걸려서 절벽 끝에서 떨어지고 싶진 않거든요. 자, 됐어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6616.75,
+          "e": 6621.07,
+          "text": "我可不想绊倒从崖边掉下去。好了，搞定。",
+          "ipa": "Wǒ kě bù xiǎng bàndǎo cóng yábiān diào xiàqù. Hǎo le, gǎodìng.",
+          "pr": "워 커 부 샹 반다오 충 야볜 댜오 샤취. 하오 러, 가오딩.",
+          "tip": "绊倒(bàndǎo)는 '발에 걸려 넘어지다', 掉下去(diào xiàqù)는 '아래로 떨어지다'예요.",
+          "as": 80.042,
+          "ae": 84.475,
+          "blocks": [
+            {
+              "as": 80.052,
+              "ae": 83.654,
+              "en": "我可不想绊倒从崖边掉下去。好了，"
+            },
+            {
+              "as": 83.85,
+              "ae": 84.434,
+              "en": "搞定。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 다들 가신 건가요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6620.37,
+          "e": 6623.71,
+          "text": "所以他们都走了吗？",
+          "ipa": "Suǒyǐ tāmen dōu zǒu le ma?",
+          "pr": "수오이 타먼 도우 저우 러 마?",
+          "tip": "'所以…了吗？'는 앞선 상황의 결과로 '~한 건가요?'라고 물을 때 자주 써요.",
+          "as": 84.986,
+          "ae": 86.806,
+          "blocks": [
+            {
+              "as": 84.986,
+              "ae": 86.806,
+              "en": "所以他们都走了吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아, 저기 있네요. 네, 우리 일행은 다 갔어요. 그래서 저희도 이제 출발해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6623.01,
+          "e": 6627.78,
+          "text": "哦，在那儿。对，我们的人都走了，所以我们也要走了。",
+          "ipa": "Ò, zài nàr. Duì, wǒmen de rén dōu zǒu le, suǒyǐ wǒmen yě yào zǒu le.",
+          "pr": "어, 짜이 나알. 뚜이, 워먼 더 런 도우 저우 러, 수오이 워먼 예 야오 저우 러.",
+          "tip": "'就要走了'나 '也要走了'는 '곧/우리도 출발한다'는 뜻으로 가볍게 인사할 때 쓰여요.",
+          "as": 87.314,
+          "ae": 92.359,
+          "blocks": [
+            {
+              "as": 87.324,
+              "ae": 89.339,
+              "en": "哦，在那儿。对，"
+            },
+            {
+              "as": 89.559,
+              "ae": 90.727,
+              "en": "我们的人都走了，"
+            },
+            {
+              "as": 90.959,
+              "ae": 92.319,
+              "en": "所以我们也要走了。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "가족",
+          "gender": "m",
+          "ko": "10달러예요. 근데 완전 괜찮네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6627.08,
+          "e": 6629.4,
+          "text": "十美元，不过挺酷的。",
+          "ipa": "Shí měiyuán, búguò tǐng kù de.",
+          "pr": "스 메이위안, 부구오 팅 쿠 더.",
+          "tip": "'不过挺…的'는 '하지만 꽤 ~하네'라는 뜻으로 앞 내용에 반전을 줄 때 유용해요.",
+          "as": 92.858,
+          "ae": 95.016,
+          "blocks": [
+            {
+              "as": 92.858,
+              "ae": 95.016,
+              "en": "十美元，不过挺酷的。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 좋네요. 얼마예요? 10달러요. 사세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6628.7,
+          "e": 6635.32,
+          "text": "哦，不错啊。多少钱？十块。买吧。",
+          "ipa": "Ò, búcuò a. Duōshao qián? Shí kuài. Mǎi ba.",
+          "pr": "어, 부추오 아. 뚜오샤오 치앤? 스 콰이. 마이 바.",
+          "tip": "구어에서 가격을 말할 때는 '块(kuài)'를 쓰고, '买吧'는 '사자/사요'라는 권유예요.",
+          "as": 95.81,
+          "ae": 100.855,
+          "blocks": [
+            {
+              "as": 95.81,
+              "ae": 100.855,
+              "en": "哦，不错啊。多少钱？十块。买吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네. 자, 갑니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 6634.62,
+          "e": 6640.08,
+          "text": "好嘞，走起。",
+          "ipa": "Hǎo lei, zǒu qǐ.",
+          "pr": "하오 레이, 저우 치.",
+          "tip": "'走起'는 젊은 층이나 브이로그에서 '자, 출발!/시작하자!'라고 외칠 때 쓰는 유행 표현이에요.",
+          "as": 101.354,
+          "ae": 102.849,
+          "blocks": [
+            {
+              "as": 101.354,
+              "ae": 102.849,
+              "en": "好嘞，走起。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아까 거기 대고 소리 질렀던 게 그거였군요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6636.02,
+          "e": 6641.86,
+          "text": "原来你刚才是在冲那个喊啊。",
+          "ipa": "Yuánlái nǐ gāngcái shì zài chòng nàge hǎn a.",
+          "pr": "위안라이 니 강차이 스 짜이 총 나거 한 아.",
+          "tip": "'原来是…啊'는 몰랐던 사실을 깨달았을 때 '알고 보니 ~였구나'라고 감탄하는 표현이에요.",
+          "as": 103.346,
+          "ae": 105.929,
+          "blocks": [
+            {
+              "as": 103.346,
+              "ae": 105.929,
+              "en": "原来你刚才是在冲那个喊啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "건배! 건배! 정말 감사해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6641.16,
+          "e": 6645.24,
+          "text": "干杯，干杯，非常感谢。",
+          "ipa": "Gānbēi, gānbēi, fēicháng gǎnxiè.",
+          "pr": "간베이, 간베이, 페이창 간시에.",
+          "tip": "'干杯'는 건배할 때 쓰고, '非常感谢'는 일상과 여행에서 가장 무난한 정중한 감사 표현이에요.",
+          "as": 106.442,
+          "ae": 108.975,
+          "blocks": [
+            {
+              "as": 106.452,
+              "ae": 107.755,
+              "en": "干杯，干杯，"
+            },
+            {
+              "as": 107.937,
+              "ae": 108.935,
+              "en": "非常感谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "감사합니다. 좋은 밤 보내세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6644.54,
+          "e": 6646.38,
+          "text": "谢谢，祝你们晚安。",
+          "ipa": "Xièxie, zhù nǐmen wǎn'ān.",
+          "pr": "시에시에, 주 니먼 완안.",
+          "tip": "'祝你们…'은 상대방에게 좋은 시간을 빌어줄 때 쓰는 다정하고 정중한 끝인사 패턴이에요.",
+          "as": 109.49,
+          "ae": 111.198,
+          "blocks": [
+            {
+              "as": 109.49,
+              "ae": 111.198,
+              "en": "谢谢，祝你们晚安。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저희는 방금 그랜드캐니언에서의 멋진 하루를 마치고 돌아왔어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6645.68,
+          "e": 6652.5,
+          "text": "我们在大峡谷度过了超棒的一天，刚刚回来。",
+          "ipa": "Wǒmen zài Dàxiágǔ dùguò le chāobàng de yìtiān, gānggāng huílái.",
+          "pr": "워먼 짜이 따시아구 뚜구오 러 차오방 더 이티앤, 강강 후이라이.",
+          "tip": "'度过了…的一天'은 '멋진 하루를 보냈다'라는 뜻이고, '刚刚回来'는 '방금 돌아왔다'예요.",
+          "as": 112.01,
+          "ae": 115.818,
+          "blocks": [
+            {
+              "as": 112.02,
+              "ae": 113.23,
+              "en": "我们在大峡谷"
+            },
+            {
+              "as": 113.255,
+              "ae": 114.723,
+              "en": "度过了超棒的一天，"
+            },
+            {
+              "as": 114.843,
+              "ae": 115.778,
+              "en": "刚刚回来。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "호텔에서 잠깐 쉬었다가 지금 저녁을 먹고 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6651.8,
+          "e": 6658.09,
+          "text": "我们在酒店休息了一会儿，现在正在吃晚饭。",
+          "ipa": "Wǒmen zài jiǔdiàn xiūxi le yíhuìr, xiànzài zhèngzài chī wǎnfàn.",
+          "pr": "워먼 짜이 지우디앤 시우시 러 이훼이얼, 시앤짜이 정짜이 츠 완판.",
+          "tip": "'休息了一会儿'는 '잠깐 쉬었다'는 뜻이며, '正在…'으로 현재 진행 중인 동작을 나타내요.",
+          "as": 116.33,
+          "ae": 119.812,
+          "blocks": [
+            {
+              "as": 116.34,
+              "ae": 118.067,
+              "en": "我们在酒店休息了一会儿，"
+            },
+            {
+              "as": 118.312,
+              "ae": 119.772,
+              "en": "现在正在吃晚饭。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "가장 기억에 남는 순간이 뭐였어요?",
+          "vid": "QzhAnx1odzs",
+          "s": 6657.39,
+          "e": 6659.81,
+          "text": "最难忘的瞬间是什么？",
+          "ipa": "Zuì nánwàng de shùnjiān shì shénme?",
+          "pr": "쭈이 난왕 더 순지앤 스 선머?",
+          "tip": "'最难忘的(zuì nánwàng de)'는 '가장 잊지 못할/기억에 남는'이라는 핵심 여행 회화 표현이에요.",
+          "as": 120.338,
+          "ae": 122.208,
+          "blocks": [
+            {
+              "as": 120.338,
+              "ae": 122.208,
+              "en": "最难忘的瞬间是什么？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "당연히 아무래도 헬리콥터 탄 거겠죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 6659.11,
+          "e": 6661.14,
+          "text": "那肯定得是坐直升机那段了。",
+          "ipa": "Nà kěndìng děi shì zuò zhíshēngjī nà duàn le.",
+          "pr": "나 컨딩 데이 스 쭈오 즈성지 나 뚜안 러.",
+          "tip": "'那肯定得是…'은 '그건 당연히 ~여야지/~일 수밖에 없지'라는 뜻의 아주 구어적인 표현이에요.",
+          "as": 122.714,
+          "ae": 125.121,
+          "blocks": [
+            {
+              "as": 122.714,
+              "ae": 125.121,
+              "en": "那肯定得是坐直升机那段了。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "협곡 아래 바닥까지 내려갔던 거요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6660.44,
+          "e": 6663.55,
+          "text": "降落到峡谷底部的时候。",
+          "ipa": "Jiàngluò dào xiágǔ dǐbù de shíhou.",
+          "pr": "지앙루오 따오 시아구 디부 더 스허우.",
+          "tip": "'降落到(jiàngluò dào)'는 비행기나 헬기가 '~로 착륙하다/내려앉다'라는 표현이에요.",
+          "as": 125.618,
+          "ae": 127.638,
+          "blocks": [
+            {
+              "as": 125.618,
+              "ae": 127.638,
+              "en": "降落到峡谷底部的时候。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저한테는 버킷리스트 중 하나였거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6662.85,
+          "e": 6665.74,
+          "text": "对我来说，这可是我人生清单上的一项。",
+          "ipa": "Duì wǒ lái shuō, zhè kěshì wǒ rénshēng qīngdān shàng de yí xiàng.",
+          "pr": "뚜이 워 라이 수오, 저 커스 워 런성 칭단 상 더 이 시앙.",
+          "tip": "'对我来说'는 '나에게 있어서는', '人生清单'은 영어 'bucket list'에 해당하는 표현이에요.",
+          "as": 128.162,
+          "ae": 131.832,
+          "blocks": [
+            {
+              "as": 128.172,
+              "ae": 129.037,
+              "en": "对我来说，"
+            },
+            {
+              "as": 129.282,
+              "ae": 131.792,
+              "en": "这可是我人生清单上的一项。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 가장 사랑하는 사람들과 그걸 함께할 수 있어서 정말 특별했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6665.04,
+          "e": 6671.08,
+          "text": "所以能和最爱的人一起体验，真的特别有意义。",
+          "ipa": "Suǒyǐ néng hé zuì ài de rén yìqǐ tǐyàn, zhēnde tèbié yǒu yìyì.",
+          "pr": "수오이 넝 허 쭈이 아이 더 런 이치 티얀, 전더 터비에 여우 이이.",
+          "tip": "'最爱的人'은 '가장 사랑하는 사람', '特别有意义'는 '정말 의미 있다/특별하다'라는 뜻이에요.",
+          "as": 132.338,
+          "ae": 136.37,
+          "blocks": [
+            {
+              "as": 132.348,
+              "ae": 134.838,
+              "en": "所以能和最爱的人一起体验，"
+            },
+            {
+              "as": 135.033,
+              "ae": 136.331,
+              "en": "真的特别有意义。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "멋지네요. 그리고 사실 꼭 말하고 싶은 게, 저는 그 코미디언이 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6670.38,
+          "e": 6678.37,
+          "text": "太棒了。而且说实话，我真的特别喜欢那个喜剧演员。",
+          "ipa": "Tài bàng le. Érqiě shuō shíhuà, wǒ zhēnde tèbié xǐhuan nàge xǐjù yǎnyuán.",
+          "pr": "타이 방 러. 얼치에 수오 스화, 워 전더 터비에 시환 나거 시쥐 얀위안.",
+          "tip": "'而且说实话'는 '게다가 솔직히 말하면'이라는 뜻으로 자기 생각을 덧붙일 때 좋아요.",
+          "as": 136.874,
+          "ae": 141.806,
+          "blocks": [
+            {
+              "as": 136.884,
+              "ae": 139.249,
+              "en": "太棒了。而且说实话，"
+            },
+            {
+              "as": 139.431,
+              "ae": 141.767,
+              "en": "我真的特别喜欢那个喜剧演员。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그분 보니까 세스 로건이 떠오르더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6677.67,
+          "e": 6680.23,
+          "text": "他让我想起了塞斯·罗根。",
+          "ipa": "Tā ràng wǒ xiǎngqǐ le Sàisī Luógēn.",
+          "pr": "타 랑 워 시앙치 러 싸이스 루오건.",
+          "tip": "'让我想起了…'는 '~가 나를 ~를 떠올리게 했다' 즉 '보니 ~가 생각났다'는 뜻이에요.",
+          "as": 142.322,
+          "ae": 144.892,
+          "blocks": [
+            {
+              "as": 142.322,
+              "ae": 144.892,
+              "en": "他让我想起了塞斯·罗根。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맞아요. 약간 비꼬는 듯한 무표정 유머 감각이 있었는데, 농담이 딱딱 먹히더라고요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6679.53,
+          "e": 6687.57,
+          "text": "对，他有点那种带点讽刺的冷幽默，不过笑点接得挺好，大家都很买账。",
+          "ipa": "Duì, tā yǒudiǎn nàzhǒng dàidiǎn fěngcì de lěng yōumò, búguò xiàodiǎn jiē de tǐng hǎo, dàjiā dōu hěn mǎizhàng.",
+          "pr": "뚜이, 타 여우디앤 나종 따이디앤 펑츠 더 렁 여우모, 부구오 시아오디앤 지에 더 팅 하오, 따지아 도우 헌 마이장.",
+          "tip": "'冷幽默'는 시크하고 무덤덤한 '드라이한 유머'를 뜻하고, '买账'는 '반응이 좋다'는 뜻이에요.",
+          "as": 145.394,
+          "ae": 151.776,
+          "blocks": [
+            {
+              "as": 145.404,
+              "ae": 148.544,
+              "en": "对，他有点那种带点讽刺的冷幽默，"
+            },
+            {
+              "as": 148.751,
+              "ae": 150.319,
+              "en": "不过笑点接得挺好，"
+            },
+            {
+              "as": 150.451,
+              "ae": 151.737,
+              "en": "大家都很买账。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 단체 투어를 그렇게 좋아하는 편은 아닌데, 이번 그룹 투어는 정말 좋았어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6686.87,
+          "e": 6691.93,
+          "text": "我平时其实不太喜欢跟团游，但这次团我玩得很开心。",
+          "ipa": "Wǒ píngshí qíshí bú tài xǐhuan gēntuányóu, dàn zhè cì tuán wǒ wán de hěn kāixīn.",
+          "pr": "워 핑스 치스 부 타이 시환 건투안여우, 단 저 츠 투안 워 완 더 헌 카이신.",
+          "tip": "'跟团游'는 '패키지/그룹 투어'를 뜻하며, '玩得很开心'은 '정말 즐겁게 놀았다'예요.",
+          "as": 152.282,
+          "ae": 157.102,
+          "blocks": [
+            {
+              "as": 152.292,
+              "ae": 154.57,
+              "en": "我平时其实不太喜欢跟团游，"
+            },
+            {
+              "as": 154.852,
+              "ae": 157.062,
+              "en": "但这次团我玩得很开心。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하고 편안했어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6691.23,
+          "e": 6693.66,
+          "text": "非常方便，也很舒服。",
+          "ipa": "Fēicháng fāngbiàn, yě hěn shūfu.",
+          "pr": "페이창 팡비앤, 예 헌 수푸.",
+          "tip": "'方便(fāngbiàn)'은 '편리하다', '舒服(shūfu)'는 '편안하다'라는 여행 필수 형용사예요.",
+          "as": 157.586,
+          "ae": 159.781,
+          "blocks": [
+            {
+              "as": 157.596,
+              "ae": 158.611,
+              "en": "非常方便，"
+            },
+            {
+              "as": 158.756,
+              "ae": 159.741,
+              "en": "也很舒服。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "10점 만점에 10점이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6692.96,
+          "e": 6696.34,
+          "text": "满分十分。",
+          "ipa": "Mǎnfēn shí fēn.",
+          "pr": "만펀 스 펀.",
+          "tip": "'满分十分'은 '10점 만점에 10점'이라는 뜻으로, '满分'만으로도 '만점/최고'를 뜻해요.",
+          "as": 160.274,
+          "ae": 161.406,
+          "blocks": [
+            {
+              "as": 160.274,
+              "ae": 161.406,
+              "en": "满分十分。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아래 고정 댓글도 확인해 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 6695.64,
+          "e": 6698.47,
+          "text": "记得看看下面的置顶评论哦。",
+          "ipa": "Jìde kànkan xiàmiàn de zhìdǐng pínglùn o.",
+          "pr": "지더 칸칸 시아미앤 더 즈딩 핑룬 어.",
+          "tip": "'置顶评论(zhìdǐng pínglùn)'은 유튜브나 영상 플랫폼의 '고정 댓글'을 가리키는 표현이에요.",
+          "as": 162.146,
+          "ae": 164.529,
+          "blocks": [
+            {
+              "as": 162.146,
+              "ae": 164.529,
+              "en": "记得看看下面的置顶评论哦。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "시청해 주셔서 감사합니다, 여러분. 안녕!",
+          "vid": "QzhAnx1odzs",
+          "s": 6697.77,
+          "e": 6701.92,
+          "text": "感谢大家的观看，拜拜！",
+          "ipa": "Gǎnxiè dàjiā de guānkàn, bàibài!",
+          "pr": "간시에 따지아 더 관칸, 바이바이!",
+          "tip": "'感谢大家的观看'은 '시청해 주셔서 감사합니다'라는 중국어 영상 엔딩의 대표 인사말이에요.",
+          "as": 165.026,
+          "ae": 167.233,
+          "blocks": [
+            {
+              "as": 165.026,
+              "ae": 167.233,
+              "en": "感谢大家的观看，拜拜！"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

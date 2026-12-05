@@ -1,5 +1,5 @@
 // 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 음성은 "저장"한 것만 캐시 + HTTP 206 Range 지원
-const SHELL = 'lb-shell-v18';
+const SHELL = 'lb-shell-v19';
 const FILES = [
   './',
   'index.html',

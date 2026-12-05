@@ -1,0 +1,3147 @@
+{
+  "id": "kelly3_14",
+  "series": "kelly3",
+  "part": "kelly3_p03",
+  "title": "뉴욕 한식당 주문 영어 (5/5)",
+  "desc": "뉴욕 한식당에서 찌개와 양념을 받아 항정살을 구워 먹으며 감탄하는 장면입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly3_14_en.mp3",
+      "audioDuration": 118.97,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전체적으로 다 괜찮을 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2413.48,
+          "e": 2415.77,
+          "text": "I would say general sounds good.",
+          "ipa": "/aɪ wʊd seɪ ˈdʒɛnərəl saʊndz ɡʊd/",
+          "pr": "아이 우드 세이 제너럴 사운즈 굿",
+          "tip": "I would say ~는 '제 생각엔 ~가 좋을 것 같아요'처럼 부드럽게 선택할 때 유용해요.",
+          "as": 0.05,
+          "ae": 1.895,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.855,
+              "en": "I would say general sounds good."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 찌개는 김치, 된장, 순두부 중에 고르실 수 있어요. 김치찌개로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2415.07,
+          "e": 2421.2,
+          "text": "And for the choice of stews, we have kimchi, doenjang, and sundubu. Kimchi sounds good.",
+          "ipa": "/ənd fɔːr ðə tʃɔɪs əv stuːz wiː hæv ˈkɪmtʃi ˈdwɛndʒɑːŋ ənd ˈsʊnduːbuː ˈkɪmtʃi saʊndz ɡʊd/",
+          "pr": "언 포 더 초이스 어브 스투즈, 위 해브 김치, 된장, 앤 순두부. 김치 사운즈 굿.",
+          "tip": "for the choice of ~는 '선택 가능한 ~로는'이라는 뜻이고, ~ sounds good은 주문 확정 시 써요.",
+          "as": 2.186,
+          "ae": 7.694,
+          "blocks": [
+            {
+              "as": 2.196,
+              "ae": 3.623,
+              "en": "And for the choice of stews,"
+            },
+            {
+              "as": 3.794,
+              "ae": 6.199,
+              "en": "we have kimchi, doenjang, and sundubu."
+            },
+            {
+              "as": 6.481,
+              "ae": 7.654,
+              "en": "Kimchi sounds good."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이건 같이 드실 양념들이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2420.5,
+          "e": 2423.19,
+          "text": "Yep. This is going to be our condiments.",
+          "ipa": "/jɛp ðɪs ɪz ˈɡənə biː ˈaʊər ˈkɑːndəmənts/",
+          "pr": "옙. 디시스 거너 비 아워 컨더먼츠.",
+          "tip": "This is going to be ~는 음식 서빙 시 '이게 ~입니다'라고 소개할 때 쓰며, going to는 '거너'로 줄여 발음해요.",
+          "as": 7.994,
+          "ae": 10.539,
+          "blocks": [
+            {
+              "as": 8.004,
+              "ae": 8.457,
+              "en": "Yep."
+            },
+            {
+              "as": 8.739,
+              "ae": 9.362,
+              "en": "This is going"
+            },
+            {
+              "as": 9.363,
+              "ae": 10.499,
+              "en": "to be our condiments."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 와사비, 이건 쌈장이에요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2422.49,
+          "e": 2427.99,
+          "text": "This is going to be our wasabi, our ssamjang, and... Thank you.",
+          "ipa": "/ðɪs ɪz ˈɡənə biː ˈaʊər wəˈsɑːbi ˈaʊər ˈsɑːmdʒɑːŋ ænd θæŋk juː/",
+          "pr": "디시스 거너 비 아워 와사비, 아워 쌈장, 앤... 땡큐.",
+          "tip": "나열할 때 A, B, and ~ 구조를 쓰고, Thank you는 '땡큐'에서 k를 약하게 흘려 발음해요.",
+          "as": 10.85,
+          "ae": 15.12,
+          "blocks": [
+            {
+              "as": 10.86,
+              "ae": 11.481,
+              "en": "This is going"
+            },
+            {
+              "as": 11.482,
+              "ae": 13.435,
+              "en": "to be our wasabi, our ssamjang,"
+            },
+            {
+              "as": 13.44,
+              "ae": 13.675,
+              "en": "and..."
+            },
+            {
+              "as": 14.445,
+              "ae": 15.08,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 마치 서울에 다시 돌아온 기분이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2427.29,
+          "e": 2431.85,
+          "text": "Wow. I feel like I'm back in Seoul.",
+          "ipa": "/waʊ aɪ fiːl laɪk aɪm bæk ɪn soʊl/",
+          "pr": "와우. 아이 필 라이카임 백 인 서울.",
+          "tip": "I feel like I'm back in ~은 '마치 ~에 돌아온 기분이에요'라는 여행·향수 표현이에요.",
+          "as": 15.434,
+          "ae": 18.379,
+          "blocks": [
+            {
+              "as": 15.444,
+              "ae": 16.109,
+              "en": "Wow."
+            },
+            {
+              "as": 16.392,
+              "ae": 17.715,
+              "en": "I feel like I'm back"
+            },
+            {
+              "as": 17.716,
+              "ae": 18.339,
+              "en": "in Seoul."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2431.15,
+          "e": 2434.52,
+          "text": "Thank you. Thank you.",
+          "ipa": "/ˈθæŋk juː ˈθæŋk juː/",
+          "pr": "땡큐. 땡큐.",
+          "tip": "음식을 건네받을 때 가볍게 두 번 반복해 말하면 훨씬 다정하고 자연스러운 감사 인사가 돼요.",
+          "as": 18.674,
+          "ae": 20.507,
+          "blocks": [
+            {
+              "as": 18.684,
+              "ae": 19.424,
+              "en": "Thank you."
+            },
+            {
+              "as": 19.707,
+              "ae": 20.466,
+              "en": "Thank you."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋았어. 자, 이제 시작해 볼까요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2441.46,
+          "e": 2450.71,
+          "text": "Nice. All right.",
+          "ipa": "/naɪs ɔːl raɪt/",
+          "pr": "나이스. 올라잇.",
+          "tip": "All right는 기대감을 담아 '자, 이제 먹어볼까 / 좋아요'라고 화제를 전환할 때도 자주 써요.",
+          "as": 20.81,
+          "ae": 22.643,
+          "blocks": [
+            {
+              "as": 20.82,
+              "ae": 21.585,
+              "en": "Nice."
+            },
+            {
+              "as": 21.867,
+              "ae": 22.602,
+              "en": "All right."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분이 이게 항정살이라고 하셨어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2450.01,
+          "e": 2454.28,
+          "text": "He said this is the jowl.",
+          "ipa": "/hiː sɛd ðɪs ɪz ðə dʒaʊl/",
+          "pr": "히 셋 디시즈 더 자울.",
+          "tip": "He said ~는 직원의 말을 전할 때 쓰고, jowl(항정살·턱살)은 '자울'처럼 발음해요.",
+          "as": 22.946,
+          "ae": 24.541,
+          "blocks": [
+            {
+              "as": 22.956,
+              "ae": 24.501,
+              "en": "He said this is the jowl."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "소금에 살짝 찍어 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2451.38,
+          "e": 2454.84,
+          "text": "I'll dip it in the salt.",
+          "ipa": "/aɪl dɪp ɪt ɪn ðə sɔːlt/",
+          "pr": "아일 디핏 인 더 솔트.",
+          "tip": "dip A in B는 'A를 B에 찍어 먹다'라는 핵심 먹방 표현이고, dip it은 '디핏'으로 연음돼요.",
+          "as": 24.842,
+          "ae": 26.15,
+          "blocks": [
+            {
+              "as": 24.852,
+              "ae": 25.435,
+              "en": "I'll dip it"
+            },
+            {
+              "as": 25.436,
+              "ae": 26.11,
+              "en": "in the salt."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 부위가 너무 기름지지 않아서 제 취향이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2454.14,
+          "e": 2459.73,
+          "text": "I like this one 'cause it's not a super fatty part of meat.",
+          "ipa": "/aɪ laɪk ðɪs wʌn kəz ɪts nɑːt ə ˈsuːpər ˈfæti pɑːrt əv miːt/",
+          "pr": "아이 라익 디스 원 커짓츠 나러 수퍼 패리 파럽 밋.",
+          "tip": "'cause는 because의 구어 축약이고, not a와 fatty에서 플랩T가 '나러·패리'로 발음돼요.",
+          "as": 26.714,
+          "ae": 29.984,
+          "blocks": [
+            {
+              "as": 26.724,
+              "ae": 27.97,
+              "en": "I like this one 'cause"
+            },
+            {
+              "as": 27.971,
+              "ae": 29.182,
+              "en": "it's not a super fatty"
+            },
+            {
+              "as": 29.183,
+              "ae": 29.944,
+              "en": "part of meat."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 조금 더 쫄깃한 식감을 좋아해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2459.03,
+          "e": 2461.53,
+          "text": "I like it a little bit chewier.",
+          "ipa": "/aɪ laɪk ɪt ə ˈlɪtəl bɪt ˈtʃuːiər/",
+          "pr": "아이 라이킷 어 리를 빗 추이어.",
+          "tip": "like it + 형용사는 '~한 상태가 좋다'는 뜻이며, little은 플랩T로 '리를'처럼 가볍게 발음해요.",
+          "as": 30.29,
+          "ae": 32.047,
+          "blocks": [
+            {
+              "as": 30.3,
+              "ae": 31.283,
+              "en": "I like it a little"
+            },
+            {
+              "as": 31.284,
+              "ae": 32.008,
+              "en": "bit chewier."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "모아가 제가 제일 좋아하는 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2460.83,
+          "e": 2464.52,
+          "text": "Moa is my favorite.",
+          "ipa": "/ˈmoʊə ɪz maɪ ˈfeɪvərɪt/",
+          "pr": "모아 이즈 마이 페이버릿.",
+          "tip": "~ is my favorite는 내가 가장 좋아하는 메뉴를 콕 집어 말할 때 쓰는 가장 직관적인 패턴이에요.",
+          "as": 32.282,
+          "ae": 33.84,
+          "blocks": [
+            {
+              "as": 32.292,
+              "ae": 33.799,
+              "en": "Moa is my favorite."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그게 진짜 실력을 알 수 있는 테스트가 될 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2461.38,
+          "e": 2465.03,
+          "text": "So, that will be the true test.",
+          "ipa": "/soʊ ðæt wɪl biː ðə truː tɛst/",
+          "pr": "소우, 댓 윌 비 더 트루 테스트.",
+          "tip": "the true test는 식당이나 음식의 '진짜 실력을 가늠할 진검승부'라는 뉘앙스로 자주 써요.",
+          "as": 34.154,
+          "ae": 36.399,
+          "blocks": [
+            {
+              "as": 34.164,
+              "ae": 36.359,
+              "en": "So, that will be the true test."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 좋네요. 와사비를 살짝만 곁들여 드셔 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2464.33,
+          "e": 2469.16,
+          "text": "So nice. Try it with a little bit of a hint of wasabi.",
+          "ipa": "/soʊ naɪs traɪ ɪt wɪð ə ˈlɪtəl bɪt əv ə hɪnt əv wəˈsɑːbi/",
+          "pr": "소 나이스. 트라이 잇 위더 리를 비러버 힌터브 와사비.",
+          "tip": "a hint of ~는 '살짝 느껴지는 ~의 풍미'라는 표현이고, bit of a는 '비러버'처럼 부드럽게 이어져요.",
+          "as": 36.698,
+          "ae": 40.38,
+          "blocks": [
+            {
+              "as": 36.708,
+              "ae": 37.66,
+              "en": "So nice."
+            },
+            {
+              "as": 37.943,
+              "ae": 38.916,
+              "en": "Try it with a little"
+            },
+            {
+              "as": 38.917,
+              "ae": 40.34,
+              "en": "bit of a hint of wasabi."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 봐도 이 분야 전문가이신 게 느껴지네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2468.46,
+          "e": 2471.6,
+          "text": "I can tell you're a professional at this.",
+          "ipa": "/aɪ kən tɛl jʊr ə prəˈfɛʃənəl æt ðɪs/",
+          "pr": "아이 캔 텔 유어 러 프로페셔널 앳 디스.",
+          "tip": "I can tell ~는 '딱 보니 ~라는 걸 알겠어요'라는 칭찬 표현이고, can은 '컨/캔'으로 약하게 발음돼요.",
+          "as": 40.682,
+          "ae": 42.752,
+          "blocks": [
+            {
+              "as": 40.692,
+              "ae": 42.1,
+              "en": "I can tell you're a professional"
+            },
+            {
+              "as": 42.101,
+              "ae": 42.712,
+              "en": "at this."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고기를 정말 잘 구우시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2470.9,
+          "e": 2476.72,
+          "text": "You're a good griller.",
+          "ipa": "/jʊr ə ɡʊd ˈɡrɪlər/",
+          "pr": "유어 러 굿 그릴러.",
+          "tip": "good + 동사-er(griller)로 '고기를 잘 굽는 분'처럼 재치 있고 가벼운 칭찬을 만들 수 있어요.",
+          "as": 43.058,
+          "ae": 44.265,
+          "blocks": [
+            {
+              "as": 43.068,
+              "ae": 44.225,
+              "en": "You're a good griller."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분 추천대로 와사비를 곁들여 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2473.38,
+          "e": 2481.2,
+          "text": "I'm taking his recommendation and eating with the wasabi.",
+          "ipa": "/aɪm ˈteɪkɪŋ hɪz ˌrɛkəmənˈdeɪʃən ənd ˈiːtɪŋ wɪð ðə wəˈsɑːbi/",
+          "pr": "아임 테이킹 히즈 레커멘데이션 앤 이링 위드 더 와사비.",
+          "tip": "take someone's recommendation은 '~의 추천을 따르다'라는 뜻이고, eating은 '이링'으로 굴려 발음해요.",
+          "as": 44.93,
+          "ae": 48.225,
+          "blocks": [
+            {
+              "as": 44.94,
+              "ae": 46.736,
+              "en": "I'm taking his recommendation"
+            },
+            {
+              "as": 46.737,
+              "ae": 48.185,
+              "en": "and eating with the wasabi."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 있으면 한식이 정말 그리워지는데 여긴 진짜 본토 맛이에요. 자, 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2480.5,
+          "e": 2487.31,
+          "text": "When I'm in the US, I really miss Korean food and this is legit. Here it goes.",
+          "ipa": "/wɛn aɪm ɪn ðə juːˈɛs aɪ ˈrɪli mɪs kəˈriːən fuːd ənd ðɪs ɪz ləˈdʒɪt hɪr ɪt ɡoʊz/",
+          "pr": "웨나임 인 더 유에스, 아이 릴리 미스 코리안 푸드 앤 디시즈 러짓. 히어릿 고우즈.",
+          "tip": "legit은 구어에서 '진짜 맛있다·본토 그 자체다'라는 극찬이고, Here it goes는 '자, 갑니다'예요.",
+          "as": 48.53,
+          "ae": 53.625,
+          "blocks": [
+            {
+              "as": 48.54,
+              "ae": 49.614,
+              "en": "When I'm in the US,"
+            },
+            {
+              "as": 49.625,
+              "ae": 51.229,
+              "en": "I really miss Korean food"
+            },
+            {
+              "as": 51.231,
+              "ae": 52.342,
+              "en": "and this is legit."
+            },
+            {
+              "as": 52.625,
+              "ae": 53.585,
+              "en": "Here it goes."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 최애예요. 불판 위에서 어떻게 구워야 하는지 진짜 제대로 아시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2486.61,
+          "e": 2492.0,
+          "text": "My favorite. He knows what he's doing on the grill.",
+          "ipa": "/maɪ ˈfeɪvərɪt hiː noʊz wʌt hiːz ˈduːɪŋ ɑːn ðə ɡrɪl/",
+          "pr": "마이 페이버릿. 히 노우즈 와리즈 두잉 언 더 그릴.",
+          "tip": "know what someone is doing은 '제대로 실력을 발휘할 줄 안다·역시 프로다'라는 관용구예요.",
+          "as": 53.93,
+          "ae": 57.15,
+          "blocks": [
+            {
+              "as": 53.94,
+              "ae": 54.83,
+              "en": "My favorite."
+            },
+            {
+              "as": 55.112,
+              "ae": 56.386,
+              "en": "He knows what he's doing"
+            },
+            {
+              "as": 56.387,
+              "ae": 57.11,
+              "en": "on the grill."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그것만큼은 확실히 말씀드릴 수 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2491.3,
+          "e": 2494.2,
+          "text": "I'll tell you that much.",
+          "ipa": "/aɪl ˈtɛl jə ðæt mʌtʃ/",
+          "pr": "아일 텔 여 댓 머치",
+          "tip": "I'll tell you that much는 '그것만은 확실히 말할 수 있어'라는 강조 표현이에요.",
+          "as": 57.458,
+          "ae": 58.765,
+          "blocks": [
+            {
+              "as": 57.468,
+              "ae": 58.725,
+              "en": "I'll tell you that much."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 와사비 살짝이랑 소금 살짝 곁들이니까 진짜 완벽해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2493.5,
+          "e": 2497.64,
+          "text": "Wow. It's perfect with a little bit of wasabi, a little bit of salt.",
+          "ipa": "/waʊ | ɪts ˈpɜːrfɪkt wɪð ə ˈlɪɾəl bɪt əv wəˈsɑːbi | ə ˈlɪɾəl bɪt əv sɔːlt/",
+          "pr": "와우 잇츠 퍼픽트 위더 리럴 비럽 와사비 어 리럴 비럽 솔트",
+          "tip": "with a little bit of ~는 '약간의 ~를 곁들이니'라는 뜻으로 맛 묘사할 때 딱 좋아요.",
+          "as": 59.33,
+          "ae": 64.0,
+          "blocks": [
+            {
+              "as": 59.34,
+              "ae": 60.005,
+              "en": "Wow."
+            },
+            {
+              "as": 60.287,
+              "ae": 61.573,
+              "en": "It's perfect with a little"
+            },
+            {
+              "as": 61.574,
+              "ae": 62.455,
+              "en": "bit of wasabi,"
+            },
+            {
+              "as": 62.612,
+              "ae": 63.96,
+              "en": "a little bit of salt."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제주도에서 처음 고기 먹었을 때랑 차이를 전혀 모르겠어요. 진짜 대박이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2496.94,
+          "e": 2504.4,
+          "text": "I can't tell the difference from when I was in Jeju trying barbecue for the first time. This is awesome.",
+          "ipa": "/aɪ kænt ˈtɛl ðə ˈdɪfrəns frəm wɛn aɪ wəz ɪn ˈdʒeɪdʒuː ˈtraɪɪŋ ˈbɑːrbɪkjuː fər ðə ˈfɜːrst taɪm | ðɪs ɪz ˈɔːsəm/",
+          "pr": "아이 캔트 텔 더 디프런스 프럼 웬 아이 워진 제주 트라잉 바비큐 퍼 더 퍼스트 타임 디스 이즈 어섬",
+          "tip": "can't tell the difference는 '차이를 구별할 수 없다'로 맛이나 품질을 비교할 때 써요.",
+          "as": 64.298,
+          "ae": 70.055,
+          "blocks": [
+            {
+              "as": 64.308,
+              "ae": 65.566,
+              "en": "I can't tell the difference"
+            },
+            {
+              "as": 65.567,
+              "ae": 66.704,
+              "en": "from when I was in Jeju"
+            },
+            {
+              "as": 66.705,
+              "ae": 68.635,
+              "en": "trying barbecue for the first time."
+            },
+            {
+              "as": 68.918,
+              "ae": 70.015,
+              "en": "This is awesome."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짠! 한국 고깃집에서 영어 표현 좀 배워볼까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 2503.74,
+          "e": 2508.99,
+          "text": "Cheers. Let's learn some English at Korean barbecue.",
+          "ipa": "/tʃɪrz | lɛts ˈlɜːrn sʌm ˈɪŋɡlɪʃ æt kəˈriːən ˈbɑːrbɪkjuː/",
+          "pr": "치어즈 렛츠 런 섬 잉글리시 앳 코리안 바비큐",
+          "tip": "Cheers는 건배할 때뿐만 아니라 브이로그에서 분위기를 전환하며 환호할 때도 써요.",
+          "as": 70.346,
+          "ae": 74.116,
+          "blocks": [
+            {
+              "as": 70.356,
+              "ae": 71.296,
+              "en": "Cheers."
+            },
+            {
+              "as": 71.578,
+              "ae": 72.775,
+              "en": "Let's learn some English"
+            },
+            {
+              "as": 72.779,
+              "ae": 74.076,
+              "en": "at Korean barbecue."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "계란찜은 영어로 에그 수플레(egg soufflé)예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2508.29,
+          "e": 2512.42,
+          "text": "Gyeran-jjim is egg soufflé.",
+          "ipa": "/ˈɡjɛrɑːn dʒɪm ɪz ˈɛɡ suːˈfleɪ/",
+          "pr": "계란찜 이즈 에그 수플레",
+          "tip": "한국식 계란찜은 영어로 steamed egg 또는 식감을 살려 egg soufflé라고 설명해요.",
+          "as": 74.426,
+          "ae": 76.383,
+          "blocks": [
+            {
+              "as": 74.436,
+              "ae": 76.343,
+              "en": "Gyeran-jjim is egg soufflé."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쌈은 상추 랩(lettuce wrap)이고요, 김치는 그냥 김치예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2511.72,
+          "e": 2517.14,
+          "text": "Ssam is lettuce wrap. Kimchi is kimchi.",
+          "ipa": "/sɑːm ɪz ˈlɛɾəs ræp | ˈkɪmtʃi ɪz ˈkɪmtʃi/",
+          "pr": "쌈 이즈 레러스 랩 김치 이즈 김치",
+          "tip": "lettuce는 미국식 발음에서 t가 약해져 '레러스'처럼 들리고 wrap의 w는 묵음이에요.",
+          "as": 76.682,
+          "ae": 79.852,
+          "blocks": [
+            {
+              "as": 76.692,
+              "ae": 78.182,
+              "en": "Ssam is lettuce wrap."
+            },
+            {
+              "as": 78.464,
+              "ae": 79.812,
+              "en": "Kimchi is kimchi."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전 이렇게 손으로 집어 먹는 게 너무 좋아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2516.44,
+          "e": 2518.42,
+          "text": "I love eating with my hand.",
+          "ipa": "/aɪ ˈlʌv ˈiːɾɪŋ wɪð maɪ hænd/",
+          "pr": "아이 러브 이링 윋 마이 핸드",
+          "tip": "eating의 t가 모음 사이에서 플랩T로 변해 '이팅'보다 부드러운 '이링'으로 발음돼요.",
+          "as": 80.162,
+          "ae": 82.169,
+          "blocks": [
+            {
+              "as": 80.172,
+              "ae": 81.243,
+              "en": "I love eating"
+            },
+            {
+              "as": 81.244,
+              "ae": 82.129,
+              "en": "with my hand."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "돌돌 말아서 입안 가득 한 입에 쏙 넣는 거죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 2517.72,
+          "e": 2522.87,
+          "text": "Roll it up and stuff it in your face.",
+          "ipa": "/ˈroʊl ɪɾ ˈʌp ən ˈstʌf ɪɾ ɪn jər ˈfeɪs/",
+          "pr": "롤 이럽 앤 스터피린 여 페이스",
+          "tip": "stuff it in your face는 '입에 한가득 와구와구 넣다'라는 아주 친근한 구어체 표현이에요.",
+          "as": 82.466,
+          "ae": 84.486,
+          "blocks": [
+            {
+              "as": 82.476,
+              "ae": 83.094,
+              "en": "Roll it up"
+            },
+            {
+              "as": 83.1,
+              "ae": 83.659,
+              "en": "and stuff it"
+            },
+            {
+              "as": 83.66,
+              "ae": 84.446,
+              "en": "in your face."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 한국의 술게임 시간이에요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2522.17,
+          "e": 2527.37,
+          "text": "Time for a Korean drinking game.",
+          "ipa": "/ˈtaɪm fər ə kəˈriːən ˈdrɪŋkɪŋ ɡeɪm/",
+          "pr": "타임 퍼러 코리안 드링킹 게임",
+          "tip": "Time for ~는 '~할 시간이다!'라고 분위기를 띄우며 다음 활동을 시작할 때 자주 써요.",
+          "as": 84.794,
+          "ae": 86.764,
+          "blocks": [
+            {
+              "as": 84.804,
+              "ae": 86.724,
+              "en": "Time for a Korean drinking game."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 저 이 게임 진짜 못하거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2526.67,
+          "e": 2529.25,
+          "text": "I suck at this game, though.",
+          "ipa": "/aɪ ˈsʌk æt ðɪs ˈɡeɪm | ðoʊ/",
+          "pr": "아이 석 앳 디스 게임 도우",
+          "tip": "suck at ~는 '나는 ~를 정말 못한다'라는 뜻의 솔직하고 캐주얼한 일상 회화 표현이에요.",
+          "as": 87.074,
+          "ae": 88.569,
+          "blocks": [
+            {
+              "as": 87.084,
+              "ae": 88.529,
+              "en": "I suck at this game, though."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 손가락 튕기는 걸 진짜 못해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2528.55,
+          "e": 2534.96,
+          "text": "I'm so bad at flicking my fingers.",
+          "ipa": "/aɪm ˈsoʊ ˈbæd æt ˈflɪkɪŋ maɪ ˈfɪŋɡərz/",
+          "pr": "아임 쏘 배댓 플리킹 마이 핑거즈",
+          "tip": "flick one's fingers는 '손가락을 튕기다'로 병뚜껑 치기나 딱밤을 설명할 때 써요.",
+          "as": 88.946,
+          "ae": 91.228,
+          "blocks": [
+            {
+              "as": 88.956,
+              "ae": 89.977,
+              "en": "I'm so bad"
+            },
+            {
+              "as": 89.978,
+              "ae": 91.189,
+              "en": "at flicking my fingers."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 방금 거 꽤 괜찮았어요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2531.3,
+          "e": 2535.33,
+          "text": "That was a good one.",
+          "ipa": "/ˈðæt wəz ə ˈɡʊd wʌn/",
+          "pr": "댓 워즈 어 굿 원",
+          "tip": "That was a good one은 '방금 거 좋았다 / 제대로였어!'라며 상대를 칭찬할 때 써요.",
+          "as": 91.538,
+          "ae": 92.708,
+          "blocks": [
+            {
+              "as": 91.548,
+              "ae": 92.668,
+              "en": "That was a good one."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번엔 제 모든 힘을 다 쏟아부어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2534.63,
+          "e": 2540.96,
+          "text": "I'm going to use all my power here.",
+          "ipa": "/aɪm ˈɡʌnə ˈjuːz ˈɔːl maɪ ˈpaʊər hɪr/",
+          "pr": "아임 거너 유즈 올 마이 파월 히어",
+          "tip": "going to는 일상 회화에서 대부분 '거너(gonna)'로 줄여 말해 리듬감을 살려요.",
+          "as": 93.41,
+          "ae": 95.48,
+          "blocks": [
+            {
+              "as": 93.42,
+              "ae": 94.491,
+              "en": "I'm going to use all"
+            },
+            {
+              "as": 94.492,
+              "ae": 95.44,
+              "en": "my power here."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 생각엔 남편이 이번에 저 좀 봐준 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2537.94,
+          "e": 2542.95,
+          "text": "I think my husband took it easy on me this time.",
+          "ipa": "/aɪ ˈθɪŋk maɪ ˈhʌzbənd ˈtʊk ɪɾ ˈiːzi ɑːn mi ðɪs taɪm/",
+          "pr": "아이 띵크 마이 허즈번드 투키리지 온 미 디스 타임",
+          "tip": "take it easy on someone은 '누군가를 살살 봐주다'라는 뜻의 아주 유용한 구동사예요.",
+          "as": 95.786,
+          "ae": 98.569,
+          "blocks": [
+            {
+              "as": 95.796,
+              "ae": 97.279,
+              "en": "I think my husband took"
+            },
+            {
+              "as": 97.28,
+              "ae": 98.529,
+              "en": "it easy on me this time."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 술 마실 핑계가 필요했던 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2542.24,
+          "e": 2546.26,
+          "text": "I think he wanted an excuse to drink.",
+          "ipa": "/aɪ ˈθɪŋk hi ˈwɑːnɪd ən ɪkˈskjuːs tə ˈdrɪŋk/",
+          "pr": "아이 띵크 히 워니던 익스큐즈 터 드링크",
+          "tip": "wanted an에서 t는 약해지고 an과 이어져 '워니던'처럼 자연스럽게 연음되는 게 포인트예요.",
+          "as": 98.882,
+          "ae": 101.19,
+          "blocks": [
+            {
+              "as": 98.892,
+              "ae": 100.5,
+              "en": "I think he wanted an excuse"
+            },
+            {
+              "as": 100.501,
+              "ae": 101.15,
+              "en": "to drink."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "딸기 파이가 곁들여진 딸기 아이스크림 나왔습니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2545.56,
+          "e": 2549.52,
+          "text": "Strawberry ice cream with strawberry pie.",
+          "ipa": "/ˈstrɔːˌbɛri ˈaɪs kriːm wɪð ˈstrɔːˌbɛri ˈpaɪ/",
+          "pr": "스트로베리 아이스크림 윋 스트로베리 파이",
+          "tip": "음식을 서빙할 때는 '메뉴명 + with + 토핑/사이드' 구조로 간결하게 안내해 줘요.",
+          "as": 101.498,
+          "ae": 104.193,
+          "blocks": [
+            {
+              "as": 101.508,
+              "ae": 102.891,
+              "en": "Strawberry ice cream"
+            },
+            {
+              "as": 102.892,
+              "ae": 104.153,
+              "en": "with strawberry pie."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 최고예요. 정말 감사합니다!",
+          "vid": "QzhAnx1odzs",
+          "s": 2548.82,
+          "e": 2550.78,
+          "text": "Awesome. Thank you so much.",
+          "ipa": "/ˈɔːsəm | ˈθæŋk jə ˈsoʊ mʌtʃ/",
+          "pr": "어섬 땡큐 쏘 머치",
+          "tip": "음식을 받았을 때 Awesome! Thank you so much.라고 밝게 화답하면 대화가 부드러워져요.",
+          "as": 104.498,
+          "ae": 106.918,
+          "blocks": [
+            {
+              "as": 104.508,
+              "ae": 105.211,
+              "en": "Awesome."
+            },
+            {
+              "as": 105.493,
+              "ae": 106.878,
+              "en": "Thank you so much."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "서울에 있는 고깃집에서는 아이스크림을 먹어본 적이 없는 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2550.08,
+          "e": 2557.6,
+          "text": "I don't think I've ever had ice cream at Korean barbecue in Seoul.",
+          "ipa": "/aɪ ˈdoʊnt θɪŋk aɪv ˈɛvər hæd ˈaɪs kriːm æt kəˈriːən ˈbɑːrbɪkjuː ɪn ˈsoʊl/",
+          "pr": "아이 돈 띵크 아이브 에버 해드 아이스크림 앳 코리안 바비큐 인 서울",
+          "tip": "I don't think I've ever + p.p.는 '~해 본 적이 없는 것 같아'라는 경험 회상 패턴이에요.",
+          "as": 107.21,
+          "ae": 110.705,
+          "blocks": [
+            {
+              "as": 107.22,
+              "ae": 108.278,
+              "en": "I don't think I've ever"
+            },
+            {
+              "as": 108.279,
+              "ae": 108.991,
+              "en": "had ice cream"
+            },
+            {
+              "as": 108.992,
+              "ae": 110.665,
+              "en": "at Korean barbecue in Seoul."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국인 여러분, 한국 바비큐 정말 사랑하지만 디저트 아이스크림도 어서 도입해야 해요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2554.42,
+          "e": 2560.96,
+          "text": "Koreans, I love your barbecue, but you got to get on that.",
+          "ipa": "/kəˈriːənz | aɪ ˈlʌv jər ˈbɑːrbɪkjuː | bʌt jə ˈɡɑːɾə ɡɛɾ ˈɑːn ðæt/",
+          "pr": "코리안즈 아이 러브 여 바비큐 벗 유 가러 게론 댓",
+          "tip": "got to get on that은 '그거 어서 도입해야 해 / 얼른 시작해야 해'라는 유쾌한 추천 표현이에요.",
+          "as": 111.002,
+          "ae": 114.41,
+          "blocks": [
+            {
+              "as": 111.012,
+              "ae": 111.731,
+              "en": "Koreans,"
+            },
+            {
+              "as": 111.735,
+              "ae": 112.977,
+              "en": "I love your barbecue,"
+            },
+            {
+              "as": 113.072,
+              "ae": 113.583,
+              "en": "but you got"
+            },
+            {
+              "as": 113.584,
+              "ae": 114.37,
+              "en": "to get on that."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 센스 있는 마무리네요. 여러분 좋은 아침이에요! 오늘 날씨가 정말...",
+          "vid": "QzhAnx1odzs",
+          "s": 2560.26,
+          "e": 2565.6,
+          "text": "This is a good touch. Good morning, everybody. It is so...",
+          "ipa": "/ˈðɪs ɪz ə ˈɡʊd tʌtʃ | ɡʊd ˈmɔːrnɪŋ ˈɛvriˌbɑːdi | ɪɾ ɪz ˈsoʊ/",
+          "pr": "디스 이즈 어 굿 터치 굿 모닝 에브리바디 이리즈 쏘",
+          "tip": "a good touch는 '센스 있는 마무리 / 디테일'을 뜻하며 식당 서비스 칭찬에 딱 맞아요.",
+          "as": 114.722,
+          "ae": 118.717,
+          "blocks": [
+            {
+              "as": 114.732,
+              "ae": 115.228,
+              "en": "This is a good touch."
+            },
+            {
+              "as": 115.229,
+              "ae": 117.535,
+              "en": "Good morning, everybody."
+            },
+            {
+              "as": 117.817,
+              "ae": 118.677,
+              "en": "It is so..."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly3_14_ja.mp3",
+      "audioDuration": 178.78,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전체적으로 다 괜찮을 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2413.48,
+          "e": 2415.77,
+          "text": "全体的によさそうですね。",
+          "ipa": "ぜんたいてきに よさそう ですね。",
+          "pr": "젠타이테키니 요사소데스네.",
+          "tip": "「〜そうですね」는 메뉴를 보고 '~일 것 같네요'라고 추측·동의할 때 자연스러워요.",
+          "as": 0.075,
+          "ae": 2.158,
+          "blocks": [
+            {
+              "as": 0.075,
+              "ae": 2.158,
+              "en": "全体的によさそうですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 찌개는 김치, 된장, 순두부 중에 고르실 수 있어요. 김치찌개로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2415.07,
+          "e": 2421.2,
+          "text": "チゲはキムチ、テンジャン、スンドゥブから選べます。キムチがよさそうですね。",
+          "ipa": "ちげは きむち、てんじゃん、すんどぅぶから えらべます。きむちが よさそう ですね。",
+          "pr": "치게와 키무치, 텐잔, 순두부카라 에라베마스. 키무치가 요사소데스네.",
+          "tip": "「〜から選べます」는 '~중에서 고르실 수 있습니다'라는 식당 안내 필수 표현이에요.",
+          "as": 2.954,
+          "ae": 8.774,
+          "blocks": [
+            {
+              "as": 2.964,
+              "ae": 3.979,
+              "en": "チゲはキムチ、"
+            },
+            {
+              "as": 4.149,
+              "ae": 4.854,
+              "en": "テンジャン、"
+            },
+            {
+              "as": 5.124,
+              "ae": 6.566,
+              "en": "スンドゥブから選べます。"
+            },
+            {
+              "as": 7.274,
+              "ae": 8.734,
+              "en": "キムチがよさそうですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이건 같이 드실 양념들이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2420.5,
+          "e": 2423.19,
+          "text": "はい、こちらが薬味になります。",
+          "ipa": "はい、こちらが やくみに なります。",
+          "pr": "하이, 코치라가 야쿠미니 나리마스.",
+          "tip": "「こちらが〜になります」는 음식을 내어줄 때 '이것이 ~입니다'라고 정중히 안내하는 말이에요.",
+          "as": 9.53,
+          "ae": 11.9,
+          "blocks": [
+            {
+              "as": 9.53,
+              "ae": 11.9,
+              "en": "はい、こちらが薬味になります。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 와사비, 이건 쌈장이에요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2422.49,
+          "e": 2427.99,
+          "text": "こちらがわさびとサムジャンです。ありがとうございます。",
+          "ipa": "こちらが わさびと さむじゃん です。ありがとう ございます。",
+          "pr": "코치라가 와사비토 사무잔데스. 아리가토 고자이마스.",
+          "tip": "「〜と〜です」는 두 가지 반찬이나 소스를 나란히 짚어 안내할 때 간결하게 쓰여요.",
+          "as": 12.65,
+          "ae": 16.708,
+          "blocks": [
+            {
+              "as": 12.66,
+              "ae": 14.538,
+              "en": "こちらがわさびとサムジャンです。"
+            },
+            {
+              "as": 15.245,
+              "ae": 16.668,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 마치 서울에 다시 돌아온 기분이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2427.29,
+          "e": 2431.85,
+          "text": "わあ、なんだかソウルに戻ってきた気分です。",
+          "ipa": "わあ、なんだか そうるに もどってきた きぶんです。",
+          "pr": "와아, 난다카 소우루니 모돗테키타 키분데스.",
+          "tip": "「〜に戻ってきた気分です」는 '~에 다시 돌아온 기분이에요'라는 생생한 감상 표현이에요.",
+          "as": 17.475,
+          "ae": 20.67,
+          "blocks": [
+            {
+              "as": 17.485,
+              "ae": 19.131,
+              "en": "わあ、なんだかソウルに"
+            },
+            {
+              "as": 19.132,
+              "ae": 20.63,
+              "en": "戻ってきた気分です。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2431.15,
+          "e": 2434.52,
+          "text": "ありがとうございます。ありがとうございます。",
+          "ipa": "ありがとう ございます。ありがとう ございます。",
+          "pr": "아리가토 고자이마스. 아리가토 고자이마스.",
+          "tip": "서빙을 받을 때 가볍게 고개를 끄덕이며 「ありがとうございます」를 건네면 예의가 돋보여요.",
+          "as": 21.545,
+          "ae": 25.165,
+          "blocks": [
+            {
+              "as": 21.555,
+              "ae": 22.907,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 23.752,
+              "ae": 25.125,
+              "en": "ありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋았어. 자, 이제 시작해 볼까요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2441.46,
+          "e": 2450.71,
+          "text": "いいですね。よし、食べてみましょう。",
+          "ipa": "いいですね。よし、たべて みましょう。",
+          "pr": "이이데스네. 요시, 타베테 미마쇼.",
+          "tip": "「よし、〜てみましょう」는 먹기 직전 '자, ~해 볼게요'라며 기대감을 드러내는 브이로그 표현이에요.",
+          "as": 26.033,
+          "ae": 29.415,
+          "blocks": [
+            {
+              "as": 26.043,
+              "ae": 28.145,
+              "en": "いいですね。よし、"
+            },
+            {
+              "as": 28.227,
+              "ae": 29.375,
+              "en": "食べてみましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분이 이게 항정살이라고 하셨어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2450.01,
+          "e": 2454.28,
+          "text": "店員さんが、これはトントロだと言っていました。",
+          "ipa": "てんいんさんが、これは とんとろだと いって いました。",
+          "pr": "텐인산가, 코레와 톤토로다토 잇테 이마시타.",
+          "tip": "「〜と言っていました」는 다른 사람 말을 전할 때 쓰며, トントロ는 일본식 항정살 표현이에요.",
+          "as": 30.281,
+          "ae": 33.738,
+          "blocks": [
+            {
+              "as": 30.291,
+              "ae": 31.243,
+              "en": "店員さんが、"
+            },
+            {
+              "as": 31.476,
+              "ae": 33.698,
+              "en": "これはトントロだと言っていました。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "소금에 살짝 찍어 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2451.38,
+          "e": 2454.84,
+          "text": "お塩をつけて食べてみますね。",
+          "ipa": "おしおを つけて たべて みますね。",
+          "pr": "오시오오 츠케테 타베테 미마스네.",
+          "tip": "「〜をつけて食べます」는 소스나 소금을 찍어 먹을 때 가장 자주 쓰는 기본 표현이에요.",
+          "as": 34.6,
+          "ae": 36.721,
+          "blocks": [
+            {
+              "as": 34.6,
+              "ae": 36.721,
+              "en": "お塩をつけて食べてみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 부위가 너무 기름지지 않아서 제 취향이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2454.14,
+          "e": 2459.73,
+          "text": "脂っこすぎない部位なので、これ好きですね。",
+          "ipa": "あぶらっこすぎない ぶい なので、これ すきですね。",
+          "pr": "아부랏코수기나이 부이나노데, 코레 스키데스네.",
+          "tip": "「脂っこすぎない」는 '너무 기름지지 않다'라는 뜻으로 고기 식감·풍미를 설명할 때 좋아요.",
+          "as": 37.576,
+          "ae": 40.784,
+          "blocks": [
+            {
+              "as": 37.587,
+              "ae": 39.376,
+              "en": "脂っこすぎない部位なので、"
+            },
+            {
+              "as": 39.609,
+              "ae": 40.744,
+              "en": "これ好きですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 조금 더 쫄깃한 식감을 좋아해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2459.03,
+          "e": 2461.53,
+          "text": "私はちょっと歯ごたえがあるほうが好きです。",
+          "ipa": "わたしは ちょっと はごたえが ある ほうが すきです。",
+          "pr": "와타시와 촛토 하고타에가 아루 호가 스키데스.",
+          "tip": "「歯ごたえがある」는 '씹는 맛(쫄깃한 식감)이 있다'라는 일본어 대표 미식 표현이에요.",
+          "as": 41.619,
+          "ae": 44.601,
+          "blocks": [
+            {
+              "as": 41.629,
+              "ae": 43.262,
+              "en": "私はちょっと歯ごたえが"
+            },
+            {
+              "as": 43.263,
+              "ae": 44.561,
+              "en": "あるほうが好きです。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "모아가 제가 제일 좋아하는 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2460.83,
+          "e": 2464.52,
+          "text": "モアが一番のお気に入りなんです。",
+          "ipa": "もあが いちばんの おきにいり なんです。",
+          "pr": "모아가 이치반노 오키니이리 난데스.",
+          "tip": "「一番のお気に入り」는 '가장 마음에 드는 최애'라는 뜻으로 음식·장소 추천에 두루 쓰여요.",
+          "as": 45.435,
+          "ae": 47.755,
+          "blocks": [
+            {
+              "as": 45.435,
+              "ae": 47.755,
+              "en": "モアが一番のお気に入りなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그게 진짜 실력을 알 수 있는 테스트가 될 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2461.38,
+          "e": 2465.03,
+          "text": "なので、それで実力が試されますね。",
+          "ipa": "なので、それで じつりょくが ためされますね。",
+          "pr": "나노데, 소레데 지츠료쿠가 타메사레마스네.",
+          "tip": "「実力が試される」는 '진짜 실력이 시험대에 오르다'라는 뜻으로 맛집 검증 때 잘 어울려요.",
+          "as": 48.579,
+          "ae": 51.674,
+          "blocks": [
+            {
+              "as": 48.579,
+              "ae": 51.674,
+              "en": "なので、それで実力が試されますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 좋네요. 와사비를 살짝만 곁들여 드셔 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2464.33,
+          "e": 2469.16,
+          "text": "いいですね。わさびをほんの少し添えて食べてみてください。",
+          "ipa": "いいですね。わさびを ほんの すこし そえて たべて みて ください。",
+          "pr": "이이데스네. 와사비오 혼노 스코시 소에테 타베테 미테 쿠다사이.",
+          "tip": "「ほんの少し添えて」는 '아주 조금만 곁들여서'라는 뜻으로 맛있는 조합을 권할 때 유용해요.",
+          "as": 52.528,
+          "ae": 57.261,
+          "blocks": [
+            {
+              "as": 52.538,
+              "ae": 53.378,
+              "en": "いいですね。"
+            },
+            {
+              "as": 54.186,
+              "ae": 55.947,
+              "en": "わさびをほんの少し添えて"
+            },
+            {
+              "as": 55.948,
+              "ae": 57.221,
+              "en": "食べてみてください。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 봐도 이 분야 전문가이신 게 느껴지네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2468.46,
+          "e": 2471.6,
+          "text": "プロ並みの腕前なのがわかりますね。",
+          "ipa": "ぷろなみの うでまえなのが わかりますね。",
+          "pr": "푸로나미노 우데마에나노가 와카리마스네.",
+          "tip": "「プロ並み」는 '프로 수준'이라는 칭찬 표현으로 음식 굽기나 솜씨를 추켜세울 때 좋아요.",
+          "as": 58.12,
+          "ae": 60.54,
+          "blocks": [
+            {
+              "as": 58.12,
+              "ae": 60.54,
+              "en": "プロ並みの腕前なのがわかりますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고기를 정말 잘 구우시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2470.9,
+          "e": 2476.72,
+          "text": "お肉を焼くのが本当にお上手ですね。",
+          "ipa": "おにくを やくのが ほんとうに おじょうずですね。",
+          "pr": "오니쿠오 야쿠노가 혼토니 오조즈데스네.",
+          "tip": "「お上手ですね」는 상대의 솜씨를 높여 칭찬하는 표현으로 식당 직원에게 쓰기 딱 좋아요.",
+          "as": 61.371,
+          "ae": 64.216,
+          "blocks": [
+            {
+              "as": 61.371,
+              "ae": 64.216,
+              "en": "お肉を焼くのが本当にお上手ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분 추천대로 와사비를 곁들여 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2473.38,
+          "e": 2481.2,
+          "text": "おすすめ通りに、わさびと一緒にいただきますね。",
+          "ipa": "おすすめ どおりに、わさびと いっしょに いただきますね。",
+          "pr": "오스스메 도리니, 와사비토 잇쇼니 이타다키마스네.",
+          "tip": "「おすすめ通りに」는 '추천해 주신 대로'라는 뜻으로 직원 조언을 따라 먹을 때 자연스러워요.",
+          "as": 65.08,
+          "ae": 68.525,
+          "blocks": [
+            {
+              "as": 65.09,
+              "ae": 66.205,
+              "en": "おすすめ通りに、"
+            },
+            {
+              "as": 66.475,
+              "ae": 68.485,
+              "en": "わさびと一緒にいただきますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 있으면 한식이 정말 그리워지는데 여긴 진짜 본토 맛이에요. 자, 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2480.5,
+          "e": 2487.31,
+          "text": "アメリカにいると韓国料理が本当に恋しくなるんですが、ここは本格的です。いただきます。",
+          "ipa": "あめりかに いると かんこくりょうりが ほんとうに こいしくなるんですが、ここは ほんかくてきです。いただきます。",
+          "pr": "아메리카니 이루토 칸코쿠료리가 혼토니 코이시쿠나룬데스가, 코코와 혼카쿠테키데스. 이타다키마스.",
+          "tip": "「恋しくなる」는 '그리워지다', 「本格的」는 '본격적·본토 맛 그대로'라는 뜻으로 해외 한식당에 딱 맞아요.",
+          "as": 69.363,
+          "ae": 76.983,
+          "blocks": [
+            {
+              "as": 69.373,
+              "ae": 71.356,
+              "en": "アメリカにいると韓国料理が"
+            },
+            {
+              "as": 71.357,
+              "ae": 73.313,
+              "en": "本当に恋しくなるんですが、"
+            },
+            {
+              "as": 73.533,
+              "ae": 75.113,
+              "en": "ここは本格的です。"
+            },
+            {
+              "as": 75.958,
+              "ae": 76.943,
+              "en": "いただきます。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 최애예요. 불판 위에서 어떻게 구워야 하는지 진짜 제대로 아시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2486.61,
+          "e": 2492.0,
+          "text": "私のお気に入りです。焼き方を本当によくわかっていらっしゃいますね。",
+          "ipa": "わたしの おきにいりです。やきかたを ほんとうに よく わかって いらっしゃいますね。",
+          "pr": "와타시노 오키니이리데스. 야키카타오 혼토니 요쿠 와캇테 이랏샤이마스네.",
+          "tip": "「わかっていらっしゃる」는 '~를 잘 알고 계시다'라는 존경 표현으로 전문가 솜씨를 감탄할 때 써요.",
+          "as": 77.811,
+          "ae": 83.643,
+          "blocks": [
+            {
+              "as": 77.821,
+              "ae": 79.448,
+              "en": "私のお気に入りです。"
+            },
+            {
+              "as": 80.256,
+              "ae": 82.429,
+              "en": "焼き方を本当によくわかって"
+            },
+            {
+              "as": 82.43,
+              "ae": 83.603,
+              "en": "いらっしゃいますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그것만큼은 확실히 말씀드릴 수 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2491.3,
+          "e": 2494.2,
+          "text": "それだけは間違いなく言えますね。",
+          "ipa": "それ だけ は まちがいなく いえます ね。",
+          "pr": "소레 다케와 마치가이나쿠 이에마스네",
+          "tip": "「それだけは言えます」는 '그것만은 확실히 말할 수 있어요'라며 자기 확신을 전할 때 써요.",
+          "as": 84.459,
+          "ae": 86.841,
+          "blocks": [
+            {
+              "as": 84.459,
+              "ae": 86.841,
+              "en": "それだけは間違いなく言えますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 와사비 살짝이랑 소금 살짝 곁들이니까 진짜 완벽해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2493.5,
+          "e": 2497.64,
+          "text": "わあ、わさびを少しと塩を少しつけると完璧ですね。",
+          "ipa": "わあ、 わさび を すこし と しお を すこし つける と かんぺき です ね。",
+          "pr": "와아 와사비오 스코시토 시오오 스코시 츠케루토 칸페키데스네",
+          "tip": "「少しつけると完璧です」는 '조금 찍어 먹으니 완벽해요'라는 뜻으로 음식 리뷰에 자주 써요.",
+          "as": 87.675,
+          "ae": 92.007,
+          "blocks": [
+            {
+              "as": 87.685,
+              "ae": 89.953,
+              "en": "わあ、わさびを少しと塩を"
+            },
+            {
+              "as": 89.959,
+              "ae": 91.967,
+              "en": "少しつけると完璧ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제주도에서 처음 고기 먹었을 때랑 차이를 전혀 모르겠어요. 진짜 대박이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2496.94,
+          "e": 2504.4,
+          "text": "済州島で初めて焼肉を食べた時と全く違いが分かりません。最高です。",
+          "ipa": "ちぇじゅとう で はじめて やきにく を たべた とき と まったく ちがい が わかりません。 さいこう です。",
+          "pr": "체주토데 하지메테 야키니쿠오 타베타 토키토 맛타쿠 치가이가 와카리마센 사이코데스",
+          "tip": "「違いが分かりません」는 '차이를 모르겠다'라는 뜻으로 맛이 본고장과 똑같을 때 쓰기 좋아요.",
+          "as": 92.835,
+          "ae": 99.33,
+          "blocks": [
+            {
+              "as": 92.845,
+              "ae": 94.653,
+              "en": "済州島で初めて焼肉を"
+            },
+            {
+              "as": 94.654,
+              "ae": 97.422,
+              "en": "食べた時と全く違いが分かりません。"
+            },
+            {
+              "as": 98.23,
+              "ae": 99.29,
+              "en": "最高です。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짠! 한국 고깃집에서 영어 표현 좀 배워볼까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 2503.74,
+          "e": 2508.99,
+          "text": "乾杯！韓国の焼肉屋さんでちょっと英語を勉強してみましょう。",
+          "ipa": "かんぱい！ かんこく の やきにくやさん で ちょっと えいご を べんきょう して みましょう。",
+          "pr": "칸파이 칸코쿠노 야키니쿠야산데 촛토 에이고오 벤쿄시테 미마쇼",
+          "tip": "「〜てみましょう」는 '~해 봅시다'라는 부드러운 권유형으로 브이로그 진행 멘트에 딱이에요.",
+          "as": 100.205,
+          "ae": 105.712,
+          "blocks": [
+            {
+              "as": 100.215,
+              "ae": 104.323,
+              "en": "乾杯！韓国の焼肉屋さんでちょっと英語を"
+            },
+            {
+              "as": 104.324,
+              "ae": 105.672,
+              "en": "勉強してみましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "계란찜은 영어로 에그 수플레(egg soufflé)예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2508.29,
+          "e": 2512.42,
+          "text": "ケランチムは英語でエッグスフレと言います。",
+          "ipa": "けらんちむ は えいご で えっぐすふれ と いいます。",
+          "pr": "케란치무와 에이고데 엣구스후레토 이이마스",
+          "tip": "「〜は英語で〜と言います」는 한국 음식을 외국어로 설명할 때 가장 기본이 되는 문형이에요.",
+          "as": 106.576,
+          "ae": 109.571,
+          "blocks": [
+            {
+              "as": 106.586,
+              "ae": 107.982,
+              "en": "ケランチムは英語で"
+            },
+            {
+              "as": 107.983,
+              "ae": 109.531,
+              "en": "エッグスフレと言います。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쌈은 상추 랩(lettuce wrap)이고요, 김치는 그냥 김치예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2511.72,
+          "e": 2517.14,
+          "text": "サムはレタス包みで、キムチはそのままキムチですね。",
+          "ipa": "さむ は れたすづつみ で、 きむち は そのまま きむち です ね。",
+          "pr": "사무와 레타스즈츠미데 키무치와 소노마마 키무치데스네",
+          "tip": "「そのまま〜」는 '그대로 ~'라는 뜻으로, 번역 없이 고유명사를 쓸 때 설명하기 좋아요.",
+          "as": 110.403,
+          "ae": 114.373,
+          "blocks": [
+            {
+              "as": 110.413,
+              "ae": 111.928,
+              "en": "サムはレタス包みで、"
+            },
+            {
+              "as": 112.16,
+              "ae": 114.333,
+              "en": "キムチはそのままキムチですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전 이렇게 손으로 집어 먹는 게 너무 좋아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2516.44,
+          "e": 2518.42,
+          "text": "こうやって手で食べるのが大好きなんです。",
+          "ipa": "こうやって て で たべる の が だいすき なん です。",
+          "pr": "코얏테 테데 타베루노가 다이스키난데스",
+          "tip": "「〜のが大好きなんです」는 '~하는 걸 정말 좋아해요'라며 자기 취향을 강조할 때 써요.",
+          "as": 115.24,
+          "ae": 117.885,
+          "blocks": [
+            {
+              "as": 115.25,
+              "ae": 116.709,
+              "en": "こうやって手で食べるのが"
+            },
+            {
+              "as": 116.71,
+              "ae": 117.845,
+              "en": "大好きなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "돌돌 말아서 입안 가득 한 입에 쏙 넣는 거죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 2517.72,
+          "e": 2522.87,
+          "text": "くるっと巻いて、口いっぱいに頬張ります。",
+          "ipa": "くるっと まいて、 くち いっぱい に ほおばります。",
+          "pr": "쿠룻토 마이테 쿠치 잇파이니 호오바리마스",
+          "tip": "「頬張る(ほおばる)」는 '입안 가득 볼이 미어지게 먹다'라는 뜻으로 쌈 먹을 때 딱 맞아요.",
+          "as": 118.744,
+          "ae": 121.802,
+          "blocks": [
+            {
+              "as": 118.754,
+              "ae": 119.782,
+              "en": "くるっと巻いて、"
+            },
+            {
+              "as": 119.964,
+              "ae": 121.762,
+              "en": "口いっぱいに頬張ります。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 한국의 술게임 시간이에요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2522.17,
+          "e": 2527.37,
+          "text": "さあ、韓国の飲み会ゲームの時間ですよ！",
+          "ipa": "さあ、 かんこく の のみかい げーむ の じかん です よ！",
+          "pr": "사아 칸코쿠노 노미카이 게무노 지칸데스요",
+          "tip": "「〜の時間ですよ」는 '~할 시간이에요!'라며 시청자의 시선을 모으고 장면을 전환할 때 써요.",
+          "as": 122.619,
+          "ae": 125.889,
+          "blocks": [
+            {
+              "as": 122.619,
+              "ae": 125.889,
+              "en": "さあ、韓国の飲み会ゲームの時間ですよ！"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 저 이 게임 진짜 못하거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2526.67,
+          "e": 2529.25,
+          "text": "でも、私このゲームすごく下手なんですよね。",
+          "ipa": "でも、 わたし この げーむ すごく へた なん です よ ね。",
+          "pr": "데모 와타시 코노 게무 스고쿠 헤타난데스요네",
+          "tip": "「すごく下手なんです」는 '정말 서툴러요/못해요'라는 뜻으로 겸손하거나 웃음을 줄 때 써요.",
+          "as": 126.723,
+          "ae": 130.305,
+          "blocks": [
+            {
+              "as": 126.733,
+              "ae": 129.054,
+              "en": "でも、私このゲームすごく"
+            },
+            {
+              "as": 129.055,
+              "ae": 130.266,
+              "en": "下手なんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 손가락 튕기는 걸 진짜 못해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2528.55,
+          "e": 2534.96,
+          "text": "指を弾くのが本当に苦手なんです。",
+          "ipa": "ゆび を はじく の が ほんとう に にがて なん です。",
+          "pr": "유비오 하지쿠노가 혼토니 니가테난데스",
+          "tip": "「指を弾く(はじく)」는 '손가락을 튕기다', 「苦手(にがて)」는 '서툴다/약하다'라는 뜻이에요.",
+          "as": 131.139,
+          "ae": 133.871,
+          "blocks": [
+            {
+              "as": 131.139,
+              "ae": 133.871,
+              "en": "指を弾くのが本当に苦手なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 방금 거 꽤 괜찮았어요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2531.3,
+          "e": 2535.33,
+          "text": "おっ、今のはなかなか良かったですね。",
+          "ipa": "おっ、 いま の は なかなか よかった です ね。",
+          "pr": "옷 이마노와 나카나카 요캇타데스네",
+          "tip": "「今のは良かった」는 '방금 건 좋았다'는 뜻으로 게임이나 스포츠에서 호응할 때 자주 써요.",
+          "as": 134.728,
+          "ae": 137.361,
+          "blocks": [
+            {
+              "as": 134.728,
+              "ae": 137.361,
+              "en": "おっ、今のはなかなか良かったですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번엔 제 모든 힘을 다 쏟아부어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2534.63,
+          "e": 2540.96,
+          "text": "ここでは全力を出し切りますよ。",
+          "ipa": "ここ で は ぜんりょく を だしきります よ。",
+          "pr": "코코데와 젠료쿠오 다시키리마스요",
+          "tip": "「全力を出し切る」는 '온 힘을 다 쏟아내다'라는 뜻으로 각오를 유쾌하게 다질 때 써요.",
+          "as": 138.232,
+          "ae": 140.552,
+          "blocks": [
+            {
+              "as": 138.232,
+              "ae": 140.552,
+              "en": "ここでは全力を出し切りますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 생각엔 남편이 이번에 저 좀 봐준 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2537.94,
+          "e": 2542.95,
+          "text": "今回は旦那さんがちょっと手加減してくれた気がします。",
+          "ipa": "こんかい は だんなさん が ちょっと てかげん して くれた き が します。",
+          "pr": "콘카이와 단나산가 촛토 테카겐시테 쿠레타 키가 시마스",
+          "tip": "「手加減(てかげん)する」는 '힘 조절을 해서 살살 봐주다'라는 뜻으로 게임할 때 필수 어휘예요.",
+          "as": 141.424,
+          "ae": 145.057,
+          "blocks": [
+            {
+              "as": 141.434,
+              "ae": 143.818,
+              "en": "今回は旦那さんがちょっと手加減して"
+            },
+            {
+              "as": 143.819,
+              "ae": 145.017,
+              "en": "くれた気がします。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 술 마실 핑계가 필요했던 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2542.24,
+          "e": 2546.26,
+          "text": "ただお酒を飲む口実が欲しかっただけだと思います。",
+          "ipa": "ただ おさけ を のむ こうじつ が ほしかった だけ だ と おもいます。",
+          "pr": "타다 오사케오 노무 코지츠가 호시캇타 다케다토 오모이마스",
+          "tip": "「口実(こうじつ)」는 '핑계/명분'이라는 뜻으로 「〜だけだと思う」와 함께 추측을 유쾌하게 표현해요.",
+          "as": 145.875,
+          "ae": 149.532,
+          "blocks": [
+            {
+              "as": 145.885,
+              "ae": 147.668,
+              "en": "ただお酒を飲む口実が"
+            },
+            {
+              "as": 147.669,
+              "ae": 149.493,
+              "en": "欲しかっただけだと思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "딸기 파이가 곁들여진 딸기 아이스크림 나왔습니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2545.56,
+          "e": 2549.52,
+          "text": "ストロベリーパイ添えのストロベリーアイスクリームになります。",
+          "ipa": "すとろべりーぱい ぞえ の すとろべりーあいすくりーむ に なります。",
+          "pr": "스토로베리파이 조에노 스토로베리 아이스쿠리무니 나리마스",
+          "tip": "「〜添え(ぞえ)」는 '~가 곁들여진', 「〜になります」는 식당 직원이 음식을 내놓을 때 쓰는 정중 표현이에요.",
+          "as": 150.363,
+          "ae": 154.208,
+          "blocks": [
+            {
+              "as": 150.373,
+              "ae": 152.669,
+              "en": "ストロベリーパイ添えのストロベリー"
+            },
+            {
+              "as": 152.67,
+              "ae": 154.168,
+              "en": "アイスクリームになります。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 최고예요. 정말 감사합니다!",
+          "vid": "QzhAnx1odzs",
+          "s": 2548.82,
+          "e": 2550.78,
+          "text": "わあ、最高です。どうもありがとうございます。",
+          "ipa": "わあ、 さいこう です。 どうも ありがとう ございます。",
+          "pr": "와아 사이코데스 도모 아리가토 고자이마스",
+          "tip": "「どうもありがとうございます」는 식사를 서빙받을 때 가장 정중하고 기분 좋게 쓸 수 있는 감사 인사예요.",
+          "as": 155.043,
+          "ae": 159.125,
+          "blocks": [
+            {
+              "as": 155.053,
+              "ae": 156.481,
+              "en": "わあ、最高です。"
+            },
+            {
+              "as": 157.288,
+              "ae": 159.085,
+              "en": "どうもありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "서울에 있는 고깃집에서는 아이스크림을 먹어본 적이 없는 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2550.08,
+          "e": 2557.6,
+          "text": "ソウルの焼肉屋さんでアイスクリームを食べたことはない気がします。",
+          "ipa": "そうる の やきにくやさん で あいすくりーむ を たべた こと は ない き が します。",
+          "pr": "소우루노 야키니쿠야산데 아이스쿠리무오 타베타 코토와 나이 키가 시마스",
+          "tip": "「〜たことはない気がします」는 '~해 본 적은 없는 것 같아요'라며 기억을 더듬어 말할 때 써요.",
+          "as": 159.963,
+          "ae": 164.608,
+          "blocks": [
+            {
+              "as": 159.973,
+              "ae": 162.631,
+              "en": "ソウルの焼肉屋さんでアイスクリームを"
+            },
+            {
+              "as": 162.632,
+              "ae": 164.568,
+              "en": "食べたことはない気がします。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국인 여러분, 한국 바비큐 정말 사랑하지만 디저트 아이스크림도 어서 도입해야 해요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2554.42,
+          "e": 2560.96,
+          "text": "韓国の皆さん、焼肉は大好きですが、これはぜひ取り入れるべきですよ。",
+          "ipa": "かんこく の みなさん、 やきにく は だいすき です が、 これ は ぜひ とりいれる べき です よ。",
+          "pr": "칸코쿠노 미나산 야키니쿠와 다이스키데스가 코레와 제히 토리이레루 베키데스요",
+          "tip": "「取り入れるべきですよ」는 '꼭 도입해야 해요'라는 뜻으로 좋은 아이디어를 적극 추천할 때 써요.",
+          "as": 165.435,
+          "ae": 170.93,
+          "blocks": [
+            {
+              "as": 165.445,
+              "ae": 166.61,
+              "en": "韓国の皆さん、"
+            },
+            {
+              "as": 166.78,
+              "ae": 168.485,
+              "en": "焼肉は大好きですが、"
+            },
+            {
+              "as": 168.717,
+              "ae": 170.89,
+              "en": "これはぜひ取り入れるべきですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 센스 있는 마무리네요. 여러분 좋은 아침이에요! 오늘 날씨가 정말...",
+          "vid": "QzhAnx1odzs",
+          "s": 2560.26,
+          "e": 2565.6,
+          "text": "すごくいい心遣いですね。皆さんおはようございます！すごく…",
+          "ipa": "すごく いい こころづかい です ね。 みなさん おはよう ございます！ すごく…",
+          "pr": "스고쿠 이이 코코로즈카이데스네 미나산 오하요 고자이마스 스고쿠",
+          "tip": "「いい心遣い(こころづかい)」는 '세심하고 센스 있는 배려'라는 뜻으로 서비스 칭찬에 좋아요.",
+          "as": 171.747,
+          "ae": 178.029,
+          "blocks": [
+            {
+              "as": 171.757,
+              "ae": 173.835,
+              "en": "すごくいい心遣いですね。"
+            },
+            {
+              "as": 174.642,
+              "ae": 176.472,
+              "en": "皆さんおはようございます！"
+            },
+            {
+              "as": 177.279,
+              "ae": 177.99,
+              "en": "すごく…"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly3_14_zh.mp3",
+      "audioDuration": 141.86,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전체적으로 다 괜찮을 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2413.48,
+          "e": 2415.77,
+          "text": "我觉得整体听起来挺不错的。",
+          "ipa": "Wǒ juédé zhěngtǐ tīng qǐlái tǐng bùcuò de.",
+          "pr": "워 쥐에더 정티 팅치라이 팅 부추어 더.",
+          "tip": "我觉得~(내 생각엔 ~하다)와 听起来不错(듣기에 괜찮다)는 메뉴 고를 때 단골 표현이에요.",
+          "as": 0.05,
+          "ae": 2.583,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 2.583,
+              "en": "我觉得整体听起来挺不错的。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "그리고 찌개는 김치, 된장, 순두부 중에 고르실 수 있어요. 김치찌개로 할게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2415.07,
+          "e": 2421.2,
+          "text": "汤锅方面我们有泡菜汤、大酱汤和嫩豆腐汤。泡菜汤听起来不错。",
+          "ipa": "Tāngguō fāngmiàn wǒmen yǒu pàocàitāng, dàjiàngtāng hé nèndòufutāng. Pàocàitāng tīng qǐlái bùcuò.",
+          "pr": "탕구어 팡미엔 워먼 여우 파오차이탕, 다장탕 허 넌더우푸탕. 파오차이탕 팅치라이 부추어.",
+          "tip": "~方面我们有~(…쪽으로는 ~가 있습니다)는 점원이 메뉴 옵션을 설명할 때 자주 써요.",
+          "as": 3.074,
+          "ae": 9.381,
+          "blocks": [
+            {
+              "as": 3.084,
+              "ae": 5.186,
+              "en": "汤锅方面我们有泡菜汤、"
+            },
+            {
+              "as": 5.431,
+              "ae": 7.274,
+              "en": "大酱汤和嫩豆腐汤。"
+            },
+            {
+              "as": 7.756,
+              "ae": 9.341,
+              "en": "泡菜汤听起来不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "네, 이건 같이 드실 양념들이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2420.5,
+          "e": 2423.19,
+          "text": "好的，这些是配菜蘸料。",
+          "ipa": "Hǎo de, zhèxiē shì pèicài zhànliào.",
+          "pr": "하오더, 저시에 스 페이차이 잔리아오.",
+          "tip": "蘸料(zhànliào)는 고기나 음식을 찍어 먹는 '찍먹 소스·양념'을 뜻하는 실용 단어예요.",
+          "as": 10.202,
+          "ae": 12.472,
+          "blocks": [
+            {
+              "as": 10.202,
+              "ae": 12.472,
+              "en": "好的，这些是配菜蘸料。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "직원",
+          "gender": "m",
+          "ko": "이건 와사비, 이건 쌈장이에요. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2422.49,
+          "e": 2427.99,
+          "text": "这是芥末，这是包饭酱。谢谢。",
+          "ipa": "Zhè shì jièmò, zhè shì bāofànjiàng. Xièxie.",
+          "pr": "저 스 지에모, 저 스 바오판장. 시에시에.",
+          "tip": "芥末(와사비·겨자)와 包饭酱(쌈장)처럼 한식당 소스 이름을 알아두면 주문이 편해져요.",
+          "as": 13.25,
+          "ae": 16.62,
+          "blocks": [
+            {
+              "as": 13.26,
+              "ae": 14.175,
+              "en": "这是芥末，"
+            },
+            {
+              "as": 14.458,
+              "ae": 16.58,
+              "en": "这是包饭酱。谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 마치 서울에 다시 돌아온 기분이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2427.29,
+          "e": 2431.85,
+          "text": "哇，感觉就像回到了首尔一样。",
+          "ipa": "Wa, gǎnjué jiù xiàng huídào le Shǒu'ěr yīyàng.",
+          "pr": "와, 간쥐에 지우 샹 후이다오 러 서우얼 이양.",
+          "tip": "感觉就像~一样(마치 ~한 것 같은 기분이다)는 현장 분위기를 생생하게 전할 때 좋아요.",
+          "as": 17.426,
+          "ae": 20.108,
+          "blocks": [
+            {
+              "as": 17.426,
+              "ae": 20.108,
+              "en": "哇，感觉就像回到了首尔一样。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 감사합니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2431.15,
+          "e": 2434.52,
+          "text": "谢谢，谢谢。",
+          "ipa": "Xièxie, xièxie.",
+          "pr": "시에시에, 시에시에.",
+          "tip": "谢谢에서 뒤의 谢는 경성으로 가볍고 짧게 '시에시'처럼 힘을 빼고 발음하는 게 자연스러워요.",
+          "as": 20.618,
+          "ae": 22.088,
+          "blocks": [
+            {
+              "as": 20.618,
+              "ae": 22.088,
+              "en": "谢谢，谢谢。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋았어. 자, 이제 시작해 볼까요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2441.46,
+          "e": 2450.71,
+          "text": "真不错，好啦。",
+          "ipa": "Zhēn bùcuò, hǎo la.",
+          "pr": "전 부추어, 하오 라.",
+          "tip": "好啦(hǎo la)는 '자, 됐어 / 좋아'처럼 다음 행동으로 넘어가기 전에 쓰는 가벼운 추임새예요.",
+          "as": 22.586,
+          "ae": 24.094,
+          "blocks": [
+            {
+              "as": 22.586,
+              "ae": 24.094,
+              "en": "真不错，好啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분이 이게 항정살이라고 하셨어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2450.01,
+          "e": 2454.28,
+          "text": "服务员说这个是猪颈肉。",
+          "ipa": "Fúwùyuán shuō zhège shì zhūjǐngròu.",
+          "pr": "푸우위엔 슈어 저거 스 주징러우.",
+          "tip": "猪颈肉(zhūjǐngròu)는 돼지 목·턱 부위인 항정살을 뜻해 한식당 고기 주문에 꼭 필요해요.",
+          "as": 24.602,
+          "ae": 26.834,
+          "blocks": [
+            {
+              "as": 24.602,
+              "ae": 26.834,
+              "en": "服务员说这个是猪颈肉。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "소금에 살짝 찍어 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2451.38,
+          "e": 2454.84,
+          "text": "我蘸点盐吃吃看。",
+          "ipa": "Wǒ zhàn diǎn yán chīchī kàn.",
+          "pr": "워 잔 디엔 옌 츠츠 칸.",
+          "tip": "蘸(zhàn, 찍다)과 吃吃看(먹어 보다)을 묶으면 '~에 찍어 먹어 볼게요'가 자연스럽게 완성돼요.",
+          "as": 27.338,
+          "ae": 28.933,
+          "blocks": [
+            {
+              "as": 27.338,
+              "ae": 28.933,
+              "en": "我蘸点盐吃吃看。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 부위가 너무 기름지지 않아서 제 취향이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2454.14,
+          "e": 2459.73,
+          "text": "我挺喜欢这个的，因为它不是那种特别肥的部位。",
+          "ipa": "Wǒ tǐng xǐhuan zhège de, yīnwèi tā bù shì nàzhǒng tèbié féi de bùwèi.",
+          "pr": "워 팅 시환 저거 더, 인웨이 타 부 스 나종 터비에 페이 더 부웨이.",
+          "tip": "肥(féi)는 음식에서 '기름지다·비계가 많다'는 뜻이고, 部位(bùwèi)는 고기 부위를 말해요.",
+          "as": 29.45,
+          "ae": 33.457,
+          "blocks": [
+            {
+              "as": 29.46,
+              "ae": 30.762,
+              "en": "我挺喜欢这个的，"
+            },
+            {
+              "as": 31.02,
+              "ae": 33.417,
+              "en": "因为它不是那种特别肥的部位。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 조금 더 쫄깃한 식감을 좋아해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2459.03,
+          "e": 2461.53,
+          "text": "我比较喜欢吃稍微有嚼劲一点的。",
+          "ipa": "Wǒ bǐjiào xǐhuan chī shāowēi yǒu jiáojìn yīdiǎn de.",
+          "pr": "워 비자오 시환 츠 사오웨이 여우 자오진 이디엔 더.",
+          "tip": "有嚼劲(yǒu jiáojìn)은 '쫄깃하고 씹는 맛이 있다'는 뜻이라 고기 리뷰에 딱 맞는 말이에요.",
+          "as": 33.962,
+          "ae": 36.794,
+          "blocks": [
+            {
+              "as": 33.972,
+              "ae": 35.568,
+              "en": "我比较喜欢吃稍微"
+            },
+            {
+              "as": 35.569,
+              "ae": 36.755,
+              "en": "有嚼劲一点的。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "모아가 제가 제일 좋아하는 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2460.83,
+          "e": 2464.52,
+          "text": "Moa是我最喜欢的。",
+          "ipa": "Moa shì wǒ zuì xǐhuan de.",
+          "pr": "모아 스 워 쭈이 시환 더.",
+          "tip": "~是我最喜欢的(~는 내가 제일 좋아하는 것이다)는 명사나 메뉴명을 바로 뒤에 붙여 쓰면 돼요.",
+          "as": 37.298,
+          "ae": 38.993,
+          "blocks": [
+            {
+              "as": 37.298,
+              "ae": 38.993,
+              "en": "Moa是我最喜欢的。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그게 진짜 실력을 알 수 있는 테스트가 될 거예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2461.38,
+          "e": 2465.03,
+          "text": "所以那才是真正的考验。",
+          "ipa": "Suǒyǐ nà cái shì zhēnzhèng de kǎoyàn.",
+          "pr": "수어이 나 차이 스 전정 더 카오옌.",
+          "tip": "真正的考验(진정한 시험·관문)은 맛집의 대표 메뉴를 맛보기 전에 기대감을 담아 쓰기 좋아요.",
+          "as": 39.506,
+          "ae": 41.801,
+          "blocks": [
+            {
+              "as": 39.506,
+              "ae": 41.801,
+              "en": "所以那才是真正的考验。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "너무 좋네요. 와사비를 살짝만 곁들여 드셔 보세요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2464.33,
+          "e": 2469.16,
+          "text": "真棒，搭配一点点芥末试试看。",
+          "ipa": "Zhēn bàng, dāpèi yīdiǎndiǎn jièmò shìshì kàn.",
+          "pr": "전 방, 다페이 이디엔디엔 지에모 스스 칸.",
+          "tip": "搭配(dāpèi, 곁들이다·어울리다)과 一点点(아주 조금)을 함께 쓰면 꿀조합을 추천할 수 있어요.",
+          "as": 42.314,
+          "ae": 45.134,
+          "blocks": [
+            {
+              "as": 42.314,
+              "ae": 45.134,
+              "en": "真棒，搭配一点点芥末试试看。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "딱 봐도 이 분야 전문가이신 게 느껴지네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2468.46,
+          "e": 2471.6,
+          "text": "一看就知道您在这方面很专业。",
+          "ipa": "Yī kàn jiù zhīdào nín zài zhè fāngmiàn hěn zhuānyè.",
+          "pr": "이 칸 지우 즈다오 닌 자이 저 팡미엔 헌 주안예.",
+          "tip": "一看就知道~(한눈에 ~인 걸 알겠다)는 상대의 솜씨를 보고 자연스럽게 칭찬할 때 유용해요.",
+          "as": 45.65,
+          "ae": 48.37,
+          "blocks": [
+            {
+              "as": 45.65,
+              "ae": 48.37,
+              "en": "一看就知道您在这方面很专业。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "고기를 정말 잘 구우시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2470.9,
+          "e": 2476.72,
+          "text": "您烤肉技术真好。",
+          "ipa": "Nín kǎoròu jìshù zhēn hǎo.",
+          "pr": "닌 카오러우 지수 전 하오.",
+          "tip": "您(당신·선생님)으로 정중하게 부르며 烤肉技术真好라고 하면 기분 좋은 칭찬이 돼요.",
+          "as": 48.866,
+          "ae": 50.473,
+          "blocks": [
+            {
+              "as": 48.866,
+              "ae": 50.473,
+              "en": "您烤肉技术真好。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직원분 추천대로 와사비를 곁들여 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2473.38,
+          "e": 2481.2,
+          "text": "我照着他的推荐，配着芥末一起吃。",
+          "ipa": "Wǒ zhàozhe tā de tuījiàn, pèizhe jièmò yīqǐ chī.",
+          "pr": "워 자오저 타 더 투이지엔, 페이저 지에모 이치 츠.",
+          "tip": "照着~的推荐(~의 추천을 따라서)과 配着~(…을 곁들여)를 함께 익히면 먹방 묘사가 쉬워져요.",
+          "as": 50.978,
+          "ae": 54.048,
+          "blocks": [
+            {
+              "as": 50.988,
+              "ae": 52.29,
+              "en": "我照着他的推荐，"
+            },
+            {
+              "as": 52.485,
+              "ae": 54.008,
+              "en": "配着芥末一起吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에 있으면 한식이 정말 그리워지는데 여긴 진짜 본토 맛이에요. 자, 먹어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2480.5,
+          "e": 2487.31,
+          "text": "在美国的时候真的很想念韩国菜，这家太正宗了。我开动啦。",
+          "ipa": "Zài Měiguó de shíhou zhēn de hěn xiǎngniàn Hánguócài, zhè jiā tài zhèngzōng le. Wǒ kāidòng la.",
+          "pr": "자이 메이구어 더 스허우 전 더 헌 시앙니엔 한구어차이, 저 지아 타이 정종 러. 워 카이동 라.",
+          "tip": "正宗(zhèngzōng)은 '본토 맛 그대로 정통이다', 开动啦(카이동 라)는 '잘 먹겠습니다'라는 뜻이에요.",
+          "as": 54.53,
+          "ae": 60.337,
+          "blocks": [
+            {
+              "as": 54.54,
+              "ae": 56.073,
+              "en": "在美国的时候真的"
+            },
+            {
+              "as": 56.074,
+              "ae": 57.28,
+              "en": "很想念韩国菜，"
+            },
+            {
+              "as": 57.487,
+              "ae": 58.805,
+              "en": "这家太正宗了。"
+            },
+            {
+              "as": 59.287,
+              "ae": 60.297,
+              "en": "我开动啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 최애예요. 불판 위에서 어떻게 구워야 하는지 진짜 제대로 아시네요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2486.61,
+          "e": 2492.0,
+          "text": "我的最爱。他在烤盘上真是太在行了。",
+          "ipa": "Wǒ de zuì'ài. Tā zài kǎopán shàng zhēn shì tài zàiháng le.",
+          "pr": "워 더 쭈이아이. 타 자이 카오판 상 전 스 타이 자이항 러.",
+          "tip": "在行(zàiháng)은 '어떤 일에 능숙하고 전문가답다'는 뜻이라 고기 굽는 실력을 칭찬할 때 좋아요.",
+          "as": 60.842,
+          "ae": 64.737,
+          "blocks": [
+            {
+              "as": 60.852,
+              "ae": 61.779,
+              "en": "我的最爱。"
+            },
+            {
+              "as": 62.274,
+              "ae": 64.697,
+              "en": "他在烤盘上真是太在行了。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그것만큼은 확실히 말씀드릴 수 있어요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2491.3,
+          "e": 2494.2,
+          "text": "这一点我可以非常肯定地告诉大家。",
+          "ipa": "Zhè yìdiǎn wǒ kěyǐ fēicháng kěndìng de gàosu dàjiā.",
+          "pr": "쩌 이디엔 워 커이 페이창 컨딩 더 까오수 따지아",
+          "tip": "「这一点我可以肯定」은 '이 점만은 내가 확신할 수 있어'라고 강조할 때 유용한 표현이에요.",
+          "as": 65.234,
+          "ae": 68.066,
+          "blocks": [
+            {
+              "as": 65.244,
+              "ae": 66.74,
+              "en": "这一点我可以非常"
+            },
+            {
+              "as": 66.741,
+              "ae": 68.026,
+              "en": "肯定地告诉大家。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 와사비 살짝이랑 소금 살짝 곁들이니까 진짜 완벽해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2493.5,
+          "e": 2497.64,
+          "text": "哇，配一点点芥末和一点点盐简直完美。",
+          "ipa": "Wa, pèi yìdiǎndiǎn jièmo hé yìdiǎndiǎn yán jiǎnzhí wánměi.",
+          "pr": "와 페이 이디엔디엔 지에모 허 이디엔디엔 옌 지엔즈 완메이",
+          "tip": "「配一点点~简直完美」는 '~를 조금 곁들이니 정말 완벽하다'며 감탄할 때 쓰기 좋아요.",
+          "as": 68.57,
+          "ae": 72.64,
+          "blocks": [
+            {
+              "as": 68.58,
+              "ae": 70.676,
+              "en": "哇，配一点点芥末和"
+            },
+            {
+              "as": 70.677,
+              "ae": 72.6,
+              "en": "一点点盐简直完美。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제주도에서 처음 고기 먹었을 때랑 차이를 전혀 모르겠어요. 진짜 대박이에요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2496.94,
+          "e": 2504.4,
+          "text": "跟我第一次在济州岛吃烤肉的时候简直一模一样，完全吃不出差别，太赞了。",
+          "ipa": "Gēn wǒ dì-yī cì zài Jìzhōudǎo chī kǎoròu de shíhou jiǎnzhí yìmúyíyàng, wánquán chībùchū chābié, tài zàn le.",
+          "pr": "껀 워 디이츠 짜이 지저우다오 츠 카오러우 더 스허우 지엔즈 이무이양 완취엔 츠부추 차비에 타이 짠 러",
+          "tip": "「吃不出差别」는 '먹어봐도 차이를 못 느끼겠다'는 표현으로, 본토 맛을 칭찬할 때 좋아요.",
+          "as": 73.154,
+          "ae": 79.686,
+          "blocks": [
+            {
+              "as": 73.164,
+              "ae": 75.091,
+              "en": "跟我第一次在济州岛吃烤"
+            },
+            {
+              "as": 75.091,
+              "ae": 77.066,
+              "en": "肉的时候简直一模一样，"
+            },
+            {
+              "as": 77.311,
+              "ae": 79.647,
+              "en": "完全吃不出差别，太赞了。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짠! 한국 고깃집에서 영어 표현 좀 배워볼까요?",
+          "vid": "QzhAnx1odzs",
+          "s": 2503.74,
+          "e": 2508.99,
+          "text": "干杯！我们来在韩国烤肉店学点英语吧。",
+          "ipa": "Gānbēi! Wǒmen lái zài Hánguó kǎoròudiàn xué diǎn Yīngyǔ ba.",
+          "pr": "깐베이 워먼 라이 짜이 한궈 카오러우디엔 쉬에 디엔 잉위 바",
+          "tip": "「学点~吧」는 '~를 좀 배워보자'라는 가벼운 제안으로, 시청자에게 말 걸 때 자연스러워요.",
+          "as": 80.186,
+          "ae": 84.006,
+          "blocks": [
+            {
+              "as": 80.196,
+              "ae": 82.367,
+              "en": "干杯！我们来在韩国"
+            },
+            {
+              "as": 82.368,
+              "ae": 83.966,
+              "en": "烤肉店学点英语吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "계란찜은 영어로 에그 수플레(egg soufflé)예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2508.29,
+          "e": 2512.42,
+          "text": "韩式蒸鸡蛋用英语说是 egg soufflé。",
+          "ipa": "Hánshì zhēng jīdàn yòng Yīngyǔ shuō shì egg soufflé.",
+          "pr": "한스 정 지단 용 잉위 숴 스 에그 수플레",
+          "tip": "「用英语说是~」는 '영어로 말하면 ~이다'라는 뜻으로 메뉴 이름을 풀어서 설명할 때 써요.",
+          "as": 84.506,
+          "ae": 87.776,
+          "blocks": [
+            {
+              "as": 84.516,
+              "ae": 86.795,
+              "en": "韩式蒸鸡蛋用英语说是"
+            },
+            {
+              "as": 86.813,
+              "ae": 87.736,
+              "en": "egg soufflé。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "쌈은 상추 랩(lettuce wrap)이고요, 김치는 그냥 김치예요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2511.72,
+          "e": 2517.14,
+          "text": "菜包肉就是生菜卷，泡菜还是叫 kimchi。",
+          "ipa": "Càibāoròu jiùshì shēngcàijuǎn, pàocài háishì jiào kimchi.",
+          "pr": "차이바오러우 지우스 성차이쥐엔 파오차이 하이스 지아오 김치",
+          "tip": "「就是~」는 '바로 ~이다', 「还是叫~」는 '여전히 ~라고 부른다'는 뜻으로 대비하기 좋아요.",
+          "as": 88.298,
+          "ae": 92.043,
+          "blocks": [
+            {
+              "as": 88.308,
+              "ae": 90.11,
+              "en": "菜包肉就是生菜卷，"
+            },
+            {
+              "as": 90.293,
+              "ae": 92.003,
+              "en": "泡菜还是叫 kimchi。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "전 이렇게 손으로 집어 먹는 게 너무 좋아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2516.44,
+          "e": 2518.42,
+          "text": "我就喜欢这样直接用手拿着吃。",
+          "ipa": "Wǒ jiù xǐhuan zhèyàng zhíjiē yòng shǒu názhe chī.",
+          "pr": "워 지우 시환 저양 즈지에 용 서우 나저 츠",
+          "tip": "「用手拿着吃」는 '손으로 집어 먹다'라는 뜻으로, 도구 없이 먹는 편안한 느낌을 살려줘요.",
+          "as": 92.546,
+          "ae": 95.291,
+          "blocks": [
+            {
+              "as": 92.546,
+              "ae": 95.291,
+              "en": "我就喜欢这样直接用手拿着吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "돌돌 말아서 입안 가득 한 입에 쏙 넣는 거죠.",
+          "vid": "QzhAnx1odzs",
+          "s": 2517.72,
+          "e": 2522.87,
+          "text": "卷起来然后一口塞进嘴里。",
+          "ipa": "Juǎn qǐlái ránhòu yì kǒu sāijìn zuǐli.",
+          "pr": "쥐엔 치라이 란허우 이 커우 싸이진 쭈이리",
+          "tip": "「一口塞进嘴里」는 '한 입에 입안으로 쏙 밀어 넣다'라는 뜻으로 쌈 먹는 동작을 생생히 표현해요.",
+          "as": 95.786,
+          "ae": 98.256,
+          "blocks": [
+            {
+              "as": 95.786,
+              "ae": 98.256,
+              "en": "卷起来然后一口塞进嘴里。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 한국의 술게임 시간이에요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2522.17,
+          "e": 2527.37,
+          "text": "接下来是韩国酒桌游戏时间！",
+          "ipa": "Jiēxiàlái shì Hánguó jiǔzhuō yóuxì shíjiān!",
+          "pr": "지에시아라이 스 한궈 지우줘 여우시 스지엔",
+          "tip": "「酒桌游戏」는 '술자리 게임'을 뜻하며 「接下来是~」로 자연스럽게 코너를 전환할 수 있어요.",
+          "as": 98.762,
+          "ae": 101.332,
+          "blocks": [
+            {
+              "as": 98.762,
+              "ae": 101.332,
+              "en": "接下来是韩国酒桌游戏时间！"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "근데 저 이 게임 진짜 못하거든요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2526.67,
+          "e": 2529.25,
+          "text": "不过我玩这个游戏真的超菜的。",
+          "ipa": "Búguò wǒ wán zhège yóuxì zhēnde chāo cài de.",
+          "pr": "부궈 워 완 저거 여우시 전더 차오 차이 더",
+          "tip": "「超菜」는 젊은 층이 '게임을 엄청 못한다(허접하다)'고 자조적으로 말할 때 즐겨 쓰는 구어체예요.",
+          "as": 101.858,
+          "ae": 104.728,
+          "blocks": [
+            {
+              "as": 101.858,
+              "ae": 104.728,
+              "en": "不过我玩这个游戏真的超菜的。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 손가락 튕기는 걸 진짜 못해요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2528.55,
+          "e": 2534.96,
+          "text": "我真的超不会弹手指的。",
+          "ipa": "Wǒ zhēnde chāo bú huì tán shǒuzhǐ de.",
+          "pr": "워 전더 차오 부후이 탄 서우즈 더",
+          "tip": "「弹手指」는 '손가락을 튕기다', 「超不会~」는 '~를 정말 못한다'는 구어체 표현이에요.",
+          "as": 105.242,
+          "ae": 107.174,
+          "blocks": [
+            {
+              "as": 105.242,
+              "ae": 107.174,
+              "en": "我真的超不会弹手指的。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오, 방금 거 꽤 괜찮았어요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2531.3,
+          "e": 2535.33,
+          "text": "哇，刚才那一下很不错哦。",
+          "ipa": "Wa, gāngcái nà yíxià hěn búcuò o.",
+          "pr": "와 깡차이 나 이시아 헌 부추오 오",
+          "tip": "「刚才那一下」는 '방금 그 한 번(한 수)'이라는 뜻으로 순간적인 동작을 칭찬할 때 쓰기 좋아요.",
+          "as": 107.666,
+          "ae": 109.861,
+          "blocks": [
+            {
+              "as": 107.666,
+              "ae": 109.861,
+              "en": "哇，刚才那一下很不错哦。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이번엔 제 모든 힘을 다 쏟아부어 볼게요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2534.63,
+          "e": 2540.96,
+          "text": "这一把我要使出浑身解数了。",
+          "ipa": "Zhè yì bǎ wǒ yào shǐchū húnshēn-xièshù le.",
+          "pr": "저 이바 워 야오 스추 훈선시에수 러",
+          "tip": "「使出浑身解数」는 '온 힘을 다하다'라는 사자성어로, 게임에 진심인 모습을 재밌게 표현해요.",
+          "as": 110.354,
+          "ae": 112.886,
+          "blocks": [
+            {
+              "as": 110.354,
+              "ae": 112.886,
+              "en": "这一把我要使出浑身解数了。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 생각엔 남편이 이번에 저 좀 봐준 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2537.94,
+          "e": 2542.95,
+          "text": "我觉得我老公这次肯定是放水了。",
+          "ipa": "Wǒ juéde wǒ lǎogōng zhè cì kěndìng shì fàngshuǐ le.",
+          "pr": "워 쥐에더 워 라오공 저 츠 컨딩 스 팡수이 러",
+          "tip": "「放水」는 원래 물을 빼다란 뜻이지만 게임이나 시합에서 '일부러 봐주다'라는 의미로 자주 써요.",
+          "as": 113.378,
+          "ae": 116.285,
+          "blocks": [
+            {
+              "as": 113.388,
+              "ae": 115.014,
+              "en": "我觉得我老公这次"
+            },
+            {
+              "as": 115.017,
+              "ae": 116.246,
+              "en": "肯定是放水了。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그냥 술 마실 핑계가 필요했던 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2542.24,
+          "e": 2546.26,
+          "text": "我看他就是想找个借口喝酒而已。",
+          "ipa": "Wǒ kàn tā jiùshì xiǎng zhǎo ge jièkǒu hējiǔ éryǐ.",
+          "pr": "워 칸 타 지우스 시앙 자오 거 지에커우 허지우 얼이",
+          "tip": "「找个借口~而已」는 '그저 ~할 핑계를 찾았을 뿐이다'라는 뜻으로 장난스럽게 넘길 때 좋아요.",
+          "as": 116.786,
+          "ae": 119.594,
+          "blocks": [
+            {
+              "as": 116.796,
+              "ae": 118.086,
+              "en": "我看他就是想找"
+            },
+            {
+              "as": 118.086,
+              "ae": 119.553,
+              "en": "个借口喝酒而已。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "딸기 파이가 곁들여진 딸기 아이스크림 나왔습니다.",
+          "vid": "QzhAnx1odzs",
+          "s": 2545.56,
+          "e": 2549.52,
+          "text": "这是搭配草莓派的草莓冰淇淋。",
+          "ipa": "Zhè shì dāpèi cǎoméipài de cǎoméi bīngqílín.",
+          "pr": "저 스 다페이 차오메이파이 더 차오메이 빙치린",
+          "tip": "「搭配~的…」는 '~가 곁들여진 …'이라는 뜻으로 식당에서 메뉴를 안내하거나 소개할 때 자주 써요.",
+          "as": 120.098,
+          "ae": 122.893,
+          "blocks": [
+            {
+              "as": 120.098,
+              "ae": 122.893,
+              "en": "这是搭配草莓派的草莓冰淇淋。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 최고예요. 정말 감사합니다!",
+          "vid": "QzhAnx1odzs",
+          "s": 2548.82,
+          "e": 2550.78,
+          "text": "太棒了，非常感谢！",
+          "ipa": "Tài bàng le, fēicháng gǎnxiè!",
+          "pr": "타이 방 러 페이창 간시에",
+          "tip": "「太棒了，非常感谢」는 서비스나 음식을 받았을 때 반갑고 정중하게 고마움을 전하는 표현이에요.",
+          "as": 123.386,
+          "ae": 125.293,
+          "blocks": [
+            {
+              "as": 123.386,
+              "ae": 125.293,
+              "en": "太棒了，非常感谢！"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "서울에 있는 고깃집에서는 아이스크림을 먹어본 적이 없는 것 같아요.",
+          "vid": "QzhAnx1odzs",
+          "s": 2550.08,
+          "e": 2557.6,
+          "text": "我好像从来没在首尔的烤肉店吃过冰淇淋呢。",
+          "ipa": "Wǒ hǎoxiàng cónglái méi zài Shǒu'ěr de kǎoròudiàn chīguo bīngqílín ne.",
+          "pr": "워 하오시앙 총라이 메이 짜이 서우얼 더 카오러우디엔 츠궈 빙치린 너",
+          "tip": "「从来没~过」는 '여태껏 ~해 본 적이 없다'는 뜻으로 새로운 경험을 비교할 때 아주 유용해요.",
+          "as": 125.81,
+          "ae": 129.505,
+          "blocks": [
+            {
+              "as": 125.82,
+              "ae": 127.503,
+              "en": "我好像从来没在首尔的"
+            },
+            {
+              "as": 127.504,
+              "ae": 129.465,
+              "en": "烤肉店吃过冰淇淋呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한국인 여러분, 한국 바비큐 정말 사랑하지만 디저트 아이스크림도 어서 도입해야 해요!",
+          "vid": "QzhAnx1odzs",
+          "s": 2554.42,
+          "e": 2560.96,
+          "text": "韩国的朋友们，我超爱你们的烤肉，但这点你们真的得安排上。",
+          "ipa": "Hánguó de péngyoumen, wǒ chāo ài nǐmen de kǎoròu, dàn zhè diǎn nǐmen zhēnde děi ānpái shàng.",
+          "pr": "한궈 더 펑여우먼 워 차오 아이 니먼 더 카오러우 단 저 디엔 니먼 전더 데이 안파이 상",
+          "tip": "「安排上」는 '바로 도입하다 / 준비해서 올리다'라는 뜻의 최신 구어체로 유쾌하게 추천할 때 써요.",
+          "as": 130.01,
+          "ae": 135.38,
+          "blocks": [
+            {
+              "as": 130.02,
+              "ae": 131.235,
+              "en": "韩国的朋友们，"
+            },
+            {
+              "as": 131.393,
+              "ae": 132.798,
+              "en": "我超爱你们的烤肉，"
+            },
+            {
+              "as": 133.08,
+              "ae": 135.34,
+              "en": "但这点你们真的得安排上。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 센스 있는 마무리네요. 여러분 좋은 아침이에요! 오늘 날씨가 정말...",
+          "vid": "QzhAnx1odzs",
+          "s": 2560.26,
+          "e": 2565.6,
+          "text": "这个小细节真的很加分。大家早上好！今天真是太……",
+          "ipa": "Zhège xiǎo xìjié zhēnde hěn jiāfēn. Dàjiā zǎoshang hǎo! Jīntiān zhēnshì tài...",
+          "pr": "저거 시아오 시지에 전더 헌 지아펀 따지아 자오상 하오 진티엔 전스 타이",
+          "tip": "「很加分」은 '점수를 크게 따다 / 플러스 요인이 되다'라는 뜻으로 센스 있는 포인트를 칭찬해요.",
+          "as": 135.89,
+          "ae": 141.435,
+          "blocks": [
+            {
+              "as": 135.9,
+              "ae": 138.09,
+              "en": "这个小细节真的很加分。"
+            },
+            {
+              "as": 138.572,
+              "ae": 139.715,
+              "en": "大家早上好！"
+            },
+            {
+              "as": 140.197,
+              "ae": 141.395,
+              "en": "今天真是太……"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
