@@ -747,7 +747,15 @@
   }
 
   // --- Free Gemini API (Client-only localStorage key, 0 auto-billing) ---
-  function getGeminiKey() { return (get('lb_gemini_key', '') || '').trim(); }
+  let cachedModels = null;
+
+  function cleanApiKey(raw) {
+    const s = (raw || '').trim();
+    const m = s.match(/AIza[0-9A-Za-z_-]{30,}/);
+    return m ? m[0] : s.replace(/^["'\s]+|["'\s]+$/g, '');
+  }
+
+  function getGeminiKey() { return cleanApiKey(get('lb_gemini_key', '')); }
 
   function updateAiBadges() {
     const has = !!getGeminiKey();
@@ -775,66 +783,117 @@
   };
   $('aiClearBtn').onclick = () => {
     put('lb_gemini_key', '');
+    cachedModels = null;
     $('aiKeyInput').value = '';
     updateAiBadges();
     $('aiModalMsg').style.color = 'var(--mut)';
     $('aiModalMsg').textContent = '저장된 API 키를 삭제했습니다.';
   };
 
+  async function discoverGeminiModels(key) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(key)}`);
+    if (!res.ok) {
+      let detail = '';
+      try {
+        const ej = await res.json();
+        detail = (ej && ej.error && ej.error.message) || '';
+      } catch {}
+      const err = new Error(res.status === 429 ? 'QUOTA_LIMIT' : `KEY_ERR_${res.status}`);
+      err.detail = detail;
+      throw err;
+    }
+    const data = await res.json();
+    const all = (data.models || [])
+      .filter(m => (m.supportedGenerationMethods || []).includes('generateContent'))
+      .map(m => (m.name || '').replace(/^models\//, ''))
+      .filter(n => n && /gemini/i.test(n) && !/tts|image|imagen|embedding|vision|audio|robotics|computer-use|learnlm|aqa|veo/i.test(n));
+
+    const flash = all.filter(n => /flash/i.test(n)).sort((a, b) => {
+      const score = x => (x.includes('flash-lite') ? 1 : 0) + (x.includes('exp') ? 2 : 0) - (x.includes('latest') ? 1 : 0);
+      return score(a) - score(b);
+    });
+    const rest = all.filter(n => !/flash/i.test(n));
+    const list = [...flash, ...rest];
+    return list.length ? list.slice(0, 5) : ['gemini-flash-latest', 'gemini-2.5-flash', 'gemini-pro-latest'];
+  }
+
   async function callGeminiJSON(promptText, customKey) {
-    const key = (customKey != null ? customKey : getGeminiKey()).trim();
+    const key = cleanApiKey(customKey != null ? customKey : getGeminiKey());
     if (!key) throw new Error('NO_KEY');
-    const models = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+    const models = (!customKey && cachedModels && cachedModels.length)
+      ? cachedModels
+      : await discoverGeminiModels(key);
+    if (!customKey) cachedModels = models;
+
     let lastStatus = 0;
+    let lastDetail = '';
     for (const m of models) {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(key)}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           contents: [{ parts: [{ text: promptText }] }],
-          generationConfig: { responseMimeType: 'application/json', temperature: 0.35 }
+          generationConfig: { temperature: 0.35 }
         })
       });
       lastStatus = res.status;
       if (res.status === 404 || res.status === 429 || res.status === 503) continue;
-      if (res.status === 400 || res.status === 403) throw new Error('INVALID_KEY');
-      if (!res.ok) throw new Error(`HTTP_${res.status}`);
+      if (!res.ok) {
+        try { const ej = await res.json(); lastDetail = (ej && ej.error && ej.error.message) || ''; } catch {}
+        const err = new Error(`HTTP_${res.status}`);
+        err.detail = lastDetail;
+        throw err;
+      }
       const data = await res.json();
-      const raw = (((data.candidates || [])[0] || {}).content || {}).parts?.[0]?.text || '';
-      const cleaned = raw.replace(/^```json\s*|\s*```$/g, '').trim();
-      return JSON.parse(cleaned);
+      const parts = (((data.candidates || [])[0] || {}).content || {}).parts || [];
+      const raw = parts.map(p => p.text || '').join('\n').trim();
+      const jsonMatch = raw.match(/\{[\s\S]*\}/);
+      return JSON.parse(jsonMatch ? jsonMatch[0] : raw);
     }
     if (lastStatus === 429) throw new Error('QUOTA_LIMIT');
-    throw new Error(`HTTP_${lastStatus}`);
+    const err = new Error(`HTTP_${lastStatus}`);
+    err.detail = lastDetail;
+    throw err;
   }
 
   $('aiSaveBtn').onclick = async () => {
-    const k = $('aiKeyInput').value.trim();
+    const rawVal = $('aiKeyInput').value;
+    const k = cleanApiKey(rawVal);
     if (!k) {
       $('aiModalMsg').style.color = '#d9534f';
       $('aiModalMsg').textContent = 'AIza... 로 시작하는 무료 API 키를 입력해 주세요.';
       return;
     }
+    if (!k.startsWith('AIza') || k.length < 35) {
+      $('aiModalMsg').style.color = '#d9534f';
+      $('aiModalMsg').textContent = `형식 오류 (현재 ${k.length}자): '키 보기'를 눌러 AIza로 시작하는 39자리 전체 키인지 확인해 주세요. (표의 ... 줄임표가 복사되었을 수 있습니다)`;
+      return;
+    }
+    $('aiKeyInput').value = k;
     $('aiModalMsg').style.color = 'var(--ac)';
     $('aiModalMsg').textContent = '연결 확인 중…';
     try {
-      await callGeminiJSON('Return JSON {"ok":true}', k);
+      const models = await discoverGeminiModels(k);
+      cachedModels = models;
       put('lb_gemini_key', k);
       updateAiBadges();
       $('aiModalMsg').style.color = 'var(--ok)';
-      $('aiModalMsg').textContent = '✓ 무료 Gemini API 연결 성공! (자동 과금 없음)';
+      $('aiModalMsg').textContent = `✓ 무료 Gemini API 연결 성공! (${models[0]})`;
       const cb = pendingAiAction;
       pendingAiAction = null;
       setTimeout(() => {
         $('aiModal').hidden = true;
         if (cb) cb();
-      }, 550);
+      }, 600);
     } catch (err) {
       $('aiModalMsg').style.color = '#d9534f';
-      $('aiModalMsg').textContent = err.message === 'QUOTA_LIMIT'
-        ? '키는 유효하지만 현재 분당/일일 무료 한도가 찼습니다. 그래도 저장해 둘게요!'
-        : 'API 키를 확인해 주세요. (Google AI Studio에서 복사한 AIza... 키인지 확인)';
-      if (err.message === 'QUOTA_LIMIT') { put('lb_gemini_key', k); updateAiBadges(); }
+      if (err.message === 'QUOTA_LIMIT') {
+        put('lb_gemini_key', k);
+        updateAiBadges();
+        $('aiModalMsg').textContent = '키는 유효하지만 현재 분당 무료 한도가 찼습니다. 키는 정상 저장되었습니다!';
+      } else {
+        $('aiModalMsg').textContent = `연결 실패: ${err.detail || err.message} ('키 보기'로 앞뒤 오타나 Google AI Studio의 키 활성 상태를 확인해 주세요)`;
+      }
     }
   };
   updateAiBadges();
