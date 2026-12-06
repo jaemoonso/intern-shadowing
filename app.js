@@ -140,10 +140,41 @@
     if (pollId) { clearInterval(pollId); pollId = null; }
   }
 
+  const isSceneGapMode = () => mode === 'scene' && !sceneAuto && (loopMode !== 'off' || ab.length === 2);
+
+  function syncSceneSecUI() {
+    const gapMode = isSceneGapMode();
+    if ($('sceneBarLbl')) $('sceneBarLbl').textContent = gapMode ? '쉬는 시간' : '뒤로 감기';
+    if ($('rew')) $('rew').textContent = gapMode ? `⏱ ${sec}초` : `↺ ${sec}초`;
+    document.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === sec)));
+  }
+
   function clearPauseWait() {
     if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
     if (pauseAnimId) { cancelAnimationFrame(pauseAnimId); pauseAnimId = null; }
     $('dbFill').style.width = '0%';
+    syncSceneSecUI();
+  }
+
+  function scheduleSceneRepeat(startSec, endSec, highlightIdx) {
+    au.pause();
+    stopPoll();
+    clearPauseWait();
+    const waitMs = Math.max(200, (sec || 3) * 1000);
+    setPlayUI(true);
+    const started = performance.now();
+    const tickRest = ts => {
+      const rem = Math.max(1, Math.ceil((waitMs - (ts - started)) / 1000));
+      $('rew').textContent = `⏱ ${rem}초…`;
+      if (ts - started < waitMs && pauseTimer) pauseAnimId = requestAnimationFrame(tickRest);
+    };
+    pauseTimer = setTimeout(() => {
+      pauseTimer = null;
+      syncSceneSecUI();
+      if (highlightIdx >= 0) highlightActive(highlightIdx, -1, true);
+      playAudioSegment(startSec, endSec, baseRate);
+    }, waitMs);
+    pauseAnimId = requestAnimationFrame(tickRest);
   }
 
   function stopAllTimers() {
@@ -446,9 +477,12 @@
       return;
     }
 
-    // Standard 'scene' continuous mode
-    if (loopMode === 'one' && ab.length < 2 && now >= 0 && lines[now] && t >= lines[now].ae - 0.02) {
-      playAudioSegment(lines[now].as, lines[now].ae, baseRate);
+    // Standard 'scene' mode: 1-sentence repeat with rest gap (sec)
+    if (loopMode === 'one' && ab.length < 2) {
+      if (now < 0) highlightActive(Math.max(0, findLineAt(t)), -1, false);
+      if (now >= 0 && lines[now] && t >= lines[now].ae - 0.02) {
+        scheduleSceneRepeat(lines[now].as, lines[now].ae, now);
+      }
       return;
     }
 
@@ -457,7 +491,7 @@
     put(`lb_pos_${scene.id}_${lang}`, t.toFixed(1));
 
     if (ab.length === 2 && t >= lines[ab[1]].ae - 0.02) {
-      playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
+      scheduleSceneRepeat(lines[ab[0]].as, lines[ab[1]].ae, ab[0]);
     }
   }
 
@@ -503,11 +537,11 @@
       return;
     }
     if (ab.length === 2) {
-      playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
+      scheduleSceneRepeat(lines[ab[0]].as, lines[ab[1]].ae, ab[0]);
     } else if (loopMode === 'one' && now >= 0 && lines[now]) {
-      playAudioSegment(lines[now].as, lines[now].ae, baseRate);
+      scheduleSceneRepeat(lines[now].as, lines[now].ae, now);
     } else if (loopMode === 'all') {
-      playAudioSegment(0, au.duration || 9999, baseRate);
+      scheduleSceneRepeat(0, au.duration || 9999, 0);
     } else {
       setPlayUI(false);
       put(`lb_pos_${scene.id}_${lang}`, 0);
@@ -661,6 +695,7 @@
     $('abt').textContent = ab.length === 2
       ? `★ 문장 ${ab[0] + 1}~${ab[1] + 1} 구간 반복 중`
       : '★ 반복할 끝 문장의 별을 누르세요';
+    syncSceneSecUI();
   }
 
   function clearAB() {
@@ -693,6 +728,7 @@
     $('barShadow').hidden = mode !== 'shadow';
 
     $('sceneAuto').setAttribute('aria-pressed', String(sceneAuto));
+    syncSceneSecUI();
     document.querySelectorAll('[data-p]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.p === preset)));
     $('slowToggle').setAttribute('aria-pressed', String(slowConfirm));
     document.querySelectorAll('[data-bg]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.bg === blockGap)));
@@ -887,6 +923,14 @@
         }
         return;
       }
+      if (loopMode === 'one' && ab.length < 2 && lines.length) {
+        const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
+        highlightActive(curIdx, -1, true);
+        const curLn = lines[curIdx];
+        const resumeMid = au.currentTime > curLn.as + 0.05 && au.currentTime < curLn.ae - 0.08;
+        playAudioSegment(resumeMid ? au.currentTime : curLn.as, curLn.ae, baseRate);
+        return;
+      }
       au.playbackRate = au.defaultPlaybackRate = baseRate;
       au.play().catch(() => {});
     } else {
@@ -931,10 +975,13 @@
   $('rew').onclick = () => {
     if (!scene) return;
     if (mode !== 'scene' || singleBlockTarget) { startDrillStep(stepIdx, true); return; }
-    if (sceneAuto && lines.length) {
+    if ((sceneAuto || isSceneGapMode()) && lines.length) {
       const idx = Math.max(0, now);
       highlightActive(idx, -1, true);
-      playAudioSegment(lines[idx].as, lines[idx].ae, baseRate);
+      const endSec = (sceneAuto || (loopMode === 'one' && ab.length < 2))
+        ? lines[idx].ae
+        : (ab.length === 2 ? lines[ab[1]].ae : (au.duration || 9999));
+      playAudioSegment(lines[idx].as, endSec, baseRate);
       return;
     }
     au.currentTime = Math.max(0, au.currentTime - sec);
@@ -946,11 +993,15 @@
     b.textContent = loopMode === 'all' ? '전체 ↻' : (loopMode === 'one' ? '1문장 ↻' : '반복');
     b.setAttribute('aria-pressed', String(loopMode !== 'off'));
     put('lb_loop', loopMode);
+    syncSceneSecUI();
   }
   $('loop').onclick = () => {
     loopMode = loopMode === 'off' ? 'all' : (loopMode === 'all' ? 'one' : 'off');
     renderLoopBtn();
-    if (mode !== 'scene' && !singleBlockTarget && lines.length) {
+    if (mode === 'scene' && pauseTimer && loopMode === 'off') {
+      clearPauseWait();
+      setPlayUI(false);
+    } else if (mode !== 'scene' && !singleBlockTarget && lines.length) {
       const wasActive = !au.paused || !!pauseTimer;
       resetDrillForCurrentLine(wasActive);
     }
@@ -1016,8 +1067,7 @@
   function pickSec(v) {
     sec = v;
     put('lb_sec', v);
-    $('rew').textContent = `↺ ${v}초`;
-    document.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === v)));
+    syncSceneSecUI();
   }
   document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => pickSec(+b.dataset.s));
   pickSec(sec);
@@ -1025,6 +1075,11 @@
   $('sceneAuto').onclick = () => {
     sceneAuto = !sceneAuto;
     sceneHeld = false;
+    if (sceneAuto && pauseTimer) {
+      clearPauseWait();
+      sceneHeld = true;
+      setPlayUI(false);
+    }
     applyOpts();
     if (!au.paused && mode === 'scene' && !singleBlockTarget && now >= 0 && lines[now]) {
       activeStepEnd = sceneAuto ? lines[now].ae : (au.duration || 9999);
