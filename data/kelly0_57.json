@@ -1,0 +1,3442 @@
+{
+  "id": "kelly0_57",
+  "series": "kelly0",
+  "part": "kelly0_p25",
+  "title": "병원 영어 (2/3)",
+  "desc": "병원에서 눈 염증 원인과 약 복용법, 퇴원 안내를 듣는 캘리의 진료 마무리 장면입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly0_57_en.mp3",
+      "audioDuration": 148.9,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "알레르기 때문일 수도 있고, 눈에 들어간 세균 때문일 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12110.88,
+          "e": 12117.6,
+          "text": "It can be due to either like an allergy or bacteria that can get in your eye.",
+          "ipa": "/ɪt kən bi du tə ˈiðər laɪk ən ˈælərdʒi ɔr bækˈtɪriə ðæt kən ɡɛt ɪn jʊr aɪ/",
+          "pr": "잇 캔 비 듀 러 이더 라익 언 앨러지 오어 백티리어 댓 캔 게린 여 아이.",
+          "tip": "'due to ~'는 '~ 때문이다'라는 뜻이고, 'get in'은 '게린'처럼 연음돼요.",
+          "as": 0.05,
+          "ae": 3.97,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.781,
+              "en": "It can be due"
+            },
+            {
+              "as": 0.782,
+              "ae": 2.078,
+              "en": "to either like an allergy"
+            },
+            {
+              "as": 2.084,
+              "ae": 3.393,
+              "en": "or bacteria that can get"
+            },
+            {
+              "as": 3.394,
+              "ae": 3.93,
+              "en": "in your eye."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "특히 환경이 바뀌면서 장작 난로나 접촉한 무언가에 약간의 과민 반응이 생겼을 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12115.14,
+          "e": 12126.56,
+          "text": "Uh, especially with the change of environment, you know, maybe you have a little intolerance to the wood stove or whatever you came into contact with.",
+          "ipa": "/ʌ ɪˈspɛʃəli wɪð ðə tʃeɪndʒ əv ɪnˈvaɪrənmənt jə noʊ ˈmeɪbi ju hæv ə ˈlɪɾəl ɪnˈtɑlərəns tə ðə wʊd stoʊv ɔr wʌˈtɛvər ju keɪm ˈɪntə ˈkɑntækt wɪð/",
+          "pr": "어, 이스페셜리 윗 더 체인저브 인바이런먼트, 유 노우, 메이비 유 해브 어 리를 인탈러런스 터 더 우드 스토우브 오어 와레버 유 케이민터 칸택트 윗.",
+          "tip": "'come into contact with ~'는 '~와 접촉하다'라는 뜻의 병원 필수 표현이에요.",
+          "as": 4.274,
+          "ae": 12.131,
+          "blocks": [
+            {
+              "as": 4.284,
+              "ae": 6.699,
+              "en": "Uh, especially with the change of environment,"
+            },
+            {
+              "as": 6.881,
+              "ae": 7.386,
+              "en": "you know,"
+            },
+            {
+              "as": 7.594,
+              "ae": 8.455,
+              "en": "maybe you have a little"
+            },
+            {
+              "as": 8.456,
+              "ae": 10.037,
+              "en": "intolerance to the wood stove"
+            },
+            {
+              "as": 10.144,
+              "ae": 11.017,
+              "en": "or whatever you came"
+            },
+            {
+              "as": 11.018,
+              "ae": 12.091,
+              "en": "into contact with."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "음, 야외 활동을 하거나 그런 것들 때문에도요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12123.38,
+          "e": 12127.48,
+          "text": "Um, being outdoors and stuff.",
+          "ipa": "/ʌm ˈbiɪŋ ˌaʊtˈdɔrz ənd stʌf/",
+          "pr": "엄, 비잉 아웃도어즈 언 스터프.",
+          "tip": "'~ and stuff'는 말끝에 붙여 '~ 같은 것들'이라며 말을 부드럽게 줄여 줘요.",
+          "as": 12.434,
+          "ae": 14.529,
+          "blocks": [
+            {
+              "as": 12.444,
+              "ae": 14.489,
+              "en": "Um, being outdoors and stuff."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그래서 제가 추천드리는 건 먹는 스테로이드인데, 약국으로 처방 넣어드릴 수 있어요, 괜찮으시죠?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12126.78,
+          "e": 12133.79,
+          "text": "So, what I would recommend is a steroid orally, which I can send in for you, okay?",
+          "ipa": "/soʊ wʌt aɪ wʊd ˌrɛkəˈmɛnd ɪz ə ˈstɛrɔɪd ˈɔrəli wɪtʃ aɪ kən sɛnd ɪn fər ju oʊˈkeɪ/",
+          "pr": "소우, 와라이 우드 레커멘드 이즈 어 스테로이드 오럴리, 윗치 아이 캔 센딘 포 유, 오케이?",
+          "tip": "'send in'은 병원에서 약국으로 처방전을 '전송하다'라는 뜻으로 아주 자주 쓰여요.",
+          "as": 14.834,
+          "ae": 19.091,
+          "blocks": [
+            {
+              "as": 14.844,
+              "ae": 17.222,
+              "en": "So, what I would recommend is a steroid orally,"
+            },
+            {
+              "as": 17.354,
+              "ae": 18.015,
+              "en": "which I can send"
+            },
+            {
+              "as": 18.016,
+              "ae": 19.051,
+              "en": "in for you, okay?"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그러니까 처음에는 좀 높은 용량으로 먹다가 점차 줄여 나가는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12133.09,
+          "e": 12136.24,
+          "text": "So, basically a higher dose in the beginning and then taper down.",
+          "ipa": "/soʊ ˈbeɪsɪkli ə ˈhaɪər doʊs ɪn ðə bɪˈɡɪnɪŋ ənd ðɛn ˈteɪpər daʊn/",
+          "pr": "소우, 베이시클리 어 하이어 도우스 인 더 비기닝 앤 덴 테이퍼 다운.",
+          "tip": "'taper down'은 약 복용량 등을 서서히 줄여 나간다는 의학·일상 동사구예요.",
+          "as": 19.394,
+          "ae": 22.877,
+          "blocks": [
+            {
+              "as": 19.404,
+              "ae": 21.112,
+              "en": "So, basically a higher dose"
+            },
+            {
+              "as": 21.113,
+              "ae": 21.797,
+              "en": "in the beginning"
+            },
+            {
+              "as": 21.803,
+              "ae": 22.837,
+              "en": "and then taper down."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋아요. 자기 전이 아니라 아침에 드셔야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12135.06,
+          "e": 12138.8,
+          "text": "Okay. Take it in the morning, not at bedtime.",
+          "ipa": "/oʊˈkeɪ teɪk ɪt ɪn ðə ˈmɔrnɪŋ nɑt æt ˈbɛdˌtaɪm/",
+          "pr": "오케이. 테이키린 더 모닝, 나랫 베드타임.",
+          "tip": "'Take it in ~'은 '테이키린'처럼 T가 연음되어 R에 가깝게 발음돼요.",
+          "as": 23.186,
+          "ae": 26.069,
+          "blocks": [
+            {
+              "as": 23.196,
+              "ae": 23.761,
+              "en": "Okay."
+            },
+            {
+              "as": 24.044,
+              "ae": 24.974,
+              "en": "Take it in the morning,"
+            },
+            {
+              "as": 25.256,
+              "ae": 26.029,
+              "en": "not at bedtime."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 음, 그리고 안약도 같이 처방해 드릴 텐데, 항생제 안약 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12137.78,
+          "e": 12145.6,
+          "text": "Okay. Um, and then an eye drop, which I'll send as well, which is like an antibiotic eye drop.",
+          "ipa": "/oʊˈkeɪ ʌm ənd ðɛn ən aɪ drɑp wɪtʃ aɪl sɛnd æz wɛl wɪtʃ ɪz laɪk ən ˌæntɪbaɪˈɑtɪk aɪ drɑp/",
+          "pr": "오케이. 엄, 앤 덴 언 아이 드랍, 윗치 아일 센드 애즈 웰, 윗치 이즈 라익 언 앤티바이아릭 아이 드랍.",
+          "tip": "'eye drop'은 '안약', 'as well'은 문장 끝에서 '역시/함께'라는 뜻이에요.",
+          "as": 26.378,
+          "ae": 31.998,
+          "blocks": [
+            {
+              "as": 26.388,
+              "ae": 26.953,
+              "en": "Okay."
+            },
+            {
+              "as": 27.236,
+              "ae": 27.641,
+              "en": "Um,"
+            },
+            {
+              "as": 27.873,
+              "ae": 28.691,
+              "en": "and then an eye drop,"
+            },
+            {
+              "as": 28.886,
+              "ae": 29.966,
+              "en": "which I'll send as well,"
+            },
+            {
+              "as": 30.148,
+              "ae": 31.434,
+              "en": "which is like an antibiotic"
+            },
+            {
+              "as": 31.435,
+              "ae": 31.958,
+              "en": "eye drop."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12143.86,
+          "e": 12147.6,
+          "text": "Thank you so much.",
+          "ipa": "/θæŋk ju soʊ mʌtʃ/",
+          "pr": "땡큐 소우 머치.",
+          "tip": "'Thank you so much.'는 격식 없이 진심을 담아 고마움을 전할 때 딱 좋아요.",
+          "as": 32.306,
+          "ae": 33.751,
+          "blocks": [
+            {
+              "as": 32.316,
+              "ae": 33.711,
+              "en": "Thank you so much."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 혹시 더 궁금하신 점 있으세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12144.9,
+          "e": 12149.92,
+          "text": "Yeah. You have any other questions?",
+          "ipa": "/jæ ju hæv ˈɛni ˈʌðər ˈkwɛstʃənz/",
+          "pr": "예. 유 해브 애니 아더 퀘스천즈?",
+          "tip": "회화에서는 'Do you have ~?'에서 'Do'를 생략하고 억양만 올려 묻기도 해요.",
+          "as": 34.178,
+          "ae": 36.198,
+          "blocks": [
+            {
+              "as": 34.188,
+              "ae": 34.59,
+              "en": "Yeah."
+            },
+            {
+              "as": 34.873,
+              "ae": 36.158,
+              "en": "You have any other questions?"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 된 것 같아요. 저 살 수는 있겠죠? 그럴 거라고 봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12146.9,
+          "e": 12151.03,
+          "text": "I think that's it. I'll live, right? I think so.",
+          "ipa": "/aɪ θɪŋk ðæts ɪt aɪl lɪv raɪt aɪ θɪŋk soʊ/",
+          "pr": "아이 띵크 댓씃. 아일 리브, 롸잇? 아이 띵크 소우.",
+          "tip": "'I'll live, right?'는 가벼운 병치레 후 '죽지는 않겠죠?'라며 던지는 농담이에요.",
+          "as": 36.506,
+          "ae": 40.376,
+          "blocks": [
+            {
+              "as": 36.516,
+              "ae": 37.718,
+              "en": "I think that's it."
+            },
+            {
+              "as": 38.001,
+              "ae": 39.031,
+              "en": "I'll live, right?"
+            },
+            {
+              "as": 39.314,
+              "ae": 40.336,
+              "en": "I think so."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "아마 내일 해는 보실 수 있을 겁니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12150.33,
+          "e": 12153.44,
+          "text": "I think you'll probably see another day.",
+          "ipa": "/aɪ θɪŋk jʊl ˈprɑbəbli si əˈnʌðər deɪ/",
+          "pr": "아이 띵크 율 프라버블리 씨 어나더 데이.",
+          "tip": "'see another day'는 '내일도 살아 숨 쉬다/무사히 넘기다'라는 위트 있는 표현이에요.",
+          "as": 40.682,
+          "ae": 42.615,
+          "blocks": [
+            {
+              "as": 40.692,
+              "ae": 41.95,
+              "en": "I think you'll probably see"
+            },
+            {
+              "as": 41.951,
+              "ae": 42.575,
+              "en": "another day."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋습니다. 혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12152.18,
+          "e": 12156.8,
+          "text": "All right. Any drug allergies?",
+          "ipa": "/ɔl raɪt ˈɛni drʌɡ ˈælərdʒiz/",
+          "pr": "어롸잇. 애니 드럭 앨러지즈?",
+          "tip": "'Any ~?'는 질문 전체를 짧게 줄여 '혹시 ~ 있나요?'라고 빠르게 물어볼 때 써요.",
+          "as": 42.914,
+          "ae": 45.084,
+          "blocks": [
+            {
+              "as": 42.924,
+              "ae": 43.539,
+              "en": "All right."
+            },
+            {
+              "as": 43.822,
+              "ae": 45.044,
+              "en": "Any drug allergies?"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨. 여기 서류 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.1,
+          "e": 12157.15,
+          "text": "No. Your papers here.",
+          "ipa": "/noʊ jʊr ˈpeɪpərz hɪr/",
+          "pr": "노우. 유어 페이퍼즈 히어.",
+          "tip": "'papers'는 병원에서 건네주는 서류나 안내문 묶음을 가볍게 가리킬 때 쓰여요.",
+          "as": 45.386,
+          "ae": 47.531,
+          "blocks": [
+            {
+              "as": 45.396,
+              "ae": 46.024,
+              "en": "No."
+            },
+            {
+              "as": 46.306,
+              "ae": 47.491,
+              "en": "Your papers here."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "자, 이건 참고하실 만한 안내 내용을 방금 출력해 드린 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.45,
+          "e": 12160.16,
+          "text": "So, this one I just printed with some information.",
+          "ipa": "/soʊ ðɪs wʌn aɪ dʒʌst ˈprɪntɪd wɪð sʌm ˌɪnfərˈmeɪʃən/",
+          "pr": "소우, 디스 완 아이 저스트 프린티드 윗 썸 인퍼메이션.",
+          "tip": "'this one I just printed'처럼 목적어를 문장 앞으로 빼서 바로 강조할 수 있어요.",
+          "as": 47.834,
+          "ae": 50.417,
+          "blocks": [
+            {
+              "as": 47.844,
+              "ae": 49.39,
+              "en": "So, this one I just printed"
+            },
+            {
+              "as": 49.391,
+              "ae": 50.377,
+              "en": "with some information."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋네요. 음, 그리고 이건 오늘 진료 요약서 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12158.9,
+          "e": 12164.96,
+          "text": "Awesome. Um, and then this is kind of the after visit summary.",
+          "ipa": "/ˈɔsəm ʌm ənd ðɛn ðɪs ɪz ˈkaɪndə ðə ˈæftər ˈvɪzɪt ˈsʌməri/",
+          "pr": "어썸. 엄, 앤 덴 디스 이즈 카이너 더 애프터 비짓 서머리.",
+          "tip": "'after visit summary'는 미국 병원에서 진료 후 주는 '진료 요약서'를 뜻해요.",
+          "as": 50.714,
+          "ae": 54.409,
+          "blocks": [
+            {
+              "as": 50.724,
+              "ae": 51.277,
+              "en": "Awesome."
+            },
+            {
+              "as": 51.559,
+              "ae": 51.977,
+              "en": "Um,"
+            },
+            {
+              "as": 52.172,
+              "ae": 53.02,
+              "en": "and then this is kind"
+            },
+            {
+              "as": 53.021,
+              "ae": 54.369,
+              "en": "of the after visit summary."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네, 완벽하네요. 좋아요, 이제 두 분 다 끝나셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12163.38,
+          "e": 12167.6,
+          "text": "Okay, perfect. All right, so you guys are all set.",
+          "ipa": "/oʊˈkeɪ ˈpɜrfɪkt ɔl raɪt soʊ ju ɡaɪz ər ɔl sɛt/",
+          "pr": "오케이, 퍼펙트. 어롸잇, 소우 유 가이즈 아 올 셋.",
+          "tip": "'You're all set.'는 계산·진료 등 모든 절차가 끝났을 때 '다 됐습니다'라는 뜻이에요.",
+          "as": 54.722,
+          "ae": 58.392,
+          "blocks": [
+            {
+              "as": 54.732,
+              "ae": 55.997,
+              "en": "Okay, perfect."
+            },
+            {
+              "as": 56.28,
+              "ae": 56.847,
+              "en": "All right,"
+            },
+            {
+              "as": 57.13,
+              "ae": 58.352,
+              "en": "so you guys are all set."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 천만에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12166.42,
+          "e": 12168.88,
+          "text": "Thank you. You're welcome.",
+          "ipa": "/θæŋk ju jʊr ˈwɛlkəm/",
+          "pr": "땡큐. 유어 웰컴.",
+          "tip": "'Thank you.'와 'You're welcome.'은 짧고 자연스럽게 호흡을 맞춰 주고받는 기본 인사예요.",
+          "as": 58.706,
+          "ae": 60.739,
+          "blocks": [
+            {
+              "as": 58.716,
+              "ae": 59.037,
+              "en": "Thank you."
+            },
+            {
+              "as": 59.038,
+              "ae": 60.699,
+              "en": "You're welcome."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "얼른 나으세요. 여행 조심히 하시고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12168.18,
+          "e": 12171.76,
+          "text": "Feel better. Safe travels.",
+          "ipa": "/fil ˈbɛɾər seɪf ˈtrævəlz/",
+          "pr": "필 베러. 세이프 트래블즈.",
+          "tip": "'Feel better.'는 아픈 사람에게 '빨리 나으세요', 'Safe travels.'는 '조심히 가세요'예요.",
+          "as": 61.034,
+          "ae": 63.167,
+          "blocks": [
+            {
+              "as": 61.044,
+              "ae": 61.772,
+              "en": "Feel better."
+            },
+            {
+              "as": 62.054,
+              "ae": 63.127,
+              "en": "Safe travels."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다. 네, 별말씀을요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12170.1,
+          "e": 12173.76,
+          "text": "Thank you so much. Yeah, you're welcome.",
+          "ipa": "/θæŋk ju soʊ mʌtʃ jæ jʊr ˈwɛlkəm/",
+          "pr": "땡큐 소우 머치. 예, 유어 웰컴.",
+          "tip": "상대가 'You're welcome.' 대신 'Yeah, you're welcome.'으로 친근하게 맞장구치는 흐름이에요.",
+          "as": 63.458,
+          "ae": 66.628,
+          "blocks": [
+            {
+              "as": 63.468,
+              "ae": 64.833,
+              "en": "Thank you so much."
+            },
+            {
+              "as": 65.116,
+              "ae": 66.588,
+              "en": "Yeah, you're welcome."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비됐어요. 여기서 수술도 한대요. 네, 간단한 걸로요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12172.66,
+          "e": 12181.12,
+          "text": "Ready. They do surgery. Yeah. Quick one.",
+          "ipa": "/ˈrɛdi. ðeɪ du ˈsɜːrdʒəri. jæ. kwɪk wʌn./",
+          "pr": "레디. 데이 두 써저리. 얘. 퀵 원.",
+          "tip": "quick one은 '간단한 거, 금방 끝나는 시술'처럼 명사 반복을 피할 때 써요.",
+          "as": 66.938,
+          "ae": 70.908,
+          "blocks": [
+            {
+              "as": 66.948,
+              "ae": 67.563,
+              "en": "Ready."
+            },
+            {
+              "as": 67.846,
+              "ae": 68.951,
+              "en": "They do surgery."
+            },
+            {
+              "as": 69.233,
+              "ae": 69.801,
+              "en": "Yeah."
+            },
+            {
+              "as": 70.083,
+              "ae": 70.868,
+              "en": "Quick one."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 의사 선생님 진료를 다 보고 나왔는데, 정말 좋은 진료였어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12177.06,
+          "e": 12186.02,
+          "text": "I just finished up seeing the doctor, and it was a really great visit.",
+          "ipa": "/aɪ dʒʌst ˈfɪnɪʃt ʌp ˈsiːɪŋ ðə ˈdɑːktər, ænd ɪt wəz ə ˈrɪli ɡreɪt ˈvɪzɪt./",
+          "pr": "아이 저스트 피니쉬텁 씨잉 더 닥터, 앤 잇 워저 릴리 그레잇 비짓.",
+          "tip": "finish up -ing는 '~하는 걸 방금 다 마쳤다'는 뜻으로 회화에서 자주 써요.",
+          "as": 71.21,
+          "ae": 75.305,
+          "blocks": [
+            {
+              "as": 71.22,
+              "ae": 72.528,
+              "en": "I just finished up seeing"
+            },
+            {
+              "as": 72.529,
+              "ae": 73.248,
+              "en": "the doctor,"
+            },
+            {
+              "as": 73.48,
+              "ae": 75.265,
+              "en": "and it was a really great visit."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그렇게 심각한 건 아니라고 하셨고, 안검염이라는 병명이라고 진단해 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12185.32,
+          "e": 12192.12,
+          "text": "She said that it's nothing too serious, and she diagnosed me with something called blepharitis.",
+          "ipa": "/ʃi sɛd ðət ɪts ˈnʌθɪŋ tuː ˈsɪriəs, ænd ʃi ˈdaɪəɡnoʊst mi wɪð ˈsʌmθɪŋ kɔːld ˌblɛfəˈraɪtɪs./",
+          "pr": "쉬 쌧 댓 이츠 나띵 투 씨리어스, 앤 쉬 다이억노우스트 미 윋 썸띵 콜드 블레퍼라이티스.",
+          "tip": "diagnose A with B는 'A에게 B라는 진단을 내리다'라는 병원 필수 표현이에요.",
+          "as": 75.602,
+          "ae": 81.047,
+          "blocks": [
+            {
+              "as": 75.612,
+              "ae": 76.908,
+              "en": "She said that it's nothing"
+            },
+            {
+              "as": 76.909,
+              "ae": 77.79,
+              "en": "too serious,"
+            },
+            {
+              "as": 77.972,
+              "ae": 79.183,
+              "en": "and she diagnosed me"
+            },
+            {
+              "as": 79.184,
+              "ae": 81.007,
+              "en": "with something called blepharitis."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저도 처음 들어보는 이름인데, 쉽게 말해서 눈꺼풀에 생기는 염증이래요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12191.42,
+          "e": 12199.69,
+          "text": "I've never heard of it before, but it's basically inflammation of the eyelid.",
+          "ipa": "/aɪv ˈnɛvər hɜːrd əv ɪt bɪˈfɔːr, bət ɪts ˈbeɪsɪkli ˌɪnfləˈmeɪʃən əv ði ˈaɪlɪd./",
+          "pr": "아이브 네버 허러빗 비포어, 버릿츠 베이시클리 인플러메이션 어브 디 아일릿.",
+          "tip": "heard of it은 연음되어 '허러빗'처럼 들리며, basically는 '쉽게 말해'라는 뜻이에요.",
+          "as": 81.338,
+          "ae": 85.708,
+          "blocks": [
+            {
+              "as": 81.348,
+              "ae": 82.988,
+              "en": "I've never heard of it before,"
+            },
+            {
+              "as": 83.096,
+              "ae": 85.668,
+              "en": "but it's basically inflammation of the eyelid."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다행히 그렇게 심각한 건 아니라서, 죽진 않고 살 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12198.99,
+          "e": 12205.17,
+          "text": "And luckily, it's not too serious, so I will survive.",
+          "ipa": "/ænd ˈlʌkəli, ɪts nɑːt tuː ˈsɪriəs, soʊ aɪ wɪl sərˈvaɪv./",
+          "pr": "앤 라컬리, 이츠 낫 투 씨리어스, 쏘우 아이 윌 써바이브.",
+          "tip": "I will survive는 아픈 상황이 심각하지 않을 때 '살 수는 있겠어요' 하는 유머예요.",
+          "as": 86.018,
+          "ae": 89.688,
+          "blocks": [
+            {
+              "as": 86.028,
+              "ae": 86.981,
+              "en": "And luckily,"
+            },
+            {
+              "as": 87.088,
+              "ae": 88.339,
+              "en": "it's not too serious,"
+            },
+            {
+              "as": 88.351,
+              "ae": 89.648,
+              "en": "so I will survive."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 보험이 없어서 이번 진료비 전체가 100달러 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12204.47,
+          "e": 12212.05,
+          "text": "The whole visit cost me $100 because I don't have insurance.",
+          "ipa": "/ðə hoʊl ˈvɪzɪt kɔːst mi wʌn ˈhʌndrəd ˈdɑːlərz bɪˈkɔːz aɪ doʊnt hæv ɪnˈʃʊrəns./",
+          "pr": "더 호울 비짓 코스트 미 원 헌드레드 달러즈 비커즈 아이 돈 해브 인슈어런스.",
+          "tip": "cost + 사람 + 금액은 '~에게 얼마의 비용이 들다'를 말할 때 가장 자연스러운 패턴이에요.",
+          "as": 90.002,
+          "ae": 94.247,
+          "blocks": [
+            {
+              "as": 90.012,
+              "ae": 91.383,
+              "en": "The whole visit cost me"
+            },
+            {
+              "as": 91.384,
+              "ae": 94.207,
+              "en": "$100 because I don't have insurance."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까 의사 진료비로 딱 정액 100달러를 청구하더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12211.35,
+          "e": 12217.12,
+          "text": "So, they charged me $100 flat to see the doctor.",
+          "ipa": "/soʊ, ðeɪ tʃɑːrdʒd mi wʌn ˈhʌndrəd ˈdɑːlərz flæt tə siː ðə ˈdɑːktər./",
+          "pr": "쏘우, 데이 챠지드 미 원 헌드레드 달러즈 플랫 터 씨 더 닥터.",
+          "tip": "금액 뒤의 flat은 '추가금 없이 딱 정액으로'라는 뜻으로 요금 설명에 유용해요.",
+          "as": 94.538,
+          "ae": 98.446,
+          "blocks": [
+            {
+              "as": 94.548,
+              "ae": 97.431,
+              "en": "So, they charged me $100 flat"
+            },
+            {
+              "as": 97.432,
+              "ae": 98.406,
+              "en": "to see the doctor."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 증상에 대한 안내 자료도 챙겨주셨고, 의사 선생님이 처방전도 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12215.22,
+          "e": 12223.98,
+          "text": "They gave me some information on my condition, and the doctor also gave me a prescription.",
+          "ipa": "/ðeɪ ɡeɪv mi sʌm ˌɪnfərˈmeɪʃən ɑːn maɪ kənˈdɪʃən, ænd ðə ˈdɑːktər ˈɔːlsoʊ ɡeɪv mi ə prɪˈskrɪpʃən./",
+          "pr": "데이 게이브 미 썸 인포메이션 온 마이 컨디션, 앤 더 닥터 올쏘우 게이브 미 어 프리스크립션.",
+          "tip": "information on ~는 '~에 관한 안내 자료', prescription은 '처방전'이에요.",
+          "as": 98.738,
+          "ae": 103.658,
+          "blocks": [
+            {
+              "as": 98.748,
+              "ae": 100.106,
+              "en": "They gave me some information"
+            },
+            {
+              "as": 100.107,
+              "ae": 101.013,
+              "en": "on my condition,"
+            },
+            {
+              "as": 101.246,
+              "ae": 102.619,
+              "en": "and the doctor also gave"
+            },
+            {
+              "as": 102.62,
+              "ae": 103.618,
+              "en": "me a prescription."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 하루빨리 나을 수 있도록 약국에 가서 약을 좀 타 오려고 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12223.28,
+          "e": 12234.37,
+          "text": "So, we will be going to the pharmacy to pick up some medication so that hopefully I can heal faster.",
+          "ipa": "/soʊ, wi wɪl bi ˈɡoʊɪŋ tə ðə ˈfɑːrməsi tə pɪk ʌp sʌm ˌmɛdɪˈkeɪʃən soʊ ðæt ˈhoʊpfəli aɪ kæn hiːl ˈfæstər./",
+          "pr": "쏘우, 위 윌 비 고잉 터 더 파머시 터 피컵 썸 메디케이션 쏘우 댓 호우풀리 아이 캔 힐 패스터.",
+          "tip": "pick up medication은 약국에서 처방된 약을 '찾아가다, 수령하다'라는 필수 표현이에요.",
+          "as": 103.97,
+          "ae": 109.653,
+          "blocks": [
+            {
+              "as": 103.98,
+              "ae": 105.413,
+              "en": "So, we will be going"
+            },
+            {
+              "as": 105.414,
+              "ae": 106.113,
+              "en": "to the pharmacy"
+            },
+            {
+              "as": 106.114,
+              "ae": 106.576,
+              "en": "to pick up some medication"
+            },
+            {
+              "as": 106.577,
+              "ae": 109.613,
+              "en": "so that hopefully I can heal faster."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 가끔 약국이 식료품 마트 안에 들어가 있는 경우도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12233.67,
+          "e": 12240.34,
+          "text": "In the US, sometimes pharmacies are even in the grocery store.",
+          "ipa": "/ɪn ðə ˌjuːˈɛs, ˈsʌmtaɪmz ˈfɑːrməsiz ɑːr ˈiːvən ɪn ðə ˈɡroʊsəri stɔːr./",
+          "pr": "인 더 유에스, 썸타임즈 파머시즈 아 이븐 인 더 그로써리 스토어.",
+          "tip": "even을 넣어 '심지어 ~ 안에도 있다'라는 놀라움이나 의외성을 강조할 수 있어요.",
+          "as": 109.946,
+          "ae": 113.691,
+          "blocks": [
+            {
+              "as": 109.956,
+              "ae": 110.771,
+              "en": "In the US,"
+            },
+            {
+              "as": 110.904,
+              "ae": 112.602,
+              "en": "sometimes pharmacies are even"
+            },
+            {
+              "as": 112.603,
+              "ae": 113.651,
+              "en": "in the grocery store."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이제 약 복용을 시작하려고 여기 처방약을 찾으러 왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12239.64,
+          "e": 12245.12,
+          "text": "So, I came here to pick up my prescription so I can start taking my meds.",
+          "ipa": "/soʊ, aɪ keɪm hɪr tə pɪk ʌp maɪ prɪˈskrɪpʃən soʊ aɪ kæn stɑːrt ˈteɪkɪŋ maɪ mɛdz./",
+          "pr": "쏘우, 아이 케임 히어 터 피컵 마이 프리스크립션 쏘우 아이 캔 스타트 테이킹 마이 메즈.",
+          "tip": "meds는 medication/medicine의 구어체 줄임말로 '약'을 뜻할 때 정말 많이 써요.",
+          "as": 114.002,
+          "ae": 118.322,
+          "blocks": [
+            {
+              "as": 114.012,
+              "ae": 115.308,
+              "en": "So, I came here"
+            },
+            {
+              "as": 115.309,
+              "ae": 116.508,
+              "en": "to pick up my prescription"
+            },
+            {
+              "as": 116.509,
+              "ae": 117.533,
+              "en": "so I can start taking"
+            },
+            {
+              "as": 117.534,
+              "ae": 118.282,
+              "en": "my meds."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 네, 안녕하세요. 처방약 좀 찾으러 왔는데요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12243.94,
+          "e": 12249.84,
+          "text": "Hello. Hi. I need to pick up a prescription.",
+          "ipa": "/həˈloʊ. haɪ. aɪ niːd tə pɪk ʌp ə prɪˈskrɪpʃən./",
+          "pr": "헬로우. 하이. 아이 닏 터 피컵 어 프리스크립션.",
+          "tip": "약국 카운터에서 '처방약 찾으러 왔어요' 할 때 I need to pick up a prescription이면 충분해요.",
+          "as": 118.634,
+          "ae": 122.092,
+          "blocks": [
+            {
+              "as": 118.644,
+              "ae": 119.284,
+              "en": "Hello."
+            },
+            {
+              "as": 119.567,
+              "ae": 120.084,
+              "en": "Hi."
+            },
+            {
+              "as": 120.367,
+              "ae": 121.165,
+              "en": "I need to pick up"
+            },
+            {
+              "as": 121.166,
+              "ae": 122.052,
+              "en": "a prescription."
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12247.7,
+          "e": 12251.04,
+          "text": "Any allergies to medicine?",
+          "ipa": "/ˈɛni ˈælərdʒiz tə ˈmɛdɪsən?/",
+          "pr": "애니 알러지즈 터 메디슨?",
+          "tip": "Do you have를 생략하고 Any allergies to ~?로 짧게 묻는 게 실전 병원·약국 화법이에요.",
+          "as": 122.402,
+          "ae": 123.935,
+          "blocks": [
+            {
+              "as": 122.412,
+              "ae": 123.895,
+              "en": "Any allergies to medicine?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "없어요. 그런데 보니까 이게 꽤 비싸서, 보험 없이는 이건 안 가져가시는 게 나을 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12249.14,
+          "e": 12258.56,
+          "text": "No. But it looks like it's really costly, so you're probably not going to want to have this one without insurance.",
+          "ipa": "/noʊ. bət ɪt lʊks laɪk ɪts ˈrɪli ˈkɔːstli, soʊ jʊr ˈprɑːbəbli nɑːt ˈɡʌnə wɑːnt tə hæv ðɪs wʌn wɪˈðaʊt ɪnˈʃʊrəns./",
+          "pr": "노우. 버릿 룩스 라익 이츠 릴리 코스트리, 쏘우 유어 프라버블리 낫 거너 워너 해브 디스 원 위다웃 인슈어런스.",
+          "tip": "going to want to는 회화에서 '거너 워너'로 축약되고 costly는 '비싼'의 격식·실용 표현이에요.",
+          "as": 124.274,
+          "ae": 130.719,
+          "blocks": [
+            {
+              "as": 124.284,
+              "ae": 124.912,
+              "en": "No."
+            },
+            {
+              "as": 125.194,
+              "ae": 125.892,
+              "en": "But it looks"
+            },
+            {
+              "as": 125.893,
+              "ae": 127.312,
+              "en": "like it's really costly,"
+            },
+            {
+              "as": 127.444,
+              "ae": 128.755,
+              "en": "so you're probably not going"
+            },
+            {
+              "as": 128.756,
+              "ae": 129.605,
+              "en": "to want to have this one"
+            },
+            {
+              "as": 129.606,
+              "ae": 130.679,
+              "en": "without insurance."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 얼마인지 여쭤봐도 될까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12256.74,
+          "e": 12259.6,
+          "text": "Can I ask how much it is?",
+          "ipa": "/kæn aɪ æsk haʊ mʌtʃ ɪt ɪz?/",
+          "pr": "캐나이 애스크 하우 머치리즈?",
+          "tip": "How much is it?보다 Can I ask how much it is?가 훨씬 정중하고 부드러운 질문이에요.",
+          "as": 131.018,
+          "ae": 132.476,
+          "blocks": [
+            {
+              "as": 131.028,
+              "ae": 131.936,
+              "en": "Can I ask how much"
+            },
+            {
+              "as": 131.937,
+              "ae": 132.436,
+              "en": "it is?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "259달러요. 우와. 안약 하나가요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12257.86,
+          "e": 12262.88,
+          "text": "259. Woo. For the eye drop.",
+          "ipa": "/tuː ˈfɪfti naɪn. wuː. fɔːr ði aɪ drɑːp./",
+          "pr": "투 피프티 나인. 우. 포 디 아이 드랍.",
+          "tip": "세 자리 금액은 259를 two fifty-nine처럼 백 단위와 십 단위로 끊어 읽어요.",
+          "as": 132.89,
+          "ae": 135.873,
+          "blocks": [
+            {
+              "as": 132.9,
+              "ae": 134.003,
+              "en": "259."
+            },
+            {
+              "as": 134.098,
+              "ae": 134.54,
+              "en": "Woo."
+            },
+            {
+              "as": 134.823,
+              "ae": 135.833,
+              "en": "For the eye drop."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스테로이드 연고는 얼마인가요? 12달러요. 아, 네.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12260.26,
+          "e": 12264.82,
+          "text": "How much is the steroid? 12. Okay. Yeah.",
+          "ipa": "/haʊ mʌtʃ ɪz ðə ˈstɛrɔɪd? twɛlv. oʊˈkeɪ. jæ./",
+          "pr": "하우 머치즈 더 스테로이드? 트웰브. 오케이. 얘.",
+          "tip": "How much is에서 much와 is가 연음되어 '머치즈'처럼 자연스럽게 이어서 발음돼요.",
+          "as": 136.178,
+          "ae": 139.936,
+          "blocks": [
+            {
+              "as": 136.188,
+              "ae": 137.566,
+              "en": "How much is the steroid?"
+            },
+            {
+              "as": 137.848,
+              "ae": 138.441,
+              "en": "12."
+            },
+            {
+              "as": 138.548,
+              "ae": 139.016,
+              "en": "Okay."
+            },
+            {
+              "as": 139.298,
+              "ae": 139.896,
+              "en": "Yeah."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 안약은 일단 빼고 스테로이드 약으로 할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12264.12,
+          "e": 12268.48,
+          "text": "Let's uh forget the eye drop for now, and I'll go for the steroid.",
+          "ipa": "/lɛts ʌ fərˈɡɛt ði aɪ drɑːp fɔːr naʊ, ænd aɪl ɡoʊ fɔːr ðə ˈstɛrɔɪd./",
+          "pr": "렛츠 어 퍼겟 디 아이 드랍 포 나우, 앤 아일 고우 포 더 스테로이드.",
+          "tip": "forget X for now는 '일단 X는 패스하다', go for ~는 '~로 선택하다'라는 구어예요.",
+          "as": 140.234,
+          "ae": 143.529,
+          "blocks": [
+            {
+              "as": 140.244,
+              "ae": 141.177,
+              "en": "Let's uh forget the eye"
+            },
+            {
+              "as": 141.178,
+              "ae": 141.951,
+              "en": "drop for now,"
+            },
+            {
+              "as": 141.955,
+              "ae": 142.59,
+              "en": "and I'll go"
+            },
+            {
+              "as": 142.591,
+              "ae": 143.489,
+              "en": "for the steroid."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까요. 진짜 말도 안 되네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12267.06,
+          "e": 12269.83,
+          "text": "I know that. That's crazy.",
+          "ipa": "/aɪ noʊ ðæt. ðæts ˈkreɪzi./",
+          "pr": "아이 노우 댓. 댓츠 크레이지.",
+          "tip": "That's crazy는 가격이나 상황이 말도 안 될 때 '진짜 미쳤네/말도 안 돼'로 자주 써요.",
+          "as": 143.834,
+          "ae": 146.042,
+          "blocks": [
+            {
+              "as": 143.844,
+              "ae": 144.315,
+              "en": "I know that."
+            },
+            {
+              "as": 144.316,
+              "ae": 146.002,
+              "en": "That's crazy."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그럼 오늘은 스테로이드 약만 받아 갈게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12269.13,
+          "e": 12275.2,
+          "text": "Yeah, I'll just take the steroid today then.",
+          "ipa": "/jæ, aɪl dʒʌst teɪk ðə ˈstɛrɔɪd təˈdeɪ ðɛn./",
+          "pr": "얘, 아일 저스트 테익 더 스테로이드 터데이 덴.",
+          "tip": "문장 끝의 then은 '그럼'이라는 뉘앙스로 결정을 마무리할 때 자연스럽게 붙여요.",
+          "as": 146.354,
+          "ae": 148.649,
+          "blocks": [
+            {
+              "as": 146.364,
+              "ae": 147.997,
+              "en": "Yeah, I'll just take the steroid"
+            },
+            {
+              "as": 147.998,
+              "ae": 148.609,
+              "en": "today then."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly0_57_ja.mp3",
+      "audioDuration": 215.4,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "알레르기 때문일 수도 있고, 눈에 들어간 세균 때문일 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12110.88,
+          "e": 12117.6,
+          "text": "アレルギーか、目に入った細菌のせいかもしれませんね。",
+          "ipa": "あれるぎー か、 め に はいった さいきん の せい かも しれませんね。",
+          "pr": "아레루기 카, 메 니 하잇타 사이킨 노 세이 카모 시레마센네.",
+          "tip": "'〜のせいかもしれません'은 '~ 때문일지도 모릅니다'라는 원인 추측 표현이에요.",
+          "as": 0.05,
+          "ae": 3.87,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.9,
+              "en": "アレルギーか、"
+            },
+            {
+              "as": 1.27,
+              "ae": 2.737,
+              "en": "目に入った細菌のせい"
+            },
+            {
+              "as": 2.737,
+              "ae": 3.83,
+              "en": "かもしれませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "특히 환경이 바뀌면서 장작 난로나 접촉한 무언가에 약간의 과민 반응이 생겼을 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12115.14,
+          "e": 12126.56,
+          "text": "特に環境が変わって、薪ストーブとか何か触れたものに少し過敏に反応したのかもしれませんね。",
+          "ipa": "とくに かんきょう が かわって、 まきすとーぶ とか なにか ふれた もの に すこし かびん に はんのう した の かも しれませんね。",
+          "pr": "토쿠니 칸쿄가 카왓테, 마키스토부 토카 나니카 후레타 모노 니 스코시 카빈 니 한노 시타 노 카모 시레마센네.",
+          "tip": "'過敏に反応する(かびんにはんのうする)'는 알레르기처럼 예민하게 반응할 때 써요.",
+          "as": 4.586,
+          "ae": 10.968,
+          "blocks": [
+            {
+              "as": 4.596,
+              "ae": 6.073,
+              "en": "特に環境が変わって、"
+            },
+            {
+              "as": 6.418,
+              "ae": 8.386,
+              "en": "薪ストーブとか何か触れたものに"
+            },
+            {
+              "as": 8.386,
+              "ae": 10.928,
+              "en": "少し過敏に反応したのかもしれませんね。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "음, 야외 활동을 하거나 그런 것들 때문에도요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12123.38,
+          "e": 12127.48,
+          "text": "ええと、外にいたりとかそういうことでもですね。",
+          "ipa": "ええと、 そと に いたり とか そういう こと でも ですね。",
+          "pr": "에에토, 소토 니 이타리 토카 소우이우 코토 데모 데스네.",
+          "tip": "'〜たりとかそういうこと'는 앞선 이야기에 '~하거나 그런 것'을 덧붙일 때 자연스러워요.",
+          "as": 11.69,
+          "ae": 14.835,
+          "blocks": [
+            {
+              "as": 11.7,
+              "ae": 13.703,
+              "en": "ええと、外にいたりとかそう"
+            },
+            {
+              "as": 13.703,
+              "ae": 14.795,
+              "en": "いうことでもですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그래서 제가 추천드리는 건 먹는 스테로이드인데, 약국으로 처방 넣어드릴 수 있어요, 괜찮으시죠?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12126.78,
+          "e": 12133.79,
+          "text": "ですので、おすすめしたいのは飲み薬のステロイドで、こちらから処方を送っておきますね、いいですか？",
+          "ipa": "ですので、 おすすめ したい の は のみぐすり の すてろいど で、 こちら から しょほう を おくって おきますね、 いい ですか？",
+          "pr": "데스노데, 오스스메 시타이 노 와 노미구스리 노 스테로이도 데, 코치라 카라 쇼호 오 오쿳테 오키마스네, 이이 데스카?",
+          "tip": "'飲み薬(のみぐすり)'는 '먹는 약(경구약)'을 뜻하며 외용약과 구분할 때 꼭 써요.",
+          "as": 15.578,
+          "ae": 22.498,
+          "blocks": [
+            {
+              "as": 15.588,
+              "ae": 16.178,
+              "en": "ですので、"
+            },
+            {
+              "as": 16.511,
+              "ae": 17.534,
+              "en": "おすすめしたいのは"
+            },
+            {
+              "as": 17.535,
+              "ae": 18.916,
+              "en": "飲み薬のステロイドで、"
+            },
+            {
+              "as": 19.223,
+              "ae": 21.291,
+              "en": "こちらから処方を送っておきますね、"
+            },
+            {
+              "as": 21.673,
+              "ae": 22.458,
+              "en": "いいですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그러니까 처음에는 좀 높은 용량으로 먹다가 점차 줄여 나가는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12133.09,
+          "e": 12136.24,
+          "text": "最初は少し多めの量から始めて、だんだん減らしていく感じですね。",
+          "ipa": "さいしょ は すこし おおめ の りょう から はじめて、 だんだん へらして いく かんじ ですね。",
+          "pr": "사이쇼 와 스코시 오오메 노 료 카라 하지메테, 단단 헤라시테 이쿠 칸지 데스네.",
+          "tip": "'だんだん減らしていく'는 '점점 줄여 나가다'라는 복용 안내 필수 표현이에요.",
+          "as": 23.258,
+          "ae": 27.928,
+          "blocks": [
+            {
+              "as": 23.268,
+              "ae": 25.583,
+              "en": "最初は少し多めの量から始めて、"
+            },
+            {
+              "as": 25.965,
+              "ae": 27.888,
+              "en": "だんだん減らしていく感じですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋아요. 자기 전이 아니라 아침에 드셔야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12135.06,
+          "e": 12138.8,
+          "text": "はい。寝る前ではなく、朝に飲んでくださいね。",
+          "ipa": "はい。 ねる まえ で は なく、 あさ に のんで くださいね。",
+          "pr": "하이. 네루 마에 데 와 나쿠, 아사 니 논데 쿠다사이네.",
+          "tip": "'〜ではなく'는 '~가 아니라'라는 뜻으로 구어와 설명문 모두에서 자주 쓰여요.",
+          "as": 28.658,
+          "ae": 32.74,
+          "blocks": [
+            {
+              "as": 28.668,
+              "ae": 30.933,
+              "en": "はい。寝る前ではなく、"
+            },
+            {
+              "as": 31.19,
+              "ae": 32.7,
+              "en": "朝に飲んでくださいね。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 음, 그리고 안약도 같이 처방해 드릴 텐데, 항생제 안약 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12137.78,
+          "e": 12145.6,
+          "text": "はい。それから目薬も一緒に処方しておきますね、抗生物質の目薬になります。",
+          "ipa": "はい。 それから めぐすり も いっしょ に しょほう して おきますね、 こうせいぶっしつ の めぐすり に なります。",
+          "pr": "하이. 소레카라 메구스리 모 잇쇼 니 쇼호 시테 오키마스네, 코우세이붓시쓰 노 메구스리 니 나리마스.",
+          "tip": "'目薬(めぐすり)'는 '안약', '〜ておきます'는 '미리 ~해 두다'라는 뜻이에요.",
+          "as": 33.482,
+          "ae": 40.014,
+          "blocks": [
+            {
+              "as": 33.492,
+              "ae": 36.157,
+              "en": "はい。それから目薬も一緒に"
+            },
+            {
+              "as": 36.157,
+              "ae": 37.394,
+              "en": "処方しておきますね、"
+            },
+            {
+              "as": 37.714,
+              "ae": 39.974,
+              "en": "抗生物質の目薬になります。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12143.86,
+          "e": 12147.6,
+          "text": "本当にありがとうございます。",
+          "ipa": "ほんとう に ありがとう ございます。",
+          "pr": "혼토우 니 아리가토우 고자이마스.",
+          "tip": "'本当にありがとうございます'는 가장 자연스럽고 정중한 감사 인사예요.",
+          "as": 40.731,
+          "ae": 42.726,
+          "blocks": [
+            {
+              "as": 40.731,
+              "ae": 42.726,
+              "en": "本当にありがとうございます。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 혹시 더 궁금하신 점 있으세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12144.9,
+          "e": 12149.92,
+          "text": "はい。ほかに何か質問はありますか？",
+          "ipa": "はい。 ほか に なにか しつもん は ありますか？",
+          "pr": "하이. 호카 니 나니카 시쓰몬 와 아리마스카?",
+          "tip": "'ほかに何か〜はありますか'는 '그밖에 ~가 있나요?'라고 확인할 때 쓰는 표현이에요.",
+          "as": 43.538,
+          "ae": 46.708,
+          "blocks": [
+            {
+              "as": 43.538,
+              "ae": 46.708,
+              "en": "はい。ほかに何か質問はありますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 된 것 같아요. 저 살 수는 있겠죠? 그럴 거라고 봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12146.9,
+          "e": 12151.03,
+          "text": "大丈夫そうです。死んだりはしませんよね？たぶん大丈夫ですよね。",
+          "ipa": "だいじょうぶ そうです。 しんだり は しませんよね？ たぶん だいじょうぶ ですよね。",
+          "pr": "다이조부 소우데스. 신다리 와 시마센요네? 타분 다이조부 데스요네.",
+          "tip": "'〜よね'는 상대방에게 가볍게 동의를 구하거나 농담 섞어 확인할 때 잘 어울려요.",
+          "as": 47.475,
+          "ae": 53.782,
+          "blocks": [
+            {
+              "as": 47.485,
+              "ae": 48.8,
+              "en": "大丈夫そうです。"
+            },
+            {
+              "as": 49.607,
+              "ae": 51.275,
+              "en": "死んだりはしませんよね？"
+            },
+            {
+              "as": 52.082,
+              "ae": 53.742,
+              "en": "たぶん大丈夫ですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "아마 내일 해는 보실 수 있을 겁니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12150.33,
+          "e": 12153.44,
+          "text": "きっと明日も元気に迎えられますよ。",
+          "ipa": "きっと あした も げんき に むかえられますよ。",
+          "pr": "킷토 아시타 모 겐키 니 무카에라레마스요.",
+          "tip": "'明日を迎える(あしたをむかえる)'는 '내일을 맞이하다'라는 뜻으로 유머 있게 답할 때 써요.",
+          "as": 54.578,
+          "ae": 56.998,
+          "blocks": [
+            {
+              "as": 54.578,
+              "ae": 56.998,
+              "en": "きっと明日も元気に迎えられますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋습니다. 혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12152.18,
+          "e": 12156.8,
+          "text": "わかりました。薬のアレルギーはありますか？",
+          "ipa": "わかりました。 くすり の あれるぎー は ありますか？",
+          "pr": "와카리마시타. 쿠스리 노 아레루기 와 아리마스카?",
+          "tip": "'薬のアレルギー(くすりのあれるぎー)'는 병원에서 문진받을 때 꼭 알아야 할 표현이에요.",
+          "as": 57.722,
+          "ae": 61.192,
+          "blocks": [
+            {
+              "as": 57.732,
+              "ae": 58.622,
+              "en": "わかりました。"
+            },
+            {
+              "as": 59.342,
+              "ae": 61.152,
+              "en": "薬のアレルギーはありますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨. 여기 서류 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.1,
+          "e": 12157.15,
+          "text": "いいえ。書類はこちらですね。",
+          "ipa": "いいえ。 しょるい は こちら ですね。",
+          "pr": "이이에. 쇼루이 와 코치라 데스네.",
+          "tip": "'書類(しょるい)'는 병원 진료 안내문이나 각종 서류를 두루 일컫는 말이에요.",
+          "as": 62.008,
+          "ae": 65.041,
+          "blocks": [
+            {
+              "as": 62.008,
+              "ae": 65.041,
+              "en": "いいえ。書類はこちらですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "자, 이건 참고하실 만한 안내 내용을 방금 출력해 드린 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.45,
+          "e": 12160.16,
+          "text": "こちらは、参考になりそうな情報を今プリントアウトしたものです。",
+          "ipa": "こちら は、 さんこう に なりそうな じょうほう を いま ぷりんとあうと した もの です。",
+          "pr": "코치라 와, 산코우 니 나리소우나 조호 오 이마 푸린토아우토 시타 모노 데스.",
+          "tip": "'プリントアウトする'는 일본어에서 '인쇄하다/출력하다'라는 뜻으로 아주 흔히 써요.",
+          "as": 65.834,
+          "ae": 70.391,
+          "blocks": [
+            {
+              "as": 65.844,
+              "ae": 66.384,
+              "en": "こちらは、"
+            },
+            {
+              "as": 66.779,
+              "ae": 68.446,
+              "en": "参考になりそうな情報を"
+            },
+            {
+              "as": 68.446,
+              "ae": 70.351,
+              "en": "今プリントアウトしたものです。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋네요. 음, 그리고 이건 오늘 진료 요약서 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12158.9,
+          "e": 12164.96,
+          "text": "いいですね。ええと、そしてこちらが診察後のまとめの書類になります。",
+          "ipa": "いいですね。 ええと、 そして こちら が しんさつご の まとめ の しょるい に なります。",
+          "pr": "이이 데스네. 에에토, 소시테 코치라 가 신사쓰고 노 마토메 노 쇼루이 니 나리마스.",
+          "tip": "'まとめ'는 '요약/정리본'을 뜻해 진료 결과나 안내문을 설명할 때 자연스러워요.",
+          "as": 71.09,
+          "ae": 76.66,
+          "blocks": [
+            {
+              "as": 71.1,
+              "ae": 73.115,
+              "en": "いいですね。ええと、"
+            },
+            {
+              "as": 73.522,
+              "ae": 75.015,
+              "en": "そしてこちらが診察後の"
+            },
+            {
+              "as": 75.015,
+              "ae": 76.62,
+              "en": "まとめの書類になります。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네, 완벽하네요. 좋아요, 이제 두 분 다 끝나셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12163.38,
+          "e": 12167.6,
+          "text": "はい、バッチリですね。それでは、お二人ともこれで終了です。",
+          "ipa": "はい、 ばっちり ですね。 それでは、 おふたり とも これ で しゅうりょう です。",
+          "pr": "하이, 밧치리 데스네. 소레데와, 오후타리 토모 코레 데 슈료 데스.",
+          "tip": "'これで終了です'는 모든 절차가 마무리되었을 때 점원이나 직원이 자주 쓰는 표현이에요.",
+          "as": 77.378,
+          "ae": 82.673,
+          "blocks": [
+            {
+              "as": 77.388,
+              "ae": 79.103,
+              "en": "はい、バッチリですね。"
+            },
+            {
+              "as": 79.835,
+              "ae": 80.453,
+              "en": "それでは、"
+            },
+            {
+              "as": 80.685,
+              "ae": 82.633,
+              "en": "お二人ともこれで終了です。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 천만에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12166.42,
+          "e": 12168.88,
+          "text": "ありがとうございます。どういたしまして。",
+          "ipa": "ありがとう ございます。 どう いたしまして。",
+          "pr": "아리가토우 고자이마스. 도우 이타시마시테.",
+          "tip": "'どういたしまして'는 가장 기본적인 '천만에요' 응답으로 공손한 자리에서 써요.",
+          "as": 83.44,
+          "ae": 86.898,
+          "blocks": [
+            {
+              "as": 83.45,
+              "ae": 84.803,
+              "en": "ありがとうございます。"
+            },
+            {
+              "as": 85.61,
+              "ae": 86.858,
+              "en": "どういたしまして。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "얼른 나으세요. 여행 조심히 하시고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12168.18,
+          "e": 12171.76,
+          "text": "お大事になさってください。道中お気をつけて。",
+          "ipa": "おだいじ に なさってください。 どうちゅう おき を つけて。",
+          "pr": "오다이지 니 나삿테 쿠다사이. 도우추 오키 오 쓰케테.",
+          "tip": "'お大事に(おだいじに)'는 아픈 사람에게 '몸조리 잘하세요/쾌차하세요'라고 건네는 말이에요.",
+          "as": 87.698,
+          "ae": 91.48,
+          "blocks": [
+            {
+              "as": 87.708,
+              "ae": 89.285,
+              "en": "お大事になさってください。"
+            },
+            {
+              "as": 90.03,
+              "ae": 91.441,
+              "en": "道中お気をつけて。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다. 네, 별말씀을요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12170.1,
+          "e": 12173.76,
+          "text": "本当にありがとうございます。はい、とんでもないです。",
+          "ipa": "ほんとう に ありがとう ございます。 はい、 とんでもない です。",
+          "pr": "혼토우 니 아리가토우 고자이마스. 하이, 톤데모나이 데스.",
+          "tip": "'とんでもないです'는 '별말씀을요'라는 뜻으로 실제 일본 일상 회화에서 가장 흔히 쓰여요.",
+          "as": 92.259,
+          "ae": 96.804,
+          "blocks": [
+            {
+              "as": 92.269,
+              "ae": 95.396,
+              "en": "本当にありがとうございます。はい、"
+            },
+            {
+              "as": 95.579,
+              "ae": 96.764,
+              "en": "とんでもないです。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비됐어요. 여기서 수술도 한대요. 네, 간단한 걸로요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12172.66,
+          "e": 12181.12,
+          "text": "準備できました。手術もしてるそうですよ。はい、簡単なやつです。",
+          "ipa": "じゅんび できました。 しゅじゅつ も してる そうですよ。 はい、 かんたんな やつ です。",
+          "pr": "준비 데키마시타. 슈주츠모 시테루 소데스요. 하이, 칸탄나 야츠데스.",
+          "tip": "「〜そうですよ」는 들은 정보를 친근하게 전할 때 쓰는 '~래요' 표현입니다.",
+          "as": 97.635,
+          "ae": 104.305,
+          "blocks": [
+            {
+              "as": 97.645,
+              "ae": 98.91,
+              "en": "準備できました。"
+            },
+            {
+              "as": 99.718,
+              "ae": 102.698,
+              "en": "手術もしてるそうですよ。はい、"
+            },
+            {
+              "as": 102.892,
+              "ae": 104.265,
+              "en": "簡単なやつです。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 의사 선생님 진료를 다 보고 나왔는데, 정말 좋은 진료였어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12177.06,
+          "e": 12186.02,
+          "text": "今ちょうど診察が終わったんですが、すごく良い診察でした。",
+          "ipa": "いま ちょうど しんさつ が おわった ん ですが、 すごく いい しんさつ でした。",
+          "pr": "이마 초도 신사츠가 오왓탄데스가, 스고쿠 이이 신사츠 데시타.",
+          "tip": "「今ちょうど〜終わった」는 '방금 막 ~가 끝났다'라는 자연스러운 일상 말투예요.",
+          "as": 105.123,
+          "ae": 109.581,
+          "blocks": [
+            {
+              "as": 105.133,
+              "ae": 107.585,
+              "en": "今ちょうど診察が終わったんですが、"
+            },
+            {
+              "as": 107.793,
+              "ae": 109.54,
+              "en": "すごく良い診察でした。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그렇게 심각한 건 아니라고 하셨고, 안검염이라는 병명이라고 진단해 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12185.32,
+          "e": 12192.12,
+          "text": "そんなに深刻なものではないそうで、眼瞼炎というものだと診断されました。",
+          "ipa": "そんなに しんこくな もの では ない そうで、 がんけんえん と いう もの だ と しんだん されました。",
+          "pr": "손나니 신코쿠나 모노데와 나이소데, 간켄엔토 이우 모노다토 신단 사레마시타.",
+          "tip": "「〜と診断されました」는 병원에서 어떤 병명을 진단받았을 때 쓰는 수동 표현이에요.",
+          "as": 110.403,
+          "ae": 116.173,
+          "blocks": [
+            {
+              "as": 110.413,
+              "ae": 112.853,
+              "en": "そんなに深刻なものではないそうで、"
+            },
+            {
+              "as": 113.123,
+              "ae": 114.859,
+              "en": "眼瞼炎というものだと"
+            },
+            {
+              "as": 114.86,
+              "ae": 116.133,
+              "en": "診断されました。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저도 처음 들어보는 이름인데, 쉽게 말해서 눈꺼풀에 생기는 염증이래요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12191.42,
+          "e": 12199.69,
+          "text": "私も初めて聞いたんですが、要するにまぶたの炎症なんだそうです。",
+          "ipa": "わたし も はじめて きいた ん ですが、 ようするに まぶた の えんしょう な ん だ そうです。",
+          "pr": "와타시모 하지메테 키이탄데스가, 요스루니 마부타노 엔쇼 난다 소데스.",
+          "tip": "「要するに〜」는 어려운 말을 쉽게 풀어서 '한마디로/쉽게 말해 ~'라고 설명할 때 써요.",
+          "as": 117.003,
+          "ae": 121.973,
+          "blocks": [
+            {
+              "as": 117.013,
+              "ae": 119.115,
+              "en": "私も初めて聞いたんですが、"
+            },
+            {
+              "as": 119.31,
+              "ae": 120.421,
+              "en": "要するにまぶたの"
+            },
+            {
+              "as": 120.422,
+              "ae": 121.933,
+              "en": "炎症なんだそうです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다행히 그렇게 심각한 건 아니라서, 죽진 않고 살 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12198.99,
+          "e": 12205.17,
+          "text": "幸いそれほど深刻ではないので、なんとか生きていけそうです。",
+          "ipa": "さいわい それほど しんこく では ない ので、 なんとか いきて いけそう です。",
+          "pr": "사이와이 소레호도 신코쿠데와 나이노데, 난토카 이키테 이케소데스.",
+          "tip": "「幸い(さいわい)」는 '다행히도'라는 뜻으로 안도감을 전할 때 자주 쓰는 부사예요.",
+          "as": 122.811,
+          "ae": 127.331,
+          "blocks": [
+            {
+              "as": 122.821,
+              "ae": 125.273,
+              "en": "幸いそれほど深刻ではないので、"
+            },
+            {
+              "as": 125.493,
+              "ae": 127.291,
+              "en": "なんとか生きていけそうです。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 보험이 없어서 이번 진료비 전체가 100달러 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12204.47,
+          "e": 12212.05,
+          "text": "私は保険に入っていないので、今回の診察代は全部で100ドルかかりました。",
+          "ipa": "わたし は ほけん に はいって いない ので、 こんかい の しんさつだい は ぜんぶ で ひゃくどる かかりました。",
+          "pr": "와타시와 호켄니 하잇테 이나이노데, 콘카이노 신사츠다이와 젠부데 햐쿠도루 카카리마시타.",
+          "tip": "「保険に入っていない」는 '보험에 가입되어 있지 않다(보험이 없다)'라는 뜻이에요.",
+          "as": 128.163,
+          "ae": 134.32,
+          "blocks": [
+            {
+              "as": 128.173,
+              "ae": 130.463,
+              "en": "私は保険に入っていないので、"
+            },
+            {
+              "as": 130.745,
+              "ae": 132.831,
+              "en": "今回の診察代は全部で"
+            },
+            {
+              "as": 132.832,
+              "ae": 134.281,
+              "en": "100ドルかかりました。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까 의사 진료비로 딱 정액 100달러를 청구하더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12211.35,
+          "e": 12217.12,
+          "text": "つまり、診察料としてきっちり一律100ドル請求されたんです。",
+          "ipa": "つまり、 しんさつりょう として きっちり いちりつ ひゃくどる せいきゅう された ん です。",
+          "pr": "츠마리, 신사츠료토시테 킷치리 이치리츠 햐쿠도루 세이큐 사레탄데스.",
+          "tip": "「一律(いちりつ)」는 조건에 상관없이 '일률적으로, 정액으로'를 뜻하는 단어예요.",
+          "as": 135.147,
+          "ae": 140.342,
+          "blocks": [
+            {
+              "as": 135.157,
+              "ae": 138.353,
+              "en": "つまり、診察料としてきっちり一律"
+            },
+            {
+              "as": 138.354,
+              "ae": 140.302,
+              "en": "100ドル請求されたんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 증상에 대한 안내 자료도 챙겨주셨고, 의사 선생님이 처방전도 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12215.22,
+          "e": 12223.98,
+          "text": "私の症状についての案内もくれて、お医者さんが処方箋も出してくれました。",
+          "ipa": "わたし の しょうじょう について の あんない も くれて、 おいしゃさん が しょほうせん も だして くれました。",
+          "pr": "와타시노 쇼조니 츠이테노 안나이모 쿠레테, 오이샤상가 쇼호센모 다시테 쿠레마시타.",
+          "tip": "처방전을 '써주다/내주다'라고 할 때 일본어에서는 「処方箋を出す」라고 표현해요.",
+          "as": 141.171,
+          "ae": 146.904,
+          "blocks": [
+            {
+              "as": 141.181,
+              "ae": 143.921,
+              "en": "私の症状についての案内もくれて、"
+            },
+            {
+              "as": 144.154,
+              "ae": 144.932,
+              "en": "お医者さんが"
+            },
+            {
+              "as": 144.935,
+              "ae": 146.864,
+              "en": "処方箋も出してくれました。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 하루빨리 나을 수 있도록 약국에 가서 약을 좀 타 오려고 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12223.28,
+          "e": 12234.37,
+          "text": "なので、少しでも早く治るように、これから薬局へ薬をもらいに行きます。",
+          "ipa": "なので、 すこし でも はやく なおる ように、 これから やっきょく へ くすり を もらい に いきます。",
+          "pr": "나노데, 스코시데모 하야쿠 나오루 요니, 코레카라 약쿄쿠에 쿠스리오 모라이니 이키마스.",
+          "tip": "약국에서 처방약을 타 올 때는 「薬をもらいに行く」라고 자연스럽게 말해요.",
+          "as": 147.723,
+          "ae": 153.505,
+          "blocks": [
+            {
+              "as": 147.733,
+              "ae": 150.498,
+              "en": "なので、少しでも早く治るように、"
+            },
+            {
+              "as": 150.731,
+              "ae": 152.391,
+              "en": "これから薬局へ薬を"
+            },
+            {
+              "as": 152.392,
+              "ae": 153.466,
+              "en": "もらいに行きます。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 가끔 약국이 식료품 마트 안에 들어가 있는 경우도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12233.67,
+          "e": 12240.34,
+          "text": "アメリカでは、スーパーの中に薬局が入っていることもあるんですよ。",
+          "ipa": "あめりか では、 すーぱー の なか に やっきょく が はいっている こと も ある ん です よ。",
+          "pr": "아메리카데와, 스파노 나카니 약쿄쿠가 하잇테이루 코토모 아룬데스요.",
+          "tip": "「〜こともある」는 '항상은 아니지만 ~할 때도 있다'는 빈도를 나타내는 표현이에요.",
+          "as": 154.361,
+          "ae": 159.268,
+          "blocks": [
+            {
+              "as": 154.37,
+              "ae": 155.31,
+              "en": "アメリカでは、"
+            },
+            {
+              "as": 155.505,
+              "ae": 157.766,
+              "en": "スーパーの中に薬局が入って"
+            },
+            {
+              "as": 157.767,
+              "ae": 159.228,
+              "en": "いることもあるんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이제 약 복용을 시작하려고 여기 처방약을 찾으러 왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12239.64,
+          "e": 12245.12,
+          "text": "というわけで、さっそく薬を飲み始められるように処方薬を受け取りに来ました。",
+          "ipa": "という わけ で、 さっそく くすり を のみはじめられる ように しょほうやく を うけとり に きました。",
+          "pr": "토이우 와케데, 삿소쿠 쿠스리오 노미하지메라레루 요니 쇼호야쿠오 우케토리니 키마시타.",
+          "tip": "「飲み始める」처럼 동사 마스형에 '〜始める'를 붙이면 '~하기 시작하다'가 돼요.",
+          "as": 160.107,
+          "ae": 166.052,
+          "blocks": [
+            {
+              "as": 160.117,
+              "ae": 161.07,
+              "en": "というわけで、"
+            },
+            {
+              "as": 161.302,
+              "ae": 163.832,
+              "en": "さっそく薬を飲み始められるように"
+            },
+            {
+              "as": 163.864,
+              "ae": 166.012,
+              "en": "処方薬を受け取りに来ました。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 네, 안녕하세요. 처방약 좀 찾으러 왔는데요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12243.94,
+          "e": 12249.84,
+          "text": "こんにちは。すみません、処方箋の薬を受け取りたいのですが。",
+          "ipa": "こんにちは。 すみません、 しょほうせん の くすり を うけとりたい の ですが。",
+          "pr": "콘니치와. 스미마센, 쇼호센노 쿠스리오 우케토리타이노데스가.",
+          "tip": "가게나 약국에서 용건을 꺼낼 때 「〜たいのですが」로 끝내면 정중하고 자연스러워요.",
+          "as": 166.925,
+          "ae": 172.257,
+          "blocks": [
+            {
+              "as": 166.935,
+              "ae": 167.713,
+              "en": "こんにちは。"
+            },
+            {
+              "as": 168.52,
+              "ae": 169.325,
+              "en": "すみません、"
+            },
+            {
+              "as": 169.495,
+              "ae": 172.218,
+              "en": "処方箋の薬を受け取りたいのですが。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12247.7,
+          "e": 12251.04,
+          "text": "お薬のアレルギーなどはありますか？",
+          "ipa": "おくすり の あれるぎー など は ありますか？",
+          "pr": "오쿠스리노 아레루기 나도와 아리마스카?",
+          "tip": "약국에서 「お薬のアレルギー」는 약물 알레르기 여부를 확인할 때 가장 흔히 듣는 질문이에요.",
+          "as": 173.129,
+          "ae": 175.548,
+          "blocks": [
+            {
+              "as": 173.129,
+              "ae": 175.548,
+              "en": "お薬のアレルギーなどはありますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "없어요. 그런데 보니까 이게 꽤 비싸서, 보험 없이는 이건 안 가져가시는 게 나을 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12249.14,
+          "e": 12258.56,
+          "text": "ありません。ただ、こちらかなり高額なので、保険なしでは買わない方がいいかもしれません。",
+          "ipa": "ありません。 ただ、 こちら かなり こうがく な ので、 ほけん なし では かわない ほう が いい かもしれません。",
+          "pr": "아리마센. 타다, 코치라 카나리 코가쿠 나노데, 호켄 나시데와 카와나이 호가 이이카모 시레마센.",
+          "tip": "「〜ない方がいいかもしれません」은 상대에게 부드럽게 권유·조언할 때 유용해요.",
+          "as": 176.417,
+          "ae": 183.799,
+          "blocks": [
+            {
+              "as": 176.427,
+              "ae": 178.417,
+              "en": "ありません。ただ、"
+            },
+            {
+              "as": 178.637,
+              "ae": 180.479,
+              "en": "こちらかなり高額なので、"
+            },
+            {
+              "as": 180.737,
+              "ae": 182.497,
+              "en": "保険なしでは買わない方が"
+            },
+            {
+              "as": 182.498,
+              "ae": 183.759,
+              "en": "いいかもしれません。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 얼마인지 여쭤봐도 될까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12256.74,
+          "e": 12259.6,
+          "text": "おいくらなのか聞いてもいいですか？",
+          "ipa": "おいくら な の か きいて も いい です か？",
+          "pr": "오이쿠라 나노카 키이테모 이이데스카?",
+          "tip": "가격을 정중히 물을 때는 「いくら」 대신 존경 접두어 'お'를 붙여 「おいくら」라고 해요.",
+          "as": 184.673,
+          "ae": 186.855,
+          "blocks": [
+            {
+              "as": 184.673,
+              "ae": 186.855,
+              "en": "おいくらなのか聞いてもいいですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "259달러요. 우와. 안약 하나가요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12257.86,
+          "e": 12262.88,
+          "text": "259ドルです。うわっ。目薬だけでですか。",
+          "ipa": "にひゃくごじゅうきゅうどる です。 うわっ。 めぐすり だけ で です か。",
+          "pr": "니햐쿠고주큐도루 데스. 우왓. 메구스리 다케데 데스카.",
+          "tip": "「目薬(めぐすり)」는 안약, 「〜だけで」는 '~만으로'라는 뜻으로 놀라움을 전해요.",
+          "as": 187.683,
+          "ae": 193.066,
+          "blocks": [
+            {
+              "as": 187.693,
+              "ae": 190.658,
+              "en": "259ドルです。うわっ。"
+            },
+            {
+              "as": 191.465,
+              "ae": 193.026,
+              "en": "目薬だけでですか。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스테로이드 연고는 얼마인가요? 12달러요. 아, 네.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12260.26,
+          "e": 12264.82,
+          "text": "ステロイドの方はいくらですか？12ドルです。なるほど、はい。",
+          "ipa": "すてろいど の ほう は いくら です か？ じゅうにどる です。 なるほど、 はい。",
+          "pr": "스테로이도노 호와 이쿠라데스카? 주니도루데스. 나루호도, 하이.",
+          "tip": "두 약 중 다른 쪽을 지목할 때 「〜の方は」를 붙이면 '그쪽은요?'라고 자연스레 구별돼요.",
+          "as": 193.899,
+          "ae": 200.019,
+          "blocks": [
+            {
+              "as": 193.909,
+              "ae": 195.937,
+              "en": "ステロイドの方はいくらですか？"
+            },
+            {
+              "as": 196.744,
+              "ae": 197.849,
+              "en": "12ドルです。"
+            },
+            {
+              "as": 198.657,
+              "ae": 199.979,
+              "en": "なるほど、はい。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 안약은 일단 빼고 스테로이드 약으로 할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12264.12,
+          "e": 12268.48,
+          "text": "えっと、目薬はいったんやめて、ステロイドの方にします。",
+          "ipa": "えっと、 めぐすり は いったん やめて、 すてろいど の ほう に します。",
+          "pr": "엣토, 메구스리와 잇탄 야메테, 스테로이도노 호니 시마스.",
+          "tip": "주문이나 선택을 확정할 때 「〜にします」라고 하면 '~로 할게요'라는 깔끔한 표현이 돼요.",
+          "as": 200.835,
+          "ae": 205.255,
+          "blocks": [
+            {
+              "as": 200.845,
+              "ae": 203.36,
+              "en": "えっと、目薬はいったんやめて、"
+            },
+            {
+              "as": 203.518,
+              "ae": 205.215,
+              "en": "ステロイドの方にします。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까요. 진짜 말도 안 되네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12267.06,
+          "e": 12269.83,
+          "text": "ですよね。ほんと信じられない値段ですね。",
+          "ipa": "です よ ね。 ほんと しんじられない ねだん です ね。",
+          "pr": "데스요네. 혼토 신지라레나이 네단데스네.",
+          "tip": "「ですよね」는 상대의 말에 깊이 맞장구칠 때 쓰는 '그러니까요, 맞아요' 표현이에요.",
+          "as": 206.129,
+          "ae": 209.999,
+          "blocks": [
+            {
+              "as": 206.139,
+              "ae": 206.941,
+              "en": "ですよね。"
+            },
+            {
+              "as": 207.749,
+              "ae": 209.959,
+              "en": "ほんと信じられない値段ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그럼 오늘은 스테로이드 약만 받아 갈게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12269.13,
+          "e": 12275.2,
+          "text": "はい、じゃあ今日はステロイドだけいただいていきますね。",
+          "ipa": "はい、 じゃあ きょう は すてろいど だけ いただいて いきます ね。",
+          "pr": "하이, 자 쿄와 스테로이도 다케 이타다이테 이키마스네.",
+          "tip": "「いただいていきます」는 물건이나 약을 받아 갈 때 쓰는 아주 공손하고 자연스런 말이에요.",
+          "as": 210.819,
+          "ae": 214.639,
+          "blocks": [
+            {
+              "as": 210.829,
+              "ae": 212.937,
+              "en": "はい、じゃあ今日はステロイド"
+            },
+            {
+              "as": 212.938,
+              "ae": 214.599,
+              "en": "だけいただいていきますね。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly0_57_zh.mp3",
+      "audioDuration": 165.79,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "알레르기 때문일 수도 있고, 눈에 들어간 세균 때문일 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12110.88,
+          "e": 12117.6,
+          "text": "可能是过敏，也可能是眼睛里进了细菌引起的。",
+          "ipa": "Kěnéng shì guòmǐn, yě kěnéng shì yǎnjing lǐ jìnle xìjùn yǐnqǐ de.",
+          "pr": "커넝 스 궈민, 예 커넝 스 옌징 리 진러 시쥔 인치 더.",
+          "tip": "'可能是…, 也可能是…'은 '~일 수도 있고, ~일 수도 있다'로 두 가지를 제시해요.",
+          "as": 0.05,
+          "ae": 3.633,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.238,
+              "en": "可能是过敏，"
+            },
+            {
+              "as": 1.47,
+              "ae": 2.461,
+              "en": "也可能是眼睛里"
+            },
+            {
+              "as": 2.464,
+              "ae": 3.593,
+              "en": "进了细菌引起的。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "특히 환경이 바뀌면서 장작 난로나 접촉한 무언가에 약간의 과민 반응이 생겼을 수도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12115.14,
+          "e": 12126.56,
+          "text": "特别是环境变了嘛，可能对烧木头的炉子或者接触到的什么东西有点不耐受。",
+          "ipa": "Tèbié shì huánjìng biànle ma, kěnéng duì shāo mùtou de lúzi huòzhě jiēchù dào de shénme dōngxi yǒudiǎn bù nàishòu.",
+          "pr": "터비에 스 환징 비엔러 마, 커넝 뒈이 사오 무터우 더 루즈 훠저 지에추 따오 더 선머 둥시 여우디엔 뿌 나이서우.",
+          "tip": "'对…有点不耐受'는 '~에 약간의 불내성·과민 반응이 있다'라는 뜻의 진료 표현이에요.",
+          "as": 4.442,
+          "ae": 10.262,
+          "blocks": [
+            {
+              "as": 4.452,
+              "ae": 5.88,
+              "en": "特别是环境变了嘛，"
+            },
+            {
+              "as": 6.199,
+              "ae": 8.367,
+              "en": "可能对烧木头的炉子或者接触"
+            },
+            {
+              "as": 8.367,
+              "ae": 10.222,
+              "en": "到的什么东西有点不耐受。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "음, 야외 활동을 하거나 그런 것들 때문에도요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12123.38,
+          "e": 12127.48,
+          "text": "嗯，还有在户外待着之类的。",
+          "ipa": "Ng, háiyǒu zài hùwài dāizhe zhīlèi de.",
+          "pr": "응, 하이여우 짜이 후와이 따이저 즈레이 더.",
+          "tip": "'…之类的'는 '~같은 것, ~따위'처럼 예시를 대략 마무리할 때 쓰는 만능 표현이에요.",
+          "as": 11.066,
+          "ae": 13.486,
+          "blocks": [
+            {
+              "as": 11.066,
+              "ae": 13.486,
+              "en": "嗯，还有在户外待着之类的。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그래서 제가 추천드리는 건 먹는 스테로이드인데, 약국으로 처방 넣어드릴 수 있어요, 괜찮으시죠?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12126.78,
+          "e": 12133.79,
+          "text": "所以我建议口服类固醇药物，我可以帮你把处方发过去，好吗？",
+          "ipa": "Suǒyǐ wǒ jiànyì kǒufú lèigùchún yàowù, wǒ kěyǐ bāng nǐ bǎ chǔfāng fā guòqù, hǎo ma?",
+          "pr": "쒀이 워 지엔이 커우푸 레이구춘 야오우, 워 커이 방 니 바 추팡 파 궈취, 하오 마?",
+          "tip": "'把处方发过去'는 '(약국으로) 처방전을 보내다'라는 뜻으로 병원 회화에서 자주 쓰여요.",
+          "as": 14.282,
+          "ae": 20.014,
+          "blocks": [
+            {
+              "as": 14.292,
+              "ae": 17.207,
+              "en": "所以我建议口服类固醇药物，"
+            },
+            {
+              "as": 17.527,
+              "ae": 19.974,
+              "en": "我可以帮你把处方发过去，好吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "그러니까 처음에는 좀 높은 용량으로 먹다가 점차 줄여 나가는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12133.09,
+          "e": 12136.24,
+          "text": "一开始剂量会高一点，然后慢慢减量。",
+          "ipa": "Yì kāishǐ jìliàng huì gāo yìdiǎn, ránhòu mànman jiǎnliàng.",
+          "pr": "이 카이스 지량 훼이 가오 이디엔, 란허우 만만 지엔량.",
+          "tip": "'减量'은 약 복용량을 '줄이다(감량하다)'라는 뜻의 실용 의학 어휘예요.",
+          "as": 20.81,
+          "ae": 24.467,
+          "blocks": [
+            {
+              "as": 20.82,
+              "ae": 22.772,
+              "en": "一开始剂量会高一点，"
+            },
+            {
+              "as": 23.042,
+              "ae": 24.427,
+              "en": "然后慢慢减量。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋아요. 자기 전이 아니라 아침에 드셔야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12135.06,
+          "e": 12138.8,
+          "text": "好的，早上吃，不要睡前吃。",
+          "ipa": "Hǎo de, zǎoshang chī, búyào shuìqián chī.",
+          "pr": "하오 더, 자오상 츠, 부야오 쉐이치엔 츠.",
+          "tip": "중국어에서 약을 먹다는 '吃药'에서처럼 동사 '吃(chī)'를 그대로 써요.",
+          "as": 25.274,
+          "ae": 27.869,
+          "blocks": [
+            {
+              "as": 25.284,
+              "ae": 26.736,
+              "en": "好的，早上吃，"
+            },
+            {
+              "as": 26.931,
+              "ae": 27.829,
+              "en": "不要睡前吃。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 음, 그리고 안약도 같이 처방해 드릴 텐데, 항생제 안약 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12137.78,
+          "e": 12145.6,
+          "text": "好，然后还会一起开个眼药水，是抗生素类的眼药水。",
+          "ipa": "Hǎo, ránhòu hái huì yìqǐ kāi ge yǎnyàoshuǐ, shì kàngshēngsù lèi de yǎnyàoshuǐ.",
+          "pr": "하오, 란허우 하이 훼이 이치 카이 거 옌야오쉐이, 스 캉성쑤 레이 더 옌야오쉐이.",
+          "tip": "'开眼药水'에서 '开(kāi)'는 병원에서 '약을 처방하다'라는 뜻으로 꼭 쓰여요.",
+          "as": 28.682,
+          "ae": 33.602,
+          "blocks": [
+            {
+              "as": 28.692,
+              "ae": 31.644,
+              "en": "好，然后还会一起开个眼药水，"
+            },
+            {
+              "as": 31.914,
+              "ae": 33.562,
+              "en": "是抗生素类的眼药水。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12143.86,
+          "e": 12147.6,
+          "text": "太谢谢您了。",
+          "ipa": "Tài xièxie nín le.",
+          "pr": "타이 시에시에 닌 러.",
+          "tip": "'太…了' 구문과 높임말 '您(nín)'을 쓰면 의사나 어른께 공손하게 감사할 수 있어요.",
+          "as": 34.394,
+          "ae": 35.564,
+          "blocks": [
+            {
+              "as": 34.394,
+              "ae": 35.564,
+              "en": "太谢谢您了。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네. 혹시 더 궁금하신 점 있으세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12144.9,
+          "e": 12149.92,
+          "text": "嗯，您还有其他问题吗？",
+          "ipa": "Ng, nín hái yǒu qítā wèntí ma?",
+          "pr": "응, 닌 하이 여우 치타 원티 마?",
+          "tip": "'还有其他…吗？'는 '다른 ~가 더 있나요?'라는 뜻으로 상담 마무리 때 자주 쓰여요.",
+          "as": 36.266,
+          "ae": 38.511,
+          "blocks": [
+            {
+              "as": 36.266,
+              "ae": 38.511,
+              "en": "嗯，您还有其他问题吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 된 것 같아요. 저 살 수는 있겠죠? 그럴 거라고 봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12146.9,
+          "e": 12151.03,
+          "text": "差不多就这些了。我能活下来吧？应该没问题的。",
+          "ipa": "Chàbuduō jiù zhèxiē le. Wǒ néng huó xiàlái ba? Yīnggāi méi wèntí de.",
+          "pr": "차부둬 지우 저시에 러. 워 넝 훠 시아라이 바? 잉가이 메이 원티 더.",
+          "tip": "'差不多就这些了'는 '이 정도면 다 된 것 같아요'라고 대화를 마무리할 때 쓰기 좋아요.",
+          "as": 39.314,
+          "ae": 44.259,
+          "blocks": [
+            {
+              "as": 39.324,
+              "ae": 40.726,
+              "en": "差不多就这些了。"
+            },
+            {
+              "as": 41.196,
+              "ae": 42.426,
+              "en": "我能活下来吧？"
+            },
+            {
+              "as": 42.909,
+              "ae": 44.219,
+              "en": "应该没问题的。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "아마 내일 해는 보실 수 있을 겁니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12150.33,
+          "e": 12153.44,
+          "text": "我想你应该能看到明天的太阳的。",
+          "ipa": "Wǒ xiǎng nǐ yīnggāi néng kàndào míngtiān de tàiyáng de.",
+          "pr": "워 시앙 니 잉가이 넝 칸다오 밍티엔 더 타이양 더.",
+          "tip": "'看到明天的太阳'는 '내일의 태양을 보다'라는 뜻으로 환자의 농담에 재치 있게 맞장구쳐요.",
+          "as": 44.762,
+          "ae": 46.907,
+          "blocks": [
+            {
+              "as": 44.772,
+              "ae": 45.873,
+              "en": "我想你应该能看到"
+            },
+            {
+              "as": 45.876,
+              "ae": 46.867,
+              "en": "明天的太阳的。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋습니다. 혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12152.18,
+          "e": 12156.8,
+          "text": "好的。有什么药物过敏吗？",
+          "ipa": "Hǎo de. Yǒu shénme yàowù guòmǐn ma?",
+          "pr": "하오 더. 여우 선머 야오우 궈민 마?",
+          "tip": "'药物过敏'은 '약물 알레르기'를 뜻해 해외 병원 진료 시 반드시 기억해 두면 좋아요.",
+          "as": 47.714,
+          "ae": 50.346,
+          "blocks": [
+            {
+              "as": 47.714,
+              "ae": 50.346,
+              "en": "好的。有什么药物过敏吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨. 여기 서류 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.1,
+          "e": 12157.15,
+          "text": "没有。您的单子在这里。",
+          "ipa": "Méiyǒu. Nín de dānzi zài zhèlǐ.",
+          "pr": "메이여우. 닌 더 단즈 짜이 저리.",
+          "tip": "'单子(dānzi)'는 병원 처방전, 진료 기록지, 영수증 같은 서류를 구어에서 편하게 부르는 말이에요.",
+          "as": 51.146,
+          "ae": 53.741,
+          "blocks": [
+            {
+              "as": 51.146,
+              "ae": 53.741,
+              "en": "没有。您的单子在这里。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "자, 이건 참고하실 만한 안내 내용을 방금 출력해 드린 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12156.45,
+          "e": 12160.16,
+          "text": "这一份是我刚打印出来的，里面有一些注意事项。",
+          "ipa": "Zhè yí fèn shì wǒ gāng dǎyìn chūlái de, lǐmiàn yǒu yìxiē zhùyì shìxiàng.",
+          "pr": "저 이 펀 스 워 강 다인 추라이 더, 리미엔 여우 이시에 주이 스샹.",
+          "tip": "서류 한 장·한 부를 셀 때는 양사 '份(fèn)'을 쓰고, '打印出来'는 '출력해 내다'예요.",
+          "as": 54.242,
+          "ae": 57.699,
+          "blocks": [
+            {
+              "as": 54.252,
+              "ae": 56.079,
+              "en": "这一份是我刚打印出来的，"
+            },
+            {
+              "as": 56.387,
+              "ae": 57.659,
+              "en": "里面有一些注意事项。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "좋네요. 음, 그리고 이건 오늘 진료 요약서 같은 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12158.9,
+          "e": 12164.96,
+          "text": "太好了。嗯，然后这份算是这次的就诊总结单。",
+          "ipa": "Tài hǎo le. Ng, ránhòu zhè fèn suànshì zhè cì de jiùzhěn zǒngjiédān.",
+          "pr": "타이 하오 러. 응, 란허우 저 펀 쏸스 저 츠 더 지우전 종지에단.",
+          "tip": "'就诊总结'은 '진료 요약서'를 뜻하고, '算是'는 영어의 'kind of'처럼 부드럽게 말할 때 써요.",
+          "as": 58.514,
+          "ae": 63.421,
+          "blocks": [
+            {
+              "as": 58.524,
+              "ae": 60.626,
+              "en": "太好了。嗯，"
+            },
+            {
+              "as": 61.046,
+              "ae": 62.164,
+              "en": "然后这份算是这"
+            },
+            {
+              "as": 62.164,
+              "ae": 63.381,
+              "en": "次的就诊总结单。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "네, 완벽하네요. 좋아요, 이제 두 분 다 끝나셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12163.38,
+          "e": 12167.6,
+          "text": "好，太好了。行，那你们两位这就都办妥了。",
+          "ipa": "Hǎo, tài hǎo le. Xíng, nà nǐmen liǎng wèi zhè jiù dōu bàntuǒ le.",
+          "pr": "하오, 타이 하오 러. 싱, 나 니먼 량 웨이 저 지우 더우 반퉈 러.",
+          "tip": "'都办妥了'는 '다 처리되었다/다 끝났다'는 뜻으로 'all set'에 딱 맞는 구어 표현이에요.",
+          "as": 64.226,
+          "ae": 68.971,
+          "blocks": [
+            {
+              "as": 64.236,
+              "ae": 66.513,
+              "en": "好，太好了。行，"
+            },
+            {
+              "as": 66.896,
+              "ae": 68.931,
+              "en": "那你们两位这就都办妥了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "감사합니다. 천만에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12166.42,
+          "e": 12168.88,
+          "text": "谢谢。不客气。",
+          "ipa": "Xièxie. Bú kèqi.",
+          "pr": "시에시에. 부 커치.",
+          "tip": "'不客气'는 '천만에요'에 해당하며, '不(bù)'는 4성 '客(kè)' 앞에서 2성(bú)으로 변해요.",
+          "as": 69.77,
+          "ae": 71.865,
+          "blocks": [
+            {
+              "as": 69.77,
+              "ae": 71.865,
+              "en": "谢谢。不客气。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "의사",
+          "gender": "m",
+          "ko": "얼른 나으세요. 여행 조심히 하시고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12168.18,
+          "e": 12171.76,
+          "text": "祝你早日康复，一路平安。",
+          "ipa": "Zhù nǐ zǎorì kāngfù, yílù píng'ān.",
+          "pr": "주 니 자오르 캉푸, 이루 핑안.",
+          "tip": "'早日康复'는 '빨리 쾌차하세요', '一路平安'은 '안전하게 잘 가세요'라는 따뜻한 인사예요.",
+          "as": 72.362,
+          "ae": 74.732,
+          "blocks": [
+            {
+              "as": 72.372,
+              "ae": 73.574,
+              "en": "祝你早日康复，"
+            },
+            {
+              "as": 73.882,
+              "ae": 74.692,
+              "en": "一路平安。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 감사합니다. 네, 별말씀을요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12170.1,
+          "e": 12173.76,
+          "text": "太感谢了。嗯，不客气。",
+          "ipa": "Tài gǎnxiè le. Ng, bú kèqi.",
+          "pr": "타이 간시에 러. 응, 부 커치.",
+          "tip": "'太感谢了'는 '谢谢'보다 한층 더 정중하고 깊게 고마움을 표현할 때 쓰는 말이에요.",
+          "as": 75.554,
+          "ae": 78.436,
+          "blocks": [
+            {
+              "as": 75.554,
+              "ae": 78.436,
+              "en": "太感谢了。嗯，不客气。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "준비됐어요. 여기서 수술도 한대요. 네, 간단한 걸로요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12172.66,
+          "e": 12181.12,
+          "text": "准备好了。这里还做手术呢。对，就是那种小手术。",
+          "ipa": "Zhǔnbèi hǎo le. Zhèlǐ hái zuò shǒushù ne. Duì, jiùshì nà zhǒng xiǎo shǒushù.",
+          "pr": "준베이 하울러. 쩌리 하이 쭤 서우슈 너. 뛔이, 지우쓰 나 종 샤오 서우슈.",
+          "tip": "‘小手术(xiǎo shǒushù)’는 간단한 시술이나 가벼운 수술을 말할 때 써요.",
+          "as": 78.938,
+          "ae": 84.42,
+          "blocks": [
+            {
+              "as": 78.948,
+              "ae": 79.888,
+              "en": "准备好了。"
+            },
+            {
+              "as": 80.37,
+              "ae": 82.725,
+              "en": "这里还做手术呢。对，"
+            },
+            {
+              "as": 82.895,
+              "ae": 84.38,
+              "en": "就是那种小手术。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 의사 선생님 진료를 다 보고 나왔는데, 정말 좋은 진료였어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12177.06,
+          "e": 12186.02,
+          "text": "我刚看完医生，这次就诊体验真的很不错。",
+          "ipa": "Wǒ gāng kànwán yīshēng, zhè cì jiùzhěn tǐyàn zhēnde hěn búcuò.",
+          "pr": "워 강 칸완 이성, 쩌 츠 지우전 티옌 전더 헌 부춰.",
+          "tip": "‘看完医生(kànwán yīshēng)’은 '진료를 다 보고 나오다'라는 뜻의 회화체예요.",
+          "as": 84.914,
+          "ae": 88.734,
+          "blocks": [
+            {
+              "as": 84.924,
+              "ae": 86.139,
+              "en": "我刚看完医生，"
+            },
+            {
+              "as": 86.409,
+              "ae": 88.694,
+              "en": "这次就诊体验真的很不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그렇게 심각한 건 아니라고 하셨고, 안검염이라는 병명이라고 진단해 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12185.32,
+          "e": 12192.12,
+          "text": "她说没什么大碍，诊断我得了一种叫睑缘炎的病。",
+          "ipa": "Tā shuō méi shénme dà'ài, zhěnduàn wǒ déle yì zhǒng jiào jiǎnyuányán de bìng.",
+          "pr": "타 숴 메이 선머 다아이, 전돤 워 더러 이 종 지아오 지엔위안옌 더 빙.",
+          "tip": "‘没什么大碍(méi shénme dà'ài)’는 '크게 심각한 건 아니다'라는 안심 표현이에요.",
+          "as": 89.234,
+          "ae": 93.341,
+          "blocks": [
+            {
+              "as": 89.244,
+              "ae": 90.596,
+              "en": "她说没什么大碍，"
+            },
+            {
+              "as": 90.829,
+              "ae": 93.301,
+              "en": "诊断我得了一种叫睑缘炎的病。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저도 처음 들어보는 이름인데, 쉽게 말해서 눈꺼풀에 생기는 염증이래요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12191.42,
+          "e": 12199.69,
+          "text": "我之前从没听说过这个词，其实就是眼皮发炎。",
+          "ipa": "Wǒ zhīqián cóng méi tīngshuōguò zhège cí, qíshí jiùshì yǎnpí fāyán.",
+          "pr": "워 즈치엔 총 메이 팅숴궈 쩌거 츠, 치쓰 지우쓰 옌피 파옌.",
+          "tip": "‘从没听说过(cóng méi tīngshuōguò)’는 '여태 들어본 적 없다'는 말이에요.",
+          "as": 93.842,
+          "ae": 97.887,
+          "blocks": [
+            {
+              "as": 93.852,
+              "ae": 95.992,
+              "en": "我之前从没听说过这个词，"
+            },
+            {
+              "as": 96.162,
+              "ae": 97.847,
+              "en": "其实就是眼皮发炎。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다행히 그렇게 심각한 건 아니라서, 죽진 않고 살 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12198.99,
+          "e": 12205.17,
+          "text": "幸好不算太严重，我还能挺过去。",
+          "ipa": "Xìnghǎo bú suàn tài yánzhòng, wǒ hái néng tǐngguòqù.",
+          "pr": "싱하오 부 쏸 타이 옌쫑, 워 하이 넝 팅궈취.",
+          "tip": "‘不算太严重(bú suàn tài yánzhòng)’은 '그리 심한 편은 아니다'라는 표현이에요.",
+          "as": 98.378,
+          "ae": 101.198,
+          "blocks": [
+            {
+              "as": 98.388,
+              "ae": 99.865,
+              "en": "幸好不算太严重，"
+            },
+            {
+              "as": 100.048,
+              "ae": 101.158,
+              "en": "我还能挺过去。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제가 보험이 없어서 이번 진료비 전체가 100달러 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12204.47,
+          "e": 12212.05,
+          "text": "因为我没有医保，这次看病一共花了一百美元。",
+          "ipa": "Yīnwèi wǒ méiyǒu yībǎo, zhè cì kànbìng yígòng huāle yìbǎi měiyuán.",
+          "pr": "인웨이 워 메이여우 이바오, 쩌 츠 칸빙 이공 화러 이바이 메이위안.",
+          "tip": "‘医保(yībǎo)’는 의료보험을 줄여 부르는 말로, 병원 대화에서 꼭 쓰여요.",
+          "as": 101.69,
+          "ae": 105.797,
+          "blocks": [
+            {
+              "as": 101.7,
+              "ae": 102.965,
+              "en": "因为我没有医保，"
+            },
+            {
+              "as": 103.222,
+              "ae": 105.757,
+              "en": "这次看病一共花了一百美元。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까 의사 진료비로 딱 정액 100달러를 청구하더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12211.35,
+          "e": 12217.12,
+          "text": "所以看诊费就是一口价，直接收了一百美元。",
+          "ipa": "Suǒyǐ kànzhěnfèi jiùshì yìkǒujià, zhíjiē shōule yìbǎi měiyuán.",
+          "pr": "쒀이 칸전페이 지우쓰 이커우지아, 즈지에 서우러 이바이 메이위안.",
+          "tip": "‘一口价(yìkǒujià)’는 '흥정이나 추가 비용 없이 딱 정해진 금액'을 뜻해요.",
+          "as": 106.322,
+          "ae": 110.342,
+          "blocks": [
+            {
+              "as": 106.332,
+              "ae": 108.535,
+              "en": "所以看诊费就是一口价，"
+            },
+            {
+              "as": 108.705,
+              "ae": 110.302,
+              "en": "直接收了一百美元。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 증상에 대한 안내 자료도 챙겨주셨고, 의사 선생님이 처방전도 주셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12215.22,
+          "e": 12223.98,
+          "text": "他们给了我一些病情说明资料，医生还给我开了处方。",
+          "ipa": "Tāmen gěile wǒ yìxiē bìngqíng shuōmíng zīliào, yīshēng hái gěi wǒ kāile chǔfāng.",
+          "pr": "타먼 게이러 워 이시에 빙칭 숴밍 즈리아오, 이성 하이 게이 워 카이러 추팡.",
+          "tip": "중국어로 '처방전을 써주다'는 ‘开处方(kāi chǔfāng)’이라고 표현합니다.",
+          "as": 110.858,
+          "ae": 115.141,
+          "blocks": [
+            {
+              "as": 110.868,
+              "ae": 113.171,
+              "en": "他们给了我一些病情说明资料，"
+            },
+            {
+              "as": 113.403,
+              "ae": 115.101,
+              "en": "医生还给我开了处方。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 하루빨리 나을 수 있도록 약국에 가서 약을 좀 타 오려고 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12223.28,
+          "e": 12234.37,
+          "text": "所以待会儿我们会去药店拿点药，希望能好得快一点。",
+          "ipa": "Suǒyǐ dāihuìr wǒmen huì qù yàodiàn ná diǎn yào, xīwàng néng hǎo de kuài yìdiǎn.",
+          "pr": "쒀이 다이훼얼 워먼 훼이 취 야오디엔 나 디엔 야오, 시왕 넝 하오 더 콰이 이디엔.",
+          "tip": "‘拿药(ná yào)’는 약국이나 병원에서 처방받은 약을 '타다, 수령하다'라는 뜻이에요.",
+          "as": 115.658,
+          "ae": 120.191,
+          "blocks": [
+            {
+              "as": 115.668,
+              "ae": 117.189,
+              "en": "所以待会儿我们"
+            },
+            {
+              "as": 117.19,
+              "ae": 118.496,
+              "en": "会去药店拿点药，"
+            },
+            {
+              "as": 118.716,
+              "ae": 120.151,
+              "en": "希望能好得快一点。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미국에서는 가끔 약국이 식료품 마트 안에 들어가 있는 경우도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12233.67,
+          "e": 12240.34,
+          "text": "在美国，有时候药房甚至就开在超市里面。",
+          "ipa": "Zài Měiguó, yǒu shíhou yàofáng shènzhì jiù kāi zài chāoshì lǐmiàn.",
+          "pr": "짜이 메이궈, 여우 쓰허우 야오팡 선즈 지우 카이 짜이 차오쓰 리미엔.",
+          "tip": "‘甚至(shènzhì)’는 '심지어 ~조차'라는 뜻으로 의외의 사실을 강조할 때 써요.",
+          "as": 120.698,
+          "ae": 124.568,
+          "blocks": [
+            {
+              "as": 120.708,
+              "ae": 123.179,
+              "en": "在美国，有时候药房甚至"
+            },
+            {
+              "as": 123.18,
+              "ae": 124.528,
+              "en": "就开在超市里面。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이제 약 복용을 시작하려고 여기 처방약을 찾으러 왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12239.64,
+          "e": 12245.12,
+          "text": "所以我来这儿把药取了，好早点开始吃药。",
+          "ipa": "Suǒyǐ wǒ lái zhèr bǎ yào qǔle, hǎo zǎodiǎn kāishǐ chīyào.",
+          "pr": "쒀이 워 라이 쩔 바 야오 취러, 하오 자오디엔 카이스 츠야오.",
+          "tip": "‘吃药(chīyào)’는 알약이나 물약을 가리지 않고 '약을 먹다'라고 할 때 기본 표현이에요.",
+          "as": 125.09,
+          "ae": 128.523,
+          "blocks": [
+            {
+              "as": 125.1,
+              "ae": 126.953,
+              "en": "所以我来这儿把药取了，"
+            },
+            {
+              "as": 127.148,
+              "ae": 128.483,
+              "en": "好早点开始吃药。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요. 네, 안녕하세요. 처방약 좀 찾으러 왔는데요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12243.94,
+          "e": 12249.84,
+          "text": "你好。嗨，我来取一下处方药。",
+          "ipa": "Nǐ hǎo. Hāi, wǒ lái qǔ yíxià chǔfāngyào.",
+          "pr": "니 하오. 하이, 워 라이 취 이시아 추팡야오.",
+          "tip": "동사 뒤에 ‘一下(yíxià)’를 붙이면 요청이나 동작을 부드럽게 표현할 수 있어요.",
+          "as": 129.026,
+          "ae": 132.271,
+          "blocks": [
+            {
+              "as": 129.026,
+              "ae": 132.271,
+              "en": "你好。嗨，我来取一下处方药。"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "혹시 약물 알레르기 있으신가요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12247.7,
+          "e": 12251.04,
+          "text": "对药物有过敏史吗？",
+          "ipa": "Duì yàowù yǒu guòmǐnshǐ ma?",
+          "pr": "뛔이 야오우 여우 궈민쓰 마?",
+          "tip": "‘对……过敏(duì...guòmǐn)’은 '~에 알레르기가 있다'라는 병원 필수 구문이에요.",
+          "as": 132.794,
+          "ae": 134.476,
+          "blocks": [
+            {
+              "as": 132.794,
+              "ae": 134.476,
+              "en": "对药物有过敏史吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "없어요. 그런데 보니까 이게 꽤 비싸서, 보험 없이는 이건 안 가져가시는 게 나을 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12249.14,
+          "e": 12258.56,
+          "text": "没有。不过这个药看起来特别贵，没有医保的话您可能不太想买这个。",
+          "ipa": "Méiyǒu. Búguò zhège yào kàn qǐlái tèbié guì, méiyǒu yībǎo de huà nín kěnéng bú tài xiǎng mǎi zhège.",
+          "pr": "메이여우. 부궈 쩌거 야오 칸 치라이 터비에 궤이, 메이여우 이바오 더 화 닌 커넝 부 타이 시앙 마이 쩌거.",
+          "tip": "‘……的话(de huà)’는 문장 끝에 붙여 '~라면'이라는 조건을 편하게 말할 때 써요.",
+          "as": 134.978,
+          "ae": 141.148,
+          "blocks": [
+            {
+              "as": 134.988,
+              "ae": 138.128,
+              "en": "没有。不过这个药看起来特别贵，"
+            },
+            {
+              "as": 138.386,
+              "ae": 139.646,
+              "en": "没有医保的话您"
+            },
+            {
+              "as": 139.647,
+              "ae": 141.108,
+              "en": "可能不太想买这个。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "혹시 얼마인지 여쭤봐도 될까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 12256.74,
+          "e": 12259.6,
+          "text": "能问一下这个多少钱吗？",
+          "ipa": "Néng wèn yíxià zhège duōshǎo qián ma?",
+          "pr": "넝 원 이시아 쩌거 뚸사오 치엔 마?",
+          "tip": "‘能问一下……吗？’는 낯선 사람이나 직원에게 정중하게 질문할 때 쓰는 만능 틀이에요.",
+          "as": 141.674,
+          "ae": 143.819,
+          "blocks": [
+            {
+              "as": 141.674,
+              "ae": 143.819,
+              "en": "能问一下这个多少钱吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "직원",
+          "gender": "f",
+          "ko": "259달러요. 우와. 안약 하나가요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12257.86,
+          "e": 12262.88,
+          "text": "259美元。哇塞。就这一瓶眼药水。",
+          "ipa": "Èrbǎi wǔshíjiǔ měiyuán. Wāsāi. Jiù zhè yì píng yǎnyàoshuǐ.",
+          "pr": "얼바이 우쓰지우 메이위안. 와싸이. 지우 쩌 이 핑 옌야오쉐이.",
+          "tip": "‘眼药水(yǎnyàoshuǐ)’는 액체 안약을 뜻하며 병 단위 양사로 ‘瓶(píng)’을 써요.",
+          "as": 144.314,
+          "ae": 148.996,
+          "blocks": [
+            {
+              "as": 144.324,
+              "ae": 146.951,
+              "en": "259美元。哇塞。"
+            },
+            {
+              "as": 147.434,
+              "ae": 148.957,
+              "en": "就这一瓶眼药水。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "스테로이드 연고는 얼마인가요? 12달러요. 아, 네.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12260.26,
+          "e": 12264.82,
+          "text": "那激素药膏多少钱？12美元。好吧，行。",
+          "ipa": "Nà jīsù yàogāo duōshǎo qián? Shí'èr měiyuán. Hǎoba, xíng.",
+          "pr": "나 지쑤 야오가오 뚸사오 치엔? 쓰얼 메이위안. 하오바, 싱.",
+          "tip": "‘行(xíng)’은 대화에서 '알겠다, 좋다, 괜찮다'라고 짧게 답할 때 정말 자주 써요.",
+          "as": 149.498,
+          "ae": 154.518,
+          "blocks": [
+            {
+              "as": 149.508,
+              "ae": 151.298,
+              "en": "那激素药膏多少钱？"
+            },
+            {
+              "as": 151.78,
+              "ae": 154.478,
+              "en": "12美元。好吧，行。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 안약은 일단 빼고 스테로이드 약으로 할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12264.12,
+          "e": 12268.48,
+          "text": "呃，眼药水先不要了，我就要激素药膏吧。",
+          "ipa": "È, yǎnyàoshuǐ xiān bú yào le, wǒ jiù yào jīsù yàogāo ba.",
+          "pr": "어, 옌야오쉐이 시엔 부 야오 러, 워 지우 야오 지쑤 야오가오 바.",
+          "tip": "‘先不要了(xiān bú yào le)’는 구매하려던 물건을 '일단 빼달라'고 할 때 써요.",
+          "as": 155.018,
+          "ae": 158.625,
+          "blocks": [
+            {
+              "as": 155.028,
+              "ae": 157.006,
+              "en": "呃，眼药水先不要了，"
+            },
+            {
+              "as": 157.213,
+              "ae": 158.585,
+              "en": "我就要激素药膏吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그러니까요. 진짜 말도 안 되네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12267.06,
+          "e": 12269.83,
+          "text": "谁说不是呢，这也太夸张了。",
+          "ipa": "Shéi shuō búshì ne, zhè yě tài kuāzhāng le.",
+          "pr": "세이 숴 부쓰 너, 쩌 예 타이 콰장 러.",
+          "tip": "‘太夸张了(tài kuāzhāng le)’는 가격이 터무니없거나 어이없을 때 '너무 심하다'로 써요.",
+          "as": 159.122,
+          "ae": 161.717,
+          "blocks": [
+            {
+              "as": 159.132,
+              "ae": 160.272,
+              "en": "谁说不是呢，"
+            },
+            {
+              "as": 160.492,
+              "ae": 161.677,
+              "en": "这也太夸张了。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 그럼 오늘은 스테로이드 약만 받아 갈게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 12269.13,
+          "e": 12275.2,
+          "text": "嗯，那我今天就只拿这个激素药膏吧。",
+          "ipa": "Ǹg, nà wǒ jīntiān jiù zhǐ ná zhège jīsù yàogāo ba.",
+          "pr": "응, 나 워 진티엔 지우 즈 나 쩌거 지쑤 야오가오 바.",
+          "tip": "문장 맨 앞의 ‘那(nà)’는 '그럼'이라는 뜻으로 앞선 대화를 받아 결정을 내릴 때 써요.",
+          "as": 162.218,
+          "ae": 165.351,
+          "blocks": [
+            {
+              "as": 162.228,
+              "ae": 164.074,
+              "en": "嗯，那我今天就只拿"
+            },
+            {
+              "as": 164.075,
+              "ae": 165.311,
+              "en": "这个激素药膏吧。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

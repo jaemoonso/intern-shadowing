@@ -1,0 +1,3536 @@
+{
+  "id": "kelly0_20",
+  "series": "kelly0",
+  "part": "kelly0_p12",
+  "title": "출근 영어 루틴 (1/3)",
+  "desc": "집에서 워킹패드로 일하고 첫 출근길에 나서는 캘리의 화요일 일상 루틴입니다.",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly0_20_en.mp3",
+      "audioDuration": 162.41,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요 여러분. 화요일 오전 11시예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3820.82,
+          "e": 3825.71,
+          "text": "Hello everybody. It's 11:00 a.m. on a Tuesday.",
+          "ipa": "/həˈloʊ ˈɛvriˌbɑdi | ɪts ɪˈlɛvən eɪˈɛm ɑn ə ˈtuzdeɪ/",
+          "pr": "헬로우 에브리바디. 이츠 일레븐 에이엠 아너 투즈데이.",
+          "tip": "'on a + 요일'은 특정 요일의 일반적인 하루를 말할 때 쓰며 'on a'가 '아너'처럼 연음돼요.",
+          "as": 0.05,
+          "ae": 3.32,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 1.188,
+              "en": "Hello everybody."
+            },
+            {
+              "as": 1.47,
+              "ae": 3.28,
+              "en": "It's 11:00 a.m."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌써 운동도 하고 외출 준비도 마치고 방금 아침도 먹었어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3825.01,
+          "e": 3832.58,
+          "text": "I've already worked out, got ready, and I just had my breakfast.",
+          "ipa": "/aɪv ɔlˈrɛdi wɜrkt aʊt | ɡɑt ˈrɛdi | ænd aɪ dʒʌst hæd maɪ ˈbrɛkfəst/",
+          "pr": "아이브 올레디 월크타웃, 갓 레디, 애나이 저스트 해드 마이 브렉퍼스트.",
+          "tip": "'work out'은 운동하다, 'get ready'는 외출 준비하다로 아침 루틴에 꼭 쓰는 동사구예요.",
+          "as": 3.626,
+          "ae": 7.446,
+          "blocks": [
+            {
+              "as": 3.636,
+              "ae": 5.747,
+              "en": "I've already worked out, got ready,"
+            },
+            {
+              "as": 5.758,
+              "ae": 7.406,
+              "en": "and I just had my breakfast."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 저의 업무 루틴을 보여드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3831.88,
+          "e": 3834.28,
+          "text": "So, now I'm going to show you my work routine.",
+          "ipa": "/soʊ | naʊ aɪm ˈɡʌnə ʃoʊ ju maɪ wɜrk ruˈtin/",
+          "pr": "소우, 나우 아임 거너 쇼우 유 마이 월크 루틴.",
+          "tip": "'going to'는 일상 회화에서 대부분 '거너(gonna)'로 줄여 발음하고 뒤에 동사원형을 바로 붙여요.",
+          "as": 7.754,
+          "ae": 10.362,
+          "blocks": [
+            {
+              "as": 7.764,
+              "ae": 8.885,
+              "en": "So, now I'm going"
+            },
+            {
+              "as": 8.886,
+              "ae": 10.322,
+              "en": "to show you my work routine."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 일정이 꽤 빡빡한데 집을 나서기 전까지 한 시간 정도 여유가 있어서 재택근무를 좀 하려고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3833.58,
+          "e": 3848.2,
+          "text": "My schedule is pretty packed today, but I've got about an hour to spare before I leave the house, so I'm going to do a bit of work from home.",
+          "ipa": "/maɪ ˈskɛdʒul ɪz ˈprɪti pækt təˈdeɪ | bʌt aɪv ɡɑt əˈbaʊt ən ˈaʊər tə spɛr bɪˈfɔr aɪ liv ðə haʊs | soʊ aɪm ˈɡʌnə du ə bɪt əv wɜrk frʌm hoʊm/",
+          "pr": "마이 스케줄즈 프리티 팩트 투데이, 버라이브 가러바우런 아월 투 스페얼 비포어 아이 리브 더 하우스, 소우 아임 거너 두 어 비러브 월크 프럼 호움.",
+          "tip": "'pretty packed'는 일정이 꽉 찼다는 뜻이고, 'an hour to spare'는 1시간의 여유가 있다는 표현이에요.",
+          "as": 10.658,
+          "ae": 18.003,
+          "blocks": [
+            {
+              "as": 10.668,
+              "ae": 12.546,
+              "en": "My schedule is pretty packed today,"
+            },
+            {
+              "as": 12.616,
+              "ae": 13.301,
+              "en": "but I've got"
+            },
+            {
+              "as": 13.302,
+              "ae": 14.001,
+              "en": "about an hour"
+            },
+            {
+              "as": 14.002,
+              "ae": 15.139,
+              "en": "to spare before I leave"
+            },
+            {
+              "as": 15.14,
+              "ae": 15.696,
+              "en": "the house,"
+            },
+            {
+              "as": 15.741,
+              "ae": 16.389,
+              "en": "so I'm going"
+            },
+            {
+              "as": 16.39,
+              "ae": 17.326,
+              "en": "to do a bit of work"
+            },
+            {
+              "as": 17.327,
+              "ae": 17.963,
+              "en": "from home."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 집에 있는 제 업무 공간이 정말 마음에 들어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3847.5,
+          "e": 3849.48,
+          "text": "I really love my workstation at home these days.",
+          "ipa": "/aɪ ˈrɪli lʌv maɪ ˈwɜrkˌsteɪʃən æt hoʊm ðiz deɪz/",
+          "pr": "아이 릴리 러브 마이 월크스테이셔넽 호움 디즈 데이즈.",
+          "tip": "'workstation'은 컴퓨터·책상 등 일하는 공간 전체를 말하고, 'at home'은 '엩 호움'처럼 이어져요.",
+          "as": 18.314,
+          "ae": 21.309,
+          "blocks": [
+            {
+              "as": 18.324,
+              "ae": 20.182,
+              "en": "I really love my workstation"
+            },
+            {
+              "as": 20.183,
+              "ae": 21.269,
+              "en": "at home these days."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "예전에는 소파에 앉아서 일하곤 했는데 정말 너무 싫었거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3848.78,
+          "e": 3856.24,
+          "text": "I used to sit on the couch and work and I hated it so much.",
+          "ipa": "/aɪ just tə sɪt ɑn ðə kaʊtʃ ænd wɜrk | ænd aɪ ˈheɪtɪd ɪt soʊ mʌtʃ/",
+          "pr": "아이 유스투 시란 더 카우챈 월크 애나이 헤이리릿 소우 머치.",
+          "tip": "'used to + 동사원형'은 과거의 습관(~하곤 했다)을 말할 때 쓰며 '유스투'로 축약 발음해요.",
+          "as": 21.602,
+          "ae": 25.347,
+          "blocks": [
+            {
+              "as": 21.612,
+              "ae": 22.333,
+              "en": "I used to sit"
+            },
+            {
+              "as": 22.334,
+              "ae": 23.006,
+              "en": "on the couch"
+            },
+            {
+              "as": 23.01,
+              "ae": 24.258,
+              "en": "and work and I hated"
+            },
+            {
+              "as": 24.259,
+              "ae": 25.307,
+              "en": "it so much."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 일하면서 걸음 수도 좀 채울 수 있게 스탠딩 책상이랑 워킹 패드를 장만했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3855.54,
+          "e": 3867.88,
+          "text": "So, we invested in a stand-up desk and a walking pad so I can get some steps in while I do my work.",
+          "ipa": "/soʊ | wi ɪnˈvɛstɪd ɪn ə ˈstændʌp dɛsk ænd ə ˈwɔkɪŋ pæd | soʊ aɪ kæn ɡɛt sʌm stɛps ɪn waɪl aɪ du maɪ wɜrk/",
+          "pr": "소우, 위 인베스티디너 스탠덥 데스캐너 워킹 패드 소우 아이 캔 겟 섬 스텝신 와일 아이 두 마이 월크.",
+          "tip": "'invest in ~'은 돈이나 노력을 투자해 장만했다는 뜻이고 'get some steps in'은 걸음 수를 채우다는 말이에요.",
+          "as": 25.658,
+          "ae": 31.515,
+          "blocks": [
+            {
+              "as": 25.668,
+              "ae": 27.726,
+              "en": "So, we invested in a stand-up"
+            },
+            {
+              "as": 27.727,
+              "ae": 29.135,
+              "en": "desk and a walking pad"
+            },
+            {
+              "as": 29.153,
+              "ae": 30.289,
+              "en": "so I can get some steps"
+            },
+            {
+              "as": 30.29,
+              "ae": 31.475,
+              "en": "in while I do my work."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "화면을 오래 봐야 할 걸 알 때는 눈 보호를 위해 블루라이트 차단 안경을 써요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3868.34,
+          "e": 3881.6,
+          "text": "If I know I'm going to be using my screen for a long time, I use my blue light glasses to help protect my eyes.",
+          "ipa": "/ɪf aɪ noʊ aɪm ˈɡʌnə bi ˈjuzɪŋ maɪ skrin fɔr ə lɔŋ taɪm | aɪ juz maɪ blu laɪt ˈɡlæsɪz tə hɛlp prəˈtɛkt maɪ aɪz/",
+          "pr": "이파이 노우 아임 거너 비 유징 마이 스크린 포러 롱 타임, 아이 유즈 마이 블루 라잇 글래시즈 투 헬프 프로텍트 마이 아이즈.",
+          "tip": "'help + 동사원형'은 '~하는 데 도움이 되다'라는 구조로 'to'를 생략하고 바로 동사를 붙여요.",
+          "as": 31.826,
+          "ae": 38.084,
+          "blocks": [
+            {
+              "as": 31.836,
+              "ae": 32.807,
+              "en": "If I know I'm going"
+            },
+            {
+              "as": 32.808,
+              "ae": 33.744,
+              "en": "to be using my screen"
+            },
+            {
+              "as": 33.745,
+              "ae": 34.713,
+              "en": "for a long time,"
+            },
+            {
+              "as": 35.084,
+              "ae": 36.082,
+              "en": "I use my blue light"
+            },
+            {
+              "as": 36.083,
+              "ae": 38.043,
+              "en": "glasses to help protect my eyes."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸으면서 '인플루언트 잉글리시'를 위한 아주 신나는 작업을 하고 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3878.26,
+          "e": 3885.3,
+          "text": "While I'm walking, I'm working on something very exciting for Influent English.",
+          "ipa": "/waɪl aɪm ˈwɔkɪŋ | aɪm ˈwɜrkɪŋ ɑn ˈsʌmθɪŋ ˈvɛri ɪkˈsaɪtɪŋ fɔr ˈɪnfluənt ˈɪŋɡlɪʃ/",
+          "pr": "와일 아임 워킹, 아임 월킹 안 섬씽 베리 익사이링 포어 인플루언트 잉글리시.",
+          "tip": "'work on ~'은 어떤 프로젝트나 결과물을 공들여 작업할 때 쓰는 핵심 구동사예요.",
+          "as": 38.378,
+          "ae": 43.186,
+          "blocks": [
+            {
+              "as": 38.388,
+              "ae": 38.721,
+              "en": "While I'm walking,"
+            },
+            {
+              "as": 38.722,
+              "ae": 41.821,
+              "en": "I'm working on something very exciting"
+            },
+            {
+              "as": 41.822,
+              "ae": 43.145,
+              "en": "for Influent English."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "곧 유용한 표현들로 가득 찬 무료 PDF 자료를 제공할 예정이거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3884.6,
+          "e": 3891.48,
+          "text": "We will soon be offering a free PDF filled with lots of helpful expressions.",
+          "ipa": "/wi wɪl sun bi ˈɔfərɪŋ ə fri ˌpi di ˈɛf fɪld wɪð lɑts əv ˈhɛlpfəl ɪkˈsprɛʃənz/",
+          "pr": "위 윌 순 비 오퍼링 어 프리 피디에프 필드 윗 라츠브 헬프풀 익스프레션즈.",
+          "tip": "'filled with ~'는 '~로 가득 찬'이라는 분사구로 앞의 명사(free PDF)를 뒤에서 꾸며 줘요.",
+          "as": 43.49,
+          "ae": 47.948,
+          "blocks": [
+            {
+              "as": 43.5,
+              "ae": 44.733,
+              "en": "We will soon be offering"
+            },
+            {
+              "as": 44.734,
+              "ae": 45.983,
+              "en": "a free PDF filled"
+            },
+            {
+              "as": 45.984,
+              "ae": 47.908,
+              "en": "with lots of helpful expressions."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 지금 걸으면서 바로 그 자료를 만들고 있는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3890.78,
+          "e": 3896.43,
+          "text": "So, I'm creating that right now as I walk.",
+          "ipa": "/soʊ | aɪm kriˈeɪtɪŋ ðæt raɪt naʊ æz aɪ wɔk/",
+          "pr": "소우, 아임 크리에이링 댓 롸잇 나우 애자이 웍.",
+          "tip": "'creating'의 t는 모음 사이에서 가볍게 혀를 튕기는 플랩 T로 '크리에이링'처럼 들려요.",
+          "as": 48.242,
+          "ae": 50.925,
+          "blocks": [
+            {
+              "as": 48.252,
+              "ae": 50.11,
+              "en": "So, I'm creating that right now"
+            },
+            {
+              "as": 50.111,
+              "ae": 50.885,
+              "en": "as I walk."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 일하러 가기 전에 이걸 다 끝낼 수 있었으면 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3895.73,
+          "e": 3902.11,
+          "text": "I'm hoping to finish it before I go to my next job.",
+          "ipa": "/aɪm ˈhoʊpɪŋ tə ˈfɪnɪʃ ɪt bɪˈfɔr aɪ ɡoʊ tə maɪ nɛkst dʒɑb/",
+          "pr": "아임 호우핑 투 피니싯 비포어 아이 고우 투 마이 넥스트 잡.",
+          "tip": "'I'm hoping to ~'는 'I hope to ~'보다 지금 바라고 기대하는 느낌을 부드럽게 살려 줘요.",
+          "as": 51.218,
+          "ae": 54.113,
+          "blocks": [
+            {
+              "as": 51.228,
+              "ae": 52.499,
+              "en": "I'm hoping to finish it"
+            },
+            {
+              "as": 52.5,
+              "ae": 53.074,
+              "en": "before I go"
+            },
+            {
+              "as": 53.075,
+              "ae": 54.073,
+              "en": "to my next job."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재택근무의 유연함은 정말 좋은데 가끔은 의욕을 유지하기가 참 어렵더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3901.41,
+          "e": 3909.63,
+          "text": "I really enjoy the flexibility of working from home, but sometimes it's really hard to stay motivated.",
+          "ipa": "/aɪ ˈrɪli ɪnˈdʒɔɪ ðə ˌflɛksəˈbɪləti əv ˈwɜrkɪŋ frʌm hoʊm | bʌt ˈsʌmˌtaɪmz ɪts ˈrɪli hɑrd tə steɪ ˈmoʊtəˌveɪtɪd/",
+          "pr": "아이 릴리 인조이 더 플렉서빌러티 어브 월킹 프럼 호움, 벗 섬타임즈 이츠 릴리 하얼드 투 스테이 모우터베이리드.",
+          "tip": "'stay motivated'는 동기부여를 계속 유지하다는 뜻이며, 'stay + 형용사' 패턴을 익혀 두세요.",
+          "as": 54.41,
+          "ae": 60.193,
+          "blocks": [
+            {
+              "as": 54.42,
+              "ae": 56.228,
+              "en": "I really enjoy the flexibility"
+            },
+            {
+              "as": 56.229,
+              "ae": 57.16,
+              "en": "of working from home,"
+            },
+            {
+              "as": 57.368,
+              "ae": 59.091,
+              "en": "but sometimes it's really hard"
+            },
+            {
+              "as": 59.092,
+              "ae": 60.153,
+              "en": "to stay motivated."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 생산적이고 일에 집중할 수 있게 정말 잘 도와주는 이 워킹 패드가 너무 좋아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3908.93,
+          "e": 3920.56,
+          "text": "So, I love this walking pad because it really helps me to stay productive and focused on my work.",
+          "ipa": "/soʊ | aɪ lʌv ðɪs ˈwɔkɪŋ pæd bɪˈkʌz ɪt ˈrɪli hɛlps mi tə steɪ prəˈdʌktɪv ænd ˈfoʊkəst ɑn maɪ wɜrk/",
+          "pr": "소우, 아이 러브 디스 워킹 패드 비커즈 잇 릴리 헬프스 미 투 스테이 프로덕티브 앤 포우커스트 안 마이 월크.",
+          "tip": "'stay productive and focused'처럼 'stay + 형용사'를 나란히 쓰면 생산성과 집중력을 동시에 표현해요.",
+          "as": 60.506,
+          "ae": 66.201,
+          "blocks": [
+            {
+              "as": 60.516,
+              "ae": 62.456,
+              "en": "So, I love this walking pad"
+            },
+            {
+              "as": 62.526,
+              "ae": 63.699,
+              "en": "because it really helps me"
+            },
+            {
+              "as": 63.7,
+              "ae": 64.658,
+              "en": "to stay productive"
+            },
+            {
+              "as": 64.676,
+              "ae": 66.161,
+              "en": "and focused on my work."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 시간 정도 일했는데 한 4,000보쯤 걸었으니 꽤 괜찮죠.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3918.34,
+          "e": 3929.01,
+          "text": "I worked for about an hour and I got in like 4,000 steps, so not too bad.",
+          "ipa": "/aɪ wɜrkt fɔr əˈbaʊt ən ˈaʊər ænd aɪ ɡɑt ɪn laɪk fɔr ˈθaʊzənd stɛps | soʊ nɑt tu bæd/",
+          "pr": "아이 월크트 포러바우런 아워래나이 가린 라익 포어 싸우전드 스텝스, 소우 낫 투 배드.",
+          "tip": "'not too bad'는 꽤 괜찮네, 나쁘지 않다는 뜻의 아주 자연스러운 원어민 리액션이에요.",
+          "as": 66.506,
+          "ae": 71.538,
+          "blocks": [
+            {
+              "as": 66.516,
+              "ae": 68.084,
+              "en": "I worked for about an hour"
+            },
+            {
+              "as": 68.09,
+              "ae": 68.674,
+              "en": "and I got"
+            },
+            {
+              "as": 68.675,
+              "ae": 70.243,
+              "en": "in like 4,000 steps,"
+            },
+            {
+              "as": 70.351,
+              "ae": 71.499,
+              "en": "so not too bad."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 집 밖에서 하는 첫 번째 일을 하러 출발합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3928.31,
+          "e": 3935.83,
+          "text": "And now I am heading out to my first job outside of the house.",
+          "ipa": "/ænd naʊ aɪ æm ˈhɛdɪŋ aʊt tə maɪ fɜrst dʒɑb ˈaʊtˌsaɪd əv ðə haʊs/",
+          "pr": "앤 나우 아이 앰 헤딩 아웃 투 마이 펄스트 잡 아우러브 더 하우스.",
+          "tip": "'head out to ~'는 어딘가로 출발한다는 뜻으로 'leave for'보다 훨씬 캐주얼하게 많이 써요.",
+          "as": 71.834,
+          "ae": 75.067,
+          "blocks": [
+            {
+              "as": 71.844,
+              "ae": 72.902,
+              "en": "And now I am heading"
+            },
+            {
+              "as": 72.903,
+              "ae": 73.902,
+              "en": "out to my first job"
+            },
+            {
+              "as": 73.903,
+              "ae": 75.026,
+              "en": "outside of the house."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "라이브 스트리밍 요리 쇼를 한 지 이제 3주 정도 됐는데 정말 너무 재미있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3935.13,
+          "e": 3944.64,
+          "text": "I've been doing the live-streaming cooking show for about 3 weeks now and I really love it.",
+          "ipa": "/aɪv bɪn ˈduɪŋ ðə ˈlaɪvˌstrimɪŋ ˈkʊkɪŋ ʃoʊ fɔr əˈbaʊt θri wiks naʊ | ænd aɪ ˈrɪli lʌv ɪt/",
+          "pr": "아이브 빈 두잉 더 라이브스트리밍 쿠킹 쇼우 포러바웃 쓰리 윅스 나우, 애나이 릴리 러빗.",
+          "tip": "'I've been ~ing for ~ now'는 과거부터 지금까지 계속해 온 일을 말할 때 쓰는 현재완료진행형이에요.",
+          "as": 75.362,
+          "ae": 80.182,
+          "blocks": [
+            {
+              "as": 75.372,
+              "ae": 76.83,
+              "en": "I've been doing the live-streaming"
+            },
+            {
+              "as": 76.831,
+              "ae": 78.168,
+              "en": "cooking show for about 3"
+            },
+            {
+              "as": 78.169,
+              "ae": 80.142,
+              "en": "weeks now and I really love it."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "솔직히 요리를 엄청 잘하는 편은 아니지만 그래도 즐겁고, 오늘은 뭘 요리할지 기대돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3941.94,
+          "e": 3951.48,
+          "text": "Like, I'm not a great cook, but I enjoy it and I'm excited to see what we're going to cook today.",
+          "ipa": "/laɪk | aɪm nɑt ə ɡreɪt kʊk | bʌt aɪ ɪnˈdʒɔɪ ɪt | ænd aɪm ɪkˈsaɪtɪd tə si wʌt wɪr ˈɡʌnə kʊk təˈdeɪ/",
+          "pr": "라익, 아임 나러 그레잇 쿡, 버라이 인조이 잇, 애나임 익사이리드 투 시 왓 위어 거너 쿡 투데이.",
+          "tip": "문장 앞 'Like'는 말을 꺼낼 때 쓰는 추임새고, 'excited to see ~'는 '~가 기대된다'는 뜻이에요.",
+          "as": 80.474,
+          "ae": 86.107,
+          "blocks": [
+            {
+              "as": 80.484,
+              "ae": 82.261,
+              "en": "Like, I'm not a great cook,"
+            },
+            {
+              "as": 82.444,
+              "ae": 83.451,
+              "en": "but I enjoy it"
+            },
+            {
+              "as": 83.469,
+              "ae": 84.467,
+              "en": "and I'm excited"
+            },
+            {
+              "as": 84.468,
+              "ae": 85.242,
+              "en": "to see what we're going"
+            },
+            {
+              "as": 85.243,
+              "ae": 86.067,
+              "en": "to cook today."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 먼저 일터에 가려면 버스를 타야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3950.78,
+          "e": 3957.4,
+          "text": "But first, I have to take a bus to get to my job.",
+          "ipa": "/bʌt fɜrst | aɪ hæv tə teɪk ə bʌs tə ɡɛt tə maɪ dʒɑb/",
+          "pr": "벗 펄스트, 아이 해브 투 테이커 버스 투 겟 투 마이 잡.",
+          "tip": "'get to + 장소'는 어딘가에 도착하다·가다는 뜻으로 'go to'보다 이동해서 닿는 느낌을 줘요.",
+          "as": 86.402,
+          "ae": 89.097,
+          "blocks": [
+            {
+              "as": 86.412,
+              "ae": 87.141,
+              "en": "But first,"
+            },
+            {
+              "as": 87.16,
+              "ae": 88.045,
+              "en": "I have to take a bus"
+            },
+            {
+              "as": 88.046,
+              "ae": 89.057,
+              "en": "to get to my job."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래도 다행히 출근길이 꽤 편해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3956.7,
+          "e": 3960.66,
+          "text": "But luckily, it's a pretty easy commute.",
+          "ipa": "/bʌt ˈlʌkəli, ɪts ə ˈprɪti ˈizi kəˈmjut/",
+          "pr": "벗 러컬리, 이처 프리리 이지 커뮤트",
+          "tip": "easy commute는 '편한 출퇴근길'이고, pretty는 플랩T로 '프리리'라 해요.",
+          "as": 89.402,
+          "ae": 91.722,
+          "blocks": [
+            {
+              "as": 89.412,
+              "ae": 90.254,
+              "en": "But luckily,"
+            },
+            {
+              "as": 90.272,
+              "ae": 91.682,
+              "en": "it's a pretty easy commute."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직행 버스가 있어서 그리 나쁘지 않아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3959.96,
+          "e": 3964.92,
+          "text": "I have a direct bus, so it's not too bad.",
+          "ipa": "/aɪ hæv ə dəˈrɛkt bʌs, soʊ ɪts nɑt tu bæd/",
+          "pr": "아이 해버 더렉트 버스, 소우 이츠 낫 투 배드",
+          "tip": "not too bad는 '나쁘지 않다, 꽤 괜찮다'로 일상에서 정말 자주 써요.",
+          "as": 92.018,
+          "ae": 94.601,
+          "blocks": [
+            {
+              "as": 92.028,
+              "ae": 93.263,
+              "en": "I have a direct bus,"
+            },
+            {
+              "as": 93.288,
+              "ae": 94.561,
+              "en": "so it's not too bad."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사실 정류장에 꽤 일찍 도착했는데 드문 일이긴 해도 오늘 기분 전환이 좀 필요해서 정말 좋네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3966.26,
+          "e": 3976.27,
+          "text": "I actually got to my stop quite early, which is rare, but I'm really happy because I need a bit of a pick-me-up today.",
+          "ipa": "/aɪ ˈækʧuəli ɡɑt tə maɪ stɑp kwaɪt ˈɜrli, wɪʧ ɪz rɛr, bʌt aɪm ˈrɪli ˈhæpi bɪˈkʌz aɪ nid ə bɪt əv ə ˈpɪk mi ʌp təˈdeɪ/",
+          "pr": "아이 액추얼리 갓 터 마이 스탑 콰잇 얼리, 위치 이즈 레어, 벗 아임 릴리 해피 비커즈 아이 니더 비러버 픽미업 투데이",
+          "tip": "pick-me-up은 기분을 북돋워 주는 '원기 회복제(커피·간식 등)'를 뜻해요.",
+          "as": 94.898,
+          "ae": 101.805,
+          "blocks": [
+            {
+              "as": 94.908,
+              "ae": 95.929,
+              "en": "I actually got"
+            },
+            {
+              "as": 95.93,
+              "ae": 97.318,
+              "en": "to my stop quite early,"
+            },
+            {
+              "as": 97.343,
+              "ae": 98.111,
+              "en": "which is rare,"
+            },
+            {
+              "as": 98.293,
+              "ae": 99.654,
+              "en": "but I'm really happy"
+            },
+            {
+              "as": 99.655,
+              "ae": 100.654,
+              "en": "because I need a bit"
+            },
+            {
+              "as": 100.655,
+              "ae": 101.766,
+              "en": "of a pick-me-up today."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피 한 잔 사서 스튜디오로 가려고요. 이게 딱 필요했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3975.57,
+          "e": 3986.56,
+          "text": "So, I'm going to grab a coffee and then head to the studio. I needed this.",
+          "ipa": "/soʊ, aɪm ˈɡʌnə ɡræb ə ˈkɔfi ənd ðɛn hɛd tə ðə ˈstudioʊ. aɪ ˈnidɪd ðɪs/",
+          "pr": "소우, 아임 거너 그래버 커피 앤 덴 헤드 터 더 스튜디오. 아이 니딛 디스",
+          "tip": "grab a coffee는 커피를 '후딱 사 마시다'이고 going to는 '거너'로 줄여요.",
+          "as": 102.098,
+          "ae": 106.893,
+          "blocks": [
+            {
+              "as": 102.108,
+              "ae": 104.029,
+              "en": "So, I'm going to grab a coffee"
+            },
+            {
+              "as": 104.03,
+              "ae": 104.641,
+              "en": "and then head"
+            },
+            {
+              "as": 104.642,
+              "ae": 105.473,
+              "en": "to the studio."
+            },
+            {
+              "as": 105.755,
+              "ae": 106.853,
+              "en": "I needed this."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 스튜디오에 도착했는데 카메라 팀, 피디님, 감독님들이 촬영 준비를 하려고 장비를 전부 세팅하고 계시네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3986.58,
+          "e": 3998.44,
+          "text": "I just got to the studio and the camera crew, the producers, the directors, they're setting up all of the equipment so that we're ready to film.",
+          "ipa": "/aɪ ʤʌst ɡɑt tə ðə ˈstudioʊ ənd ðə ˈkæmrə kru, ðə prəˈdusərz, ðə dəˈrɛktərz, ðɛr ˈsɛtɪŋ ʌp ɔl əv ði ɪˈkwɪpmənt soʊ ðæt wɪr ˈrɛdi tə fɪlm/",
+          "pr": "아이 저스트 갓 터 더 스튜디오 앤 더 캠러 크루, 더 프로듀서즈, 더 디렉터즈, 데어 세링업 올러브 디 이큅먼트 소우 댓 위어 레디 터 필름",
+          "tip": "set up은 장비를 '설치·세팅하다'이고 setting up은 플랩T로 '세링업'이라 해요.",
+          "as": 107.186,
+          "ae": 114.931,
+          "blocks": [
+            {
+              "as": 107.196,
+              "ae": 107.829,
+              "en": "I just got"
+            },
+            {
+              "as": 107.83,
+              "ae": 108.554,
+              "en": "to the studio"
+            },
+            {
+              "as": 108.555,
+              "ae": 109.648,
+              "en": "and the camera crew, the producers,"
+            },
+            {
+              "as": 109.781,
+              "ae": 110.65,
+              "en": "the directors,"
+            },
+            {
+              "as": 110.668,
+              "ae": 113.433,
+              "en": "they're setting up all of the equipment"
+            },
+            {
+              "as": 113.439,
+              "ae": 114.891,
+              "en": "so that we're ready to film."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메인 셰프님이 도착하셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3998.82,
+          "e": 4002.96,
+          "text": "The head chef has arrived.",
+          "ipa": "/ðə hɛd ʃɛf hæz əˈraɪvd/",
+          "pr": "더 헤드 셰프 해즈 어라이브드",
+          "tip": "has arrived는 현재완료로 '방금 도착했다'는 현장감을 살려 줍니다.",
+          "as": 115.226,
+          "ae": 116.896,
+          "blocks": [
+            {
+              "as": 115.236,
+              "ae": 116.856,
+              "en": "The head chef has arrived."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 맞아요. 이분이 메인 셰프고 제가 수셰프(보조 셰프)예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4001.54,
+          "e": 4007.84,
+          "text": "No. Yes. She's the head chef and I'm the sous-chef.",
+          "ipa": "/noʊ. jɛs. ʃiz ðə hɛd ʃɛf ənd aɪm ðə ˈsu ʃɛf/",
+          "pr": "노우. 예스. 쉬즈 더 헤드 셰프 앤 아임 더 수 셰프",
+          "tip": "sous-chef는 프랑스어 유래라 s를 묵음 처리해 '수 셰프'로 발음해요.",
+          "as": 117.194,
+          "ae": 121.564,
+          "blocks": [
+            {
+              "as": 117.204,
+              "ae": 117.831,
+              "en": "No."
+            },
+            {
+              "as": 118.114,
+              "ae": 118.794,
+              "en": "Yes."
+            },
+            {
+              "as": 119.076,
+              "ae": 120.306,
+              "en": "She's the head chef"
+            },
+            {
+              "as": 120.339,
+              "ae": 121.524,
+              "en": "and I'm the sous-chef."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말씀드리는 걸 깜빡했는데, 이건 그냥 일반 요리 방송이 아니라 사실 요리 챌린지예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4007.14,
+          "e": 4017.84,
+          "text": "I forgot to mention that this is not just a regular cooking show, but it's actually a cooking challenge.",
+          "ipa": "/aɪ fərˈɡɑt tə ˈmɛnʃən ðæt ðɪs ɪz nɑt ʤʌst ə ˈrɛɡjələr ˈkʊkɪŋ ʃoʊ, bʌt ɪts ˈækʧuəli ə ˈkʊkɪŋ ˈʧælənʤ/",
+          "pr": "아이 퍼갓 터 멘션 댓 디시즈 낫 저스터 레귤러 쿠킹 쇼우, 버리츠 액추얼리 어 쿠킹 챌린지",
+          "tip": "I forgot to mention은 '말하는 걸 깜빡했는데~'라며 화제를 보탤 때 좋아요.",
+          "as": 121.874,
+          "ae": 127.756,
+          "blocks": [
+            {
+              "as": 121.884,
+              "ae": 123.092,
+              "en": "I forgot to mention"
+            },
+            {
+              "as": 123.093,
+              "ae": 124.58,
+              "en": "that this is not just a regular"
+            },
+            {
+              "as": 124.581,
+              "ae": 125.311,
+              "en": "cooking show,"
+            },
+            {
+              "as": 125.606,
+              "ae": 127.716,
+              "en": "but it's actually a cooking challenge."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 즉석에서 레시피를 주면 시간에 맞춰서 모든 걸 다 준비해 내야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4014.18,
+          "e": 4025.6,
+          "text": "So, they give us a recipe on the spot and we have to beat the clock and prepare everything in time.",
+          "ipa": "/soʊ, ðeɪ ɡɪv ʌs ə ˈrɛsəpi ɑn ðə spɑt ənd wi hæv tə bit ðə klɑk ənd prɪˈpɛr ˈɛvriθɪŋ ɪn taɪm/",
+          "pr": "소우, 데이 기버스어 레시피 온 더 스팟 앤 위 해브 터 빗 더 클락 앤 프리페어 에브리띵 인 타임",
+          "tip": "on the spot은 '즉석에서', beat the clock은 '제한 시간 안에 해내다'예요.",
+          "as": 128.066,
+          "ae": 134.073,
+          "blocks": [
+            {
+              "as": 128.076,
+              "ae": 129.972,
+              "en": "So, they give us a recipe"
+            },
+            {
+              "as": 129.973,
+              "ae": 130.641,
+              "en": "on the spot"
+            },
+            {
+              "as": 130.748,
+              "ae": 131.559,
+              "en": "and we have to beat"
+            },
+            {
+              "as": 131.56,
+              "ae": 133.434,
+              "en": "the clock and prepare everything"
+            },
+            {
+              "as": 133.435,
+              "ae": 134.034,
+              "en": "in time."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요, 저분들이 저희 스태프예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4024.9,
+          "e": 4027.01,
+          "text": "Hi, that's our crew.",
+          "ipa": "/haɪ, ðæts aʊər kru/",
+          "pr": "하이, 댓츠 아워 크루",
+          "tip": "crew는 촬영 팀이나 승무원 등 함께 일하는 '스태프·팀원'을 가리켜요.",
+          "as": 134.378,
+          "ae": 135.823,
+          "blocks": [
+            {
+              "as": 134.388,
+              "ae": 135.783,
+              "en": "Hi, that's our crew."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "최고의 팀이죠. 음, 글쎄요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4026.31,
+          "e": 4028.55,
+          "text": "Best crew. So, I don't know.",
+          "ipa": "/bɛst kru. soʊ, aɪ doʊnt noʊ/",
+          "pr": "베스트 크루. 소우, 아이 돈 노우",
+          "tip": "I don't know는 t를 탈락시켜 '아이 돈 노우'처럼 부드럽게 이어 말해요.",
+          "as": 136.25,
+          "ae": 138.77,
+          "blocks": [
+            {
+              "as": 136.26,
+              "ae": 137.1,
+              "en": "Best crew."
+            },
+            {
+              "as": 137.383,
+              "ae": 137.967,
+              "en": "So,"
+            },
+            {
+              "as": 137.971,
+              "ae": 138.73,
+              "en": "I don't know."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어떻게 생각하세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4027.85,
+          "e": 4029.9,
+          "text": "What do you think?",
+          "ipa": "/wʌt də jə θɪŋk/",
+          "pr": "와더 유 띵크",
+          "tip": "What do you는 빠르게 말할 때 '와더 유' 또는 '와러유'로 약화돼요.",
+          "as": 139.082,
+          "ae": 140.052,
+          "blocks": [
+            {
+              "as": 139.092,
+              "ae": 140.012,
+              "en": "What do you think?"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 우리 해낼 수 있을까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.2,
+          "e": 4031.84,
+          "text": "Are we going to do it today?",
+          "ipa": "/ɑr wi ˈɡʌnə du ɪt təˈdeɪ/",
+          "pr": "아 위 거너 두 잇 투데이",
+          "tip": "going to는 의문문에서도 '거너'로 줄어 '아 위 거너 두 잇'처럼 들려요.",
+          "as": 140.954,
+          "ae": 142.262,
+          "blocks": [
+            {
+              "as": 140.964,
+              "ae": 141.472,
+              "en": "Are we going"
+            },
+            {
+              "as": 141.473,
+              "ae": 142.222,
+              "en": "to do it today?"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 해낼 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.54,
+          "e": 4033.6,
+          "text": "I think we'll do good.",
+          "ipa": "/aɪ θɪŋk wɪl du ɡʊd/",
+          "pr": "아이 띵크 윌 두 굿",
+          "tip": "do good은 구어체에서 '잘 해내다(do well)'의 의미로 아주 흔하게 쓰여요.",
+          "as": 142.826,
+          "ae": 144.134,
+          "blocks": [
+            {
+              "as": 142.836,
+              "ae": 144.094,
+              "en": "I think we'll do good."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맛있는 거 좀 드실래요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4031.14,
+          "e": 4034.48,
+          "text": "You want to get something tasty?",
+          "ipa": "/jə ˈwɑnə ɡɛt ˈsʌmθɪŋ ˈteɪsti/",
+          "pr": "유 워너 겟 썸띵 테이스티",
+          "tip": "want to는 '워너'로 줄고, 의문문 앞 Do를 생략해 친근하게 물을 수 있어요.",
+          "as": 144.698,
+          "ae": 146.206,
+          "blocks": [
+            {
+              "as": 144.708,
+              "ae": 146.166,
+              "en": "You want to get something tasty?"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 저번에도 통과했으니까 이번에도 통과할 자신 있어요. 가보자고요!",
+          "vid": "bkqMcfO4s2s",
+          "s": 4033.78,
+          "e": 4039.68,
+          "text": "Yeah, we passed last time, so I'm confident we're going to pass this time. Let's get it.",
+          "ipa": "/jɛə, wi pæst læst taɪm, soʊ aɪm ˈkɑnfədənt wɪr ˈɡʌnə pæs ðɪs taɪm. lɛts ˈɡɛt ɪt/",
+          "pr": "예아, 위 패스트 라스트 타임, 소우 아임 컨피던트 위어 거너 패스 디스 타임. 렛츠 게릿",
+          "tip": "Let's get it!은 '가보자! 해내자!' 뜻으로 get it이 '게릿'으로 연음돼요.",
+          "as": 146.57,
+          "ae": 152.14,
+          "blocks": [
+            {
+              "as": 146.58,
+              "ae": 148.615,
+              "en": "Yeah, we passed last time,"
+            },
+            {
+              "as": 148.64,
+              "ae": 149.901,
+              "en": "so I'm confident we're going"
+            },
+            {
+              "as": 149.902,
+              "ae": 150.933,
+              "en": "to pass this time."
+            },
+            {
+              "as": 151.215,
+              "ae": 152.1,
+              "en": "Let's get it."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "출발! 안녕하세요. 우리 심사위원분이 브이로그 콘텐츠 쪽 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4037.7,
+          "e": 4046.56,
+          "text": "Go! Hi. Our judge is a vlog content.",
+          "ipa": "/ɡoʊ! haɪ. ˈaʊər ʤʌʤ ɪz ə vlɔɡ ˈkɑntɛnt/",
+          "pr": "고우! 하이. 아워 저지 이저 블러그 컨텐트",
+          "tip": "judge는 '심사위원'을 뜻하며 앞뒤 자음 연음으로 '저지 이저'처럼 이어져요.",
+          "as": 152.45,
+          "ae": 156.145,
+          "blocks": [
+            {
+              "as": 152.46,
+              "ae": 153.025,
+              "en": "Go!"
+            },
+            {
+              "as": 153.308,
+              "ae": 153.825,
+              "en": "Hi."
+            },
+            {
+              "as": 154.108,
+              "ae": 156.105,
+              "en": "Our judge is a vlog content."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분이 바로 저희가 통과할지 탈락할지를 결정하는 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4043.86,
+          "e": 4052.56,
+          "text": "This is the guy who decides if we pass or fail.",
+          "ipa": "/ðɪs ɪz ðə ɡaɪ hu dɪˈsaɪdz ɪf wi pæs ɔr feɪl/",
+          "pr": "디시즈 더 가이 후 디사이즈 이프 위 패스 오어 페일",
+          "tip": "pass or fail은 '합격이냐 불합격이냐'라는 뜻으로 리듬감 있게 이어 말해요.",
+          "as": 156.458,
+          "ae": 159.428,
+          "blocks": [
+            {
+              "as": 156.468,
+              "ae": 157.251,
+              "en": "This is the guy"
+            },
+            {
+              "as": 157.252,
+              "ae": 158.589,
+              "en": "who decides if we pass"
+            },
+            {
+              "as": 158.59,
+              "ae": 159.388,
+              "en": "or fail."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이분한테 유난히 더 잘해드려야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4048.42,
+          "e": 4054.52,
+          "text": "So, I have to be extra nice to him.",
+          "ipa": "/soʊ, aɪ hæv tə bi ˈɛkstrə naɪs tə ɪm/",
+          "pr": "소우, 아이 해브 터 비 엑스트라 나이스 터 임",
+          "tip": "extra nice는 '유난히 잘해주다'이고 to him은 h가 약화돼 '터 임'으로 발음돼요.",
+          "as": 159.722,
+          "ae": 162.155,
+          "blocks": [
+            {
+              "as": 159.732,
+              "ae": 161.34,
+              "en": "So, I have to be extra"
+            },
+            {
+              "as": 161.341,
+              "ae": 162.115,
+              "en": "nice to him."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly0_20_ja.mp3",
+      "audioDuration": 232.73,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요 여러분. 화요일 오전 11시예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3820.82,
+          "e": 3825.71,
+          "text": "皆さんこんにちは。火曜日の午前11時です。",
+          "ipa": "みなさん こんにちは。 かようびの ごぜん じゅういちじ です。",
+          "pr": "미나상 콘니치와. 카요오비노 고젠 주우이치지 데스.",
+          "tip": "브이로그 오프닝에 딱 좋은 인사로, 요일 뒤에 'の'를 붙여 시간대를 자연스럽게 이어 줘요.",
+          "as": 0.075,
+          "ae": 4.595,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 1.525,
+              "en": "皆さんこんにちは。"
+            },
+            {
+              "as": 2.333,
+              "ae": 4.555,
+              "en": "火曜日の午前11時です。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌써 운동도 하고 외출 준비도 마치고 방금 아침도 먹었어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3825.01,
+          "e": 3832.58,
+          "text": "もう運動も済ませて準備もできて、さっき朝ごはんを食べたところです。",
+          "ipa": "もう うんどうも すませて じゅんびも できて、 さっき あさごはんを たべた ところです。",
+          "pr": "모오 운도오모 스마세테 준비모 데키테, 삭키 아사고항오 타베타 토코로데스.",
+          "tip": "'〜たところです'는 방금 막 끝낸 동작을 나타내어 '방금 아침 먹었어요'를 자연스럽게 표현해요.",
+          "as": 5.427,
+          "ae": 10.634,
+          "blocks": [
+            {
+              "as": 5.437,
+              "ae": 7.939,
+              "en": "もう運動も済ませて準備もできて、"
+            },
+            {
+              "as": 8.222,
+              "ae": 10.595,
+              "en": "さっき朝ごはんを食べたところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 저의 업무 루틴을 보여드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3831.88,
+          "e": 3834.28,
+          "text": "それでは、これから私の仕事ルーティンをお見せしますね。",
+          "ipa": "それでは、 これから わたしの しごと るーてぃんを おみせしますね。",
+          "pr": "소레데와, 코레카라 와타시노 시고토 루우팅오 오미세시마스네.",
+          "tip": "'お見せしますね'는 '보여드릴게요'라는 정중하면서도 시청자에게 친근하게 건네는 브이로그 말투예요.",
+          "as": 11.451,
+          "ae": 15.621,
+          "blocks": [
+            {
+              "as": 11.461,
+              "ae": 12.201,
+              "en": "それでは、"
+            },
+            {
+              "as": 12.409,
+              "ae": 14.457,
+              "en": "これから私の仕事ルーティンを"
+            },
+            {
+              "as": 14.458,
+              "ae": 15.581,
+              "en": "お見せしますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 일정이 꽤 빡빡한데 집을 나서기 전까지 한 시간 정도 여유가 있어서 재택근무를 좀 하려고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3833.58,
+          "e": 3848.2,
+          "text": "今日はスケジュールがかなり詰まっていますが、家を出るまで1時間ほど余裕があるので、少し在宅で仕事をします。",
+          "ipa": "きょうは すけじゅーるが かなり つまっていますが、 いえを でるまで いちじかんほど よゆうが あるので、 すこし ざいたくで しごとを します。",
+          "pr": "쿄오와 스케주우루가 카나리 츠맛테이마스가, 이에오 데루마데 이치지캉호도 요유우가 아루노데, 스코시 자이타쿠데 시고토오 시마스.",
+          "tip": "'スケジュールが詰まっている'는 일정이 꽉 차 있다는 뜻으로 바쁜 하루를 설명할 때 아주 잘 써요.",
+          "as": 16.481,
+          "ae": 24.651,
+          "blocks": [
+            {
+              "as": 16.491,
+              "ae": 17.629,
+              "en": "今日はスケジュールが"
+            },
+            {
+              "as": 17.632,
+              "ae": 19.156,
+              "en": "かなり詰まっていますが、"
+            },
+            {
+              "as": 19.401,
+              "ae": 20.911,
+              "en": "家を出るまで1時間"
+            },
+            {
+              "as": 20.912,
+              "ae": 22.281,
+              "en": "ほど余裕があるので、"
+            },
+            {
+              "as": 22.388,
+              "ae": 24.611,
+              "en": "少し在宅で仕事をします。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 집에 있는 제 업무 공간이 정말 마음에 들어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3847.5,
+          "e": 3849.48,
+          "text": "最近、自宅の作業スペースが本当に気に入っています。",
+          "ipa": "さいきん、 じたくの さぎょう すぺーすが ほんとうに きに いっています。",
+          "pr": "사이킹, 지타쿠노 사교오 스페에스가 혼토오니 키니 잇테이마스.",
+          "tip": "'気に入っています'는 물건이나 공간이 마음에 든다는 상태를 나타낼 때 가장 자연스럽게 쓰는 표현이에요.",
+          "as": 25.467,
+          "ae": 29.912,
+          "blocks": [
+            {
+              "as": 25.477,
+              "ae": 28.01,
+              "en": "最近、自宅の作業スペースが"
+            },
+            {
+              "as": 28.011,
+              "ae": 29.872,
+              "en": "本当に気に入っています。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "예전에는 소파에 앉아서 일하곤 했는데 정말 너무 싫었거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3848.78,
+          "e": 3856.24,
+          "text": "以前はソファに座って仕事をしていたんですが、それがすごく嫌だったんです。",
+          "ipa": "いぜんは そふぁに すわって しごとを していたんですが、 それが すごく いやだったんです。",
+          "pr": "이젠와 소파니 스왓테 시고토오 시테이탄데스가, 소레가 스고쿠 이야닷탄데스.",
+          "tip": "'〜ていたんですが'로 과거 습관을 꺼낸 뒤 '〜だったんです'로 속마음을 설명하면 회화가 매끄러워져요.",
+          "as": 30.747,
+          "ae": 36.03,
+          "blocks": [
+            {
+              "as": 30.757,
+              "ae": 32.215,
+              "en": "以前はソファに座って"
+            },
+            {
+              "as": 32.216,
+              "ae": 33.809,
+              "en": "仕事をしていたんですが、"
+            },
+            {
+              "as": 34.017,
+              "ae": 35.989,
+              "en": "それがすごく嫌だったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 일하면서 걸음 수도 좀 채울 수 있게 스탠딩 책상이랑 워킹 패드를 장만했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3855.54,
+          "e": 3867.88,
+          "text": "それで、仕事をしながら歩数も稼げるように、スタンディングデスクとウォーキングパッドを買ったんです。",
+          "ipa": "それで、 しごとを しながら ほすうも かせげるように、 すたんでぃんぐですくと うぉーきんぐぱっどを かったんです。",
+          "pr": "소레데, 시고토오 시나가라 호수우모 카세게루요오니, 스탄딩구데스쿠토 우오오킹구팟도오 캇탄데스.",
+          "tip": "'歩数を稼ぐ'는 만보기의 '걸음 수를 벌다(채우다)'라는 뜻으로 일본 일상에서 자주 쓰는 표현이에요.",
+          "as": 36.867,
+          "ae": 43.8,
+          "blocks": [
+            {
+              "as": 36.877,
+              "ae": 40.429,
+              "en": "それで、仕事をしながら歩数も稼げるように、"
+            },
+            {
+              "as": 40.662,
+              "ae": 41.823,
+              "en": "スタンディングデスクと"
+            },
+            {
+              "as": 41.824,
+              "ae": 43.76,
+              "en": "ウォーキングパッドを買ったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "화면을 오래 봐야 할 걸 알 때는 눈 보호를 위해 블루라이트 차단 안경을 써요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3868.34,
+          "e": 3881.6,
+          "text": "長時間パソコンの画面を見るとわかっているときは、目を守るためにブルーライトカットメガネをかけています。",
+          "ipa": "ちょうじかん ぱそこんの がめんを みると わかっている ときは、 めを まもる ために ぶるーらいとかっと めがねを かけています。",
+          "pr": "초오지캉 파소콘노 가멘오 미루토 와캇테이루 토키와, 메오 마모루 타메니 부루우라이토캇토 메가네오 카케테이마스.",
+          "tip": "안경을 '쓰다'는 일본어로 'メガネをかける'라고 하며, 습관적으로 늘 쓰는 건 'かけています'로 표현해요.",
+          "as": 44.619,
+          "ae": 51.952,
+          "blocks": [
+            {
+              "as": 44.629,
+              "ae": 46.45,
+              "en": "長時間パソコンの画面を"
+            },
+            {
+              "as": 46.451,
+              "ae": 48.181,
+              "en": "見るとわかっているときは、"
+            },
+            {
+              "as": 48.289,
+              "ae": 50.15,
+              "en": "目を守るためにブルーライト"
+            },
+            {
+              "as": 50.151,
+              "ae": 51.912,
+              "en": "カットメガネをかけています。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸으면서 '인플루언트 잉글리시'를 위한 아주 신나는 작업을 하고 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3878.26,
+          "e": 3885.3,
+          "text": "歩きながら、Influent Englishのためにとてもワクワクする企画を進めています。",
+          "ipa": "あるきながら、 いんふるえんと いんぐりっしゅの ために とても わくわくする きかくを すすめています。",
+          "pr": "아루키나가라, 인후루엔토 잉구릿슈노 타메니 토테모 와쿠와쿠스루 키카쿠오 스스메테이마스.",
+          "tip": "'ワクワクする'는 설레고 신난다는 뜻으로, 새 콘텐츠를 예고할 때 일본 유튜버들이 즐겨 써요.",
+          "as": 52.817,
+          "ae": 58.912,
+          "blocks": [
+            {
+              "as": 52.827,
+              "ae": 53.692,
+              "en": "歩きながら、"
+            },
+            {
+              "as": 53.974,
+              "ae": 56.067,
+              "en": "Influent Englishのために"
+            },
+            {
+              "as": 56.099,
+              "ae": 58.872,
+              "en": "とてもワクワクする企画を進めています。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "곧 유용한 표현들로 가득 찬 무료 PDF 자료를 제공할 예정이거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3884.6,
+          "e": 3891.48,
+          "text": "もうすぐ、役立つ表現がたっぷり詰まった無料PDFをお届けする予定です。",
+          "ipa": "もうすぐ、 やくだつ ひょうげんが たっぷり つまった むりょう ぴーでぃーえふを おとどけする よていです。",
+          "pr": "모오스구, 야쿠다츠 효오겐가 탓푸리 츠맛타 무료오 피이디이에후오 오토도케스루 요테이데스.",
+          "tip": "'たっぷり詰まった'는 알차게 가득 담겼다는 뜻으로 자료나 혜택의 풍성함을 강조할 때 좋아요.",
+          "as": 59.777,
+          "ae": 65.672,
+          "blocks": [
+            {
+              "as": 59.787,
+              "ae": 60.452,
+              "en": "もうすぐ、"
+            },
+            {
+              "as": 60.672,
+              "ae": 62.832,
+              "en": "役立つ表現がたっぷり詰まった"
+            },
+            {
+              "as": 62.833,
+              "ae": 65.632,
+              "en": "無料PDFをお届けする予定です。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 지금 걸으면서 바로 그 자료를 만들고 있는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3890.78,
+          "e": 3896.43,
+          "text": "なので、今こうやって歩きながらそれを作っているところです。",
+          "ipa": "なので、 いま こうやって あるきながら それを つくっている ところです。",
+          "pr": "나노데, 이마 코오얏테 아루키나가라 소레오 츠쿳테이루 토코로데스.",
+          "tip": "'〜ているところです'는 바로 지금 그 동작을 진행 중인 순간을 콕 집어 말할 때 사용해요.",
+          "as": 66.507,
+          "ae": 71.04,
+          "blocks": [
+            {
+              "as": 66.517,
+              "ae": 69.55,
+              "en": "なので、今こうやって歩きながらそれを"
+            },
+            {
+              "as": 69.551,
+              "ae": 70.999,
+              "en": "作っているところです。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 일하러 가기 전에 이걸 다 끝낼 수 있었으면 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3895.73,
+          "e": 3902.11,
+          "text": "次の仕事に行くまでに終わらせられたらいいなと思っています。",
+          "ipa": "つぎの しごとに いくまでに おわらせられたら いいなと おもっています。",
+          "pr": "츠기노 시고토니 이쿠마데니 오와라세라레타라 이이나토 오못테이마스.",
+          "tip": "'〜たらいいなと思います'는 '~할 수 있으면 좋겠다'는 바람을 부담 없이 표현할 때 딱이에요.",
+          "as": 71.859,
+          "ae": 76.079,
+          "blocks": [
+            {
+              "as": 71.869,
+              "ae": 74.29,
+              "en": "次の仕事に行くまでに終わらせら"
+            },
+            {
+              "as": 74.291,
+              "ae": 76.039,
+              "en": "れたらいいなと思っています。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재택근무의 유연함은 정말 좋은데 가끔은 의욕을 유지하기가 참 어렵더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3901.41,
+          "e": 3909.63,
+          "text": "在宅ワークの柔軟さはすごく好きなんですが、たまにモチベーションを保つのが本当に大変なんです。",
+          "ipa": "ざいたく わーくの じゅうなんさは すごく すきなんですが、 たまに もちべーしょんを たもつのが ほんとうに たいへんなんです。",
+          "pr": "자이타쿠 와아쿠노 주우난사와 스고쿠 스키난데스가, 타마니 모치베에숑오 타모츠노가 혼토오니 타이헨난데스.",
+          "tip": "'モチベーションを保つ'는 의욕이나 동기부여를 유지한다는 뜻의 흔한 일본어 일상 표현이에요.",
+          "as": 76.899,
+          "ae": 84.119,
+          "blocks": [
+            {
+              "as": 76.909,
+              "ae": 78.799,
+              "en": "在宅ワークの柔軟さは"
+            },
+            {
+              "as": 78.832,
+              "ae": 80.299,
+              "en": "すごく好きなんですが、"
+            },
+            {
+              "as": 80.407,
+              "ae": 81.655,
+              "en": "たまにモチベーションを"
+            },
+            {
+              "as": 81.656,
+              "ae": 84.079,
+              "en": "保つのが本当に大変なんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 생산적이고 일에 집중할 수 있게 정말 잘 도와주는 이 워킹 패드가 너무 좋아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3908.93,
+          "e": 3920.56,
+          "text": "だからこそ、生産的で仕事に集中しやすくしてくれるこのウォーキングパッドが大好きなんです。",
+          "ipa": "だからこそ、 せいさんてきで しごとに しゅうちゅう しやすくして くれる この うぉーきんぐぱっどが だいすきなんです。",
+          "pr": "다카라코소, 세이산테키데 시고토니 슈우추우 시야스쿠시테 쿠레루 코노 우오오킹구팟도가 다이스키난데스.",
+          "tip": "'〜しやすくしてくれる'는 사물이 나에게 '~하기 쉽게 도와준다'고 말할 때 자주 쓰는 표현이에요.",
+          "as": 84.939,
+          "ae": 91.672,
+          "blocks": [
+            {
+              "as": 84.949,
+              "ae": 85.826,
+              "en": "だからこそ、"
+            },
+            {
+              "as": 86.047,
+              "ae": 88.72,
+              "en": "生産的で仕事に集中しやすくして"
+            },
+            {
+              "as": 88.721,
+              "ae": 91.632,
+              "en": "くれるこのウォーキングパッドが大好きなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 시간 정도 일했는데 한 4,000보쯤 걸었으니 꽤 괜찮죠.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3918.34,
+          "e": 3929.01,
+          "text": "1時間くらい仕事をして約4,000歩歩けたので、なかなか悪くないですよね。",
+          "ipa": "いちじかん くらい しごとを して やく よんせんぽ あるけたので、 なかなか わるくない ですよね。",
+          "pr": "이치지캉 쿠라이 시고토오 시테 야쿠 욘센포 아루케타노데, 나카나카 와루쿠나이 데스요네.",
+          "tip": "'なかなか悪くない'는 '꽤 나쁘지 않다/제법 괜찮다'는 뜻으로 가벼운 만족감을 전할 때 써요.",
+          "as": 92.537,
+          "ae": 98.132,
+          "blocks": [
+            {
+              "as": 92.546,
+              "ae": 94.53,
+              "en": "1時間くらい仕事をして約4,"
+            },
+            {
+              "as": 95.156,
+              "ae": 95.974,
+              "en": "000歩歩けたので、"
+            },
+            {
+              "as": 96.232,
+              "ae": 98.092,
+              "en": "なかなか悪くないですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 집 밖에서 하는 첫 번째 일을 하러 출발합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3928.31,
+          "e": 3935.83,
+          "text": "そして今、家の外での最初の仕事へ向かいます。",
+          "ipa": "そして いま、 いえの そとでの さいしょの しごとへ むかいます。",
+          "pr": "소시테 이마, 이에노 소토데노 사이쇼노 시고토에 무카이마스.",
+          "tip": "'〜へ向かいます'는 어딘가로 향한다는 뜻으로 브이로그에서 이동 장면을 전환할 때 아주 자주 써요.",
+          "as": 98.955,
+          "ae": 102.9,
+          "blocks": [
+            {
+              "as": 98.965,
+              "ae": 99.818,
+              "en": "そして今、"
+            },
+            {
+              "as": 100.113,
+              "ae": 102.86,
+              "en": "家の外での最初の仕事へ向かいます。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "라이브 스트리밍 요리 쇼를 한 지 이제 3주 정도 됐는데 정말 너무 재미있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3935.13,
+          "e": 3944.64,
+          "text": "ライブ配信の料理番組を始めて3週間くらいになりますが、すごく楽しいです。",
+          "ipa": "らいぶ はいしんの りょうり ばんぐみを はじめて さんしゅうかん くらいに なりますが、 すごく たのしいです。",
+          "pr": "라이부 하이신노 료오리 방구미오 하지메테 산슈우캉 쿠라이니 나리마스가, 스고쿠 타노시이데스.",
+          "tip": "'〜を始めて〜くらいになります'는 무언가를 시작한 지 얼마나 되었는지 말할 때 쓰는 기본 패턴이에요.",
+          "as": 103.731,
+          "ae": 110.026,
+          "blocks": [
+            {
+              "as": 103.741,
+              "ae": 106.426,
+              "en": "ライブ配信の料理番組を始めて"
+            },
+            {
+              "as": 106.451,
+              "ae": 108.419,
+              "en": "3週間くらいになりますが、"
+            },
+            {
+              "as": 108.626,
+              "ae": 109.986,
+              "en": "すごく楽しいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "솔직히 요리를 엄청 잘하는 편은 아니지만 그래도 즐겁고, 오늘은 뭘 요리할지 기대돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3941.94,
+          "e": 3951.48,
+          "text": "料理がすごく上手なわけではないんですが、楽しんでやっていますし、今日は何を作るのかワクワクしています。",
+          "ipa": "りょうりが すごく じょうずな わけでは ないんですが、 たのしんで やっていますし、 きょうは なにを つくるのか わくわく しています。",
+          "pr": "료오리가 스고쿠 조오즈나 와케데와 나인데스가, 타노신데 얏테이마스시, 쿄오와 나니오 츠쿠루노카 와쿠와쿠 시테이마스.",
+          "tip": "'〜わけではない'는 '꼭 ~인 것은 아니다'라는 뜻으로 겸손하게 말할 때 아주 자연스러워요.",
+          "as": 110.859,
+          "ae": 118.492,
+          "blocks": [
+            {
+              "as": 110.869,
+              "ae": 112.79,
+              "en": "料理がすごく上手なわけでは"
+            },
+            {
+              "as": 112.791,
+              "ae": 113.647,
+              "en": "ないんですが、"
+            },
+            {
+              "as": 113.842,
+              "ae": 115.472,
+              "en": "楽しんでやっていますし、"
+            },
+            {
+              "as": 115.579,
+              "ae": 117.09,
+              "en": "今日は何を作るのか"
+            },
+            {
+              "as": 117.091,
+              "ae": 118.452,
+              "en": "ワクワクしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 먼저 일터에 가려면 버스를 타야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3950.78,
+          "e": 3957.4,
+          "text": "でもまずは、仕事場に行くためにバスに乗らないといけません。",
+          "ipa": "でも まずは、 しごとばに いくために ばすに のらないと いけません。",
+          "pr": "데모 마즈와, 시고토바니 이쿠타메니 바스니 노라나이토 이케마센.",
+          "tip": "'〜ないといけません'은 '~해야 합니다'라는 구어체 의무 표현으로 회화에서 정말 많이 쓰여요.",
+          "as": 119.307,
+          "ae": 123.689,
+          "blocks": [
+            {
+              "as": 119.317,
+              "ae": 120.332,
+              "en": "でもまずは、"
+            },
+            {
+              "as": 120.54,
+              "ae": 122.313,
+              "en": "仕事場に行くためにバスに"
+            },
+            {
+              "as": 122.314,
+              "ae": 123.65,
+              "en": "乗らないといけません。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래도 다행히 출근길이 꽤 편해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3956.7,
+          "e": 3960.66,
+          "text": "でも幸いなことに、通勤はとても楽です。",
+          "ipa": "でも さいわいな ことに、つうきんは とても らくです。",
+          "pr": "데모 사이와이나 코토니, 츠우킨와 토테모 라쿠데스.",
+          "tip": "「幸いなことに」는 '다행히도'라는 뜻으로 말머리에 자주 쓰이는 표현이에요.",
+          "as": 124.515,
+          "ae": 128.16,
+          "blocks": [
+            {
+              "as": 124.525,
+              "ae": 126.102,
+              "en": "でも幸いなことに、"
+            },
+            {
+              "as": 126.297,
+              "ae": 128.12,
+              "en": "通勤はとても楽です。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직행 버스가 있어서 그리 나쁘지 않아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3959.96,
+          "e": 3964.92,
+          "text": "直通バスがあるので、そんなに悪くないですね。",
+          "ipa": "ちょくつうバスが あるので、そんなに わるくないですね。",
+          "pr": "초쿠츠우 바스가 아루노데, 손나니 와루쿠나이데스네.",
+          "tip": "「そんなに〜ない」는 '그다지 ~하지 않다'라는 부드러운 부정 표현이에요.",
+          "as": 128.979,
+          "ae": 132.561,
+          "blocks": [
+            {
+              "as": 128.989,
+              "ae": 130.567,
+              "en": "直通バスがあるので、"
+            },
+            {
+              "as": 130.786,
+              "ae": 132.522,
+              "en": "そんなに悪くないですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사실 정류장에 꽤 일찍 도착했는데 드문 일이긴 해도 오늘 기분 전환이 좀 필요해서 정말 좋네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3966.26,
+          "e": 3976.27,
+          "text": "実はかなり早くバス停に着いたんですけど、珍しいことにすごく嬉しいです。今日はちょっと気分転換が必要なんですよね。",
+          "ipa": "じつは かなり はやく ばすていに ついたんですけど、めずらしい ことに すごく うれしいです。きょうは ちょっと きぶんてんかんが ひつようなんですよね。",
+          "pr": "지츠와 카나리 하야쿠 바스테이니 츠이탄데스케도, 메즈라시이 코토니 스고쿠 우레시이데스. 쿄오와 촛토 키분텐칸가 히츠요오난데스요네.",
+          "tip": "「気分転換」은 '기분 전환'을 뜻하며 커피나 산책 이야기를 할 때 잘 어울려요.",
+          "as": 133.395,
+          "ae": 142.903,
+          "blocks": [
+            {
+              "as": 133.405,
+              "ae": 135.301,
+              "en": "実はかなり早くバス停に"
+            },
+            {
+              "as": 135.302,
+              "ae": 136.358,
+              "en": "着いたんですけど、"
+            },
+            {
+              "as": 136.59,
+              "ae": 138.895,
+              "en": "珍しいことにすごく嬉しいです。"
+            },
+            {
+              "as": 139.702,
+              "ae": 141.476,
+              "en": "今日はちょっと気分転換が"
+            },
+            {
+              "as": 141.477,
+              "ae": 142.863,
+              "en": "必要なんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피 한 잔 사서 스튜디오로 가려고요. 이게 딱 필요했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3975.57,
+          "e": 3986.56,
+          "text": "なので、コーヒーを買ってからスタジオに向かいます。これが必要だったんです。",
+          "ipa": "なので、こーひーを かってから すたじおに むかいます。これが ひつようだったんです。",
+          "pr": "나노데, 코오히이오 캇테카라 스타지오니 무카이마스. 코레가 히츠요오닷탄데스.",
+          "tip": "「〜に向かって」의 동사형 「向かう」는 목적지로 '향하다'라는 자연스러운 표현이에요.",
+          "as": 143.739,
+          "ae": 149.859,
+          "blocks": [
+            {
+              "as": 143.749,
+              "ae": 145.875,
+              "en": "なので、コーヒーを買ってから"
+            },
+            {
+              "as": 145.878,
+              "ae": 147.264,
+              "en": "スタジオに向かいます。"
+            },
+            {
+              "as": 148.109,
+              "ae": 149.819,
+              "en": "これが必要だったんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 스튜디오에 도착했는데 카메라 팀, 피디님, 감독님들이 촬영 준비를 하려고 장비를 전부 세팅하고 계시네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3986.58,
+          "e": 3998.44,
+          "text": "今スタジオに着いたばかりなんですが、撮影チームやプロデューサー、ディレクターの皆さんが撮影できるように機材を全部セッティングしています。",
+          "ipa": "いま すたじおに ついたばかりなんですが、さつえいちーむや ぷろでゅーさー、でぃれくたーの みなさんが さつえいできるように きざいを ぜんぶ せってぃんぐしています。",
+          "pr": "이마 스타지오니 츠이타 바카리난데스가, 사츠에이 치이무야 프로듀우사아, 디렉타아노 미나산가 사츠에이 데키루요오니 키자이오 젠부 셋틴구시테이마스.",
+          "tip": "「〜たばかり」는 '방금 ~했다'라는 뜻으로 도착 직후 상황을 생생하게 전해요.",
+          "as": 150.713,
+          "ae": 160.732,
+          "blocks": [
+            {
+              "as": 150.722,
+              "ae": 151.593,
+              "en": "今スタジオに"
+            },
+            {
+              "as": 151.594,
+              "ae": 153.1,
+              "en": "着いたばかりなんですが、"
+            },
+            {
+              "as": 153.32,
+              "ae": 155.463,
+              "en": "撮影チームやプロデューサー、"
+            },
+            {
+              "as": 155.57,
+              "ae": 158.296,
+              "en": "ディレクターの皆さんが撮影できるように"
+            },
+            {
+              "as": 158.308,
+              "ae": 160.692,
+              "en": "機材を全部セッティングしています。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메인 셰프님이 도착하셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3998.82,
+          "e": 4002.96,
+          "text": "メインシェフが到着しました。",
+          "ipa": "めいんしぇふが とうちゃくしました。",
+          "pr": "메인 셰후가 토오차쿠시마시타.",
+          "tip": "「到着する」는 '도착하다'라는 뜻의 격식 있으면서 깔끔한 동사 표현이에요.",
+          "as": 161.571,
+          "ae": 163.666,
+          "blocks": [
+            {
+              "as": 161.571,
+              "ae": 163.666,
+              "en": "メインシェフが到着しました。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 맞아요. 이분이 메인 셰프고 제가 수셰프(보조 셰프)예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4001.54,
+          "e": 4007.84,
+          "text": "いえ、そうですよ。彼女がメインシェフで、私がスーシェフなんです。",
+          "ipa": "いえ、そうですよ。かのじょが めいんしぇふで、わたしが すーしぇふなんです。",
+          "pr": "이에, 소오데스요. 카노조가 메인 셰후데, 와타시가 스우 셰후난데스.",
+          "tip": "「〜んです」를 붙이면 상대에게 역할을 자연스럽게 설명·강조하는 느낌을 줘요.",
+          "as": 164.536,
+          "ae": 170.406,
+          "blocks": [
+            {
+              "as": 164.546,
+              "ae": 166.024,
+              "en": "いえ、そうですよ。"
+            },
+            {
+              "as": 166.869,
+              "ae": 168.286,
+              "en": "彼女がメインシェフで、"
+            },
+            {
+              "as": 168.531,
+              "ae": 170.367,
+              "en": "私がスーシェフなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말씀드리는 걸 깜빡했는데, 이건 그냥 일반 요리 방송이 아니라 사실 요리 챌린지예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4007.14,
+          "e": 4017.84,
+          "text": "言い忘れていましたが、これはただの料理番組ではなくて、実は料理チャレンジなんです。",
+          "ipa": "いいわすれていましたが、これは ただの りょうりばんぐみではなくて、じつは りょうりちゃれんじなんです。",
+          "pr": "이이와스레테이마시타가, 코레와 타다노 료오리반구미데와 나쿠테, 지츠와 료오리 차렌지난데스.",
+          "tip": "「言い忘れる」는 '말하는 걸 깜빡하다'라는 뜻으로 브이로그 설명에 아주 유용해요.",
+          "as": 171.243,
+          "ae": 177.788,
+          "blocks": [
+            {
+              "as": 171.253,
+              "ae": 172.805,
+              "en": "言い忘れていましたが、"
+            },
+            {
+              "as": 173.05,
+              "ae": 175.505,
+              "en": "これはただの料理番組ではなくて、"
+            },
+            {
+              "as": 175.763,
+              "ae": 177.748,
+              "en": "実は料理チャレンジなんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 즉석에서 레시피를 주면 시간에 맞춰서 모든 걸 다 준비해 내야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4014.18,
+          "e": 4025.6,
+          "text": "それで、その場でレシピを渡されて、制限時間内に全部準備しなくちゃいけないんです。",
+          "ipa": "それで、そのばで れしぴを わたされて、せいげんじかんないに ぜんぶ じゅんびしなくちゃいけないんです。",
+          "pr": "소레데, 소노바데 레시피오 와타사레테, 세이겐지칸나이니 젠부 준비시나쿠차 이케나인데스.",
+          "tip": "「その場で」는 '그 자리에서, 즉석에서'라는 뜻으로 일상 회화에서 자주 써요.",
+          "as": 178.611,
+          "ae": 185.268,
+          "blocks": [
+            {
+              "as": 178.621,
+              "ae": 181.398,
+              "en": "それで、その場でレシピを渡されて、"
+            },
+            {
+              "as": 181.618,
+              "ae": 183.779,
+              "en": "制限時間内に全部準備し"
+            },
+            {
+              "as": 183.78,
+              "ae": 185.228,
+              "en": "なくちゃいけないんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요, 저분들이 저희 스태프예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4024.9,
+          "e": 4027.01,
+          "text": "こんにちは、あちらが私たちのスタッフです。",
+          "ipa": "こんにちは、あちらが わたしたちの すたっふです。",
+          "pr": "콘니치와, 아치라가 와타시타치노 스탓후데스.",
+          "tip": "「あちら」는 '저쪽/저분'을 높여 부를 때 쓰는 공손한 지시 대명사예요.",
+          "as": 186.136,
+          "ae": 189.394,
+          "blocks": [
+            {
+              "as": 186.146,
+              "ae": 186.949,
+              "en": "こんにちは、"
+            },
+            {
+              "as": 187.131,
+              "ae": 189.354,
+              "en": "あちらが私たちのスタッフです。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "최고의 팀이죠. 음, 글쎄요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4026.31,
+          "e": 4028.55,
+          "text": "最高のスタッフですね。さて、どうでしょうか。",
+          "ipa": "さいこうの すたっふですね。さて、どうでしょうか。",
+          "pr": "사이코오노 스탓후데스네. 사테, 도오데쇼오카.",
+          "tip": "「さて、どうでしょうか」는 '자, 어떨까요?'라며 기대감 있게 화제를 돌릴 때 써요.",
+          "as": 190.227,
+          "ae": 194.472,
+          "blocks": [
+            {
+              "as": 190.237,
+              "ae": 193.264,
+              "en": "最高のスタッフですね。さて、"
+            },
+            {
+              "as": 193.459,
+              "ae": 194.432,
+              "en": "どうでしょうか。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어떻게 생각하세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4027.85,
+          "e": 4029.9,
+          "text": "どう思いますか？",
+          "ipa": "どう おもいますか？",
+          "pr": "도오 오모이마스카?",
+          "tip": "「どう思いますか」는 상대의 생각이나 의견을 가볍게 물을 때 가장 많이 써요.",
+          "as": 195.291,
+          "ae": 196.586,
+          "blocks": [
+            {
+              "as": 195.291,
+              "ae": 196.586,
+              "en": "どう思いますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 우리 해낼 수 있을까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.2,
+          "e": 4031.84,
+          "text": "今日、私たちやりきれるでしょうか？",
+          "ipa": "きょう、わたしたち やりきれるでしょうか？",
+          "pr": "쿄오, 와타시타치 야리키레루데쇼오카?",
+          "tip": "「やりきる」는 '끝까지 해내다, 완수하다'라는 뉘앙스의 힘찬 동사예요.",
+          "as": 197.403,
+          "ae": 200.11,
+          "blocks": [
+            {
+              "as": 197.403,
+              "ae": 200.11,
+              "en": "今日、私たちやりきれるでしょうか？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 해낼 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.54,
+          "e": 4033.6,
+          "text": "うまくやれると思います。",
+          "ipa": "うまく やれると おもいます。",
+          "pr": "우마쿠 야레루토 오모이마스.",
+          "tip": "「うまくやる」는 일을 '잘 해내다, 순조롭게 처리하다'라는 일상 회화 표현이에요.",
+          "as": 200.931,
+          "ae": 202.738,
+          "blocks": [
+            {
+              "as": 200.931,
+              "ae": 202.738,
+              "en": "うまくやれると思います。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맛있는 거 좀 드실래요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4031.14,
+          "e": 4034.48,
+          "text": "何か美味しいものでも食べますか？",
+          "ipa": "なにか おいしい ものでも たべますか？",
+          "pr": "나니카 오이시이 모노데모 타베마스카?",
+          "tip": "「〜でも」는 '〜라도, 〜같은 거'라는 부드러운 제안의 뉘앙스를 더해 줘요.",
+          "as": 203.571,
+          "ae": 205.966,
+          "blocks": [
+            {
+              "as": 203.571,
+              "ae": 205.966,
+              "en": "何か美味しいものでも食べますか？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 저번에도 통과했으니까 이번에도 통과할 자신 있어요. 가보자고요!",
+          "vid": "bkqMcfO4s2s",
+          "s": 4033.78,
+          "e": 4039.68,
+          "text": "はい、前回も合格したので、今回も合格できる自信があります。頑張りましょう！",
+          "ipa": "はい、ぜんかいも ごうかくしたので、こんかいも ごうかくできる じしんが あります。がんばりましょう！",
+          "pr": "하이, 젠카이모 고오카쿠시타노데, 콘카이모 고오카쿠데키루 지신가 아리마스. 간바리마쇼오!",
+          "tip": "「自信があります」는 '자신이 있다'라는 뜻으로 포부를 밝힐 때 자주 쓰는 표현이에요.",
+          "as": 206.787,
+          "ae": 213.957,
+          "blocks": [
+            {
+              "as": 206.797,
+              "ae": 209.174,
+              "en": "はい、前回も合格したので、"
+            },
+            {
+              "as": 209.432,
+              "ae": 212.024,
+              "en": "今回も合格できる自信があります。"
+            },
+            {
+              "as": 212.832,
+              "ae": 213.917,
+              "en": "頑張りましょう！"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "출발! 안녕하세요. 우리 심사위원분이 브이로그 콘텐츠 쪽 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4037.7,
+          "e": 4046.56,
+          "text": "スタート！こんにちは。審査員の方はVlogコンテンツの担当者です。",
+          "ipa": "すたーと！こんにちは。しんさいんの かたは ぶいろぐ こんてんつの たんとうしゃです。",
+          "pr": "스타아토! 콘니치와. 신사인노 카타와 브이로구 콘텐츠노 탄토오샤데스.",
+          "tip": "「審査員の方」처럼 「〜の方」를 붙이면 사람을 한층 정중하게 가리킬 수 있어요.",
+          "as": 214.779,
+          "ae": 221.661,
+          "blocks": [
+            {
+              "as": 214.789,
+              "ae": 215.516,
+              "en": "スタート！"
+            },
+            {
+              "as": 216.374,
+              "ae": 217.141,
+              "en": "こんにちは。"
+            },
+            {
+              "as": 217.949,
+              "ae": 219.847,
+              "en": "審査員の方はVlog"
+            },
+            {
+              "as": 219.848,
+              "ae": 221.621,
+              "en": "コンテンツの担当者です。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분이 바로 저희가 통과할지 탈락할지를 결정하는 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4043.86,
+          "e": 4052.56,
+          "text": "この方が、私たちが合格か不合格かを決める人です。",
+          "ipa": "このかたが、わたしたちが ごうかくか ふごうかくかを きめる ひとです。",
+          "pr": "코노 카타가, 와타시타치가 고오카쿠카 후고오카쿠카오 키메루 히토데스.",
+          "tip": "「AかBか」는 'A인지 B인지'를 나타내며 선택지나 결과를 말할 때 유용해요.",
+          "as": 222.52,
+          "ae": 227.04,
+          "blocks": [
+            {
+              "as": 222.53,
+              "ae": 223.308,
+              "en": "この方が、"
+            },
+            {
+              "as": 223.553,
+              "ae": 225.901,
+              "en": "私たちが合格か不合格かを"
+            },
+            {
+              "as": 225.902,
+              "ae": 227.0,
+              "en": "決める人です。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이분한테 유난히 더 잘해드려야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4048.42,
+          "e": 4054.52,
+          "text": "なので、この方には特に優しくしないといけませんね。",
+          "ipa": "なので、このかたには とくに やさしくしないといけませんね。",
+          "pr": "나노데, 코노 카타니와 토쿠니 야사시쿠 시나이토 이케마센네.",
+          "tip": "「〜ないといけません」은 '~해야만 해요'라는 뜻의 정중한 의무 표현이에요.",
+          "as": 227.859,
+          "ae": 231.979,
+          "blocks": [
+            {
+              "as": 227.869,
+              "ae": 230.002,
+              "en": "なので、この方には特に"
+            },
+            {
+              "as": 230.003,
+              "ae": 231.939,
+              "en": "優しくしないといけませんね。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly0_20_zh.mp3",
+      "audioDuration": 183.53,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요 여러분. 화요일 오전 11시예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3820.82,
+          "e": 3825.71,
+          "text": "大家好，现在是周二上午11点。",
+          "ipa": "dàjiā hǎo, xiànzài shì zhōu'èr shàngwǔ shíyī diǎn.",
+          "pr": "따쟈 하오, 시엔짜이 스 저우얼 상우 스이 디엔.",
+          "tip": "중국어 브이로그 기본 인사 '大家好' 뒤에 '现在是+시간'을 붙이면 깔끔하게 시작할 수 있어요.",
+          "as": 0.05,
+          "ae": 2.995,
+          "blocks": [
+            {
+              "as": 0.05,
+              "ae": 2.995,
+              "en": "大家好，现在是周二上午11点。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벌써 운동도 하고 외출 준비도 마치고 방금 아침도 먹었어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3825.01,
+          "e": 3832.58,
+          "text": "我已经运动完也收拾好了，刚刚才吃过早饭。",
+          "ipa": "wǒ yǐjīng yùndòng wán yě shōushi hǎo le, gānggāng cái chī guò zǎofàn.",
+          "pr": "워 이징 윈동 완 예 서우슬 하오 러, 강강 차이 츠 구어 자오판.",
+          "tip": "'收拾好'는 방 정리뿐 아니라 외출 준비나 치장을 마쳤을 때도 자주 쓰는 아주 실용적인 표현이에요.",
+          "as": 3.506,
+          "ae": 7.163,
+          "blocks": [
+            {
+              "as": 3.516,
+              "ae": 5.519,
+              "en": "我已经运动完也收拾好了，"
+            },
+            {
+              "as": 5.738,
+              "ae": 7.123,
+              "en": "刚刚才吃过早饭。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 저의 업무 루틴을 보여드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3831.88,
+          "e": 3834.28,
+          "text": "那么，现在我来给大家展示一下我的工作日常。",
+          "ipa": "nàme, xiànzài wǒ lái gěi dàjiā zhǎnshì yīxià wǒ de gōngzuò rìcháng.",
+          "pr": "나머, 시엔짜이 워 라이 게이 따쟈 잔스 이샤 워 더 공쭈어 르창.",
+          "tip": "'展示一下'는 '잠깐 보여드리다'라는 뜻으로, '工作日常(업무 루틴)'과 함께 브이로그에서 단골이에요.",
+          "as": 7.682,
+          "ae": 11.727,
+          "blocks": [
+            {
+              "as": 7.692,
+              "ae": 9.988,
+              "en": "那么，现在我来给大家展示"
+            },
+            {
+              "as": 9.989,
+              "ae": 11.687,
+              "en": "一下我的工作日常。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 일정이 꽤 빡빡한데 집을 나서기 전까지 한 시간 정도 여유가 있어서 재택근무를 좀 하려고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3833.58,
+          "e": 3848.2,
+          "text": "今天我的日程排得挺满的，不过出门前大概还有一小时空闲，所以我打算在家先办公一会儿。",
+          "ipa": "jīntiān wǒ de rìchéng pái de tǐng mǎn de, bùguò chūmén qián dàgài hái yǒu yī xiǎoshí kòngxián, suǒyǐ wǒ dǎsuàn zài jiā xiān bàngōng yīhuìr.",
+          "pr": "진티엔 워 더 르청 파이 더 팅 만 더, 부구어 추멘 치엔 따가이 하이 여우 이 샤오스 콩시엔, 수어이 워 다쏸 짜이 지아 시엔 반공 이후얼.",
+          "tip": "'排得挺满的'는 스케줄이 꽤 꽉 차 있다는 뜻이며, '办公'은 서류나 컴퓨터 업무를 볼 때 자연스러워요.",
+          "as": 12.218,
+          "ae": 20.063,
+          "blocks": [
+            {
+              "as": 12.228,
+              "ae": 14.255,
+              "en": "今天我的日程排得挺满的，"
+            },
+            {
+              "as": 14.538,
+              "ae": 15.936,
+              "en": "不过出门前大概"
+            },
+            {
+              "as": 15.937,
+              "ae": 17.405,
+              "en": "还有一小时空闲，"
+            },
+            {
+              "as": 17.563,
+              "ae": 20.023,
+              "en": "所以我打算在家先办公一会儿。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 집에 있는 제 업무 공간이 정말 마음에 들어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3847.5,
+          "e": 3849.48,
+          "text": "最近我真的特别喜欢家里的这个办公区。",
+          "ipa": "zuìjìn wǒ zhēnde tèbié xǐhuan jiālǐ de zhège bàngōngqū.",
+          "pr": "쭈이진 워 전더 터비에 시환 지아리 더 저거 반공취.",
+          "tip": "'办公区'는 집 안의 업무용 책상 공간을 가리키고, '特别喜欢'으로 애정을 강조할 수 있어요.",
+          "as": 20.57,
+          "ae": 23.715,
+          "blocks": [
+            {
+              "as": 20.58,
+              "ae": 22.231,
+              "en": "最近我真的特别喜欢"
+            },
+            {
+              "as": 22.234,
+              "ae": 23.675,
+              "en": "家里的这个办公区。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "예전에는 소파에 앉아서 일하곤 했는데 정말 너무 싫었거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3848.78,
+          "e": 3856.24,
+          "text": "我以前总是坐在沙发上办公，当时真是烦透了。",
+          "ipa": "wǒ yǐqián zǒngshì zuò zài shāfā shàng bàngōng, dāngshí zhēnshì fán tòu le.",
+          "pr": "워 이치엔 종스 쭈어 짜이 사파 상 반공, 당스 전스 판 터우 러.",
+          "tip": "'烦透了'는 '정말 지긋지긋하고 싫었다'는 강한 감정을 구어체로 실감 나게 표현할 때 써요.",
+          "as": 24.218,
+          "ae": 28.226,
+          "blocks": [
+            {
+              "as": 24.228,
+              "ae": 26.555,
+              "en": "我以前总是坐在沙发上办公，"
+            },
+            {
+              "as": 26.738,
+              "ae": 28.185,
+              "en": "当时真是烦透了。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 일하면서 걸음 수도 좀 채울 수 있게 스탠딩 책상이랑 워킹 패드를 장만했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3855.54,
+          "e": 3867.88,
+          "text": "所以我们就入手了升降桌和走步机，这样我就能边工作边凑点步数。",
+          "ipa": "suǒyǐ wǒmen jiù rùshǒu le shēngjiàngzhuō hé zǒubùjī, zhèyàng wǒ jiù néng biān gōngzuò biān còu diǎn bùshù.",
+          "pr": "수어이 워먼 지우 루서우 러 성지앙쭈어 허 저우부지, 저양 워 지우 넝 비엔 공쭈어 비엔 처우 디엔 부수.",
+          "tip": "'入手'는 물건을 장만했다는 뜻의 유행 구어체이고, '边A边B'로 두 동작을 동시에 함을 나타내요.",
+          "as": 28.73,
+          "ae": 34.7,
+          "blocks": [
+            {
+              "as": 28.74,
+              "ae": 30.216,
+              "en": "所以我们就入手了"
+            },
+            {
+              "as": 30.219,
+              "ae": 31.605,
+              "en": "升降桌和走步机，"
+            },
+            {
+              "as": 31.9,
+              "ae": 34.66,
+              "en": "这样我就能边工作边凑点步数。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "화면을 오래 봐야 할 걸 알 때는 눈 보호를 위해 블루라이트 차단 안경을 써요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3868.34,
+          "e": 3881.6,
+          "text": "如果知道自己要长时间看屏幕，我就会戴上防蓝光眼镜来保护眼睛。",
+          "ipa": "rúguǒ zhīdào zìjǐ yào cháng shíjiān kàn píngmù, wǒ jiù huì dài shàng fáng lánguāng yǎnjìng lái bǎohù yǎnjīng.",
+          "pr": "루구어 즈다오 쯔지 야오 창 스지엔 칸 핑무, 워 지우 후이 따이 상 방란광 옌징 라이 바오후 옌징.",
+          "tip": "안경이나 모자를 착용할 때는 동사 '戴'를 쓰며, 뒤에 '上'을 붙여 착용 동작을 자연스럽게 살려요.",
+          "as": 35.21,
+          "ae": 41.305,
+          "blocks": [
+            {
+              "as": 35.22,
+              "ae": 37.935,
+              "en": "如果知道自己要长时间看屏幕，"
+            },
+            {
+              "as": 38.155,
+              "ae": 39.322,
+              "en": "我就会戴上防蓝"
+            },
+            {
+              "as": 39.322,
+              "ae": 41.265,
+              "en": "光眼镜来保护眼睛。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "걸으면서 '인플루언트 잉글리시'를 위한 아주 신나는 작업을 하고 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3878.26,
+          "e": 3885.3,
+          "text": "一边走步，我一边在为Influent English准备一个特别令人兴奋的项目。",
+          "ipa": "yībiān zǒubù, wǒ yībiān zài wèi Influent English zhǔnbèi yīgè tèbié lìngrén xīngfèn de xiàngmù.",
+          "pr": "이비엔 저우부, 워 이비엔 짜이 웨이 인플루언트 잉글리시 준베이 이거 터비에 링런 싱펀 더 시앙무.",
+          "tip": "'令人兴奋的'는 '두근거리고 신나는'이라는 뜻으로, 기대감을 주는 프로젝트를 소개할 때 딱 좋아요.",
+          "as": 41.81,
+          "ae": 47.53,
+          "blocks": [
+            {
+              "as": 41.82,
+              "ae": 42.722,
+              "en": "一边走步，"
+            },
+            {
+              "as": 42.942,
+              "ae": 45.267,
+              "en": "我一边在为Influent English"
+            },
+            {
+              "as": 45.292,
+              "ae": 47.49,
+              "en": "准备一个特别令人兴奋的项目。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "곧 유용한 표현들로 가득 찬 무료 PDF 자료를 제공할 예정이거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3884.6,
+          "e": 3891.48,
+          "text": "我们很快就会推出一份免费PDF，里面装满了各种实用表达。",
+          "ipa": "wǒmen hěn kuài jiù huì tuīchū yī fèn miǎnfèi PDF, lǐmiàn zhuāng mǎn le gèzhǒng shíyòng biǎodá.",
+          "pr": "워먼 헌 콰이 지우 후이 투이추 이 펀 미엔페이 피디에프, 리미엔 좡만 러 거종 스용 비아오다.",
+          "tip": "'推出'는 제품·강의·자료를 새롭게 선보이고 출시할 때 가장 자주 쓰는 동사예요.",
+          "as": 48.05,
+          "ae": 53.557,
+          "blocks": [
+            {
+              "as": 48.06,
+              "ae": 49.581,
+              "en": "我们很快就会推出"
+            },
+            {
+              "as": 49.582,
+              "ae": 51.312,
+              "en": "一份免费PDF，"
+            },
+            {
+              "as": 51.545,
+              "ae": 53.517,
+              "en": "里面装满了各种实用表达。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 지금 걸으면서 바로 그 자료를 만들고 있는 거예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3890.78,
+          "e": 3896.43,
+          "text": "所以我现在正一边走步一边制作这份资料呢。",
+          "ipa": "suǒyǐ wǒ xiànzài zhèng yībiān zǒubù yībiān zhìzuò zhè fèn zīliào ne.",
+          "pr": "수어이 워 시엔짜이 정 이비엔 저우부 이비엔 즈쭈어 저 펀 즈랴오 너.",
+          "tip": "'正……呢'는 현재 진행 중인 동작을 강조하며, 문장 끝 '呢'가 친근한 구어체 어감을 더해요.",
+          "as": 54.074,
+          "ae": 58.069,
+          "blocks": [
+            {
+              "as": 54.084,
+              "ae": 56.332,
+              "en": "所以我现在正一边走步"
+            },
+            {
+              "as": 56.356,
+              "ae": 58.029,
+              "en": "一边制作这份资料呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다음 일하러 가기 전에 이걸 다 끝낼 수 있었으면 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3895.73,
+          "e": 3902.11,
+          "text": "希望能赶在去下一份工作之前把它做完。",
+          "ipa": "xīwàng néng gǎnzài qù xià yī fèn gōngzuò zhīqián bǎ tā zuòwán.",
+          "pr": "시왕 넝 간짜이 취 시아 이 펀 공쭈어 즈치엔 바 타 쭈어완.",
+          "tip": "'赶在……之前'는 '어떤 시점 전에 맞춰서'라는 뜻으로 마감이나 일정 전 완료를 말할 때 유용해요.",
+          "as": 58.562,
+          "ae": 62.057,
+          "blocks": [
+            {
+              "as": 58.572,
+              "ae": 60.13,
+              "en": "希望能赶在去下一份"
+            },
+            {
+              "as": 60.131,
+              "ae": 62.017,
+              "en": "工作之前把它做完。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "재택근무의 유연함은 정말 좋은데 가끔은 의욕을 유지하기가 참 어렵더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3901.41,
+          "e": 3909.63,
+          "text": "我确实很喜欢居家办公的灵活性，但有时候真的很难一直保持动力。",
+          "ipa": "wǒ quèshí hěn xǐhuan jūjiā bàngōng de línghuóxìng, dàn yǒu shíhou zhēnde hěn nán yīzhí bǎochí dònglì.",
+          "pr": "워 취에스 헌 시환 쥐지아 반공 더 링후어싱, 단 여우 스허우 전더 헌 난 이즈 바오츠 동리.",
+          "tip": "'居家办公'는 재택근무, '保持动力'는 동기·의욕을 유지하다는 뜻으로 짝지어 외우면 좋아요.",
+          "as": 62.57,
+          "ae": 68.265,
+          "blocks": [
+            {
+              "as": 62.58,
+              "ae": 64.038,
+              "en": "我确实很喜欢居家"
+            },
+            {
+              "as": 64.039,
+              "ae": 65.145,
+              "en": "办公的灵活性，"
+            },
+            {
+              "as": 65.465,
+              "ae": 67.069,
+              "en": "但有时候真的很难"
+            },
+            {
+              "as": 67.071,
+              "ae": 68.225,
+              "en": "一直保持动力。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제가 생산적이고 일에 집중할 수 있게 정말 잘 도와주는 이 워킹 패드가 너무 좋아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3908.93,
+          "e": 3920.56,
+          "text": "所以我特别喜欢这个走步机，因为它真的能帮我保持高效、专注工作。",
+          "ipa": "suǒyǐ wǒ tèbié xǐhuan zhège zǒubùjī, yīnwèi tā zhēnde néng bāng wǒ bǎochí gāoxiào, zhuānzhù gōngzuò.",
+          "pr": "수어이 워 터비에 시환 저거 저우부지, 인웨이 타 전더 넝 방 워 바오츠 가오샤오, 좐주 공쭈어.",
+          "tip": "'保持高效'는 높은 효율과 생산성을 유지하다는 뜻으로 업무 브이로그에서 자주 등장해요.",
+          "as": 68.762,
+          "ae": 74.62,
+          "blocks": [
+            {
+              "as": 68.772,
+              "ae": 71.212,
+              "en": "所以我特别喜欢这个走步机，"
+            },
+            {
+              "as": 71.469,
+              "ae": 73.525,
+              "en": "因为它真的能帮我保持高效、"
+            },
+            {
+              "as": 73.632,
+              "ae": 74.579,
+              "en": "专注工作。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "한 시간 정도 일했는데 한 4,000보쯤 걸었으니 꽤 괜찮죠.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3918.34,
+          "e": 3929.01,
+          "text": "我大概办公了一个小时，走了差不多四千步，还挺不错的吧。",
+          "ipa": "wǒ dàgài bàngōng le yīgè xiǎoshí, zǒu le chàbuduō sìqiān bù, hái tǐng bùcuò de ba.",
+          "pr": "워 따가이 반공 러 이거 샤오스, 저우 러 차부두어 쓰치엔 부, 하이 팅 부추어 더 바.",
+          "tip": "'差不多'는 '대략, 거의 ~쯤'을 뜻하는 만능 부사이고, '还挺不错的'는 '꽤 괜찮다'는 회화체예요.",
+          "as": 75.146,
+          "ae": 79.928,
+          "blocks": [
+            {
+              "as": 75.156,
+              "ae": 76.946,
+              "en": "我大概办公了一个小时，"
+            },
+            {
+              "as": 77.103,
+              "ae": 78.584,
+              "en": "走了差不多四千步，"
+            },
+            {
+              "as": 78.728,
+              "ae": 79.889,
+              "en": "还挺不错的吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 집 밖에서 하는 첫 번째 일을 하러 출발합니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3928.31,
+          "e": 3935.83,
+          "text": "现在我要出门去做今天的第一份外勤工作啦。",
+          "ipa": "xiànzài wǒ yào chūmén qù zuò jīntiān de dì-yī fèn wàiqín gōngzuò la.",
+          "pr": "시엔짜이 워 야오 추멘 취 쭈어 진티엔 더 디이 펀 와이친 공쭈어 라.",
+          "tip": "'出门去做……'은 집 밖으로 나가서 ~하러 간다는 자연스러운 구어체 이동 표현이에요.",
+          "as": 80.426,
+          "ae": 84.146,
+          "blocks": [
+            {
+              "as": 80.436,
+              "ae": 82.575,
+              "en": "现在我要出门去做今天的"
+            },
+            {
+              "as": 82.577,
+              "ae": 84.106,
+              "en": "第一份外勤工作啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "라이브 스트리밍 요리 쇼를 한 지 이제 3주 정도 됐는데 정말 너무 재미있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3935.13,
+          "e": 3944.64,
+          "text": "我做这档直播美食节目已经差不多三周了，我真的特别喜欢。",
+          "ipa": "wǒ zuò zhè dàng zhíbō měishí jiémù yǐjīng chàbuduō sān zhōu le, wǒ zhēnde tèbié xǐhuan.",
+          "pr": "워 쭈어 저 당 즈보 메이스 지에무 이징 차부두어 산 저우 러, 워 전더 터비에 시환.",
+          "tip": "방송 프로그램 한 편/코너를 셀 때는 양사 '档'을 쓰고, 라이브 방송은 '直播'라고 해요.",
+          "as": 84.65,
+          "ae": 89.745,
+          "blocks": [
+            {
+              "as": 84.66,
+              "ae": 86.633,
+              "en": "我做这档直播美食节目"
+            },
+            {
+              "as": 86.658,
+              "ae": 88.125,
+              "en": "已经差不多三周了，"
+            },
+            {
+              "as": 88.333,
+              "ae": 89.705,
+              "en": "我真的特别喜欢。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "솔직히 요리를 엄청 잘하는 편은 아니지만 그래도 즐겁고, 오늘은 뭘 요리할지 기대돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3941.94,
+          "e": 3951.48,
+          "text": "虽然我厨艺不算特别好，但我很享受这个过程，也很期待今天要做什么菜。",
+          "ipa": "suīrán wǒ chúyì bù suàn tèbié hǎo, dàn wǒ hěn xiǎngshòu zhège guòchéng, yě hěn qīdài jīntiān yào zuò shénme cài.",
+          "pr": "수이란 워 추이 부쏸 터비에 하오, 단 워 헌 시앙서우 저거 구어청, 예 헌 치다이 진티엔 야오 쭈어 선머 차이.",
+          "tip": "'不算……'은 '~라고 할 만큼은 아니다'라는 겸손한 표현이고, '做菜'는 요리하다는 뜻이에요.",
+          "as": 90.266,
+          "ae": 96.349,
+          "blocks": [
+            {
+              "as": 90.276,
+              "ae": 92.154,
+              "en": "虽然我厨艺不算特别好，"
+            },
+            {
+              "as": 92.399,
+              "ae": 93.966,
+              "en": "但我很享受这个过程，"
+            },
+            {
+              "as": 94.124,
+              "ae": 96.309,
+              "en": "也很期待今天要做什么菜。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 먼저 일터에 가려면 버스를 타야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3950.78,
+          "e": 3957.4,
+          "text": "不过首先，我得坐公交车去上班地点。",
+          "ipa": "bùguò shǒuxiān, wǒ děi zuò gōngjiāochē qù shàngbān dìdiǎn.",
+          "pr": "부구어 서우시엔, 워 데이 쭈어 공지아오처 취 상반 디디엔.",
+          "tip": "'得(děi)'는 구어체에서 '~해야 한다'는 뜻이고, 버스를 타다는 '坐公交车'라고 표현해요.",
+          "as": 96.842,
+          "ae": 100.212,
+          "blocks": [
+            {
+              "as": 96.852,
+              "ae": 97.717,
+              "en": "不过首先，"
+            },
+            {
+              "as": 97.912,
+              "ae": 100.172,
+              "en": "我得坐公交车去上班地点。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래도 다행히 출근길이 꽤 편해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3956.7,
+          "e": 3960.66,
+          "text": "不过幸运的是，通勤路还算轻松。",
+          "ipa": "bùguò xìngyùn de shì, tōngqín lù hái suàn qīngsōng.",
+          "pr": "부궈 싱윈 더 스, 통친 루 하이 쏸 칭송.",
+          "tip": "「通勤」은 '출퇴근(통근)'을 뜻하며 브이로그에서 출근길 묘사에 자주 써요.",
+          "as": 100.73,
+          "ae": 103.738,
+          "blocks": [
+            {
+              "as": 100.74,
+              "ae": 101.892,
+              "en": "不过幸运的是，"
+            },
+            {
+              "as": 102.05,
+              "ae": 103.698,
+              "en": "通勤路还算轻松。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "직행 버스가 있어서 그리 나쁘지 않아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3959.96,
+          "e": 3964.92,
+          "text": "我有直达的公交车，所以还不错。",
+          "ipa": "wǒ yǒu zhídá de gōngjiāochē, suǒyǐ hái búcuò.",
+          "pr": "워 여우 즈다 더 공자오처, 수어이 하이 부춰.",
+          "tip": "「直达」는 환승 없이 한 번에 가는 '직통/직행'을 뜻하는 실용 단어예요.",
+          "as": 104.234,
+          "ae": 107.054,
+          "blocks": [
+            {
+              "as": 104.244,
+              "ae": 105.772,
+              "en": "我有直达的公交车，"
+            },
+            {
+              "as": 105.954,
+              "ae": 107.014,
+              "en": "所以还不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "사실 정류장에 꽤 일찍 도착했는데 드문 일이긴 해도 오늘 기분 전환이 좀 필요해서 정말 좋네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3966.26,
+          "e": 3976.27,
+          "text": "其实我今天很早就到车站了，挺少见的，不过我特别开心，因为我今天正需要提提神。",
+          "ipa": "qíshí wǒ jīntiān hěn zǎo jiù dào chēzhàn le, tǐng shǎojiàn de, búguò wǒ tèbié kāixīn, yīnwèi wǒ jīntiān zhèng xūyào títíshén.",
+          "pr": "치스 워 진티엔 헌 자오 지우 다오 처잔 러, 팅 사오지엔 더, 부궈 워 터비에 카이신, 인웨이 워 진티엔 정 쉬야오 티티선.",
+          "tip": "「提神」은 커피 등을 마셔 '정신을 번쩍 들게 하다, 피로를 풀다'라는 뜻이에요.",
+          "as": 107.546,
+          "ae": 115.091,
+          "blocks": [
+            {
+              "as": 107.556,
+              "ae": 110.109,
+              "en": "其实我今天很早就到车站了，"
+            },
+            {
+              "as": 110.304,
+              "ae": 111.209,
+              "en": "挺少见的，"
+            },
+            {
+              "as": 111.491,
+              "ae": 112.796,
+              "en": "不过我特别开心，"
+            },
+            {
+              "as": 113.041,
+              "ae": 115.051,
+              "en": "因为我今天正需要提提神。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피 한 잔 사서 스튜디오로 가려고요. 이게 딱 필요했어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3975.57,
+          "e": 3986.56,
+          "text": "所以，我打算去买杯咖啡，然后再去工作室。我太需要这杯了。",
+          "ipa": "suǒyǐ, wǒ dǎsuàn qù mǎi bēi kāfēi, ránhòu zài qù gōngzuòshì. wǒ tài xūyào zhè bēi le.",
+          "pr": "수어이, 워 다쏸 취 마이 베이 카페이, 란허우 짜이 취 공줘스. 워 타이 쉬야오 저 베이 러.",
+          "tip": "「打算」은 '~할 계획이다, ~하려고 하다'라는 뜻으로 일상 루틴 말하기에 좋아요.",
+          "as": 115.61,
+          "ae": 121.493,
+          "blocks": [
+            {
+              "as": 115.62,
+              "ae": 117.998,
+              "en": "所以，我打算去买杯咖啡，"
+            },
+            {
+              "as": 118.168,
+              "ae": 119.56,
+              "en": "然后再去工作室。"
+            },
+            {
+              "as": 120.055,
+              "ae": 121.453,
+              "en": "我太需要这杯了。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "방금 스튜디오에 도착했는데 카메라 팀, 피디님, 감독님들이 촬영 준비를 하려고 장비를 전부 세팅하고 계시네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3986.58,
+          "e": 3998.44,
+          "text": "我刚到工作室，摄影团队、制片人还有导演们正在架设所有设备，好让我们准备好开拍。",
+          "ipa": "wǒ gāng dào gōngzuòshì, shèyǐng tuánduì, zhìpiànrén háiyǒu dǎoyǎnmen zhèngzài jiàshè suǒyǒu shèbèi, hǎo ràng wǒmen zhǔnbèi hǎo kāipāi.",
+          "pr": "워 강 다오 공줘스, 서잉 퇀뒈이, 즈피엔런 하이여우 다오옌먼 정짜이 지아서 수어여우 서베이, 하오 랑 워먼 준베이 하오 카이파이.",
+          "tip": "「架设设备」는 촬영·방송 장비를 '설치·세팅하다'라는 현장감 있는 표현이에요.",
+          "as": 121.994,
+          "ae": 129.889,
+          "blocks": [
+            {
+              "as": 122.004,
+              "ae": 123.231,
+              "en": "我刚到工作室，"
+            },
+            {
+              "as": 123.439,
+              "ae": 124.406,
+              "en": "摄影团队、"
+            },
+            {
+              "as": 124.526,
+              "ae": 126.358,
+              "en": "制片人还有导演们"
+            },
+            {
+              "as": 126.377,
+              "ae": 127.994,
+              "en": "正在架设所有设备，"
+            },
+            {
+              "as": 128.264,
+              "ae": 129.849,
+              "en": "好让我们准备好开拍。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메인 셰프님이 도착하셨어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 3998.82,
+          "e": 4002.96,
+          "text": "主厨到啦。",
+          "ipa": "zhǔchú dào la.",
+          "pr": "주추 다오 라.",
+          "tip": "문장 끝 어기조사 「啦(la)」는 '자, ~했네요!'처럼 가볍고 반가운 뉘앙스를 줘요.",
+          "as": 130.394,
+          "ae": 131.451,
+          "blocks": [
+            {
+              "as": 130.394,
+              "ae": 131.451,
+              "en": "主厨到啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "아뇨, 맞아요. 이분이 메인 셰프고 제가 수셰프(보조 셰프)예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4001.54,
+          "e": 4007.84,
+          "text": "不，是的。她是主厨，我是副厨。",
+          "ipa": "bù, shì de. tā shì zhǔchú, wǒ shì fùchú.",
+          "pr": "부, 스 더. 타 스 주추, 워 스 푸추.",
+          "tip": "「主厨」는 메인 셰프, 「副厨」는 보조 셰프(수셰프)를 뜻하는 간결한 명사예요.",
+          "as": 132.266,
+          "ae": 135.974,
+          "blocks": [
+            {
+              "as": 132.276,
+              "ae": 134.854,
+              "en": "不，是的。她是主厨，"
+            },
+            {
+              "as": 134.974,
+              "ae": 135.934,
+              "en": "我是副厨。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "말씀드리는 걸 깜빡했는데, 이건 그냥 일반 요리 방송이 아니라 사실 요리 챌린지예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4007.14,
+          "e": 4017.84,
+          "text": "我忘了说了，这不只是一个普通的烹饪节目，其实还是个烹饪挑战赛。",
+          "ipa": "wǒ wàng le shuō le, zhè bù zhǐshì yígè pǔtōng de pēngrèn jiémù, qíshí háishì gè pēngrèn tiǎozhànsài.",
+          "pr": "워 왕 러 수어 러, 저 부 즈스 이거 푸통 더 펑런 지에무, 치스 하이스 거 펑런 탸오잔싸이.",
+          "tip": "「忘了说了」는 '깜빡하고 말을 안 했는데'라는 뜻의 자연스러운 구어체 표현이에요.",
+          "as": 136.466,
+          "ae": 142.249,
+          "blocks": [
+            {
+              "as": 136.476,
+              "ae": 137.454,
+              "en": "我忘了说了，"
+            },
+            {
+              "as": 137.711,
+              "ae": 139.941,
+              "en": "这不只是一个普通的烹饪节目，"
+            },
+            {
+              "as": 140.161,
+              "ae": 142.209,
+              "en": "其实还是个烹饪挑战赛。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 즉석에서 레시피를 주면 시간에 맞춰서 모든 걸 다 준비해 내야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4014.18,
+          "e": 4025.6,
+          "text": "就是他们会现场给我们一份食谱，我们得跟时间赛跑，按时准备好所有东西。",
+          "ipa": "jiùshì tāmen huì xiànchǎng gěi wǒmen yífèn shípǔ, wǒmen děi gēn shíjiān sàipǎo, ànshí zhǔnbèi hǎo suǒyǒu dōngxi.",
+          "pr": "지우스 타먼 훼이 시엔창 게이 워먼 이펀 스푸, 워먼 데이 건 스지엔 싸이파오, 안스 준베이 하오 수어여우 동시.",
+          "tip": "「跟时间赛跑」는 '시간과 경주하다(시간 안에 맞추려 분투하다)'라는 생생한 표현이에요.",
+          "as": 142.754,
+          "ae": 149.074,
+          "blocks": [
+            {
+              "as": 142.764,
+              "ae": 144.04,
+              "en": "就是他们会现场"
+            },
+            {
+              "as": 144.043,
+              "ae": 145.254,
+              "en": "给我们一份食谱，"
+            },
+            {
+              "as": 145.474,
+              "ae": 146.979,
+              "en": "我们得跟时间赛跑，"
+            },
+            {
+              "as": 147.186,
+              "ae": 149.034,
+              "en": "按时准备好所有东西。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "안녕하세요, 저분들이 저희 스태프예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4024.9,
+          "e": 4027.01,
+          "text": "嗨，那是我们的工作人员。",
+          "ipa": "hāi, nà shì wǒmen de gōngzuò rényuán.",
+          "pr": "하이, 나 스 워먼 더 공줘 런위엔.",
+          "tip": "「工作人员」은 행사나 촬영 현장의 '스태프, 제작진'을 통틀어 부를 때 써요.",
+          "as": 149.57,
+          "ae": 151.865,
+          "blocks": [
+            {
+              "as": 149.57,
+              "ae": 151.865,
+              "en": "嗨，那是我们的工作人员。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "최고의 팀이죠. 음, 글쎄요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4026.31,
+          "e": 4028.55,
+          "text": "最棒的团队。那，我也不知道呢。",
+          "ipa": "zuì bàng de tuánduì. nà, wǒ yě bù zhīdào ne.",
+          "pr": "줴이 방 더 퇀뒈이. 나, 워 예 부 즈다오 너.",
+          "tip": "「最棒」은 '최고로 멋지다, 짱이다'라는 뜻의 밝은 칭찬 구어체 표현이에요.",
+          "as": 152.378,
+          "ae": 155.748,
+          "blocks": [
+            {
+              "as": 152.388,
+              "ae": 154.453,
+              "en": "最棒的团队。那，"
+            },
+            {
+              "as": 154.648,
+              "ae": 155.708,
+              "en": "我也不知道呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "어떻게 생각하세요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4027.85,
+          "e": 4029.9,
+          "text": "你觉得呢？",
+          "ipa": "nǐ juéde ne?",
+          "pr": "니 쥐에더 너?",
+          "tip": "「你觉得呢？」는 '너는 어떻게 생각해?'라는 가장 짧고 자연스러운 질문이에요.",
+          "as": 156.242,
+          "ae": 157.262,
+          "blocks": [
+            {
+              "as": 156.242,
+              "ae": 157.262,
+              "en": "你觉得呢？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "오늘 우리 해낼 수 있을까요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.2,
+          "e": 4031.84,
+          "text": "我们今天能搞定吗？",
+          "ipa": "wǒmen jīntiān néng gǎodìng ma?",
+          "pr": "워먼 진티엔 넝 가오딩 마?",
+          "tip": "「搞定」은 일이나 과제를 '해결하다, 해내다'라는 뜻의 핵심 구어체 동사예요.",
+          "as": 158.114,
+          "ae": 159.697,
+          "blocks": [
+            {
+              "as": 158.114,
+              "ae": 159.697,
+              "en": "我们今天能搞定吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 해낼 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4029.54,
+          "e": 4033.6,
+          "text": "我觉得我们会表现得不错。",
+          "ipa": "wǒ juéde wǒmen huì biǎoxiàn de búcuò.",
+          "pr": "워 쥐에더 워먼 훼이 뱌오시엔 더 부춰.",
+          "tip": "「表现得不错」는 '꽤 잘하다, 좋은 모습을 보이다'라는 자연스러운 칭찬·응원 말이에요.",
+          "as": 160.202,
+          "ae": 162.56,
+          "blocks": [
+            {
+              "as": 160.202,
+              "ae": 162.56,
+              "en": "我觉得我们会表现得不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "맛있는 거 좀 드실래요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 4031.14,
+          "e": 4034.48,
+          "text": "想吃点好吃的吗？",
+          "ipa": "xiǎng chī diǎn hǎochī de ma?",
+          "pr": "시앙 츠 디엔 하오츠 더 마?",
+          "tip": "「好吃的」는 명사처럼 쓰여 '맛있는 것, 맛있는 음식'을 뜻하는 대표 구어 표현이에요.",
+          "as": 163.082,
+          "ae": 164.602,
+          "blocks": [
+            {
+              "as": 163.082,
+              "ae": 164.602,
+              "en": "想吃点好吃的吗？"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "네, 저번에도 통과했으니까 이번에도 통과할 자신 있어요. 가보자고요!",
+          "vid": "bkqMcfO4s2s",
+          "s": 4033.78,
+          "e": 4039.68,
+          "text": "对呀，我们上次就通过了，所以我有信心这次也能过。冲吧！",
+          "ipa": "duì ya, wǒmen shàngcì jiù tōngguò le, suǒyǐ wǒ yǒu xìnxīn zhè cì yě néng guò. chōng ba!",
+          "pr": "뒈이 야, 워먼 상츠 지우 통궈 러, 수어이 워 여우 신신 저 츠 예 넝 궈. 총 바!",
+          "tip": "「冲吧！」는 '가자! 돌격하자!'처럼 의욕을 불태울 때 쓰는 인기 구어체 표현이에요.",
+          "as": 165.098,
+          "ae": 170.743,
+          "blocks": [
+            {
+              "as": 165.108,
+              "ae": 167.148,
+              "en": "对呀，我们上次就通过了，"
+            },
+            {
+              "as": 167.393,
+              "ae": 170.703,
+              "en": "所以我有信心这次也能过。冲吧！"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "출발! 안녕하세요. 우리 심사위원분이 브이로그 콘텐츠 쪽 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4037.7,
+          "e": 4046.56,
+          "text": "开始！嗨，我们的评委老师也是做Vlog内容的。",
+          "ipa": "kāishǐ! hāi, wǒmen de píngwěi lǎoshī yě shì zuò Vlog nèiróng de.",
+          "pr": "카이스! 하이, 워먼 더 핑웨이 라오스 예 스 줘 브이로그 네이롱 더.",
+          "tip": "「评委」는 경연이나 챌린지의 '심사위원'을 뜻하며 老师를 붙여 높여 부르기도 해요.",
+          "as": 171.242,
+          "ae": 176.174,
+          "blocks": [
+            {
+              "as": 171.252,
+              "ae": 174.748,
+              "en": "开始！嗨，我们的评委老师也是"
+            },
+            {
+              "as": 174.749,
+              "ae": 176.135,
+              "en": "做Vlog内容的。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이분이 바로 저희가 통과할지 탈락할지를 결정하는 분이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4043.86,
+          "e": 4052.56,
+          "text": "就是这位来决定我们是通过还是淘汰。",
+          "ipa": "jiùshì zhè wèi lái juédìng wǒmen shì tōngguò háishì táotài.",
+          "pr": "지우스 저 웨이 라이 쥐에딩 워먼 스 통궈 하이스 타오타이.",
+          "tip": "「通过还是淘汰」는 '통과인지 탈락인지'라는 뜻으로 오디션·챌린지에서 자주 써요.",
+          "as": 176.666,
+          "ae": 179.799,
+          "blocks": [
+            {
+              "as": 176.676,
+              "ae": 178.334,
+              "en": "就是这位来决定我们"
+            },
+            {
+              "as": 178.335,
+              "ae": 179.759,
+              "en": "是通过还是淘汰。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 이분한테 유난히 더 잘해드려야 해요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 4048.42,
+          "e": 4054.52,
+          "text": "所以，我得对他特别客气才行。",
+          "ipa": "suǒyǐ, wǒ děi duì tā tèbié kèqi cáixíng.",
+          "pr": "수어이, 워 데이 뒈이 타 터비에 커치 차이싱.",
+          "tip": "「得…才行」은 '꼭 ~해야만 한다'라는 뜻으로 강조할 때 쓰는 회화 패턴이에요.",
+          "as": 180.314,
+          "ae": 183.084,
+          "blocks": [
+            {
+              "as": 180.314,
+              "ae": 183.084,
+              "en": "所以，我得对他特别客气才行。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

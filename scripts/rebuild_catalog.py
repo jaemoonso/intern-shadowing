@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-data/*.json 전체를 스캔해 3대 대분류(생활영어 / 캘리쌤 브이로그 / 영화 쉐도잉) 계층의
+data/*.json 전체를 스캔해 3대 대분류(1. 생활영어 / 2. 캘리쌤 브이로그[4대 테마] / 3. 영화 쉐도잉) 계층의
 data/lessons.json 및 sw.js를 자동 갱신합니다.
 """
 import json
@@ -24,7 +24,7 @@ CATEGORIES_META = [
         "id": "vlog",
         "icon": "日",
         "name": "캘리쌤 브이로그",
-        "desc": "실제 원어민 브이로그 전 문장 3개국어 쉐도잉 + 🎬 원음 유튜브 타임스탬프 연동",
+        "desc": "01~50편 + 71~79편 총 59개 에피소드 전 문장 · 루틴/주문·쇼핑/일상·이벤트/여행 4대 테마별 3개국어 + 🎬 원음 연동",
         "badge": "EN·日·中",
     },
     {
@@ -36,8 +36,8 @@ CATEGORIES_META = [
     },
 ]
 
-SERIES_META = [
-    # --- 1. 생활영어 ---
+# 1. 생활영어 (오리지널 4대 시리즈)
+DAILY_SERIES_META = [
     {
         "id": "startup",
         "category": "daily",
@@ -86,65 +86,108 @@ SERIES_META = [
             "traveler_s2": ("S2", "Season 2 · 비즈니스 출장 & 장기 체류", "6~10화 · 환승 지연, 현지 교통, 업무 네트워킹"),
         },
     },
-    # --- 2. 캘리쌤 브이로그 ---
+]
+
+# 2. 캘리쌤 브이로그 — 59개 전 에피소드(01~50편 + 71~79편) 4대 테마 분류
+VLOG_THEMES_META = [
     {
-        "id": "kelly",
+        "id": "vlog_routine",
         "category": "vlog",
-        "icon": "生",
-        "name": "일상 생활 (브이로그 41~50편)",
-        "desc": "2시간 30분 전 문장(1,613문장) · 한강·다이어트·카페·부산 모닝/주말/출근/저녁 루틴 + 🎬 원음 연동",
+        "icon": "朝",
+        "name": "루틴 생활 (모닝·출근·저녁·주말·뷰티·다이어트)",
+        "desc": "눈 뜨자마자 양치·세안·출근부터 퇴근·저녁·뷰티·다이어트·겨울 루틴까지 매일 쓰는 1인칭 생활밀착 표현",
         "badge": "EN·日·中",
-        "parts": {
-            "kelly_p01": ("01", "Part 1 · 주말 한강 브이로그",           "00:00~14:08 · 늦잠, 버스 환승, 한강 텐트 대여 & 피크닉"),
-            "kelly_p02": ("02", "Part 2 · 다이어트 루틴 영어",          "14:08~36:42 · 건강한 식단, 요리, 홈트 & 생활 습관"),
-            "kelly_p03": ("03", "Part 3 · 오징어 게임 테마 브이로그",   "36:42~56:54 · 팝업 체험, 간식, 친구와의 대화"),
-            "kelly_p04": ("04", "Part 4 · 구독자 투표 카페 투어",       "56:54~1:13:22 · 카페 주문, 디저트, 거리 산책"),
-            "kelly_p05": ("05", "Part 5 · 서울대 투어 & 인터뷰",        "1:13:22~1:24:27 · 캠퍼스 투어 & 학생 인터뷰"),
-            "kelly_p06": ("06", "Part 6 · 부산 이사 브이로그",          "1:24:27~1:31:25 · 짐 정리, 이사 당일 & 새 집 소개"),
-            "kelly_p07": ("07", "Part 7 · 부산 뉴 모닝루틴",            "1:31:25~1:42:44 · 기상, 침대 정리, 치실·양치, 아침 준비"),
-            "kelly_p08": ("08", "Part 8 · 부산 뉴 주말루틴",            "1:42:44~1:55:27 · 여유로운 주말 외출, 브런치 & 산책"),
-            "kelly_p09": ("09", "Part 9 · 부산 뉴 출근루틴",            "1:55:27~2:13:01 · 출근 준비, 대중교통, 오전 업무"),
-            "kelly_p10": ("10", "Part 10 · 부산 뉴 저녁루틴",           "2:13:01~2:30:35 · 퇴근, 저녁 식사, 샤워 & 취침 루틴"),
-        },
+        "parts": [
+            ("kelly0_p01", "01", "Ep 01 · 모닝루틴 영어표현",           "기상, 스트레칭, 아침 식사 & 하루 시작 루틴"),
+            ("kelly0_p06", "06", "Ep 06 · 저녁 루틴 영어",              "퇴근 후 휴식, 저녁 시간 보내기 & 취침 준비"),
+            ("kelly0_p11", "11", "Ep 11 · 주말 영어 루틴",              "여유로운 주말 아침부터 외출·취미까지"),
+            ("kelly0_p12", "12", "Ep 12 · 출근 영어 루틴",              "바쁜 평일 아침 출근 준비와 직장인 하루"),
+            ("kelly0_p15", "15", "Ep 15 · 불금 불토 주말 루틴",         "금요일 밤과 토요일을 즐기는 리얼 표현"),
+            ("kelly0_p16", "16", "Ep 16 · 완벽한 하루 영어로 말해보기", "아침부터 밤까지 알찬 하루 일과 총정리"),
+            ("kelly0_p18", "18", "Ep 18 · 뷰티 루틴 영어",              "세안, 스킨케어, 메이크업 & 셀프케어 표현"),
+            ("kelly3_p04", "34", "Ep 34 · 겨울날 루틴 영어",            "추운 겨울날의 포근한 집콕·외출 일상 루틴"),
+            ("kelly_p02",  "42", "Ep 42 · 다이어트 루틴 영어",          "75 하드 챌린지, 홈트, 건강 스무디 & 식단 관리"),
+            ("kelly_p07",  "47", "Ep 47 · 부산 뉴 모닝루틴",            "침대 정리, 치실·전동칫솔·가글 & 아침 준비"),
+            ("kelly_p08",  "48", "Ep 48 · 부산 뉴 주말루틴",            "부산에서의 여유로운 주말 외출, 브런치 & 산책"),
+            ("kelly_p09",  "49", "Ep 49 · 부산 뉴 출근루틴",            "비즈니스 이메일 작성, 화상 미팅 & 출근 일과"),
+            ("kelly_p10",  "50", "Ep 50 · 부산 뉴 저녁루틴",            "된장찌개 요리, 설거지, 나이트 스킨케어 & 저널"),
+            ("kelly2_p06", "76", "Ep 76 · 미국인의 월요일 루틴",        "미국 현지에서 보내는 활기찬 월요일 하루"),
+        ],
     },
     {
-        "id": "kelly2",
+        "id": "vlog_shop",
+        "category": "vlog",
+        "icon": "買",
+        "name": "주문 & 쇼핑 (카페·식당·드라이브스루·마트·미용실)",
+        "desc": "스타벅스·서브웨이·드라이브스루 실전 주문부터 마트 장보기, 백화점 쇼핑, 미용실, 맛집 먹방까지",
+        "badge": "EN·日·中",
+        "parts": [
+            ("kelly0_p03", "03", "Ep 03 · 장보기 영어표현",                     "마트에서 식재료 고르고 계산하는 필수 표현"),
+            ("kelly0_p04", "04", "Ep 04 · 카페 영어표현",                       "커피·음료 커스텀 주문과 테이크아웃 회화"),
+            ("kelly0_p07", "07", "Ep 07 · 식당 영어",                           "식당 입장, 메뉴 추천, 주문 & 계산 실전"),
+            ("kelly0_p08", "08", "Ep 08 · 백화점 쇼핑 영어표현",                "옷·소품 구경, 사이즈 문의 & 피팅룸 표현"),
+            ("kelly0_p10", "10", "Ep 10 · 미용실 영어",                         "원하는 머리 스타일 설명과 헤어샵 스몰톡"),
+            ("kelly0_p21", "21", "Ep 21 · 스타벅스·치폴레·서브웨이 주문하기",   "미국 3대 프랜차이즈 실전 커스텀 주문 정복"),
+            ("kelly0_p26", "26", "Ep 26 · 뉴욕 꼭 먹어야 하는 음식 TOP 5",      "뉴욕 대표 맛집 투어와 생생한 맛 표현"),
+            ("kelly0_p27", "27", "Ep 27 · 월마트 장보기 영어",                  "미국 대형마트 월마트 코너별 쇼핑 & 셀프계산"),
+            ("kelly3_p01", "31", "Ep 31 · 미국 드라이브스루 주문하기",          "맥도날드·스타벅스·타코벨·판다·웬디스 도장깨기"),
+            ("kelly3_p03", "33", "Ep 33 · 뉴욕 한식당 주문 영어",               "뉴욕 한식당에서 메뉴 소개하고 주문하기"),
+            ("kelly_p04",  "44", "Ep 44 · 구독자 투표 카페 투어",               "투표로 정한 핫플 카페·디저트·거리 산책"),
+            ("kelly2_p07", "77", "Ep 77 · 일주일 한식 먹방 챌린지",             "다양한 한식 메뉴 도전과 풍부한 식감·맛 묘사"),
+        ],
+    },
+    {
+        "id": "vlog_life",
+        "category": "vlog",
+        "icon": "楽",
+        "name": "일상 외출 & 이벤트 (한강·운동·병원·운전·명절·파티)",
+        "desc": "한강 피크닉, 헬스장, 전시회, 병원, 미국 운전, 인턴 체험, 야구·미식축구 직관, 생일·명절·크리스마스까지",
+        "badge": "EN·日·中",
+        "parts": [
+            ("kelly0_p02", "02", "Ep 02 · 헬스장 영어표현",                 "운동 기구 사용, 세트·횟수 & 운동 루틴 묘사"),
+            ("kelly0_p05", "05", "Ep 05 · 페스티벌 영어표현",               "야외 음악 페스티벌과 현장 분위기 즐기기"),
+            ("kelly0_p09", "09", "Ep 09 · 전시회 영어",                     "미술관·전시회 관람과 작품 감상 나누기"),
+            ("kelly0_p13", "13", "Ep 13 · 명절 영어 표현",                  "한국 명절 풍경과 가족 모임 영어로 소개하기"),
+            ("kelly0_p14", "14", "Ep 14 · 생일날 에피소드 영어 표현",       "생일 축하, 선물, 케이크 & 친구들과의 하루"),
+            ("kelly0_p20", "20", "Ep 20 · 미국집 크리스마스 쿠키 만들기",   "홈베이킹 재료 손질과 쿠키 굽기 과정 묘사"),
+            ("kelly0_p22", "22", "Ep 22 · 땡스기빙데이 영어",               "미국 추수감사절 가족 만찬과 일상 대화"),
+            ("kelly0_p23", "23", "Ep 23 · 미국 운전 영어",                  "주유소, 고속도로, 주차 & 미국 실전 운전 표현"),
+            ("kelly0_p25", "25", "Ep 25 · 병원 영어",                       "병원 예약·접수, 증상 설명 & 진료 실전 영어"),
+            ("kelly0_p29", "29", "Ep 29 · 미국인들의 크리스마스 보내는 법", "크리스마스 이브·당일 선물 개봉과 가족 문화"),
+            ("kelly0_p30", "30", "Ep 30 · 미국인들의 새해 보내는 법",       "연말 카운트다운과 새해 다짐(Resolution) 표현"),
+            ("kelly3_p05", "35", "Ep 35 · 미국 겨울 축제",                  "미국 현지 겨울 빛 축제 구경과 겨울 간식"),
+            ("kelly3_p06", "36", "Ep 36 · 미국 미식 축구 경기",             "미식축구 경기장 직관, 응원 & 현장 분위기"),
+            ("kelly3_p07", "37", "Ep 37 · 어버이날 부산 브이로그",          "어버이날 부모님과 함께한 부산 나들이"),
+            ("kelly_p01",  "41", "Ep 41 · 주말 한강 브이로그",              "버스 탑승, 한강 텐트 대여, 한강 라면 & 치맥"),
+            ("kelly_p03",  "43", "Ep 43 · 오징어 게임 테마 브이로그",       "팝업 체험존 게임 도전과 친구들과의 리액션"),
+            ("kelly_p06",  "46", "Ep 46 · 부산 이사 브이로그",              "포장이사 짐 정리, 이동 & 부산 새집 언박싱"),
+            ("kelly2_p03", "73", "Ep 73 · 미국 회사 인턴 브이로그",         "실리콘밸리 IT 스타트업 일일 인턴십 체험"),
+            ("kelly2_p04", "74", "Ep 74 · 미국 야구경기 브이로그",          "메이저리그 야구장 직관과 구장 먹거리"),
+            ("kelly2_p05", "75", "Ep 75 · 브라이덜 파티 브이로그",          "절친 브라이덜 샤워 파티 준비와 축사·수다"),
+        ],
+    },
+    {
+        "id": "vlog_travel",
         "category": "vlog",
         "icon": "旅",
-        "name": "여행 & 미국·도쿄 브이로그 (필수 1000문장)",
-        "desc": "1시간 48분 전 문장(1,467문장) · 24시간 여행, 샌프란시스코, 미국 회사 인턴, 야구, 월요일 루틴, 도쿄 여행 + 🎬 원음 연동",
+        "name": "국내외 여행 (공항·비행기·뉴욕·샌프란·베가스·도쿄)",
+        "desc": "공항 출국·환승부터 뉴욕·샌프란시스코·라스베가스·그랜드캐니언·통나무집·도쿄·서울 투어까지 실전 여행 브이로그",
         "badge": "EN·日·中",
-        "parts": {
-            "kelly2_p01": ("01", "Part 1 · 24시간 여행 브이로그",       "00:00~08:55 · 짐 싸기, KTX·공항버스, 인천공항 출국"),
-            "kelly2_p02": ("02", "Part 2 · 샌프란시스코 여행",          "08:55~22:19 · 시내 투어, 맛집, 현지 일상 체험"),
-            "kelly2_p03": ("03", "Part 3 · 미국 회사 인턴 브이로그",    "22:19~36:20 · 실리콘밸리 오피스 일일 인턴 체험"),
-            "kelly2_p04": ("04", "Part 4 · 미국 야구경기 브이로그",     "36:20~43:27 · 야구장 직관, 먹거리 & 응원 분위기"),
-            "kelly2_p05": ("05", "Part 5 · 브라이덜 파티 브이로그",     "43:27~51:27 · 친구들과의 파티 준비 & 대화"),
-            "kelly2_p06": ("06", "Part 6 · 미국인의 월요일 루틴",       "51:27~1:05:35 · 미국 일상 속 월요일 하루 보내기"),
-            "kelly2_p07": ("07", "Part 7 · 일주일 한식 먹방 챌린지",    "1:05:35~1:25:25 · 다양한 한식 도전 & 맛 표현"),
-            "kelly2_p08": ("08", "Part 8 · 도쿄 여행 브이로그",         "1:25:25~1:37:39 · 도쿄 거리, 쇼핑 & 카페 탐방"),
-            "kelly2_p09": ("09", "Part 9 · 도쿄 로컬 추천 여행",        "1:37:39~1:47:58 · 현지인 추천 맛집·스팟 투어"),
-        },
-    },
-    {
-        "id": "kelly3",
-        "category": "vlog",
-        "icon": "米",
-        "name": "미국 드라이브스루·뉴욕·라스베가스 브이로그",
-        "desc": "1시간 51분 전 문장 · 드라이브스루 주문, 뉴욕 여행·한식당, 겨울 루틴·축제, 미식축구, 통나무집, 라스베가스·그랜드캐니언 + 🎬 원음 연동",
-        "badge": "EN·日·中",
-        "parts": {
-            "kelly3_p01": ("01", "Part 1 · 미국 드라이브스루 주문하기",     "00:03~13:58 · 맥도날드 등 미국 드라이브스루 실전 주문"),
-            "kelly3_p02": ("02", "Part 2 · 뉴욕 여행 영어표현",            "13:58~30:27 · 뉴욕 시내 관광, 쇼핑 & 거리 표현"),
-            "kelly3_p03": ("03", "Part 3 · 뉴욕 한식당 주문 영어",        "30:27~42:40 · 뉴욕 한식당 메뉴 주문과 음식 묘사"),
-            "kelly3_p04": ("04", "Part 4 · 겨울날 루틴 영어",             "42:40~56:00 · 추운 겨울날의 포근한 일상 루틴"),
-            "kelly3_p05": ("05", "Part 5 · 미국 겨울 축제",               "56:00~1:03:07 · 미국 현지 겨울 축제 구경과 간식"),
-            "kelly3_p06": ("06", "Part 6 · 미국 미식 축구 경기",          "1:03:07~1:08:42 · 미식축구 경기장 직관과 현장 분위기"),
-            "kelly3_p07": ("07", "Part 7 · 어버이날 부산 브이로그",       "1:08:42~1:18:17 · 어버이날 가족 나들이와 일상 대화"),
-            "kelly3_p08": ("08", "Part 8 · 미국 통나무집 브이로그",       "1:18:17~1:27:44 · 숲속 통나무집 휴가와 바비큐"),
-            "kelly3_p09": ("09", "Part 9 · 라스베가스 여행 브이로그",     "1:27:44~1:42:07 · 라스베가스 호텔·스트립·맛집 탐방"),
-            "kelly3_p10": ("10", "Part 10 · 그랜드캐니언 헬기 투어",      "1:42:07~1:51:40 · 그랜드캐니언 헬기 투어와 절경 감상"),
-        },
+        "parts": [
+            ("kelly0_p17", "17", "Ep 17 · 코리아 버킷리스트 영어 표현",     "외국인 시선으로 소개하는 한국 필수 여행 코스"),
+            ("kelly0_p19", "19", "Ep 19 · 공항·비행기 영어 표현",           "체크인, 수하물, 보안검색 & 기내 필수 표현"),
+            ("kelly0_p24", "24", "Ep 24 · 가족 여행 영어",                  "가족과 함께 떠나는 여행 준비와 숙소·관광"),
+            ("kelly0_p28", "28", "Ep 28 · 뉴욕 크리스마스 필수 코스 여행",  "연말 화려한 뉴욕 거리·명소 투어 브이로그"),
+            ("kelly3_p02", "32", "Ep 32 · 뉴욕 여행 영어표현",              "베이글·전망대·카츠델리·덤보·브루클린 브리지"),
+            ("kelly3_p08", "38", "Ep 38 · 미국 통나무집 브이로그",          "숲속 통나무집 힐링 여행, 벽난로 & 바비큐"),
+            ("kelly3_p09", "39", "Ep 39 · 라스베가스 여행 브이로그",        "호텔 스트립, 오메가마트, 윈 뷔페 & 스피어 공연"),
+            ("kelly3_p10", "40", "Ep 40 · 그랜드캐니언 헬기 투어",          "후버댐 경유, 헬기 탑승 & 그랜드캐니언 절경"),
+            ("kelly_p05",  "45", "Ep 45 · 서울대 투어 & 인터뷰",            "서울대 캠퍼스 탐방과 재학생 영어 인터뷰"),
+            ("kelly2_p01", "71", "Ep 71 · 24시간 여행 브이로그",            "밤샘 짐 싸기, KTX·공항버스, 시애틀 환승·우버"),
+            ("kelly2_p02", "72", "Ep 72 · 샌프란시스코 여행",               "웨이모 무인택시, 금문교, 클램차우더 & 케이블카"),
+            ("kelly2_p08", "78", "Ep 78 · 도쿄 여행 브이로그",              "츠키지 시장, 아사쿠사, 하라주쿠, 시부야 & 돈키호테"),
+            ("kelly2_p09", "79", "Ep 79 · 도쿄 로컬 추천 여행",             "전망대, 아사쿠사 노포, 긴자 커피 & 로컬 바"),
+        ],
     },
 ]
 
@@ -172,14 +215,35 @@ def ep_sort_key(path: Path):
     return int(m.group(1)) if m else 0
 
 
+def make_trilingual_lesson(sc: dict, movie_name: str):
+    langs = sc.get("langs") or {}
+    if not langs:
+        return None
+    first_lang = next(iter(langs.values()))
+    lines = first_lang.get("lines") or []
+    if not lines:
+        return None
+    lang_tags = [lbl for k, lbl in (("en", "EN"), ("ja", "日"), ("zh", "中")) if k in langs]
+    dur_s = first_lang.get("audioDuration") or 0
+    dur_str = f" · {int(dur_s // 60)}:{int(dur_s % 60):02d}" if dur_s >= 30 else ""
+    return {
+        "id": sc["id"],
+        "group": sc["part"],
+        "movie": movie_name,
+        "title": sc["title"],
+        "desc": sc.get("desc") or lines[0].get("ko", "")[:55],
+        "durationText": f"{len(lines)}문장{dur_str} · {'·'.join(lang_tags)}",
+    }
+
+
 def main():
     movies = []
     groups = []
     lessons = []
     used_cats = set()
 
-    # 1) 3개국어 시리즈 (생활영어 4개 + 캘리쌤 브이로그 2개)
-    for s in SERIES_META:
+    # 1) 생활영어 (오리지널 4대 시리즈)
+    for s in DAILY_SERIES_META:
         sid = s["id"]
         files = sorted(DATA_DIR.glob(f"{sid}_*.json"), key=ep_sort_key)
         if not files:
@@ -187,31 +251,17 @@ def main():
         used_parts = {}
         for f in files:
             sc = json.loads(f.read_text(encoding="utf-8"))
-            langs = sc.get("langs") or {}
-            if not langs:
+            sc.setdefault("part", f"{sid}_s1")
+            les = make_trilingual_lesson(sc, s["name"])
+            if not les:
                 continue
-            first_lang = next(iter(langs.values()))
-            lines = first_lang.get("lines") or []
-            if not lines:
-                continue
-            part_id = sc.get("part") or f"{sid}_s1"
-            used_parts[part_id] = True
-            lang_tags = [lbl for k, lbl in (("en", "EN"), ("ja", "日"), ("zh", "中")) if k in langs]
-            dur_s = first_lang.get("audioDuration") or 0
-            dur_str = f" · {int(dur_s // 60)}:{int(dur_s % 60):02d}" if dur_s >= 30 else ""
-            lessons.append({
-                "id": sc["id"],
-                "group": part_id,
-                "movie": s["name"],
-                "title": sc["title"],
-                "desc": sc.get("desc") or lines[0].get("ko", "")[:55],
-                "durationText": f"{len(lines)}문장{dur_str} · {'·'.join(lang_tags)}",
-            })
+            used_parts[sc["part"]] = True
+            lessons.append(les)
         if used_parts:
-            used_cats.add(s["category"])
+            used_cats.add("daily")
             movies.append({
                 "id": sid,
-                "category": s["category"],
+                "category": "daily",
                 "icon": s["icon"],
                 "name": s["name"],
                 "desc": s["desc"],
@@ -220,11 +270,42 @@ def main():
             for pid, (icon, pname, pdesc) in s["parts"].items():
                 if pid in used_parts:
                     groups.append({"id": pid, "movie": sid, "icon": icon, "name": pname, "desc": pdesc})
-            for pid in used_parts:
-                if pid not in s["parts"]:
-                    groups.append({"id": pid, "movie": sid, "icon": "S", "name": pid, "desc": ""})
 
-    # 2) 영화 쉐도잉 — 기존 인턴(The Intern)
+    # 2) 캘리쌤 브이로그 (kelly0, kelly, kelly2, kelly3 전체를 part ID 기준으로 로드 후 4대 테마에 배치)
+    vlog_by_part = {}
+    for prefix in ("kelly0", "kelly", "kelly2", "kelly3"):
+        for f in sorted(DATA_DIR.glob(f"{prefix}_*.json"), key=ep_sort_key):
+            sc = json.loads(f.read_text(encoding="utf-8"))
+            pid = sc.get("part")
+            if pid:
+                vlog_by_part.setdefault(pid, []).append(sc)
+
+    for theme in VLOG_THEMES_META:
+        tid = theme["id"]
+        added_groups = []
+        for pid, icon, pname, pdesc in theme["parts"]:
+            part_scenes = vlog_by_part.get(pid) or []
+            part_lessons = []
+            for sc in part_scenes:
+                les = make_trilingual_lesson(sc, theme["name"])
+                if les:
+                    part_lessons.append(les)
+            if part_lessons:
+                added_groups.append({"id": pid, "movie": tid, "icon": icon, "name": pname, "desc": pdesc})
+                lessons.extend(part_lessons)
+        if added_groups:
+            used_cats.add("vlog")
+            movies.append({
+                "id": tid,
+                "category": "vlog",
+                "icon": theme["icon"],
+                "name": theme["name"],
+                "desc": theme["desc"],
+                "badge": theme["badge"],
+            })
+            groups.extend(added_groups)
+
+    # 3) 영화 쉐도잉 — 기존 인턴(The Intern)
     intern_files = sorted(DATA_DIR.glob("intern_*.json"), key=ep_sort_key)
     used_intern_parts = set()
     for f in intern_files:
@@ -277,7 +358,7 @@ def main():
         )
         SW_PATH.write_text(sw, encoding="utf-8")
 
-    print(f"Rebuilt catalog: {len(categories)} categories, {len(movies)} series, {len(groups)} parts/seasons, {len(lessons)} scenes.")
+    print(f"Rebuilt catalog: {len(categories)} categories, {len(movies)} series/themes, {len(groups)} parts/episodes, {len(lessons)} scenes.")
 
 
 if __name__ == "__main__":

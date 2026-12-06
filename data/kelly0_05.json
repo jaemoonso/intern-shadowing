@@ -1,0 +1,3886 @@
+{
+  "id": "kelly0_05",
+  "series": "kelly0",
+  "part": "kelly0_p04",
+  "title": "카페 영어표현",
+  "desc": "카페 키오스크에서 디카페인 오트 라떼를 커스텀해 주문하고 결제하는 브이로그",
+  "trilingual": true,
+  "langs": {
+    "en": {
+      "audio": "audio/kelly0_05_en.mp3",
+      "audioDuration": 153.98,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분, 오늘 커피가 땡기네요. 같이 카페에 가봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 814.42,
+          "e": 823.8,
+          "text": "Everybody, I'm in the mood for coffee, so let's go to a cafe together.",
+          "ipa": "/ˈɛvriˌbɑdi, aɪm ɪn ðə muːd fər ˈkɔfi, soʊ lɛts ɡoʊ tu ə kæˈfeɪ təˈɡɛðər/",
+          "pr": "에브리바리, 아임 인 더 무드 퍼 코피, 소우 레츠 고우 투 어 캐페이 터게더.",
+          "tip": "‘be in the mood for ~’는 ‘~가 땡기다/마시고 싶다’는 일상 회화 핵심 표현이에요.",
+          "as": 0.05,
+          "ae": 4.27,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 0.807,
+              "en": "Everybody,"
+            },
+            {
+              "as": 0.833,
+              "ae": 2.188,
+              "en": "I'm in the mood for coffee,"
+            },
+            {
+              "as": 2.358,
+              "ae": 2.981,
+              "en": "so let's go"
+            },
+            {
+              "as": 2.982,
+              "ae": 4.23,
+              "en": "to a cafe together."
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 카페에서는 키오스크를 이용해서 주문할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 827.94,
+          "e": 833.77,
+          "text": "At this cafe, you can place your order using a kiosk.",
+          "ipa": "/æt ðɪs kæˈfeɪ, ju kən pleɪs jʊr ˈɔrdər ˈjuzɪŋ ə ˈkiɑsk/",
+          "pr": "앳 디스 캐페이, 유 컨 플레이스 유어 오더 유징 어 키아스크.",
+          "tip": "주문하다는 ‘place an order’, 무인 주문기는 미국식 발음으로 ‘키아스크’라고 해요.",
+          "as": 4.562,
+          "ae": 7.97,
+          "blocks": [
+            {
+              "as": 4.572,
+              "ae": 5.599,
+              "en": "At this cafe,"
+            },
+            {
+              "as": 5.857,
+              "ae": 6.918,
+              "en": "you can place your order"
+            },
+            {
+              "as": 6.919,
+              "ae": 7.929,
+              "en": "using a kiosk."
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 여기서는 바리스타와 말할 필요조차 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 833.07,
+          "e": 838.96,
+          "text": "So, you don't even have to talk to a barista here.",
+          "ipa": "/soʊ, ju doʊnt ˈivən hæv tə tɔk tu ə bəˈristə hɪr/",
+          "pr": "소우, 유 돈 이븐 해프터 톡 투 어 버리스터 히어.",
+          "tip": "‘don't even have to’는 ‘~할 필요조차 없다’며 부담 없을 때 쓰며 ‘해프터’로 줄여요.",
+          "as": 8.282,
+          "ae": 10.814,
+          "blocks": [
+            {
+              "as": 8.292,
+              "ae": 9.413,
+              "en": "So, you don't even have to talk"
+            },
+            {
+              "as": 9.414,
+              "ae": 10.774,
+              "en": "to a barista here."
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메뉴를 한번 볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.26,
+          "e": 839.51,
+          "text": "Let's look at the menu.",
+          "ipa": "/lɛts lʊk æt ðə ˈmɛnju/",
+          "pr": "레츠 루캣 더 메뉴.",
+          "tip": "‘look at’은 연음되어 ‘루캣’처럼 이어지고, ‘menu’는 첫 음절에 강세를 줘 ‘메뉴’로 읽어요.",
+          "as": 11.114,
+          "ae": 12.334,
+          "blocks": [
+            {
+              "as": 11.124,
+              "ae": 12.294,
+              "en": "Let's look at the menu."
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 영어 선택 옵션도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.81,
+          "e": 846.6,
+          "text": "They even have an English option.",
+          "ipa": "/ðeɪ ˈivən hæv ən ˈɪŋɡlɪʃ ˈɑpʃən/",
+          "pr": "데이 이븐 해번 잉글리시 압션.",
+          "tip": "‘have an’이 ‘해번’으로 부드럽게 연음되며, ‘even’은 ‘심지어 ~도 있다’는 뜻이에요.",
+          "as": 12.986,
+          "ae": 14.844,
+          "blocks": [
+            {
+              "as": 12.996,
+              "ae": 14.803,
+              "en": "They even have an English option."
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하네요. 평소에는 매장에서 먹는 걸 좋아하지만 오늘은 일하러 돌아가야 해서 포장할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 842.58,
+          "e": 857.72,
+          "text": "So convenient. I usually like to eat in, but today I have to go back to work, so I'll do takeaway or takeout.",
+          "ipa": "/soʊ kənˈvinjənt. aɪ ˈjuʒəli laɪk tu it ɪn, bət təˈdeɪ aɪ hæv tə ɡoʊ bæk tə wɜrk, soʊ aɪl du ˈteɪkəˌweɪ ɔr ˈteɪkˌaʊt/",
+          "pr": "소우 컨비니언트. 아이 유주얼리 라익 투 이린, 벗 터데이 아이 해프터 고우 백 투 워크, 소우 아일 두 테이커웨이 오어 테이카웃.",
+          "tip": "매장 식사는 ‘eat in’, 포장은 영국식 ‘takeaway’와 미국식 ‘takeout’을 모두 써요.",
+          "as": 15.146,
+          "ae": 22.116,
+          "blocks": [
+            {
+              "as": 15.156,
+              "ae": 16.246,
+              "en": "So convenient."
+            },
+            {
+              "as": 16.528,
+              "ae": 17.464,
+              "en": "I usually like"
+            },
+            {
+              "as": 17.465,
+              "ae": 18.084,
+              "en": "to eat in,"
+            },
+            {
+              "as": 18.303,
+              "ae": 19.264,
+              "en": "but today I have to go"
+            },
+            {
+              "as": 19.265,
+              "ae": 19.984,
+              "en": "back to work,"
+            },
+            {
+              "as": 20.041,
+              "ae": 22.076,
+              "en": "so I'll do takeaway or takeout."
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 아침에는 블랙커피를 마시는데, 오후에는 좀 달달한 게 좋더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 857.06,
+          "e": 868.53,
+          "text": "Usually in the mornings, I go for black coffee, but in the afternoons, I like something a little bit sweet.",
+          "ipa": "/ˈjuʒəli ɪn ðə ˈmɔrnɪŋz, aɪ ɡoʊ fər blæk ˈkɔfi, bət ɪn ði ˌæftərˈnunz, aɪ laɪk ˈsʌmθɪŋ ə ˈlɪtəl bɪt swit/",
+          "pr": "유주얼리 인 더 모닝즈, 아이 고우 퍼 블랙 코피, 버린 디 애프터눈즈, 아이 라익 썸띵 어 리를 빗 스윗.",
+          "tip": "‘go for ~’는 ‘~를 고르다/택하다’, ‘little bit’은 플랩T로 ‘리를 빗’처럼 굴려요.",
+          "as": 22.418,
+          "ae": 28.538,
+          "blocks": [
+            {
+              "as": 22.428,
+              "ae": 23.679,
+              "en": "Usually in the mornings,"
+            },
+            {
+              "as": 23.682,
+              "ae": 24.943,
+              "en": "I go for black coffee,"
+            },
+            {
+              "as": 25.138,
+              "ae": 26.331,
+              "en": "but in the afternoons,"
+            },
+            {
+              "as": 26.601,
+              "ae": 27.686,
+              "en": "I like something a little"
+            },
+            {
+              "as": 27.687,
+              "ae": 28.498,
+              "en": "bit sweet."
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제 최애 음료는 아이스 라떼예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 867.83,
+          "e": 872.68,
+          "text": "So, my go-to drink is an iced latte.",
+          "ipa": "/soʊ, maɪ ˈɡoʊˌtu drɪŋk ɪz ən aɪst ˈlɑteɪ/",
+          "pr": "소우, 마이 고우투 드링크 이즌 아이스트 라테이.",
+          "tip": "‘go-to’는 ‘늘 찾는, 최애의’라는 뜻의 원어민 애용 형용사로 ‘최애 음료’를 말해요.",
+          "as": 28.85,
+          "ae": 31.345,
+          "blocks": [
+            {
+              "as": 28.86,
+              "ae": 31.305,
+              "en": "So, my go-to drink is an iced latte."
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 카페인도 줄이려고 해서 디카페인으로 골라볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 874.1,
+          "e": 884.48,
+          "text": "I'm also trying to cut back on caffeine, so I'll go for decaf.",
+          "ipa": "/aɪm ˈɔlsoʊ ˈtraɪɪŋ tə kʌt bæk ɑn kæˈfin, soʊ aɪl ɡoʊ fər ˈdikæf/",
+          "pr": "아임 올소우 트라잉 터 컷 백 온 캐핀, 소우 아일 고우 퍼 디캪.",
+          "tip": "‘cut back on ~’은 ‘~를 줄이다’, ‘decaf’는 디카페인 커피를 뜻하는 줄임말이에요.",
+          "as": 31.658,
+          "ae": 35.528,
+          "blocks": [
+            {
+              "as": 31.668,
+              "ae": 32.589,
+              "en": "I'm also trying"
+            },
+            {
+              "as": 32.59,
+              "ae": 33.933,
+              "en": "to cut back on caffeine,"
+            },
+            {
+              "as": 34.141,
+              "ae": 35.488,
+              "en": "so I'll go for decaf."
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "디카페인 바닐라 라떼가 딱 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 882.34,
+          "e": 889.04,
+          "text": "A decaf vanilla latte sounds great.",
+          "ipa": "/ə ˈdikæf vəˈnɪlə ˈlɑteɪ saʊndz ɡreɪt/",
+          "pr": "어 디캪 버닐러 라테이 사운즈 그레잇.",
+          "tip": "‘~ sounds great’는 메뉴를 보고 ‘~가 딱 좋겠네요’라고 호응할 때 쓰는 만능 표현이에요.",
+          "as": 35.834,
+          "ae": 38.329,
+          "blocks": [
+            {
+              "as": 35.844,
+              "ae": 38.289,
+              "en": "A decaf vanilla latte sounds great."
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 정말 취향대로 커스텀할 수 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 887.54,
+          "e": 891.99,
+          "text": "Wow, it is so customizable.",
+          "ipa": "/waʊ, ɪt ɪz soʊ ˈkʌstəˌmaɪzəbəl/",
+          "pr": "와우, 잇 이즈 소우 커스터마이저블.",
+          "tip": "‘customizable’은 ‘취향대로 맞춤 변경 가능한’이라는 뜻으로 앞쪽 ‘커’에 강세가 와요.",
+          "as": 38.642,
+          "ae": 41.137,
+          "blocks": [
+            {
+              "as": 38.652,
+              "ae": 41.097,
+              "en": "Wow, it is so customizable."
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기선 에스프레소 샷 추가나 ‘파핑 크림’을 넣을 수 있는데, 아마 휘핑크림인 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 891.29,
+          "e": 905.52,
+          "text": "Here you can add an extra shot of espresso or popping cream, which I'm guessing is whipped cream.",
+          "ipa": "/hɪr ju kən æd ən ˈɛkstrə ʃɑt əv ɛˈsprɛsoʊ ɔr ˈpɑpɪŋ krim, wɪtʃ aɪm ˈɡɛsɪŋ ɪz wɪpt krim/",
+          "pr": "히어 유 컨 애던 엑스트러 샤럽 에스프레소우 오어 파핑 크림, 위치 아임 게싱 이즈 윕트 크림.",
+          "tip": "‘shot of’는 연음으로 ‘샤럽’처럼 들리고, ‘which I'm guessing is ~’는 추측을 덧붙여요.",
+          "as": 41.45,
+          "ae": 46.845,
+          "blocks": [
+            {
+              "as": 41.46,
+              "ae": 42.706,
+              "en": "Here you can add an extra"
+            },
+            {
+              "as": 42.707,
+              "ae": 43.793,
+              "en": "shot of espresso"
+            },
+            {
+              "as": 43.794,
+              "ae": 44.825,
+              "en": "or popping cream,"
+            },
+            {
+              "as": 45.02,
+              "ae": 46.805,
+              "en": "which I'm guessing is whipped cream."
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 일반 우유는 안 마셔요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 901.54,
+          "e": 906.53,
+          "text": "I don't drink regular milk.",
+          "ipa": "/aɪ doʊnt drɪŋk ˈrɛɡjələr mɪlk/",
+          "pr": "아이 돈 드링크 레귤러 밀크.",
+          "tip": "일반 우유는 ‘regular milk’ 또는 ‘whole milk’라 하며 ‘don't’의 ‘t’는 약화돼요.",
+          "as": 47.138,
+          "ae": 48.871,
+          "blocks": [
+            {
+              "as": 47.148,
+              "ae": 48.831,
+              "en": "I don't drink regular milk."
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 유제품이 아닌 옵션, 즉 오트밀크를 고를게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 905.83,
+          "e": 912.84,
+          "text": "So, I'll choose the nondairy option, which is oat milk.",
+          "ipa": "/soʊ, aɪl tʃuz ðə ˈnɑnˈdɛri ˈɑpʃən, wɪtʃ ɪz oʊt mɪlk/",
+          "pr": "소우, 아일 추즈 더 난데어리 압션, 위치 이즈 오웃 밀크.",
+          "tip": "‘nondairy’는 유제품이 안 든 식물성 옵션을 뜻하며 ‘oat milk’는 귀리 우유예요.",
+          "as": 49.178,
+          "ae": 52.648,
+          "blocks": [
+            {
+              "as": 49.188,
+              "ae": 51.587,
+              "en": "So, I'll choose the nondairy option,"
+            },
+            {
+              "as": 51.598,
+              "ae": 52.608,
+              "en": "which is oat milk."
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 장바구니에 담을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 912.34,
+          "e": 917.24,
+          "text": "And I'll add it to my cart.",
+          "ipa": "/ænd aɪl æd ɪt tə maɪ kɑrt/",
+          "pr": "앤 아일 애릿 터 마이 카트.",
+          "tip": "‘add it to’가 연음과 플랩T로 ‘애릿 터’처럼 한 덩어리로 부드럽게 연결돼요.",
+          "as": 52.946,
+          "ae": 54.616,
+          "blocks": [
+            {
+              "as": 52.956,
+              "ae": 53.802,
+              "en": "And I'll add it"
+            },
+            {
+              "as": 53.803,
+              "ae": 54.576,
+              "en": "to my cart."
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 결제할 준비가 됐어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 916.54,
+          "e": 917.95,
+          "text": "I'm ready to pay.",
+          "ipa": "/aɪm ˈrɛdi tə peɪ/",
+          "pr": "아임 레리 터 페이.",
+          "tip": "‘ready to’는 ‘~할 준비가 됐다’는 뜻이며 ‘ready’의 d는 가볍게 ‘레리’처럼 발음돼요.",
+          "as": 54.914,
+          "ae": 56.147,
+          "blocks": [
+            {
+              "as": 54.924,
+              "ae": 56.107,
+              "en": "I'm ready to pay."
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 주문할게요. 아뇨, 괜찮아요. 다 됐습니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 917.25,
+          "e": 927.68,
+          "text": "So, I'll place my order. No, thank you. I'm all set.",
+          "ipa": "/soʊ, aɪl pleɪs maɪ ˈɔrdər. noʊ, θæŋk ju. aɪm ɔl sɛt/",
+          "pr": "소우, 아일 플레이스 마이 오더. 노우, 땡큐. 아임 올 셋.",
+          "tip": "‘I'm all set’은 추가 제안이나 영수증 등을 정중히 거절할 때 쓰는 원어민 필수 표현이에요.",
+          "as": 56.786,
+          "ae": 61.381,
+          "blocks": [
+            {
+              "as": 56.796,
+              "ae": 58.549,
+              "en": "So, I'll place my order."
+            },
+            {
+              "as": 58.831,
+              "ae": 60.099,
+              "en": "No, thank you."
+            },
+            {
+              "as": 60.381,
+              "ae": 61.341,
+              "en": "I'm all set."
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이게 제 계산서예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 924.5,
+          "e": 929.48,
+          "text": "So, this is my bill.",
+          "ipa": "/soʊ, ðɪs ɪz maɪ bɪl/",
+          "pr": "소우, 디시즈 마이 빌.",
+          "tip": "‘this is’는 ‘디시즈’로 연음되고, 미국에선 계산서나 청구서를 ‘bill’이라 부르기도 해요.",
+          "as": 61.682,
+          "ae": 63.44,
+          "blocks": [
+            {
+              "as": 61.692,
+              "ae": 63.4,
+              "en": "So, this is my bill."
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 남편 카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 932.1,
+          "e": 938.8,
+          "text": "And I will pay with my husband's card.",
+          "ipa": "/ænd aɪ wɪl peɪ wɪð maɪ ˈhʌzbəndz kɑrd/",
+          "pr": "앤 아이 윌 페이 윗 마이 허즈번즈 카드.",
+          "tip": "‘pay with + 결제 수단’은 ‘~로 결제하다’라는 뜻으로 카드·현금 앞에 두루 써요.",
+          "as": 63.746,
+          "ae": 65.979,
+          "blocks": [
+            {
+              "as": 63.756,
+              "ae": 64.627,
+              "en": "And I will pay"
+            },
+            {
+              "as": 64.628,
+              "ae": 65.939,
+              "en": "with my husband's card."
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 여기서 꿀팁 하나 드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 938.18,
+          "e": 943.07,
+          "text": "So, this is a tip.",
+          "ipa": "/soʊ, ðɪs ɪz ə tɪp/",
+          "pr": "소우, 디시저 팁.",
+          "tip": "‘this is a’는 연음되어 ‘디시저’로 이어지며, 여기서 ‘tip’은 ‘유용한 조언/꿀팁’이에요.",
+          "as": 66.29,
+          "ae": 68.085,
+          "blocks": [
+            {
+              "as": 66.3,
+              "ae": 68.045,
+              "en": "So, this is a tip."
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 남편 카드를 가져오셔도 돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 942.37,
+          "e": 946.92,
+          "text": "Um, you can bring your husband's card.",
+          "ipa": "/ʌm, ju kən brɪŋ jʊr ˈhʌzbəndz kɑrd/",
+          "pr": "음, 유 컨 브링 유어 허즈번즈 카드.",
+          "tip": "‘you can ~’은 ‘~하셔도 돼요’라는 가벼운 조언으로, ‘can’은 약하게 ‘컨’으로 읽어요.",
+          "as": 68.378,
+          "ae": 70.573,
+          "blocks": [
+            {
+              "as": 68.388,
+              "ae": 70.533,
+              "en": "Um, you can bring your husband's card."
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기 적립 카드가 없어서 포인트를 쌓을 수가 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 946.26,
+          "e": 952.89,
+          "text": "I don't have a loyalty card here, so I cannot earn points.",
+          "ipa": "/aɪ doʊnt hæv ə ˈlɔɪəlti kɑrd hɪr, soʊ aɪ ˈkænɑt ɜrn pɔɪnts/",
+          "pr": "아이 돈 해버 로열티 카드 히어, 소우 아이 캐낫 언 포인츠.",
+          "tip": "멤버십 적립 카드는 ‘loyalty card’, 포인트를 적립하다는 ‘earn points’라고 해요.",
+          "as": 70.874,
+          "ae": 74.406,
+          "blocks": [
+            {
+              "as": 70.884,
+              "ae": 72.017,
+              "en": "I don't have a loyalty"
+            },
+            {
+              "as": 72.018,
+              "ae": 72.624,
+              "en": "card here,"
+            },
+            {
+              "as": 72.669,
+              "ae": 74.367,
+              "en": "so I cannot earn points."
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그건 건너뛸게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 952.19,
+          "e": 956.32,
+          "text": "So, I'll skip that.",
+          "ipa": "/soʊ, aɪl skɪp ðæt/",
+          "pr": "소우, 아일 스킵 댓.",
+          "tip": "키오스크에서 적립이나 쿠폰 단계를 넘어갈 때 ‘I'll skip that’이라고 간단히 말해요.",
+          "as": 74.714,
+          "ae": 76.359,
+          "blocks": [
+            {
+              "as": 74.724,
+              "ae": 76.319,
+              "en": "So, I'll skip that."
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신용카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 953.06,
+          "e": 958.2,
+          "text": "I'll pay with credit card.",
+          "ipa": "/aɪl peɪ wɪð ˈkrɛdɪt kɑrd/",
+          "pr": "아일 페이 윗 크레딧 카드.",
+          "tip": "신용카드 결제는 ‘pay with (a) credit card’ 또는 ‘pay by credit card’라고 해요.",
+          "as": 76.658,
+          "ae": 78.303,
+          "blocks": [
+            {
+              "as": 76.668,
+              "ae": 78.263,
+              "en": "I'll pay with credit card."
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카드를 찍을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 957.7,
+          "e": 961.4,
+          "text": "I'll scan my card.",
+          "ipa": "/aɪl skæn maɪ kɑːrd/",
+          "pr": "아일 스캔 마이 칼ㄷ",
+          "tip": "scan my card는 키오스크나 단말기에 카드를 대거나 찍을 때 쓰는 일상 표현이에요.",
+          "as": 78.602,
+          "ae": 80.022,
+          "blocks": [
+            {
+              "as": 78.612,
+              "ae": 79.982,
+              "en": "I'll scan my card."
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "영수증이랑 주문 번호를 받았으니, 커피가 나올 때까지 기다릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 960.7,
+          "e": 969.03,
+          "text": "I've got my receipts and my order number, so I'll wait for my coffee to be prepared.",
+          "ipa": "/aɪv ɡɑt maɪ rɪˈsiːts ənd maɪ ˈɔːrdər ˈnʌmbər soʊ aɪl weɪt fər maɪ ˈkɑːfi tə bi prɪˈpɛrd/",
+          "pr": "아입 갓 마이 리씨츠 앤 마이 오럴 넘벌 쏘우 아일 웨잇 펄 마이 카피 터 비 프리페얼ㄷ",
+          "tip": "receipt는 p가 묵음이라 '리씨트'로 발음하고, wait for A to B 구문을 익혀보세요.",
+          "as": 80.474,
+          "ae": 84.969,
+          "blocks": [
+            {
+              "as": 80.484,
+              "ae": 81.605,
+              "en": "I've got my receipts"
+            },
+            {
+              "as": 81.606,
+              "ae": 82.587,
+              "en": "and my order number,"
+            },
+            {
+              "as": 82.644,
+              "ae": 83.342,
+              "en": "so I'll wait"
+            },
+            {
+              "as": 83.343,
+              "ae": 84.017,
+              "en": "for my coffee"
+            },
+            {
+              "as": 84.018,
+              "ae": 84.929,
+              "en": "to be prepared."
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "역시 한국 카페가 최고예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 968.33,
+          "e": 969.89,
+          "text": "Korean cafes are the best.",
+          "ipa": "/kəˈriːən kæˈfeɪz ɑːr ðə bɛst/",
+          "pr": "커리언 캐페이즈 알 더 베스트",
+          "tip": "are the best는 '최고다'라는 감탄 표현으로, 명사 복수형 뒤에 자연스럽게 붙여요.",
+          "as": 85.274,
+          "ae": 87.231,
+          "blocks": [
+            {
+              "as": 85.284,
+              "ae": 87.192,
+              "en": "Korean cafes are the best."
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카페에 심지어 포토존도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 969.19,
+          "e": 974.22,
+          "text": "They even have a photo zone at the cafe.",
+          "ipa": "/ðeɪ ˈiːvən hæv ə ˈfoʊtoʊ zoʊn æt ðə kæˈfeɪ/",
+          "pr": "데이 이븐 해버 포우로우 조운 앳 더 캐페이",
+          "tip": "even은 '~조차도, 심지어'라는 뜻이고, photo의 t는 모음 사이에서 약한 ㄹ처럼 발음돼요.",
+          "as": 87.53,
+          "ae": 89.812,
+          "blocks": [
+            {
+              "as": 87.54,
+              "ae": 88.648,
+              "en": "They even have a photo"
+            },
+            {
+              "as": 88.649,
+              "ae": 89.773,
+              "en": "zone at the cafe."
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 기다리는 동안 사진 한 장 찍어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 973.52,
+          "e": 979.67,
+          "text": "So, I'll take a picture while I wait for my coffee.",
+          "ipa": "/soʊ aɪl teɪk ə ˈpɪktʃər waɪl aɪ weɪt fər maɪ ˈkɑːfi/",
+          "pr": "쏘우 아일 테이커 픽철 와일 라이 웨잇 펄 마이 카피",
+          "tip": "take a picture는 연음되어 '테이커 픽철', while I는 '와일 라이'처럼 이어져요.",
+          "as": 90.122,
+          "ae": 93.079,
+          "blocks": [
+            {
+              "as": 90.132,
+              "ae": 91.69,
+              "en": "So, I'll take a picture"
+            },
+            {
+              "as": 91.691,
+              "ae": 92.153,
+              "en": "while I wait"
+            },
+            {
+              "as": 92.154,
+              "ae": 93.04,
+              "en": "for my coffee."
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기에 촬영 소품들도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 978.97,
+          "e": 982.36,
+          "text": "They have props here, too.",
+          "ipa": "/ðeɪ hæv prɑːps hɪr tuː/",
+          "pr": "데이 해브 프랍쓰 히얼 투",
+          "tip": "props는 촬영용 '소품'을 뜻하며 보통 복수형으로 쓰고, here의 r 발음을 살려주세요.",
+          "as": 93.386,
+          "ae": 94.843,
+          "blocks": [
+            {
+              "as": 93.396,
+              "ae": 94.803,
+              "en": "They have props here, too."
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 어떻게 나와요? 어때요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 983.06,
+          "e": 986.99,
+          "text": "How do I look?",
+          "ipa": "/haʊ duː aɪ lʊk/",
+          "pr": "하우 두 아이 룩",
+          "tip": "How do I look?은 사진 찍기 전이나 외출 전 '나 어때 보여?'라고 묻는 핵심 회화예요.",
+          "as": 95.258,
+          "ae": 96.24,
+          "blocks": [
+            {
+              "as": 95.268,
+              "ae": 96.2,
+              "en": "How do I look?"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 딱 맞춰서 다 찍은 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 986.29,
+          "e": 993.25,
+          "text": "Cool. I think I finished just in time.",
+          "ipa": "/kuːl aɪ θɪŋk aɪ ˈfɪnɪʃt dʒʌst ɪn taɪm/",
+          "pr": "쿨. 아이 띵크 아이 피니쉬트 저스틴 타임",
+          "tip": "just in time은 '딱 제시간에, 아슬아슬하게 맞게'라는 뜻이고 just in이 연음돼요.",
+          "as": 97.13,
+          "ae": 100.2,
+          "blocks": [
+            {
+              "as": 97.14,
+              "ae": 97.705,
+              "en": "Cool."
+            },
+            {
+              "as": 97.987,
+              "ae": 100.16,
+              "en": "I think I finished just in time."
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 커피가 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 992.55,
+          "e": 994.84,
+          "text": "My coffee is ready.",
+          "ipa": "/maɪ ˈkɑːfi ɪz ˈrɛdi/",
+          "pr": "마이 카피 이즈 레디",
+          "tip": "be ready는 음식·음료가 '준비되다/나오다'라는 뜻으로 카페에서 가장 자주 쓰여요.",
+          "as": 100.514,
+          "ae": 101.884,
+          "blocks": [
+            {
+              "as": 100.524,
+              "ae": 101.844,
+              "en": "My coffee is ready."
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아, 사진 잘 나왔네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 995.06,
+          "e": 999.19,
+          "text": "All right, looking good.",
+          "ipa": "/ɔːl ˈraɪt ˈlʊkɪŋ ɡʊd/",
+          "pr": "올 라잇 루킹 굿",
+          "tip": "looking good은 사진이나 결과물이 '좋아 보이네, 잘 나왔네'라고 혼잣말할 때 좋아요.",
+          "as": 102.386,
+          "ae": 103.944,
+          "blocks": [
+            {
+              "as": 102.396,
+              "ae": 103.903,
+              "en": "All right, looking good."
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벽에다 걸어놔야겠어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 998.49,
+          "e": 1001.7,
+          "text": "Maybe I'll hang it on the wall.",
+          "ipa": "/ˈmeɪbi aɪl hæŋ ɪt ɑːn ðə wɔːl/",
+          "pr": "메이비 아일 행 잇 온 더 월",
+          "tip": "hang A on the wall은 '벽에 A를 걸다/붙이다'로, hang it이 '행잇'처럼 연음돼요.",
+          "as": 104.258,
+          "ae": 105.728,
+          "blocks": [
+            {
+              "as": 104.268,
+              "ae": 105.039,
+              "en": "Maybe I'll hang it"
+            },
+            {
+              "as": 105.04,
+              "ae": 105.688,
+              "en": "on the wall."
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다른 사람들 사진은 안 가리도록 해볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1001.0,
+          "e": 1008.0,
+          "text": "I'll try not to cover other people.",
+          "ipa": "/aɪl traɪ nɑːt tə ˈkʌvər ˈʌðər ˈpiːpəl/",
+          "pr": "아일 트라이 낫 터 커벌 어덜 피플",
+          "tip": "try not to + 동사는 '~하지 않으려고 노력하다'라는 뜻이고, not to의 t는 한 번만 발음해요.",
+          "as": 106.13,
+          "ae": 108.125,
+          "blocks": [
+            {
+              "as": 106.14,
+              "ae": 106.873,
+              "en": "I'll try not"
+            },
+            {
+              "as": 106.874,
+              "ae": 108.085,
+              "en": "to cover other people."
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짜잔! 이제 커피를 받으러 카운터로 가볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1004.02,
+          "e": 1012.68,
+          "text": "Ta-da! Now I'll head to the counter to pick up my coffee.",
+          "ipa": "/təˈdɑː naʊ aɪl hɛd tə ðə ˈkaʊntər tə pɪk ʌp maɪ ˈkɑːfi/",
+          "pr": "타다! 나우 아일 헷 터 더 카운털 터 픽업 마이 카피",
+          "tip": "head to는 '~로 향하다'라는 가벼운 구어체 표현이고, pick up은 '픽업'으로 연음돼요.",
+          "as": 108.434,
+          "ae": 111.729,
+          "blocks": [
+            {
+              "as": 108.444,
+              "ae": 109.046,
+              "en": "Ta-da!"
+            },
+            {
+              "as": 109.329,
+              "ae": 109.965,
+              "en": "Now I'll head"
+            },
+            {
+              "as": 109.966,
+              "ae": 110.527,
+              "en": "to the counter"
+            },
+            {
+              "as": 110.528,
+              "ae": 111.689,
+              "en": "to pick up my coffee."
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "커피를 받았고, 손이 너무 시리지 않게 컵 홀더를 끼울게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1012.58,
+          "e": 1023.36,
+          "text": "I've got my coffee and I'm going to use a sleeve so my hands don't get too cold.",
+          "ipa": "/aɪv ɡɑt maɪ ˈkɑːfi ənd aɪm ˈɡoʊɪŋ tə juːz ə sliːv soʊ maɪ hændz doʊnt ɡɛt tuː koʊld/",
+          "pr": "아입 갓 마이 카피 앤 암 거너 유저 슬리브 쏘우 마이 핸즈 돈 겟 투 콜ㄷ",
+          "tip": "cup sleeve는 컵 홀더를 말하며, going to는 '거너', use a는 '유저'로 연음돼요.",
+          "as": 112.034,
+          "ae": 116.479,
+          "blocks": [
+            {
+              "as": 112.044,
+              "ae": 113.158,
+              "en": "I've got my coffee"
+            },
+            {
+              "as": 113.16,
+              "ae": 113.852,
+              "en": "and I'm going"
+            },
+            {
+              "as": 113.853,
+              "ae": 114.595,
+              "en": "to use a sleeve"
+            },
+            {
+              "as": 114.598,
+              "ae": 115.727,
+              "en": "so my hands don't get"
+            },
+            {
+              "as": 115.728,
+              "ae": 116.439,
+              "en": "too cold."
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "빨대도 하나 챙기고, 어떤 카페에는 음료에 단맛을 더 넣을 수 있게 시럽 통도 있더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1022.26,
+          "e": 1036.4,
+          "text": "I'll also grab a straw and some cafes even have bottles of syrup so you can pump extra sweetener into your drink.",
+          "ipa": "/aɪl ˈɔːlsoʊ ɡræb ə strɔː ənd sʌm kæˈfeɪz ˈiːvən hæv ˈbɑːtəlz əv ˈsɪrəp soʊ juː kən pʌmp ˈɛkstrə ˈswiːtənər ˈɪntuː jər drɪŋk/",
+          "pr": "아일 올쏘우 그래버 스트로 앤 썸 캐페이즈 이븐 해브 바를즈 어브 시럽 쏘우 유 캔 펌프 엑스트라 스위트널 인투 열 드링크",
+          "tip": "grab a straw는 '빨대를 챙기다'라는 뜻이고, pump는 펌프형 시럽을 '짜 넣다'로 쓰여요.",
+          "as": 116.786,
+          "ae": 123.068,
+          "blocks": [
+            {
+              "as": 116.796,
+              "ae": 118.254,
+              "en": "I'll also grab a straw"
+            },
+            {
+              "as": 118.255,
+              "ae": 119.992,
+              "en": "and some cafes even have bottles"
+            },
+            {
+              "as": 119.993,
+              "ae": 121.322,
+              "en": "of syrup so you can pump"
+            },
+            {
+              "as": 121.325,
+              "ae": 123.028,
+              "en": "extra sweetener into your drink."
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 시럽이 따로 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1033.22,
+          "e": 1037.82,
+          "text": "This one doesn't have it here.",
+          "ipa": "/ðɪs wʌn ˈdʌzənt hæv ɪt hɪr/",
+          "pr": "디스 원 더즌 해빗 히얼",
+          "tip": "doesn't have의 t는 탈락하고 have it이 '해빗'으로 이어져 훨씬 부드럽게 발음돼요.",
+          "as": 123.362,
+          "ae": 124.944,
+          "blocks": [
+            {
+              "as": 123.372,
+              "ae": 124.904,
+              "en": "This one doesn't have it here."
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음료가 두 잔 이상이면 언제든 캐리어도 달라고 할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1037.12,
+          "e": 1043.12,
+          "text": "If you have more than one drink, you can always ask for a carrier as well.",
+          "ipa": "/ɪf juː hæv mɔːr ðən wʌn drɪŋk juː kən ˈɔːlweɪz æsk fər ə ˈkɛriər æz wɛl/",
+          "pr": "이프 유 해브 몰 댄 원 드링크 유 캔 올웨이즈 애스크 퍼러 캐리얼 애즈 웰",
+          "tip": "you can always ask for ~는 '언제든 ~을 요청해도 돼요'라는 부드러운 팁 안내 표현이에요.",
+          "as": 125.258,
+          "ae": 129.028,
+          "blocks": [
+            {
+              "as": 125.268,
+              "ae": 126.026,
+              "en": "If you have more"
+            },
+            {
+              "as": 126.027,
+              "ae": 126.77,
+              "en": "than one drink,"
+            },
+            {
+              "as": 126.815,
+              "ae": 127.826,
+              "en": "you can always ask"
+            },
+            {
+              "as": 127.827,
+              "ae": 128.988,
+              "en": "for a carrier as well."
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 전 커피 한 잔뿐이라 오늘은 캐리어가 필요 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1042.42,
+          "e": 1047.07,
+          "text": "But I only have one coffee, so I don't need a carrier today.",
+          "ipa": "/bʌt aɪ ˈoʊnli hæv wʌn ˈkɑːfi soʊ aɪ doʊnt niːd ə ˈkɛriər təˈdeɪ/",
+          "pr": "버라이 온리 해브 원 카피 쏘우 아이 돈 니더 캐리얼 투데이",
+          "tip": "But I는 '버라이', need a는 '니더'처럼 플랩T와 연음이 자연스럽게 이어져요.",
+          "as": 129.338,
+          "ae": 132.633,
+          "blocks": [
+            {
+              "as": 129.348,
+              "ae": 130.93,
+              "en": "But I only have one coffee,"
+            },
+            {
+              "as": 130.934,
+              "ae": 132.593,
+              "en": "so I don't need a carrier today."
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 제일 기다리던 순간이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1046.37,
+          "e": 1051.36,
+          "text": "Now, it's the best part.",
+          "ipa": "/naʊ ɪts ðə bɛst pɑːrt/",
+          "pr": "나우 이츠 더 베스트 팔ㅌ",
+          "tip": "it's the best part는 '이제 하이라이트다, 제일 좋은 순간이다'라는 브이로그 단골 멘트예요.",
+          "as": 132.938,
+          "ae": 134.883,
+          "blocks": [
+            {
+              "as": 132.948,
+              "ae": 134.843,
+              "en": "Now, it's the best part."
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "드디어 커피를 마실 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1048.18,
+          "e": 1053.38,
+          "text": "I can finally drink my coffee.",
+          "ipa": "/aɪ kən ˈfaɪnəli drɪŋk maɪ ˈkɑːfi/",
+          "pr": "아이 캔 파이널리 드링크 마이 카피",
+          "tip": "finally는 '드디어, 마침내'라는 뜻으로 기다림 끝에 무언가를 할 때 딱 어울려요.",
+          "as": 135.194,
+          "ae": 137.151,
+          "blocks": [
+            {
+              "as": 135.204,
+              "ae": 137.111,
+              "en": "I can finally drink my coffee."
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 뚜껑을 열고 빨대로 커피랑 우유를 잘 저어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1052.68,
+          "e": 1060.06,
+          "text": "So, I will take off the lid and stir the coffee and milk with my straw.",
+          "ipa": "/soʊ aɪ wɪl teɪk ɔːf ðə lɪd ənd stɜːr ðə ˈkɑːfi ənd mɪlk wɪð maɪ strɔː/",
+          "pr": "쏘우 아이 윌 테이코프 더 리드 앤 스털 더 카피 앤 밀크 윗 마이 스트로",
+          "tip": "take off the lid는 '뚜껑을 열다', stir는 음료나 요리를 '젓다'라는 필수 동사예요.",
+          "as": 137.45,
+          "ae": 141.957,
+          "blocks": [
+            {
+              "as": 137.46,
+              "ae": 139.374,
+              "en": "So, I will take off the lid"
+            },
+            {
+              "as": 139.376,
+              "ae": 140.606,
+              "en": "and stir the coffee"
+            },
+            {
+              "as": 140.607,
+              "ae": 141.917,
+              "en": "and milk with my straw."
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 섞어야 더 맛있거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1059.36,
+          "e": 1065.2,
+          "text": "It's better when it's well mixed.",
+          "ipa": "/ɪts ˈbɛtər wɛn ɪts wɛl mɪkst/",
+          "pr": "이츠 베럴 웬 이츠 웰 믹스트",
+          "tip": "better의 tt는 약한 ㄹ로 발음해 '베럴'에 가깝고, well mixed는 '잘 섞인'을 뜻해요.",
+          "as": 142.25,
+          "ae": 144.057,
+          "blocks": [
+            {
+              "as": 142.26,
+              "ae": 144.018,
+              "en": "It's better when it's well mixed."
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 섞고 나서 뚜껑을 다시 닫고 첫 모금을 마셔볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1062.02,
+          "e": 1072.04,
+          "text": "After mixing it, I'll put the lid back on and take my first sip.",
+          "ipa": "/ˈæftər ˈmɪksɪŋ ɪt aɪl pʊt ðə lɪd bæk ɑːn ənd teɪk maɪ fɜːrst sɪp/",
+          "pr": "애프털 믹싱 잇 아일 풋 더 리드 백 온 앤 테익 마이 펄스트 씹",
+          "tip": "put the lid back on은 '뚜껑을 다시 닫다', take a sip은 '한 모금 마시다'예요.",
+          "as": 144.362,
+          "ae": 148.282,
+          "blocks": [
+            {
+              "as": 144.372,
+              "ae": 145.362,
+              "en": "After mixing it,"
+            },
+            {
+              "as": 145.632,
+              "ae": 146.53,
+              "en": "I'll put the lid back"
+            },
+            {
+              "as": 146.531,
+              "ae": 148.242,
+              "en": "on and take my first sip."
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미쳤어요, 완전 맛있네요! 일할 때 필요한 에너지를 충전해 줄 거예요. 여러분 안녕하세요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1071.46,
+          "e": 1081.44,
+          "text": "Fire. This is going to give me the energy I need for work. Hello everybody.",
+          "ipa": "/faɪər ðɪs ɪz ˈɡoʊɪŋ tə ɡɪv miː ði ˈɛnərdʒi aɪ niːd fər wɜːrk hɛˈloʊ ˈɛvribɑːdi/",
+          "pr": "파이얼. 디스 이즈 거너 기브 미 디 에널지 아이 니드 펄 월ㅋ. 헬로우 에브리바리",
+          "tip": "단독으로 쓰는 Fire는 '대박/완전 맛있다'라는 MZ 슬랭이고, the energy는 '디 에널지'로 읽어요.",
+          "as": 148.586,
+          "ae": 153.743,
+          "blocks": [
+            {
+              "as": 148.596,
+              "ae": 149.311,
+              "en": "Fire."
+            },
+            {
+              "as": 149.593,
+              "ae": 150.192,
+              "en": "This is going"
+            },
+            {
+              "as": 150.193,
+              "ae": 151.292,
+              "en": "to give me the energy"
+            },
+            {
+              "as": 151.293,
+              "ae": 152.273,
+              "en": "I need for work."
+            },
+            {
+              "as": 152.556,
+              "ae": 153.703,
+              "en": "Hello everybody."
+            }
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "audio": "audio/kelly0_05_ja.mp3",
+      "audioDuration": 221.14,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분, 오늘 커피가 땡기네요. 같이 카페에 가봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 814.42,
+          "e": 823.8,
+          "text": "みなさん、今日はコーヒーが飲みたい気分なので、一緒にカフェに行きましょう。",
+          "ipa": "みなさん、 きょうは こーひーが のみたい きぶんなので、 いっしょに かふぇに いきましょう。",
+          "pr": "미나상, 쿄와 코히가 노미타이 키분나노데, 잇쇼니 카페니 이키마쇼.",
+          "tip": "‘〜たい気分(きぶん)’은 ‘~하고 싶은 기분이다’로, 먹고 마시고 싶을 때 자주 써요.",
+          "as": 0.075,
+          "ae": 5.383,
+          "blocks": [
+            {
+              "as": 0.085,
+              "ae": 0.725,
+              "en": "みなさん、"
+            },
+            {
+              "as": 0.932,
+              "ae": 1.993,
+              "en": "今日はコーヒーが"
+            },
+            {
+              "as": 1.994,
+              "ae": 3.387,
+              "en": "飲みたい気分なので、"
+            },
+            {
+              "as": 3.583,
+              "ae": 5.343,
+              "en": "一緒にカフェに行きましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 카페에서는 키오스크를 이용해서 주문할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 827.94,
+          "e": 833.77,
+          "text": "このカフェでは、キオスクを使って注文することができます。",
+          "ipa": "この かふぇでは、 きおすくを つかって ちゅうもんすることが できます。",
+          "pr": "코노 카페데와, 키오스쿠오 츠캇테 추몬스루 코토가 데키마스.",
+          "tip": "‘〜を使って(つかって)’는 ‘~를 사용해서’, ‘注文する’는 ‘주문하다’라는 뜻이에요.",
+          "as": 6.256,
+          "ae": 10.464,
+          "blocks": [
+            {
+              "as": 6.266,
+              "ae": 7.219,
+              "en": "このカフェでは、"
+            },
+            {
+              "as": 7.464,
+              "ae": 8.637,
+              "en": "キオスクを使って"
+            },
+            {
+              "as": 8.638,
+              "ae": 10.424,
+              "en": "注文することができます。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 여기서는 바리스타와 말할 필요조차 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 833.07,
+          "e": 838.96,
+          "text": "なので、ここではバリスタさんと話す必要すらありません。",
+          "ipa": "なので、 ここでは ばりすたさんと はなす ひつようすら ありません。",
+          "pr": "나노데, 코코데와 바리스타상토 하나스 히츠요스라 아리마센.",
+          "tip": "‘〜必要(ひつよう)すらありません’은 ‘~할 필요조차 없다’는 강조 표현이에요.",
+          "as": 11.283,
+          "ae": 15.603,
+          "blocks": [
+            {
+              "as": 11.293,
+              "ae": 13.626,
+              "en": "なので、ここではバリスタさんと"
+            },
+            {
+              "as": 13.627,
+              "ae": 15.563,
+              "en": "話す必要すらありません。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메뉴를 한번 볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.26,
+          "e": 839.51,
+          "text": "メニューを見てみましょう。",
+          "ipa": "めにゅーを みてみましょう。",
+          "pr": "메뉴오 미테미마쇼.",
+          "tip": "‘〜てみましょう’는 ‘~해 봅시다’라는 권유형으로 브이로그 진행 멘트에 딱 맞아요.",
+          "as": 16.419,
+          "ae": 18.077,
+          "blocks": [
+            {
+              "as": 16.419,
+              "ae": 18.077,
+              "en": "メニューを見てみましょう。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 영어 선택 옵션도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.81,
+          "e": 846.6,
+          "text": "なんと英語のオプションまでありますね。",
+          "ipa": "なんと えいごの おぷしょんまで ありますね。",
+          "pr": "난토 에이고노 오푸숀마데 아리마스네.",
+          "tip": "‘なんと〜まで’는 ‘무려/심지어 ~까지’라는 놀라움의 뉘앙스를 더해 줘요.",
+          "as": 18.915,
+          "ae": 21.435,
+          "blocks": [
+            {
+              "as": 18.925,
+              "ae": 19.833,
+              "en": "なんと英語の"
+            },
+            {
+              "as": 19.834,
+              "ae": 21.395,
+              "en": "オプションまでありますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하네요. 평소에는 매장에서 먹는 걸 좋아하지만 오늘은 일하러 돌아가야 해서 포장할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 842.58,
+          "e": 857.72,
+          "text": "すごく便利ですね。普段は店内で食べるのが好きなんですが、今日は仕事に戻らないといけないのでテイクアウトにします。",
+          "ipa": "すごく べんりですね。 ふだんは てんないで たべるのが すきなんですが、 きょうは しごとに もどらないと いけないので ていくあうとに します。",
+          "pr": "스고쿠 벤리데스네. 후단와 텐나이데 타베루노가 스키난데스가, 쿄와 시고토니 모도라나이토 이케나이노데 테이쿠아우토니 시마스.",
+          "tip": "일본 카페에서는 매장을 ‘店内(てんない)’, 포장을 ‘テイクアウト’라고 가장 많이 해요.",
+          "as": 22.251,
+          "ae": 31.321,
+          "blocks": [
+            {
+              "as": 22.261,
+              "ae": 23.726,
+              "en": "すごく便利ですね。"
+            },
+            {
+              "as": 24.533,
+              "ae": 26.294,
+              "en": "普段は店内で食べるのが"
+            },
+            {
+              "as": 26.295,
+              "ae": 27.301,
+              "en": "好きなんですが、"
+            },
+            {
+              "as": 27.446,
+              "ae": 29.81,
+              "en": "今日は仕事に戻らないといけないので"
+            },
+            {
+              "as": 29.821,
+              "ae": 31.281,
+              "en": "テイクアウトにします。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 아침에는 블랙커피를 마시는데, 오후에는 좀 달달한 게 좋더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 857.06,
+          "e": 868.53,
+          "text": "普段、朝はブラックコーヒーにすることが多いんですが、午後はちょっと甘いものが飲みたくなります。",
+          "ipa": "ふだん、 あさは ぶらっくこーひーに することが おおいんですが、 ごごは ちょっと あまいものが のみたくなります。",
+          "pr": "후단, 아사와 부락쿠 코히니 스루 코토가 오인데스가, 고고와 춋토 아마이 모노가 노미타쿠 나리마스.",
+          "tip": "‘〜にすることが多い’는 ‘~로 정할 때가 많다’라는 습관을 자연스럽게 말할 때 써요.",
+          "as": 32.139,
+          "ae": 38.846,
+          "blocks": [
+            {
+              "as": 32.149,
+              "ae": 34.195,
+              "en": "普段、朝はブラックコーヒーに"
+            },
+            {
+              "as": 34.196,
+              "ae": 35.776,
+              "en": "することが多いんですが、"
+            },
+            {
+              "as": 36.059,
+              "ae": 37.657,
+              "en": "午後はちょっと甘いものが"
+            },
+            {
+              "as": 37.658,
+              "ae": 38.806,
+              "en": "飲みたくなります。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제 최애 음료는 아이스 라떼예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 867.83,
+          "e": 872.68,
+          "text": "なので、私の定番ドリンクはアイスラテです。",
+          "ipa": "なので、 わたしの ていばんどりんくは あいすらてです。",
+          "pr": "나노데, 와타시노 테이반 도린쿠와 아이스 라테데스.",
+          "tip": "‘定番(ていばん)’은 ‘단골, 늘 시키는 기본 메뉴’를 뜻해 ‘go-to’와 찰떡궁합이에요.",
+          "as": 39.675,
+          "ae": 43.37,
+          "blocks": [
+            {
+              "as": 39.675,
+              "ae": 43.37,
+              "en": "なので、私の定番ドリンクはアイスラテです。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 카페인도 줄이려고 해서 디카페인으로 골라볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 874.1,
+          "e": 884.48,
+          "text": "最近はカフェインも控えるようにしているので、デカフェにします。",
+          "ipa": "さいきんは かふぇいんも ひかえるように しているので、 でかふぇに します。",
+          "pr": "사이킨와 카훼인모 히카에루요니 시테이루노데, 데카훼니 시마스.",
+          "tip": "‘控える(ひかえる)’는 카페인·당분·음주 등을 건강을 위해 ‘줄이다, 삼가다’라는 동사예요.",
+          "as": 44.187,
+          "ae": 48.57,
+          "blocks": [
+            {
+              "as": 44.197,
+              "ae": 46.393,
+              "en": "最近はカフェインも控えるように"
+            },
+            {
+              "as": 46.394,
+              "ae": 47.175,
+              "en": "しているので、"
+            },
+            {
+              "as": 47.37,
+              "ae": 48.529,
+              "en": "デカフェにします。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "디카페인 바닐라 라떼가 딱 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 882.34,
+          "e": 889.04,
+          "text": "デカフェのバニララテ、すごく良さそうですね。",
+          "ipa": "でかふぇの ばにららて、 すごく よさそうですね。",
+          "pr": "데카훼노 바니라 라테, 스고쿠 요사소데스네.",
+          "tip": "‘良さそう(よさそう)’는 いい(좋다)의 추측형으로 ‘괜찮아 보인다, 딱 좋겠다’예요.",
+          "as": 49.395,
+          "ae": 52.653,
+          "blocks": [
+            {
+              "as": 49.405,
+              "ae": 50.895,
+              "en": "デカフェのバニララテ、"
+            },
+            {
+              "as": 51.078,
+              "ae": 52.612,
+              "en": "すごく良さそうですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 정말 취향대로 커스텀할 수 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 887.54,
+          "e": 891.99,
+          "text": "わあ、すごくカスタマイズできますね。",
+          "ipa": "わあ、 すごく かすたまいず できますね。",
+          "pr": "와아, 스고쿠 카스타마이즈 데키마스네.",
+          "tip": "일본 카페에서도 음료 옵션을 바꾸는 걸 ‘カスタマイズ’ 또는 줄여서 ‘カスタム’이라 해요.",
+          "as": 53.475,
+          "ae": 56.133,
+          "blocks": [
+            {
+              "as": 53.475,
+              "ae": 56.133,
+              "en": "わあ、すごくカスタマイズできますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기선 에스프레소 샷 추가나 ‘파핑 크림’을 넣을 수 있는데, 아마 휘핑크림인 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 891.29,
+          "e": 905.52,
+          "text": "ここではエスプレッソのショット追加や、たぶんホイップクリームのことだと思うんですが、ポッピングクリームも追加できます。",
+          "ipa": "ここでは えすぷれっその しょっと ついかや、 たぶん ほいっぷくりーむの ことだと おもうんですが、 ぽっぴんぐくりーむも ついかできます。",
+          "pr": "코코데와 에스프렛소노 숏토 츠이카야, 타분 호잇푸 크리무노 코토다토 오모운데스가, 폿핀구 크리무모 츠이카데키마스.",
+          "tip": "‘〜のことだと思います’는 ‘~를 뜻하는 것 같아요’라며 화면 표기를 추측해 말할 때 써요.",
+          "as": 57.005,
+          "ae": 65.1,
+          "blocks": [
+            {
+              "as": 57.015,
+              "ae": 58.423,
+              "en": "ここではエスプレッソの"
+            },
+            {
+              "as": 58.424,
+              "ae": 59.48,
+              "en": "ショット追加や、"
+            },
+            {
+              "as": 59.7,
+              "ae": 61.173,
+              "en": "たぶんホイップクリームの"
+            },
+            {
+              "as": 61.174,
+              "ae": 62.63,
+              "en": "ことだと思うんですが、"
+            },
+            {
+              "as": 62.737,
+              "ae": 65.06,
+              "en": "ポッピングクリームも追加できます。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 일반 우유는 안 마셔요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 901.54,
+          "e": 906.53,
+          "text": "私は普通の牛乳は飲まないんです。",
+          "ipa": "わたしは ふつうの ぎゅうにゅうは のまないんです。",
+          "pr": "와타시와 후츠노 규뉴와 노마나인데스.",
+          "tip": "‘〜ないんです’는 자기 취향이나 이유를 부드럽게 설명할 때 자주 쓰는 말투예요.",
+          "as": 65.931,
+          "ae": 68.813,
+          "blocks": [
+            {
+              "as": 65.931,
+              "ae": 68.813,
+              "en": "私は普通の牛乳は飲まないんです。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 유제품이 아닌 옵션, 즉 오트밀크를 고를게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 905.83,
+          "e": 912.84,
+          "text": "なので、乳製品ではないオーツミルクのオプションを選びます。",
+          "ipa": "なので、 にゅうせいひんではない おーつみるくの おぷしょんを えらびます。",
+          "pr": "나노데, 뉴세이힌데와 나이 오츠 미루쿠노 오푸숀오 에라비마스.",
+          "tip": "‘乳製品(にゅうせいひん)’은 유제품, ‘オーツミルク’는 오트밀크(귀리 우유)예요.",
+          "as": 69.651,
+          "ae": 74.158,
+          "blocks": [
+            {
+              "as": 69.661,
+              "ae": 72.644,
+              "en": "なので、乳製品ではないオーツミルクの"
+            },
+            {
+              "as": 72.645,
+              "ae": 74.118,
+              "en": "オプションを選びます。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 장바구니에 담을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 912.34,
+          "e": 917.24,
+          "text": "そしてカートに追加します。",
+          "ipa": "そして かーとに ついかします。",
+          "pr": "소시테 카토니 츠이카시마스.",
+          "tip": "장바구니에 담다는 일본어로 ‘カートに追加する(または入れる)’라고 표현해요.",
+          "as": 74.979,
+          "ae": 77.074,
+          "blocks": [
+            {
+              "as": 74.979,
+              "ae": 77.074,
+              "en": "そしてカートに追加します。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 결제할 준비가 됐어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 916.54,
+          "e": 917.95,
+          "text": "お支払いの準備ができました。",
+          "ipa": "おしはらいの じゅんびが できました。",
+          "pr": "오시하라이노 준비가 데키마시타.",
+          "tip": "결제는 정중하게 ‘お支払い(おしはらい)’라고 하며 ‘準備ができました’와 잘 쓰여요.",
+          "as": 77.944,
+          "ae": 79.952,
+          "blocks": [
+            {
+              "as": 77.944,
+              "ae": 79.952,
+              "en": "お支払いの準備ができました。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 주문할게요. 아뇨, 괜찮아요. 다 됐습니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 917.25,
+          "e": 927.68,
+          "text": "では、注文を確定します。あ、いいえ、大丈夫です。",
+          "ipa": "では、 ちゅうもんを かくていします。 あ、 いいえ、 だいじょうぶです。",
+          "pr": "데와, 추몬오 카쿠테이시마스. 아, 이이에, 다이조부데스.",
+          "tip": "점원이나 화면의 추가 제안을 거절할 땐 ‘いいえ、大丈夫です’가 가장 자연스러워요.",
+          "as": 80.787,
+          "ae": 86.294,
+          "blocks": [
+            {
+              "as": 80.797,
+              "ae": 85.012,
+              "en": "では、注文を確定します。あ、いいえ、"
+            },
+            {
+              "as": 85.207,
+              "ae": 86.254,
+              "en": "大丈夫です。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이게 제 계산서예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 924.5,
+          "e": 929.48,
+          "text": "はい、こちらが私のお会計です。",
+          "ipa": "はい、 こちらが わたしの おかいけいです。",
+          "pr": "하이, 코치라가 와타시노 오카이케이데스.",
+          "tip": "‘お会計(おかいけい)’는 ‘계산, 결제 금액’을 뜻하며 카페와 식당 모두에서 쓰여요.",
+          "as": 87.123,
+          "ae": 89.868,
+          "blocks": [
+            {
+              "as": 87.123,
+              "ae": 89.868,
+              "en": "はい、こちらが私のお会計です。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 남편 카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 932.1,
+          "e": 938.8,
+          "text": "そして、夫のカードで支払います。",
+          "ipa": "そして、 おっとの かーどで しはらいます。",
+          "pr": "소시테, 옷토노 카도데 시하라이마스.",
+          "tip": "‘〜で支払います(しはらいます)’는 수단 조사 ‘で’를 써서 ‘~로 결제하다’를 말해요.",
+          "as": 90.699,
+          "ae": 93.544,
+          "blocks": [
+            {
+              "as": 90.699,
+              "ae": 93.544,
+              "en": "そして、夫のカードで支払います。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 여기서 꿀팁 하나 드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 938.18,
+          "e": 943.07,
+          "text": "ここで、ちょっとした豆知識です。",
+          "ipa": "ここで、 ちょっとした まめちしきです。",
+          "pr": "코코데, 춋토시타 마메치시키데스.",
+          "tip": "‘豆知識(まめちしき)’나 ‘コツ’는 일상에서 바로 써먹을 수 있는 ‘소소한 꿀팁’이에요.",
+          "as": 94.421,
+          "ae": 96.991,
+          "blocks": [
+            {
+              "as": 94.421,
+              "ae": 96.991,
+              "en": "ここで、ちょっとした豆知識です。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 남편 카드를 가져오셔도 돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 942.37,
+          "e": 946.92,
+          "text": "ええと、ご主人のカードを持ってきてもいいんですよ。",
+          "ipa": "ええと、 ごしゅじんの かーどを もってきても いいんですよ。",
+          "pr": "에에토, 고슈진노 카도오 못테키테모 이인데스요.",
+          "tip": "‘〜てもいいんですよ’는 ‘~해도 괜찮답니다’라는 친근한 팁이나 허용을 전하는 말투예요.",
+          "as": 97.864,
+          "ae": 101.447,
+          "blocks": [
+            {
+              "as": 97.874,
+              "ae": 100.17,
+              "en": "ええと、ご主人のカードを持って"
+            },
+            {
+              "as": 100.171,
+              "ae": 101.407,
+              "en": "きてもいいんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기 적립 카드가 없어서 포인트를 쌓을 수가 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 946.26,
+          "e": 952.89,
+          "text": "ここのポイントカードを持っていないので、ポイントが貯められません。",
+          "ipa": "ここの ぽいんとかーどを もっていないので、 ぽいんとが ためられません。",
+          "pr": "코코노 포인토 카도오 못테이나이노데, 포인토가 타메라레마센.",
+          "tip": "적립 카드는 ‘ポイントカード’, 포인트를 적립하다는 ‘ポイントを貯める(ためる)’라고 해요.",
+          "as": 102.317,
+          "ae": 106.624,
+          "blocks": [
+            {
+              "as": 102.327,
+              "ae": 103.623,
+              "en": "ここのポイントカードを"
+            },
+            {
+              "as": 103.624,
+              "ae": 104.667,
+              "en": "持っていないので、"
+            },
+            {
+              "as": 104.899,
+              "ae": 106.584,
+              "en": "ポイントが貯められません。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그건 건너뛸게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 952.19,
+          "e": 956.32,
+          "text": "なので、そこはスキップしますね。",
+          "ipa": "なので、 そこは すきっぷしますね。",
+          "pr": "나노데, 소코와 스킵푸시마스네.",
+          "tip": "단계나 항목을 건너뛸 때는 일본어에서도 영어 그대로 ‘スキップする’를 자주 써요.",
+          "as": 107.451,
+          "ae": 109.996,
+          "blocks": [
+            {
+              "as": 107.451,
+              "ae": 109.996,
+              "en": "なので、そこはスキップしますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신용카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 953.06,
+          "e": 958.2,
+          "text": "クレジットカードで支払います。",
+          "ipa": "くれじっとかーどで しはらいます。",
+          "pr": "쿠레짓토 카도데 시하라이마스.",
+          "tip": "카드 결제 시 카운터에서는 줄여서 ‘カードで(카드로요)’라고만 말해도 잘 통해요.",
+          "as": 110.872,
+          "ae": 112.942,
+          "blocks": [
+            {
+              "as": 110.872,
+              "ae": 112.942,
+              "en": "クレジットカードで支払います。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카드를 찍을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 957.7,
+          "e": 961.4,
+          "text": "カードをスキャンしますね。",
+          "ipa": "かーど を すきゃん します ね",
+          "pr": "카도 오 스캰 시마스 네",
+          "tip": "スキャンします는 카드나 바코드를 단말기에 대고 읽힐 때 쓰는 실용적인 표현이에요.",
+          "as": 113.8,
+          "ae": 115.395,
+          "blocks": [
+            {
+              "as": 113.8,
+              "ae": 115.395,
+              "en": "カードをスキャンしますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "영수증이랑 주문 번호를 받았으니, 커피가 나올 때까지 기다릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 960.7,
+          "e": 969.03,
+          "text": "レシートと注文番号をもらったので、コーヒーができるのを待ちますね。",
+          "ipa": "れしーと と ちゅうもんばんごう を もらった ので こーひー が できる の を まちます ね",
+          "pr": "레시토 토 추몬반고 오 모랏타 노데 코히 가 데키루 노 오 마치마스 네",
+          "tip": "ができる는 음식이나 음료가 '완성되다/나오다'라는 뜻으로 카페에서 자주 쓰여요.",
+          "as": 116.211,
+          "ae": 121.181,
+          "blocks": [
+            {
+              "as": 116.221,
+              "ae": 118.798,
+              "en": "レシートと注文番号をもらったので、"
+            },
+            {
+              "as": 119.081,
+              "ae": 121.141,
+              "en": "コーヒーができるのを待ちますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "역시 한국 카페가 최고예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 968.33,
+          "e": 969.89,
+          "text": "やっぱり韓国のカフェは最高ですね。",
+          "ipa": "やっぱり かんこく の かふぇ は さいこう です ね",
+          "pr": "얏파리 칸코쿠 노 카페 와 사이코 데스 네",
+          "tip": "最高ですね(さいこうですね)는 무언가가 정말 마음에 들 때 쓰는 감탄 표현이에요.",
+          "as": 122.019,
+          "ae": 124.876,
+          "blocks": [
+            {
+              "as": 122.019,
+              "ae": 124.876,
+              "en": "やっぱり韓国のカフェは最高ですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카페에 심지어 포토존도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 969.19,
+          "e": 974.22,
+          "text": "カフェにフォトゾーンまであるんですよ。",
+          "ipa": "かふぇ に ふぉとぞーん まで ある ん です よ",
+          "pr": "카페 니 포토존 마데 아루 은 데스 요",
+          "tip": "〜まである는 '~까지 있다'라는 뜻으로 놀라움이나 강조를 나타낼 때 잘 어울려요.",
+          "as": 125.715,
+          "ae": 128.01,
+          "blocks": [
+            {
+              "as": 125.725,
+              "ae": 126.214,
+              "en": "カフェに"
+            },
+            {
+              "as": 126.216,
+              "ae": 127.97,
+              "en": "フォトゾーンまであるんですよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 기다리는 동안 사진 한 장 찍어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 973.52,
+          "e": 979.67,
+          "text": "なので、コーヒーを待っている間に写真を撮ってみますね。",
+          "ipa": "なので こーひー を まっている あいだ に しゃしん を とって みます ね",
+          "pr": "나노데 코히 오 맛테이루 아이다 니 샤신 오 톳테 미마스 네",
+          "tip": "〜ている間に(~하는 동안에)와 〜てみます(~해 볼게요)는 브이로그 단골 패턴이에요.",
+          "as": 128.835,
+          "ae": 133.067,
+          "blocks": [
+            {
+              "as": 128.845,
+              "ae": 131.421,
+              "en": "なので、コーヒーを待っている間に"
+            },
+            {
+              "as": 131.424,
+              "ae": 133.027,
+              "en": "写真を撮ってみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기에 촬영 소품들도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 978.97,
+          "e": 982.36,
+          "text": "ここには撮影用の小物もありますね。",
+          "ipa": "ここ に は さつえいよう の こもの も あります ね",
+          "pr": "코코 니 와 사츠에요 노 코모노 모 아리마스 네",
+          "tip": "小物(こもの)는 소품이나 작은 액세서리를 뜻하며 撮影用(촬영용)을 붙이면 더 명확해요.",
+          "as": 133.936,
+          "ae": 136.694,
+          "blocks": [
+            {
+              "as": 133.936,
+              "ae": 136.694,
+              "en": "ここには撮影用の小物もありますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 어떻게 나와요? 어때요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 983.06,
+          "e": 986.99,
+          "text": "どう見えますか？いい感じですか？",
+          "ipa": "どう みえます か いい かんじ です か",
+          "pr": "도 미에마스 카 이이 칸지 데스 카",
+          "tip": "どう見えますか？는 '어떻게 보이나요?'로, いい感じ(좋은 느낌)를 덧붙이면 자연스러워요.",
+          "as": 137.523,
+          "ae": 140.68,
+          "blocks": [
+            {
+              "as": 137.533,
+              "ae": 138.623,
+              "en": "どう見えますか？"
+            },
+            {
+              "as": 139.468,
+              "ae": 140.64,
+              "en": "いい感じですか？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 딱 맞춰서 다 찍은 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 986.29,
+          "e": 993.25,
+          "text": "いいですね。ちょうど間に合ったみたいです。",
+          "ipa": "いい です ね ちょうど ま に あった みたい です",
+          "pr": "이이 데스 네 초도 마 니 앗타 미타이 데스",
+          "tip": "間に合う(まにあう)는 '시간에 맞추다'라는 뜻으로 ちょうど(딱)와 함께 자주 쓰여요.",
+          "as": 141.544,
+          "ae": 145.089,
+          "blocks": [
+            {
+              "as": 141.554,
+              "ae": 142.394,
+              "en": "いいですね。"
+            },
+            {
+              "as": 143.202,
+              "ae": 145.049,
+              "en": "ちょうど間に合ったみたいです。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 커피가 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 992.55,
+          "e": 994.84,
+          "text": "コーヒーができましたね。",
+          "ipa": "こーひー が できました ね",
+          "pr": "코히 가 데키마시타 네",
+          "tip": "できました는 주문한 음식이나 커피가 막 완성되었을 때 쓰는 가장 자연스러운 표현이에요.",
+          "as": 145.973,
+          "ae": 147.568,
+          "blocks": [
+            {
+              "as": 145.973,
+              "ae": 147.568,
+              "en": "コーヒーができましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아, 사진 잘 나왔네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 995.06,
+          "e": 999.19,
+          "text": "よし、いい感じに撮れましたね。",
+          "ipa": "よし いい かんじ に とれました ね",
+          "pr": "요시 이이 칸지 니 토레마시타 네",
+          "tip": "いい感じに撮れました는 '느낌 좋게 잘 찍혔네요'라는 뜻으로 사진 확인 시 유용해요.",
+          "as": 148.395,
+          "ae": 150.877,
+          "blocks": [
+            {
+              "as": 148.395,
+              "ae": 150.877,
+              "en": "よし、いい感じに撮れましたね。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벽에다 걸어놔야겠어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 998.49,
+          "e": 1001.7,
+          "text": "壁に飾ってみようかな。",
+          "ipa": "かべ に かざって みよう かな",
+          "pr": "카베 니 카잣테 미요 카나",
+          "tip": "飾る(かざる)는 벽에 사진이나 소품을 '장식하다/걸다'라는 뜻으로 많이 쓰여요.",
+          "as": 151.744,
+          "ae": 153.564,
+          "blocks": [
+            {
+              "as": 151.744,
+              "ae": 153.564,
+              "en": "壁に飾ってみようかな。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다른 사람들 사진은 안 가리도록 해볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1001.0,
+          "e": 1008.0,
+          "text": "他の人の写真を隠さないようにしますね。",
+          "ipa": "ほか の ひと の しゃしん を かくさない よう に します ね",
+          "pr": "호카 노 히토 노 샤신 오 카쿠사나이 요 니 시마스 네",
+          "tip": "〜ないようにします는 '~하지 않도록 주의하다/노력하다'라는 정중한 의지 표현이에요.",
+          "as": 154.395,
+          "ae": 157.54,
+          "blocks": [
+            {
+              "as": 154.405,
+              "ae": 155.794,
+              "en": "他の人の写真を"
+            },
+            {
+              "as": 155.796,
+              "ae": 157.5,
+              "en": "隠さないようにしますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짜잔! 이제 커피를 받으러 카운터로 가볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1004.02,
+          "e": 1012.68,
+          "text": "じゃーん！それではカウンターへコーヒーを取りに行きますね。",
+          "ipa": "じゃーん それ で は かうんたー へ こーひー を とり に いきます ね",
+          "pr": "쟌! 소레 데 와 카운타 에 코히 오 토리 니 이키마스 네",
+          "tip": "取りに行く(とりにいく)는 주문한 물건이나 음료를 '받으러 가다'라는 일상 표현이에요.",
+          "as": 158.379,
+          "ae": 163.111,
+          "blocks": [
+            {
+              "as": 158.389,
+              "ae": 158.991,
+              "en": "じゃーん！"
+            },
+            {
+              "as": 159.799,
+              "ae": 161.797,
+              "en": "それではカウンターへコーヒーを"
+            },
+            {
+              "as": 161.798,
+              "ae": 163.071,
+              "en": "取りに行きますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "커피를 받았고, 손이 너무 시리지 않게 컵 홀더를 끼울게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1012.58,
+          "e": 1023.36,
+          "text": "コーヒーを受け取ったので、手が冷たくならないようにスリーブをつけますね。",
+          "ipa": "こーひー を うけとった ので て が つめたく ならない よう に すりーぶ を つけます ね",
+          "pr": "코히 오 우케톳타 노데 테 가 츠메타쿠 나라나이 요 니 스리부 오 츠케마스 네",
+          "tip": "일본어에서도 컵 홀더를 スリーブ(슬리브)라고 부르며, つける(끼우다)와 짝을 이뤄요.",
+          "as": 163.997,
+          "ae": 168.979,
+          "blocks": [
+            {
+              "as": 164.007,
+              "ae": 165.572,
+              "en": "コーヒーを受け取ったので、"
+            },
+            {
+              "as": 165.817,
+              "ae": 167.496,
+              "en": "手が冷たくならないように"
+            },
+            {
+              "as": 167.498,
+              "ae": 168.94,
+              "en": "スリーブをつけますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "빨대도 하나 챙기고, 어떤 카페에는 음료에 단맛을 더 넣을 수 있게 시럽 통도 있더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1022.26,
+          "e": 1036.4,
+          "text": "ストローも取りますね。カフェによってはシロップのボトルがあって、お好みで甘さを足せるところもありますよ。",
+          "ipa": "すとろー も とります ね かふぇ に よって は しろっぷ の ぼとる が あって おこのみ で あまさ を たせる ところ も あります よ",
+          "pr": "스토로 모 토리마스 네 카페 니 욧테 와 시롯푸 노 보토루 가 앗테 오코노미 데 아마사 오 타세루 토코로 모 아리마스 요",
+          "tip": "〜によっては(~에 따라서는)와 甘さを足す(단맛을 더하다)를 알아두면 카페 설명이 쉬워져요.",
+          "as": 169.803,
+          "ae": 177.873,
+          "blocks": [
+            {
+              "as": 169.813,
+              "ae": 171.328,
+              "en": "ストローも取りますね。"
+            },
+            {
+              "as": 172.173,
+              "ae": 173.059,
+              "en": "カフェによっては"
+            },
+            {
+              "as": 173.06,
+              "ae": 174.678,
+              "en": "シロップのボトルがあって、"
+            },
+            {
+              "as": 174.873,
+              "ae": 176.134,
+              "en": "お好みで甘さを"
+            },
+            {
+              "as": 176.135,
+              "ae": 177.833,
+              "en": "足せるところもありますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 시럽이 따로 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1033.22,
+          "e": 1037.82,
+          "text": "ここには置いてないみたいですね。",
+          "ipa": "ここ に は おいて ない みたい です ね",
+          "pr": "코코 니 와 오이테 나이 미타이 데스 네",
+          "tip": "置いてない(おいてない)는 매장에 물건이 '비치되어 있지 않다'는 뜻의 회화 표현이에요.",
+          "as": 178.707,
+          "ae": 180.889,
+          "blocks": [
+            {
+              "as": 178.707,
+              "ae": 180.889,
+              "en": "ここには置いてないみたいですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음료가 두 잔 이상이면 언제든 캐리어도 달라고 할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1037.12,
+          "e": 1043.12,
+          "text": "ドリンクが2杯以上のときは、いつでもドリンクホルダーをお願いできますよ。",
+          "ipa": "どりんく が にはい いじょう の とき は いつでも どりんくほるだー を おねがい できます よ",
+          "pr": "도린쿠 가 니하이 이조 노 토키 와 이츠데모 도린쿠호루다 오 오네가이 데키마스 요",
+          "tip": "〜をお願いできます(부탁할 수 있어요)와 컵 캐리어를 뜻하는 ドリンクホルダー를 익혀보세요.",
+          "as": 181.707,
+          "ae": 186.889,
+          "blocks": [
+            {
+              "as": 181.717,
+              "ae": 183.832,
+              "en": "ドリンクが2杯以上のときは、"
+            },
+            {
+              "as": 184.064,
+              "ae": 185.55,
+              "en": "いつでもドリンクホルダーを"
+            },
+            {
+              "as": 185.551,
+              "ae": 186.849,
+              "en": "お願いできますよ。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 전 커피 한 잔뿐이라 오늘은 캐리어가 필요 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1042.42,
+          "e": 1047.07,
+          "text": "でも今日はコーヒー1杯だけなので、ホルダーはいらないですね。",
+          "ipa": "でも きょう は こーひー いっぱい だけ な ので ほるだー は いらない です ね",
+          "pr": "데모 쿄 와 코히 잇파이 다케 나 노데 호루다 와 이라나이 데스 네",
+          "tip": "いらないです는 '필요 없어요'라는 뜻으로 매장 거절이나 혼잣말에 두루 쓰여요.",
+          "as": 187.707,
+          "ae": 192.164,
+          "blocks": [
+            {
+              "as": 187.717,
+              "ae": 190.294,
+              "en": "でも今日はコーヒー1杯だけなので、"
+            },
+            {
+              "as": 190.514,
+              "ae": 192.124,
+              "en": "ホルダーはいらないですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 제일 기다리던 순간이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1046.37,
+          "e": 1051.36,
+          "text": "さあ、ここが一番の楽しみですね。",
+          "ipa": "さあ ここ が いちばん の たのしみ です ね",
+          "pr": "사아 코코 가 이치방 노 타노시미 데스 네",
+          "tip": "一番の楽しみ(いちばんのたのしみ)는 '가장 기대되는/좋은 부분'이라는 자연스러운 말이에요.",
+          "as": 192.987,
+          "ae": 195.819,
+          "blocks": [
+            {
+              "as": 192.987,
+              "ae": 195.819,
+              "en": "さあ、ここが一番の楽しみですね。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "드디어 커피를 마실 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1048.18,
+          "e": 1053.38,
+          "text": "やっとコーヒーが飲めますね。",
+          "ipa": "やっと こーひー が のめます ね",
+          "pr": "얏토 코히 가 노메마스 네",
+          "tip": "やっと(드디어/마침내)와 가능형 飲めます(마실 수 있어요)가 만나 기대감을 살려줘요.",
+          "as": 196.635,
+          "ae": 198.667,
+          "blocks": [
+            {
+              "as": 196.635,
+              "ae": 198.667,
+              "en": "やっとコーヒーが飲めますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 뚜껑을 열고 빨대로 커피랑 우유를 잘 저어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1052.68,
+          "e": 1060.06,
+          "text": "では、フタを開けてストローでコーヒーと牛乳を混ぜますね。",
+          "ipa": "で は ふた を あけて すとろー で こーひー と ぎゅうにゅう を まぜます ね",
+          "pr": "데 와 후타 오 아케테 스토로 데 코히 토 규뉴 오 마제마스 네",
+          "tip": "フタを開ける(뚜껑을 열다)와 混ぜる(섞다/젓다)는 음료 마실 때 꼭 쓰는 동사 세트예요.",
+          "as": 199.491,
+          "ae": 203.848,
+          "blocks": [
+            {
+              "as": 199.501,
+              "ae": 201.69,
+              "en": "では、フタを開けてストローで"
+            },
+            {
+              "as": 201.692,
+              "ae": 203.808,
+              "en": "コーヒーと牛乳を混ぜますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 섞어야 더 맛있거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1059.36,
+          "e": 1065.2,
+          "text": "よく混ぜたほうが美味しいんですよね。",
+          "ipa": "よく まぜた ほう が おいしい ん です よ ね",
+          "pr": "요쿠 마제타 호 가 오이시이 은 데스 요 네",
+          "tip": "〜たほうがいい(~하는 편이 좋다)에 んですよね를 붙이면 소소한 팁을 공유하는 느낌이에요.",
+          "as": 204.675,
+          "ae": 207.207,
+          "blocks": [
+            {
+              "as": 204.685,
+              "ae": 205.843,
+              "en": "よく混ぜたほうが"
+            },
+            {
+              "as": 205.844,
+              "ae": 207.167,
+              "en": "美味しいんですよね。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 섞고 나서 뚜껑을 다시 닫고 첫 모금을 마셔볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1062.02,
+          "e": 1072.04,
+          "text": "混ぜ終わったら、またフタを閉めてひと口飲んでみますね。",
+          "ipa": "まぜ おわったら また ふた を しめて ひとくち のんで みます ね",
+          "pr": "마제 오왓타라 마타 후타 오 시메테 히토쿠치 논데 미마스 네",
+          "tip": "フタを閉める(뚜껑을 닫다)와 ひと口飲む(한 모금 마시다)를 함께 외워두면 유용해요.",
+          "as": 208.035,
+          "ae": 212.017,
+          "blocks": [
+            {
+              "as": 208.045,
+              "ae": 209.085,
+              "en": "混ぜ終わったら、"
+            },
+            {
+              "as": 209.355,
+              "ae": 210.453,
+              "en": "またフタを閉めて"
+            },
+            {
+              "as": 210.454,
+              "ae": 211.977,
+              "en": "ひと口飲んでみますね。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미쳤어요, 완전 맛있네요! 일할 때 필요한 에너지를 충전해 줄 거예요. 여러분 안녕하세요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1071.46,
+          "e": 1081.44,
+          "text": "最高です。これで仕事に必要なエネルギーをもらえそうですね。みなさん、こんにちは。",
+          "ipa": "さいこう です これ で しごと に ひつよう な えねるぎー を もらえそう です ね みなさん こんにちは",
+          "pr": "사이코 데스 코레 데 시고토 니 히츠요 나 에네루기 오 모라에소 데스 네 미나상 콘니치와",
+          "tip": "〜そう(〜할 것 같다)를 써서 エネルギーをもらえそう(에너지를 얻을 것 같다)로 자연스럽게 표현해요.",
+          "as": 212.835,
+          "ae": 220.392,
+          "blocks": [
+            {
+              "as": 212.845,
+              "ae": 213.885,
+              "en": "最高です。"
+            },
+            {
+              "as": 214.73,
+              "ae": 216.878,
+              "en": "これで仕事に必要なエネルギーを"
+            },
+            {
+              "as": 216.879,
+              "ae": 217.998,
+              "en": "もらえそうですね。"
+            },
+            {
+              "as": 218.805,
+              "ae": 219.46,
+              "en": "みなさん、"
+            },
+            {
+              "as": 219.492,
+              "ae": 220.352,
+              "en": "こんにちは。"
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "audio": "audio/kelly0_05_zh.mp3",
+      "audioDuration": 171.72,
+      "lines": [
+        {
+          "ep": "#01",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여러분, 오늘 커피가 땡기네요. 같이 카페에 가봐요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 814.42,
+          "e": 823.8,
+          "text": "大家好，我现在特别想喝咖啡，我们一起去咖啡店吧。",
+          "ipa": "Dàjiā hǎo, wǒ xiànzài tèbié xiǎng hē kāfēi, wǒmen yìqǐ qù kāfēidiàn ba.",
+          "pr": "따자 하오, 워 셴짜이 터볘 샹 허 카페이, 워먼 이치 취 카페이뎬 바.",
+          "tip": "‘想喝(xiǎng hē)’는 ‘마시고 싶다’로, 조동사 ‘想’ 뒤에 동사를 바로 붙여 말해요.",
+          "as": 0.05,
+          "ae": 4.645,
+          "blocks": [
+            {
+              "as": 0.06,
+              "ae": 2.762,
+              "en": "大家好，我现在特别想喝咖啡，"
+            },
+            {
+              "as": 2.97,
+              "ae": 4.605,
+              "en": "我们一起去咖啡店吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#02",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이 카페에서는 키오스크를 이용해서 주문할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 827.94,
+          "e": 833.77,
+          "text": "在这家咖啡店，你可以用自助点餐机来下单。",
+          "ipa": "Zài zhè jiā kāfēidiàn, nǐ kěyǐ yòng zìzhù diǎncānjī lái xiàdān.",
+          "pr": "짜이 쩌 자 카페이뎬, 니 커이 융 쯔주 뎬찬지 라이 샤단.",
+          "tip": "‘自助点餐机’는 키오스크, ‘下单(xiàdān)’은 앱이나 기기로 주문하다는 뜻이에요.",
+          "as": 5.138,
+          "ae": 8.87,
+          "blocks": [
+            {
+              "as": 5.148,
+              "ae": 6.375,
+              "en": "在这家咖啡店，"
+            },
+            {
+              "as": 6.608,
+              "ae": 8.831,
+              "en": "你可以用自助点餐机来下单。"
+            }
+          ]
+        },
+        {
+          "ep": "#03",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 여기서는 바리스타와 말할 필요조차 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 833.07,
+          "e": 838.96,
+          "text": "所以在这里，你甚至都不用跟咖啡师说话。",
+          "ipa": "Suǒyǐ zài zhèlǐ, nǐ shènzhì dōu búyòng gēn kāfēishī shuōhuà.",
+          "pr": "수어이 짜이 쩌리, 니 선즈 떠우 부융 건 카페이스 수어화.",
+          "tip": "‘甚至都不用(shènzhì dōu búyòng)’은 ‘심지어 ~할 필요조차 없다’는 강조 구문이에요.",
+          "as": 9.386,
+          "ae": 12.881,
+          "blocks": [
+            {
+              "as": 9.396,
+              "ae": 10.449,
+              "en": "所以在这里，"
+            },
+            {
+              "as": 10.669,
+              "ae": 12.841,
+              "en": "你甚至都不用跟咖啡师说话。"
+            }
+          ]
+        },
+        {
+          "ep": "#04",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "메뉴를 한번 볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.26,
+          "e": 839.51,
+          "text": "我们来看看菜单吧。",
+          "ipa": "Wǒmen lái kànkan càidān ba.",
+          "pr": "워먼 라이 칸칸 차이단 바.",
+          "tip": "동사를 중첩한 ‘看看(kànkan)’은 ‘한번 보다’라는 가볍고 부드러운 어감을 줘요.",
+          "as": 13.394,
+          "ae": 14.977,
+          "blocks": [
+            {
+              "as": 13.394,
+              "ae": 14.977,
+              "en": "我们来看看菜单吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#05",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "심지어 영어 선택 옵션도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 838.81,
+          "e": 846.6,
+          "text": "居然还有英文选项呢。",
+          "ipa": "Jūrán hái yǒu Yīngwén xuǎnxiàng ne.",
+          "pr": "쥐란 하이 여우 잉원 솬샹 너.",
+          "tip": "‘居然(jūrán)’은 예상치 못한 일에 ‘뜻밖에도, 심지어’라며 놀랄 때 자주 써요.",
+          "as": 15.482,
+          "ae": 17.34,
+          "blocks": [
+            {
+              "as": 15.482,
+              "ae": 17.34,
+              "en": "居然还有英文选项呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#06",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "정말 편리하네요. 평소에는 매장에서 먹는 걸 좋아하지만 오늘은 일하러 돌아가야 해서 포장할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 842.58,
+          "e": 857.72,
+          "text": "太方便了。平时我喜欢在店里吃，但今天得回去上班，所以我就打包带走吧。",
+          "ipa": "Tài fāngbiàn le. Píngshí wǒ xǐhuan zài diànlǐ chī, dàn jīntiān děi huíqù shàngbān, suǒyǐ wǒ jiù dǎbāo dàizǒu ba.",
+          "pr": "타이 팡볜 러. 핑스 워 시환 짜이 뎬리 츠, 단 진톈 데이 후이취 상반, 수어이 워 저우 다바오 다이저우 바.",
+          "tip": "‘打包带走(dǎbāo dàizǒu)’는 ‘포장해서 가져가다’로 카페·식당에서 필수 표현이에요.",
+          "as": 17.834,
+          "ae": 24.904,
+          "blocks": [
+            {
+              "as": 17.844,
+              "ae": 18.834,
+              "en": "太方便了。"
+            },
+            {
+              "as": 19.304,
+              "ae": 21.147,
+              "en": "平时我喜欢在店里吃，"
+            },
+            {
+              "as": 21.379,
+              "ae": 22.872,
+              "en": "但今天得回去上班，"
+            },
+            {
+              "as": 23.079,
+              "ae": 24.864,
+              "en": "所以我就打包带走吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#07",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "보통 아침에는 블랙커피를 마시는데, 오후에는 좀 달달한 게 좋더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 857.06,
+          "e": 868.53,
+          "text": "平时早上我一般点黑咖啡，但下午就喜欢喝点儿带甜味的东西。",
+          "ipa": "Píngshí zǎoshang wǒ yìbān diǎn hēi kāfēi, dàn xiàwǔ jiù xǐhuan hē diǎnr dài tiánwèi de dōngxi.",
+          "pr": "핑스 자오상 워 이반 뎬 헤이 카페이, 단 샤우 저우 시환 허 뎔 다이 톈웨이 더 둥시.",
+          "tip": "‘喝点儿(hē diǎnr)’는 ‘조금 마시다’라는 뜻으로 얼화를 넣으면 훨씬 구어체다워요.",
+          "as": 25.418,
+          "ae": 30.976,
+          "blocks": [
+            {
+              "as": 25.428,
+              "ae": 27.768,
+              "en": "平时早上我一般点黑咖啡，"
+            },
+            {
+              "as": 28.063,
+              "ae": 29.568,
+              "en": "但下午就喜欢喝"
+            },
+            {
+              "as": 29.568,
+              "ae": 30.936,
+              "en": "点儿带甜味的东西。"
+            }
+          ]
+        },
+        {
+          "ep": "#08",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 제 최애 음료는 아이스 라떼예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 867.83,
+          "e": 872.68,
+          "text": "所以我的固定必点饮品就是冰拿铁。",
+          "ipa": "Suǒyǐ wǒ de gùdìng bìdiǎn yǐnpǐn jiùshì bīng nátiě.",
+          "pr": "수어이 워 더 구딩 비뎬 인핀 저우스 빙 나톄.",
+          "tip": "‘必点(bìdiǎn)’은 ‘꼭 시키는 최애 메뉴’, ‘冰拿铁(bīng nátiě)’는 아이스 라떼예요.",
+          "as": 31.466,
+          "ae": 34.849,
+          "blocks": [
+            {
+              "as": 31.476,
+              "ae": 33.134,
+              "en": "所以我的固定必点"
+            },
+            {
+              "as": 33.135,
+              "ae": 34.809,
+              "en": "饮品就是冰拿铁。"
+            }
+          ]
+        },
+        {
+          "ep": "#09",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "요즘 카페인도 줄이려고 해서 디카페인으로 골라볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 874.1,
+          "e": 884.48,
+          "text": "我现在也在尽量少摄入咖啡因，所以就选低因的吧。",
+          "ipa": "Wǒ xiànzài yě zài jǐnliàng shǎo shèrù kāfēiyīn, suǒyǐ jiù xuǎn dīyīn de ba.",
+          "pr": "워 셴짜이 예 짜이 진량 사오 서루 카페이인, 수어이 저우 솬 디인 더 바.",
+          "tip": "‘低因(dīyīn)’은 디카페인, ‘少摄入(shǎo shèrù)’은 섭취를 줄인다는 뜻이에요.",
+          "as": 35.354,
+          "ae": 39.574,
+          "blocks": [
+            {
+              "as": 35.364,
+              "ae": 37.941,
+              "en": "我现在也在尽量少摄入咖啡因，"
+            },
+            {
+              "as": 38.162,
+              "ae": 39.534,
+              "en": "所以就选低因的吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#10",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "디카페인 바닐라 라떼가 딱 좋겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 882.34,
+          "e": 889.04,
+          "text": "低因香草拿铁听起来真不错。",
+          "ipa": "Dīyīn xiāngcǎo nátiě tīngqǐlái zhēn búcuò.",
+          "pr": "디인 샹차오 나톄 팅치라이 전 부추어.",
+          "tip": "‘听起来不错(tīngqǐlái búcuò)’는 ‘들으니까/보니까 꽤 괜찮네’라는 감탄 표현이에요.",
+          "as": 40.082,
+          "ae": 42.652,
+          "blocks": [
+            {
+              "as": 40.082,
+              "ae": 42.652,
+              "en": "低因香草拿铁听起来真不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#11",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "와, 정말 취향대로 커스텀할 수 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 887.54,
+          "e": 891.99,
+          "text": "哇，这里可以自由定制的选项好多啊。",
+          "ipa": "Wa, zhèlǐ kěyǐ zìyóu dìngzhì de xuǎnxiàng hǎo duō a.",
+          "pr": "와, 쩌리 커이 쯔여우 딩즈 더 솬샹 하오 뚜어 아.",
+          "tip": "‘定制(dìngzhì)’는 내 취향대로 옵션을 ‘커스텀하다, 맞춤 제작하다’라는 뜻이에요.",
+          "as": 43.154,
+          "ae": 46.374,
+          "blocks": [
+            {
+              "as": 43.164,
+              "ae": 44.797,
+              "en": "哇，这里可以自由"
+            },
+            {
+              "as": 44.798,
+              "ae": 46.334,
+              "en": "定制的选项好多啊。"
+            }
+          ]
+        },
+        {
+          "ep": "#12",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기선 에스프레소 샷 추가나 ‘파핑 크림’을 넣을 수 있는데, 아마 휘핑크림인 것 같아요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 891.29,
+          "e": 905.52,
+          "text": "这里可以额外加一份浓缩咖啡，或者加‘爆爆奶油’，我猜应该就是淡奶油吧。",
+          "ipa": "Zhèlǐ kěyǐ éwài jiā yí fèn nóngsuō kāfēi, huòzhě jiā ‘bàobào nǎiyóu’, wǒ cāi yīnggāi jiùshì dàn nǎiyóu ba.",
+          "pr": "쩌리 커이 어와이 자 이 펀 눙수어 카페이, 후어저 자 ‘바오바오 나이여우’, 워 차이 잉가이 저우스 단 나이여우 바.",
+          "tip": "‘额外加(éwài jiā)’는 ‘추가하다’, ‘浓缩咖啡(nóngsuō kāfēi)’는 에스프레소예요.",
+          "as": 46.874,
+          "ae": 53.207,
+          "blocks": [
+            {
+              "as": 46.884,
+              "ae": 49.387,
+              "en": "这里可以额外加一份浓缩咖啡，"
+            },
+            {
+              "as": 49.619,
+              "ae": 51.074,
+              "en": "或者加‘爆爆奶油’，"
+            },
+            {
+              "as": 51.219,
+              "ae": 53.167,
+              "en": "我猜应该就是淡奶油吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#13",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저는 일반 우유는 안 마셔요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 901.54,
+          "e": 906.53,
+          "text": "我不喝普通的牛奶。",
+          "ipa": "Wǒ bù hē pǔtōng de niúnǎi.",
+          "pr": "워 부 허 푸퉁 더 뉴나이.",
+          "tip": "‘不喝(bù hē)’는 습관적으로 안 마신다는 뜻으로, 커피 옵션 고를 때 자주 써요.",
+          "as": 53.714,
+          "ae": 55.346,
+          "blocks": [
+            {
+              "as": 53.714,
+              "ae": 55.346,
+              "en": "我不喝普通的牛奶。"
+            }
+          ]
+        },
+        {
+          "ep": "#14",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 유제품이 아닌 옵션, 즉 오트밀크를 고를게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 905.83,
+          "e": 912.84,
+          "text": "所以我选非乳制品的选项，也就是燕麦奶。",
+          "ipa": "Suǒyǐ wǒ xuǎn fēi rǔzhìpǐn de xuǎnxiàng, yě jiùshì yànmàinǎi.",
+          "pr": "수어이 워 솬 페이 루즈핀 더 솬샹, 예 저우스 옌마이나이.",
+          "tip": "‘燕麦奶(yànmàinǎi)’는 오트밀크, ‘非乳制品’은 비유제품 옵션을 의미해요.",
+          "as": 55.85,
+          "ae": 59.733,
+          "blocks": [
+            {
+              "as": 55.86,
+              "ae": 58.337,
+              "en": "所以我选非乳制品的选项，"
+            },
+            {
+              "as": 58.483,
+              "ae": 59.693,
+              "en": "也就是燕麦奶。"
+            }
+          ]
+        },
+        {
+          "ep": "#15",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 장바구니에 담을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 912.34,
+          "e": 917.24,
+          "text": "然后把它加到购物车里。",
+          "ipa": "Ránhòu bǎ tā jiādào gòuwùchē lǐ.",
+          "pr": "란허우 바 타 자다오 거우우처 리.",
+          "tip": "‘加到购物车(jiādào gòuwùchē)’는 온라인·키오스크 주문 시 ‘장바구니에 담다’예요.",
+          "as": 60.242,
+          "ae": 62.237,
+          "blocks": [
+            {
+              "as": 60.242,
+              "ae": 62.237,
+              "en": "然后把它加到购物车里。"
+            }
+          ]
+        },
+        {
+          "ep": "#16",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "이제 결제할 준비가 됐어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 916.54,
+          "e": 917.95,
+          "text": "现在准备付款了。",
+          "ipa": "Xiànzài zhǔnbèi fùkuǎn le.",
+          "pr": "셴짜이 준베이 푸콴 러.",
+          "tip": "‘准备(zhǔnbèi) + 동사’는 ‘~할 준비가 되다’, ‘付款(fùkuǎn)’은 결제하다는 뜻이에요.",
+          "as": 62.738,
+          "ae": 64.321,
+          "blocks": [
+            {
+              "as": 62.738,
+              "ae": 64.321,
+              "en": "现在准备付款了。"
+            }
+          ]
+        },
+        {
+          "ep": "#17",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 주문할게요. 아뇨, 괜찮아요. 다 됐습니다.",
+          "vid": "bkqMcfO4s2s",
+          "s": 917.25,
+          "e": 927.68,
+          "text": "那我就下单啦。不用了谢谢，我都点好了。",
+          "ipa": "Nà wǒ jiù xiàdān la. Búyòng le xièxie, wǒ dōu diǎnhǎo le.",
+          "pr": "나 워 저우 샤단 라. 부융 러 셰셰, 워 떠우 뎬하오 러.",
+          "tip": "‘不用了谢谢(búyòng le xièxie)’는 정중히 사양할 때 ‘괜찮아요 감사합니다’예요.",
+          "as": 64.802,
+          "ae": 68.76,
+          "blocks": [
+            {
+              "as": 64.812,
+              "ae": 66.027,
+              "en": "那我就下单啦。"
+            },
+            {
+              "as": 66.51,
+              "ae": 67.515,
+              "en": "不用了谢谢，"
+            },
+            {
+              "as": 67.697,
+              "ae": 68.72,
+              "en": "我都点好了。"
+            }
+          ]
+        },
+        {
+          "ep": "#18",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이게 제 계산서예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 924.5,
+          "e": 929.48,
+          "text": "好，这就是我的账单。",
+          "ipa": "Hǎo, zhè jiùshì wǒ de zhàngdān.",
+          "pr": "하오, 쩌 저우스 워 더 장단.",
+          "tip": "‘账单(zhàngdān)’은 계산서나 결제 내역을 가리킬 때 쓰는 가장 기본적인 단어예요.",
+          "as": 69.266,
+          "ae": 71.286,
+          "blocks": [
+            {
+              "as": 69.266,
+              "ae": 71.286,
+              "en": "好，这就是我的账单。"
+            }
+          ]
+        },
+        {
+          "ep": "#19",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그리고 남편 카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 932.1,
+          "e": 938.8,
+          "text": "然后我用我老公的卡来付款。",
+          "ipa": "Ránhòu wǒ yòng wǒ lǎogōng de kǎ lái fùkuǎn.",
+          "pr": "란허우 워 융 워 라오궁 더 카 라이 푸콴.",
+          "tip": "중국어 구어체에서 남편은 주로 ‘老公(lǎogōng)’이라고 친근하게 불러요.",
+          "as": 71.786,
+          "ae": 74.119,
+          "blocks": [
+            {
+              "as": 71.786,
+              "ae": 74.119,
+              "en": "然后我用我老公的卡来付款。"
+            }
+          ]
+        },
+        {
+          "ep": "#20",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 여기서 꿀팁 하나 드릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 938.18,
+          "e": 943.07,
+          "text": "这里分享一个小贴士。",
+          "ipa": "Zhèlǐ fēnxiǎng yígè xiǎotiēshì.",
+          "pr": "쩌리 펀샹 이거 샤오톄스.",
+          "tip": "‘小贴士(xiǎotiēshì)’는 영어 ‘tips’에서 온 말로 ‘유용한 꿀팁, 팁’이에요.",
+          "as": 74.642,
+          "ae": 76.537,
+          "blocks": [
+            {
+              "as": 74.642,
+              "ae": 76.537,
+              "en": "这里分享一个小贴士。"
+            }
+          ]
+        },
+        {
+          "ep": "#21",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음, 남편 카드를 가져오셔도 돼요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 942.37,
+          "e": 946.92,
+          "text": "嗯，大家也可以带上老公的卡哦。",
+          "ipa": "Ǹg, dàjiā yě kěyǐ dàishàng lǎogōng de kǎ o.",
+          "pr": "응, 따자 예 커이 다이샹 라오궁 더 카 오.",
+          "tip": "‘带上(dàishàng)’은 ‘챙겨 가다, 지참하다’라는 뜻으로 외출 준비에 자주 써요.",
+          "as": 77.042,
+          "ae": 79.687,
+          "blocks": [
+            {
+              "as": 77.042,
+              "ae": 79.687,
+              "en": "嗯，大家也可以带上老公的卡哦。"
+            }
+          ]
+        },
+        {
+          "ep": "#22",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기 적립 카드가 없어서 포인트를 쌓을 수가 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 946.26,
+          "e": 952.89,
+          "text": "我没有这里的会员卡，所以没法积分。",
+          "ipa": "Wǒ méiyǒu zhèlǐ de huìyuánkǎ, suǒyǐ méifǎ jīfēn.",
+          "pr": "워 메이여우 쩌리 더 후이위안카, 수어이 메이파 지펀.",
+          "tip": "‘会员卡(huìyuánkǎ)’는 멤버십 카드, ‘积分(jīfēn)’은 포인트를 적립한다는 뜻이에요.",
+          "as": 80.186,
+          "ae": 83.181,
+          "blocks": [
+            {
+              "as": 80.196,
+              "ae": 81.711,
+              "en": "我没有这里的会员卡，"
+            },
+            {
+              "as": 81.894,
+              "ae": 83.141,
+              "en": "所以没法积分。"
+            }
+          ]
+        },
+        {
+          "ep": "#23",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 그건 건너뛸게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 952.19,
+          "e": 956.32,
+          "text": "所以这一步我就先跳过了。",
+          "ipa": "Suǒyǐ zhè yí bù wǒ jiù xiān tiàoguò le.",
+          "pr": "수어이 쩌 이 부 워 저우 셴 탸오구어 러.",
+          "tip": "‘跳过(tiàoguò)’는 화면 단계나 항목을 ‘건너뛰다, 스킵하다’라는 뜻이에요.",
+          "as": 83.69,
+          "ae": 86.273,
+          "blocks": [
+            {
+              "as": 83.69,
+              "ae": 86.273,
+              "en": "所以这一步我就先跳过了。"
+            }
+          ]
+        },
+        {
+          "ep": "#24",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "신용카드로 결제할게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 953.06,
+          "e": 958.2,
+          "text": "我用信用卡付款。",
+          "ipa": "Wǒ yòng xìnyòngkǎ fùkuǎn.",
+          "pr": "워 융 신융카 푸콴.",
+          "tip": "‘信用卡(xìnyòngkǎ)’는 신용카드, 직불/체크카드는 ‘借记卡(jièjìkǎ)’라고 해요.",
+          "as": 86.762,
+          "ae": 88.32,
+          "blocks": [
+            {
+              "as": 86.762,
+              "ae": 88.32,
+              "en": "我用信用卡付款。"
+            }
+          ]
+        },
+        {
+          "ep": "#25",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카드를 찍을게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 957.7,
+          "e": 961.4,
+          "text": "我先刷一下卡。",
+          "ipa": "wǒ xiān shuā yīxià kǎ.",
+          "pr": "워 시엔 슈아 이샤 카",
+          "tip": "刷卡(shuākǎ)는 카드 결제나 태그를 할 때 가장 흔히 쓰는 표현이에요.",
+          "as": 88.826,
+          "ae": 90.196,
+          "blocks": [
+            {
+              "as": 88.826,
+              "ae": 90.196,
+              "en": "我先刷一下卡。"
+            }
+          ]
+        },
+        {
+          "ep": "#26",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "영수증이랑 주문 번호를 받았으니, 커피가 나올 때까지 기다릴게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 960.7,
+          "e": 969.03,
+          "text": "我拿到小票和取餐号了，现在等咖啡做好。",
+          "ipa": "wǒ nádào xiǎopiào hé qǔcānhào le, xiànzài děng kāfēi zuòhǎo.",
+          "pr": "워 나다오 샤오피아오 허 취찬하오 러, 시엔짜이 덩 카페이 쭈어하오",
+          "tip": "小票(xiǎopiào)는 영수증, 取餐号(qǔcānhào)는 주문·픽업 번호를 뜻해요.",
+          "as": 90.698,
+          "ae": 94.443,
+          "blocks": [
+            {
+              "as": 90.708,
+              "ae": 92.698,
+              "en": "我拿到小票和取餐号了，"
+            },
+            {
+              "as": 92.931,
+              "ae": 94.403,
+              "en": "现在等咖啡做好。"
+            }
+          ]
+        },
+        {
+          "ep": "#27",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "역시 한국 카페가 최고예요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 968.33,
+          "e": 969.89,
+          "text": "韩国的咖啡店真是太棒了。",
+          "ipa": "Hánguó de kāfēidiàn zhēnshi tài bàng le.",
+          "pr": "한궈 더 카페이디엔 전스 타이 방 러",
+          "tip": "真是太棒了(zhēnshi tài bàng le)는 '정말 최고다'라는 칭찬 표현이에요.",
+          "as": 94.946,
+          "ae": 97.441,
+          "blocks": [
+            {
+              "as": 94.946,
+              "ae": 97.441,
+              "en": "韩国的咖啡店真是太棒了。"
+            }
+          ]
+        },
+        {
+          "ep": "#28",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "카페에 심지어 포토존도 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 969.19,
+          "e": 974.22,
+          "text": "这家咖啡店居然还有拍照区。",
+          "ipa": "zhè jiā kāfēidiàn jūrán hái yǒu pāizhàoqū.",
+          "pr": "쩌 지아 카페이디엔 쥐란 하이 여우 파이짜오취",
+          "tip": "居然还有(jūrán hái yǒu)는 '뜻밖에도 ~까지 있다'는 놀라움을 표현해요.",
+          "as": 97.946,
+          "ae": 100.591,
+          "blocks": [
+            {
+              "as": 97.946,
+              "ae": 100.591,
+              "en": "这家咖啡店居然还有拍照区。"
+            }
+          ]
+        },
+        {
+          "ep": "#29",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그래서 커피를 기다리는 동안 사진 한 장 찍어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 973.52,
+          "e": 979.67,
+          "text": "所以趁着等咖啡的时候，我来拍张照。",
+          "ipa": "suǒyǐ chènzhe děng kāfēi de shíhou, wǒ lái pāi zhāng zhào.",
+          "pr": "수어이 천저 덩 카페이 더 스허우, 워 라이 파이 장 짜오",
+          "tip": "趁着…的时候는 '~하는 틈을 타서/동안에'라는 뜻으로 자투리 시간 활용에 딱이에요.",
+          "as": 101.09,
+          "ae": 104.523,
+          "blocks": [
+            {
+              "as": 101.1,
+              "ae": 103.303,
+              "en": "所以趁着等咖啡的时候，"
+            },
+            {
+              "as": 103.41,
+              "ae": 104.483,
+              "en": "我来拍张照。"
+            }
+          ]
+        },
+        {
+          "ep": "#30",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여기에 촬영 소품들도 있네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 978.97,
+          "e": 982.36,
+          "text": "这里还有拍照小道具呢。",
+          "ipa": "zhèlǐ hái yǒu pāizhào xiǎo dàojù ne.",
+          "pr": "쩌리 하이 여우 파이짜오 샤오 다오쥐 너",
+          "tip": "道具(dàojù)는 촬영·연극용 소품을 가리키며 小道具라고 하면 아기자기한 느낌을 줘요.",
+          "as": 105.026,
+          "ae": 107.021,
+          "blocks": [
+            {
+              "as": 105.026,
+              "ae": 107.021,
+              "en": "这里还有拍照小道具呢。"
+            }
+          ]
+        },
+        {
+          "ep": "#31",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "저 어떻게 나와요? 어때요?",
+          "vid": "bkqMcfO4s2s",
+          "s": 983.06,
+          "e": 986.99,
+          "text": "我这样看起来怎么样？",
+          "ipa": "wǒ zhèyàng kàn qǐlái zěnmeyàng?",
+          "pr": "워 쩌양 칸 치라이 전머양",
+          "tip": "看起来怎么样(kàn qǐlái zěnmeyàng)은 외모나 사진 구도가 어떤지 물을 때 써요.",
+          "as": 107.522,
+          "ae": 109.055,
+          "blocks": [
+            {
+              "as": 107.522,
+              "ae": 109.055,
+              "en": "我这样看起来怎么样？"
+            }
+          ]
+        },
+        {
+          "ep": "#32",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아요. 딱 맞춰서 다 찍은 것 같네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 986.29,
+          "e": 993.25,
+          "text": "不错，看来我刚好赶在出餐前拍完了。",
+          "ipa": "bùcuò, kànlái wǒ gānghǎo gǎn zài chūcān qián pāiwán le.",
+          "pr": "부추어, 칸라이 워 강하오 간 짜이 추찬 치엔 파이완 러",
+          "tip": "刚好(gānghǎo)는 '마침 딱', 赶在…前는 '~하기 직전에 겨우 맞추다'라는 뜻이에요.",
+          "as": 109.562,
+          "ae": 112.882,
+          "blocks": [
+            {
+              "as": 109.562,
+              "ae": 112.882,
+              "en": "不错，看来我刚好赶在出餐前拍完了。"
+            }
+          ]
+        },
+        {
+          "ep": "#33",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "제 커피가 나왔어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 992.55,
+          "e": 994.84,
+          "text": "我的咖啡做好了。",
+          "ipa": "wǒ de kāfēi zuòhǎo le.",
+          "pr": "워 더 카페이 쭈어하오 러",
+          "tip": "做好了(zuòhǎo le)는 음료나 요리가 다 만들어졌을 때 쓰는 가장 기본적인 말이에요.",
+          "as": 113.378,
+          "ae": 114.898,
+          "blocks": [
+            {
+              "as": 113.378,
+              "ae": 114.898,
+              "en": "我的咖啡做好了。"
+            }
+          ]
+        },
+        {
+          "ep": "#34",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "좋아, 사진 잘 나왔네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 995.06,
+          "e": 999.19,
+          "text": "好嘞，拍得还不错。",
+          "ipa": "hǎo lei, pāi de hái bùcuò.",
+          "pr": "하오 레이, 파이 더 하이 부추어",
+          "tip": "拍得不错(pāi de bùcuò)는 사진이나 영상이 '잘 찍혔다'고 만족할 때 써요.",
+          "as": 115.394,
+          "ae": 117.227,
+          "blocks": [
+            {
+              "as": 115.394,
+              "ae": 117.227,
+              "en": "好嘞，拍得还不错。"
+            }
+          ]
+        },
+        {
+          "ep": "#35",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "벽에다 걸어놔야겠어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 998.49,
+          "e": 1001.7,
+          "text": "要不我把它挂在墙上吧。",
+          "ipa": "yàobù wǒ bǎ tā guà zài qiángshàng ba.",
+          "pr": "야오부 워 바 타 과 짜이 치앙샹 바",
+          "tip": "把…挂在墙上(bǎ…guà zài qiángshàng)은 '~을 벽에 걸다'라는 把자문이에요.",
+          "as": 117.722,
+          "ae": 119.63,
+          "blocks": [
+            {
+              "as": 117.722,
+              "ae": 119.63,
+              "en": "要不我把它挂在墙上吧。"
+            }
+          ]
+        },
+        {
+          "ep": "#36",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다른 사람들 사진은 안 가리도록 해볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1001.0,
+          "e": 1008.0,
+          "text": "我尽量不要挡住别人的照片。",
+          "ipa": "wǒ jìnliàng bùyào dǎngzhù biérén de zhàopiàn.",
+          "pr": "워 진량 부야오 당주 비에런 더 짜오피엔",
+          "tip": "尽量不要(jìnliàng bùyào)는 '되도록 ~하지 않다', 挡住는 '가리다'를 뜻해요.",
+          "as": 120.122,
+          "ae": 122.63,
+          "blocks": [
+            {
+              "as": 120.122,
+              "ae": 122.63,
+              "en": "我尽量不要挡住别人的照片。"
+            }
+          ]
+        },
+        {
+          "ep": "#37",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "짜잔! 이제 커피를 받으러 카운터로 가볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1004.02,
+          "e": 1012.68,
+          "text": "哒哒！现在我去吧台取咖啡了。",
+          "ipa": "dādā! xiànzài wǒ qù bātái qǔ kāfēi le.",
+          "pr": "다다! 시엔짜이 워 취 바타이 취 카페이 러",
+          "tip": "吧台(bātái)는 카페의 주문·픽업 카운터, 取(qǔ)는 물건이나 음료를 '픽업하다'예요.",
+          "as": 123.146,
+          "ae": 126.541,
+          "blocks": [
+            {
+              "as": 123.146,
+              "ae": 126.541,
+              "en": "哒哒！现在我去吧台取咖啡了。"
+            }
+          ]
+        },
+        {
+          "ep": "#38",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "커피를 받았고, 손이 너무 시리지 않게 컵 홀더를 끼울게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1012.58,
+          "e": 1023.36,
+          "text": "我拿到咖啡了，套个杯套这样手就不会太冰。",
+          "ipa": "wǒ nádào kāfēi le, tào ge bēitào zhèyàng shǒu jiù bù huì tài bīng.",
+          "pr": "워 나다오 카페이 러, 타오 거 베이타오 쩌양 서우 지우 부 후이 타이 빙",
+          "tip": "杯套(bēitào)는 컵 홀더·슬리브를 뜻하고, 套(tào)는 '끼우다/씌우다'라는 동사예요.",
+          "as": 127.034,
+          "ae": 130.992,
+          "blocks": [
+            {
+              "as": 127.044,
+              "ae": 128.222,
+              "en": "我拿到咖啡了，"
+            },
+            {
+              "as": 128.492,
+              "ae": 130.952,
+              "en": "套个杯套这样手就不会太冰。"
+            }
+          ]
+        },
+        {
+          "ep": "#39",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "빨대도 하나 챙기고, 어떤 카페에는 음료에 단맛을 더 넣을 수 있게 시럽 통도 있더라고요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1022.26,
+          "e": 1036.4,
+          "text": "我再拿根吸管，有些咖啡店还放着糖浆瓶，可以自己往饮料里加甜。",
+          "ipa": "wǒ zài ná gēn xīguǎn, yǒuxiē kāfēidiàn hái fàngzhe tángjiāng píng, kěyǐ zìjǐ wǎng yǐnliào lǐ jiā tián.",
+          "pr": "워 짜이 나 건 시관, 여우시에 카페이디엔 하이 팡저 탕지앙 핑, 커이 즈지 왕 인리아오 리 지아 티엔",
+          "tip": "吸管(xīguǎn)은 빨대, 糖浆(tángjiāng)은 시럽이며 拿根(ná gēn)은 한 개 집는다는 뜻이에요.",
+          "as": 131.498,
+          "ae": 137.256,
+          "blocks": [
+            {
+              "as": 131.508,
+              "ae": 132.723,
+              "en": "我再拿根吸管，"
+            },
+            {
+              "as": 132.943,
+              "ae": 135.161,
+              "en": "有些咖啡店还放着糖浆瓶，"
+            },
+            {
+              "as": 135.331,
+              "ae": 137.216,
+              "en": "可以自己往饮料里加甜。"
+            }
+          ]
+        },
+        {
+          "ep": "#40",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "여긴 시럽이 따로 없네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1033.22,
+          "e": 1037.82,
+          "text": "这家店里好像没有放。",
+          "ipa": "zhè jiā diàn lǐ hǎoxiàng méiyǒu fàng.",
+          "pr": "쩌 지아 디엔 리 하오시앙 메이여우 팡",
+          "tip": "没有放(méiyǒu fàng)은 '놓여 있지 않다/비치돼 있지 않다'라는 간결한 구어체예요.",
+          "as": 137.762,
+          "ae": 139.72,
+          "blocks": [
+            {
+              "as": 137.762,
+              "ae": 139.72,
+              "en": "这家店里好像没有放。"
+            }
+          ]
+        },
+        {
+          "ep": "#41",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "음료가 두 잔 이상이면 언제든 캐리어도 달라고 할 수 있어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1037.12,
+          "e": 1043.12,
+          "text": "如果买了两杯以上的话，随时都可以要一个手提杯托。",
+          "ipa": "rúguǒ mǎi le liǎng bēi yǐshàng dehuà, suíshí dōu kěyǐ yào yī gè shǒutí bēituō.",
+          "pr": "루궈 마이 러 량 베이 이샹 더화, 수이스 더우 커이 야오 이 거 서우티 베이투어",
+          "tip": "杯托(bēituō)는 음료 캐리어/컵 홀더, 随时都可以는 '언제든지 ~할 수 있다'라는 뜻이에요.",
+          "as": 140.21,
+          "ae": 144.543,
+          "blocks": [
+            {
+              "as": 140.22,
+              "ae": 141.96,
+              "en": "如果买了两杯以上的话，"
+            },
+            {
+              "as": 142.168,
+              "ae": 144.503,
+              "en": "随时都可以要一个手提杯托。"
+            }
+          ]
+        },
+        {
+          "ep": "#42",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "하지만 전 커피 한 잔뿐이라 오늘은 캐리어가 필요 없어요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1042.42,
+          "e": 1047.07,
+          "text": "不过我今天只有一杯咖啡，所以不需要杯托。",
+          "ipa": "bùguò wǒ jīntiān zhǐ yǒu yī bēi kāfēi, suǒyǐ bù xūyào bēituō.",
+          "pr": "부궈 워 진티엔 즈 여우 이 베이 카페이, 수어이 부 쉬야오 베이투어",
+          "tip": "只有(zhǐ yǒu)는 '~만 있다', 不需要(bù xūyào)는 '~가 필요 없다'는 기본 표현이에요.",
+          "as": 145.034,
+          "ae": 148.817,
+          "blocks": [
+            {
+              "as": 145.044,
+              "ae": 147.234,
+              "en": "不过我今天只有一杯咖啡，"
+            },
+            {
+              "as": 147.454,
+              "ae": 148.777,
+              "en": "所以不需要杯托。"
+            }
+          ]
+        },
+        {
+          "ep": "#43",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "자, 이제 제일 기다리던 순간이에요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1046.37,
+          "e": 1051.36,
+          "text": "现在到了最棒的时刻啦。",
+          "ipa": "xiànzài dào le zuì bàng de shíkè la.",
+          "pr": "시엔짜이 다오 러 쭈이 방 더 스커 라",
+          "tip": "最棒的时刻(zuì bàng de shíkè)는 '가장 멋진/기대되는 순간'을 뜻해요.",
+          "as": 149.33,
+          "ae": 151.363,
+          "blocks": [
+            {
+              "as": 149.33,
+              "ae": 151.363,
+              "en": "现在到了最棒的时刻啦。"
+            }
+          ]
+        },
+        {
+          "ep": "#44",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "드디어 커피를 마실 수 있겠네요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1048.18,
+          "e": 1053.38,
+          "text": "终于可以喝到我的咖啡了。",
+          "ipa": "zhōngyú kěyǐ hē dào wǒ de kāfēi le.",
+          "pr": "종위 커이 허 다오 워 더 카페이 러",
+          "tip": "终于(zhōngyú)는 '드디어', 喝到(hē dào)는 기다리던 음료를 '마시게 되다'예요.",
+          "as": 151.85,
+          "ae": 153.92,
+          "blocks": [
+            {
+              "as": 151.85,
+              "ae": 153.92,
+              "en": "终于可以喝到我的咖啡了。"
+            }
+          ]
+        },
+        {
+          "ep": "#45",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "그럼 뚜껑을 열고 빨대로 커피랑 우유를 잘 저어볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1052.68,
+          "e": 1060.06,
+          "text": "那我先把杯盖打开，用吸管把咖啡和牛奶搅拌一下。",
+          "ipa": "nà wǒ xiān bǎ bēigài dǎkāi, yòng xīguǎn bǎ kāfēi hé niúnǎi jiǎobàn yīxià.",
+          "pr": "나 워 시엔 바 베이가이 다카이, 용 시관 바 카페이 허 니우나이 지아오반 이샤",
+          "tip": "杯盖(bēigài)는 컵 뚜껑, 搅拌一下(jiǎobàn yīxià)는 '살짝 휘젓다'라는 표현이에요.",
+          "as": 154.418,
+          "ae": 158.876,
+          "blocks": [
+            {
+              "as": 154.428,
+              "ae": 155.931,
+              "en": "那我先把杯盖打开，"
+            },
+            {
+              "as": 156.163,
+              "ae": 158.836,
+              "en": "用吸管把咖啡和牛奶搅拌一下。"
+            }
+          ]
+        },
+        {
+          "ep": "#46",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "잘 섞어야 더 맛있거든요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1059.36,
+          "e": 1065.2,
+          "text": "搅拌均匀了更好喝。",
+          "ipa": "jiǎobàn jūnyún le gèng hǎohē.",
+          "pr": "지아오반 쥔윈 러 겅 하오허",
+          "tip": "搅拌均匀(jiǎobàn jūnyún)은 '골고루 잘 섞다'로 음식이나 음료에 자주 쓰여요.",
+          "as": 159.386,
+          "ae": 161.394,
+          "blocks": [
+            {
+              "as": 159.386,
+              "ae": 161.394,
+              "en": "搅拌均匀了更好喝。"
+            }
+          ]
+        },
+        {
+          "ep": "#47",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "다 섞고 나서 뚜껑을 다시 닫고 첫 모금을 마셔볼게요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1062.02,
+          "e": 1072.04,
+          "text": "搅匀之后把盖子盖回去，来喝第一口。",
+          "ipa": "jiǎoyún zhīhòu bǎ gàizi gài huíqu, lái hē dì yī kǒu.",
+          "pr": "지아오윈 즈허우 바 가이즈 가이 후이취, 라이 허 디 이 커우",
+          "tip": "盖回去(gài huíqu)는 '다시 덮다/닫다', 喝第一口는 '첫 모금을 마시다'라는 표현이에요.",
+          "as": 161.906,
+          "ae": 165.339,
+          "blocks": [
+            {
+              "as": 161.916,
+              "ae": 164.081,
+              "en": "搅匀之后把盖子盖回去，"
+            },
+            {
+              "as": 164.239,
+              "ae": 165.299,
+              "en": "来喝第一口。"
+            }
+          ]
+        },
+        {
+          "ep": "#48",
+          "sp": "캘리",
+          "gender": "f",
+          "ko": "미쳤어요, 완전 맛있네요! 일할 때 필요한 에너지를 충전해 줄 거예요. 여러분 안녕하세요.",
+          "vid": "bkqMcfO4s2s",
+          "s": 1071.46,
+          "e": 1081.44,
+          "text": "绝了！这杯咖啡能给我工作所需的能量。大家好啊。",
+          "ipa": "jué le! zhè bēi kāfēi néng gěi wǒ gōngzuò suǒxū de néngliàng. dàjiā hǎo a.",
+          "pr": "쥐에 러! 쩌 베이 카페이 넝 게이 워 공쭈어 수어쉬 더 넝량. 다지아 하오 아",
+          "tip": "绝了(jué le)는 영어의 Fire처럼 '끝내준다/미쳤다'는 뜻의 인기 구어 슬랭이에요.",
+          "as": 165.842,
+          "ae": 171.275,
+          "blocks": [
+            {
+              "as": 165.852,
+              "ae": 168.435,
+              "en": "绝了！这杯咖啡能给我"
+            },
+            {
+              "as": 168.436,
+              "ae": 169.805,
+              "en": "工作所需的能量。"
+            },
+            {
+              "as": 170.3,
+              "ae": 171.235,
+              "en": "大家好啊。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
