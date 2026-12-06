@@ -751,8 +751,11 @@
 
   function cleanApiKey(raw) {
     const s = (raw || '').trim();
-    const m = s.match(/AIza[0-9A-Za-z_-]{30,}/);
-    return m ? m[0] : s.replace(/^["'\s]+|["'\s]+$/g, '');
+    const mAiza = s.match(/AIza[0-9A-Za-z_-]{30,}/);
+    if (mAiza) return mAiza[0];
+    const mAq = s.match(/AQ\.[0-9A-Za-z._-]{25,}/);
+    if (mAq) return mAq[0];
+    return s.replace(/^(?:GEMINI_API_KEY|GOOGLE_API_KEY)\s*=\s*/i, '').replace(/^["'\s]+|["'\s]+$/g, '');
   }
 
   function getGeminiKey() { return cleanApiKey(get('lb_gemini_key', '')); }
@@ -859,14 +862,9 @@
   $('aiSaveBtn').onclick = async () => {
     const rawVal = $('aiKeyInput').value;
     const k = cleanApiKey(rawVal);
-    if (!k) {
+    if (!k || k.length < 20 || k.startsWith('...')) {
       $('aiModalMsg').style.color = '#d9534f';
-      $('aiModalMsg').textContent = 'AIza... 로 시작하는 무료 API 키를 입력해 주세요.';
-      return;
-    }
-    if (!k.startsWith('AIza') || k.length < 35) {
-      $('aiModalMsg').style.color = '#d9534f';
-      $('aiModalMsg').textContent = `형식 오류 (현재 ${k.length}자): '키 보기'를 눌러 AIza로 시작하는 39자리 전체 키인지 확인해 주세요. (표의 ... 줄임표가 복사되었을 수 있습니다)`;
+      $('aiModalMsg').textContent = `'키 보기'를 눌러 전체 API 키가 복사되었는지 확인해 주세요. (현재 ${k.length}자)`;
       return;
     }
     $('aiKeyInput').value = k;
