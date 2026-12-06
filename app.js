@@ -45,6 +45,7 @@
   let loopMode = get('lb_loop', 'off'); // 'off' | 'all' | 'one'
   if (!['off', 'all', 'one'].includes(loopMode)) loopMode = 'off';
   let sec = +get('lb_sec', 3) || 3;
+  let sceneAuto = get('lb_sauto', 'off') === 'on';
   let preset = get('lb_preset', 'std'); // 'std' | 'fast' | 'blk'
   let slowConfirm = get('lb_slow', 'on') === 'on';
   let blockGap = get('lb_bgap', '1.5');
@@ -63,6 +64,7 @@
   let drillSteps = [];
   let stepIdx = 0;
   let held = false;
+  let sceneHeld = false;
   let singleBlockTarget = null;
   let activeStepEnd = 0;
 
@@ -153,6 +155,7 @@
     closeYouTube(false);
     clearPauseWait();
     held = false;
+    sceneHeld = false;
     activeStepEnd = endSec;
     const spd = playbackRate != null ? playbackRate : baseRate;
     au.playbackRate = au.defaultPlaybackRate = spd;
@@ -428,6 +431,21 @@
       return;
     }
 
+    // 'scene' mode: Auto stop (1 sentence at a time, then pause & wait for ▶)
+    if (sceneAuto) {
+      if (now < 0) highlightActive(Math.max(0, findLineAt(t)), -1, false);
+      const curLn = lines[now];
+      const endTarget = curLn ? curLn.ae : activeStepEnd;
+      if (curLn && t >= endTarget - 0.02) {
+        au.pause();
+        stopPoll();
+        sceneHeld = true;
+        setPlayUI(false);
+        put(`lb_pos_${scene.id}_${lang}`, curLn.as.toFixed(1));
+      }
+      return;
+    }
+
     // Standard 'scene' continuous mode
     if (loopMode === 'one' && ab.length < 2 && now >= 0 && lines[now] && t >= lines[now].ae - 0.02) {
       playAudioSegment(lines[now].as, lines[now].ae, baseRate);
@@ -477,6 +495,11 @@
     stopPoll();
     if (mode !== 'scene' || singleBlockTarget) {
       handleStepComplete();
+      return;
+    }
+    if (sceneAuto) {
+      sceneHeld = true;
+      setPlayUI(false);
       return;
     }
     if (ab.length === 2) {
@@ -595,7 +618,7 @@
         if (mode === 'scene') {
           renderDrillBanner(null);
           highlightActive(k, -1, false);
-          playAudioSegment(ln.as, au.duration || 9999, baseRate);
+          playAudioSegment(ln.as, sceneAuto ? ln.ae : (au.duration || 9999), baseRate);
         } else {
           drillSteps = buildDrillSteps(k);
           startDrillStep(0, true);
@@ -615,7 +638,7 @@
       singleBlockTarget = null;
       if (mode === 'scene') {
         highlightActive(ab[0], -1, true);
-        playAudioSegment(lines[ab[0]].as, lines[ab[1]].ae, baseRate);
+        playAudioSegment(lines[ab[0]].as, sceneAuto ? lines[ab[0]].ae : lines[ab[1]].ae, baseRate);
       } else {
         drillSteps = buildDrillSteps(ab[0]);
         startDrillStep(0, true);
@@ -669,6 +692,7 @@
     $('barBlock').hidden = mode !== 'block';
     $('barShadow').hidden = mode !== 'shadow';
 
+    $('sceneAuto').setAttribute('aria-pressed', String(sceneAuto));
     document.querySelectorAll('[data-p]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.p === preset)));
     $('slowToggle').setAttribute('aria-pressed', String(slowConfirm));
     document.querySelectorAll('[data-bg]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.bg === blockGap)));
@@ -681,6 +705,7 @@
     put('lb_pr', showPr ? 'on' : 'off');
     put('lb_tip', showTip ? 'on' : 'off');
     put('lb_blks', showBlks ? 'on' : 'off');
+    put('lb_sauto', sceneAuto ? 'on' : 'off');
     put('lb_preset', preset);
     put('lb_slow', slowConfirm ? 'on' : 'off');
     put('lb_bgap', blockGap);
@@ -694,12 +719,15 @@
   function resetDrillForCurrentLine(autoPlay = false) {
     stopAllTimers();
     held = false;
+    sceneHeld = false;
     singleBlockTarget = null;
     const startLn = Math.max(0, now);
     if (mode === 'scene') {
       renderDrillBanner(null);
       highlightActive(startLn, -1, false);
-      if (autoPlay && lines[startLn]) playAudioSegment(lines[startLn].as, au.duration || 9999, baseRate);
+      if (autoPlay && lines[startLn]) {
+        playAudioSegment(lines[startLn].as, sceneAuto ? lines[startLn].ae : (au.duration || 9999), baseRate);
+      }
     } else {
       drillSteps = buildDrillSteps(startLn);
       stepIdx = 0;
@@ -731,6 +759,7 @@
     setPlayUI(false);
     ready = false;
     held = false;
+    sceneHeld = false;
     ab = [];
     now = -1;
     singleBlockTarget = null;
@@ -815,6 +844,7 @@
     closeYouTube(true);
     au.pause();
     held = false;
+    sceneHeld = false;
     setPlayUI(false);
     $('player').hidden = true;
     $('home').hidden = false;
@@ -835,6 +865,28 @@
     if (!au.paused) { au.pause(); setPlayUI(false); return; }
     if (mode === 'scene' && !singleBlockTarget) {
       closeYouTube(false);
+      if (sceneAuto && lines.length) {
+        if (sceneHeld) {
+          sceneHeld = false;
+          let targetIdx = Math.max(0, now);
+          if (loopMode === 'off' || (ab.length === 2 && loopMode === 'all')) {
+            if (ab.length === 2) {
+              targetIdx = (now + 1 > ab[1] || now < ab[0]) ? ab[0] : now + 1;
+            } else {
+              targetIdx = (now + 1 < lines.length) ? (now + 1) : 0;
+            }
+          }
+          highlightActive(targetIdx, -1, true);
+          playAudioSegment(lines[targetIdx].as, lines[targetIdx].ae, baseRate);
+        } else {
+          const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
+          const curLn = lines[curIdx];
+          highlightActive(curIdx, -1, true);
+          const resumeMid = au.currentTime > curLn.as + 0.05 && au.currentTime < curLn.ae - 0.08;
+          playAudioSegment(resumeMid ? au.currentTime : curLn.as, curLn.ae, baseRate);
+        }
+        return;
+      }
       au.playbackRate = au.defaultPlaybackRate = baseRate;
       au.play().catch(() => {});
     } else {
@@ -856,7 +908,7 @@
     const target = Math.max(0, now <= 0 ? 0 : now - 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, au.duration || 9999, baseRate);
+      playAudioSegment(lines[target].as, sceneAuto ? lines[target].ae : (au.duration || 9999), baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -869,7 +921,7 @@
     const target = Math.min(lines.length - 1, now + 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, au.duration || 9999, baseRate);
+      playAudioSegment(lines[target].as, sceneAuto ? lines[target].ae : (au.duration || 9999), baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -879,6 +931,12 @@
   $('rew').onclick = () => {
     if (!scene) return;
     if (mode !== 'scene' || singleBlockTarget) { startDrillStep(stepIdx, true); return; }
+    if (sceneAuto && lines.length) {
+      const idx = Math.max(0, now);
+      highlightActive(idx, -1, true);
+      playAudioSegment(lines[idx].as, lines[idx].ae, baseRate);
+      return;
+    }
     au.currentTime = Math.max(0, au.currentTime - sec);
     highlightActive(findLineAt(au.currentTime), -1, true);
   };
@@ -917,9 +975,11 @@
     const t = +$('seek').value;
     const idx = Math.max(0, findLineAt(t));
     singleBlockTarget = null;
+    sceneHeld = false;
     if (mode === 'scene') {
       au.currentTime = t;
       highlightActive(idx, -1, true);
+      if (sceneAuto && lines[idx]) activeStepEnd = lines[idx].ae;
     } else {
       drillSteps = buildDrillSteps(idx);
       startDrillStep(0, true);
@@ -961,6 +1021,15 @@
   }
   document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => pickSec(+b.dataset.s));
   pickSec(sec);
+
+  $('sceneAuto').onclick = () => {
+    sceneAuto = !sceneAuto;
+    sceneHeld = false;
+    applyOpts();
+    if (!au.paused && mode === 'scene' && !singleBlockTarget && now >= 0 && lines[now]) {
+      activeStepEnd = sceneAuto ? lines[now].ae : (au.duration || 9999);
+    }
+  };
 
   document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
     preset = b.dataset.p;
