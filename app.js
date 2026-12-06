@@ -42,6 +42,7 @@
   let showPr = get('lb_pr', 'on') === 'on';
   let showTip = get('lb_tip', 'on') === 'on';
   let showBlks = get('lb_blks', 'on') === 'on';
+  let showDict = get('lb_dict', 'off') === 'on';
   let loopMode = get('lb_loop', 'off'); // 'off' | 'all' | 'one'
   if (!['off', 'all', 'one'].includes(loopMode)) loopMode = 'off';
   let sec = +get('lb_sec', 3) || 3;
@@ -594,6 +595,354 @@
 
   $('ytClose').onclick = () => closeYouTube(true);
 
+  // --- Offline Word Dictionary + SpeechSynthesis + Free Gemini AI Paraphrasing ---
+  const dictCache = {};
+  const segmenters = {};
+  let activeWordSpan = null;
+  let activeWordCtx = null;
+  let pendingAiAction = null;
+
+  function speakTTS(text, langCode, rate = 0.95) {
+    if (!('speechSynthesis' in window) || !text) return;
+    if (!au.paused) { au.pause(); setPlayUI(false); }
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = langCode || CODE[lang] || 'en-US';
+      u.rate = rate;
+      const voices = speechSynthesis.getVoices ? speechSynthesis.getVoices() : [];
+      const prefix = u.lang.split('-')[0].toLowerCase();
+      const match = voices.find(v => v.lang === u.lang && /Natural|Neural|Google|Siri|Premium/i.test(v.name))
+        || voices.find(v => v.lang === u.lang)
+        || voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+      if (match) u.voice = match;
+      speechSynthesis.speak(u);
+    } catch {}
+  }
+
+  async function ensureDict(langKey) {
+    if (dictCache[langKey]) return dictCache[langKey];
+    try {
+      const r = await fetch(`data/dict_${langKey}.json`);
+      dictCache[langKey] = r.ok ? await r.json() : {};
+    } catch {
+      dictCache[langKey] = {};
+    }
+    return dictCache[langKey];
+  }
+
+  function lookupInDict(d, rawWord, langKey) {
+    if (!d || !rawWord) return null;
+    if (langKey !== 'en') return d[rawWord] || null;
+    const w = rawWord.toLowerCase();
+    if (d[w]) return d[w];
+    const clean = w.replace(/'s$|'d$|'ll$|'re$|'ve$|'m$/, '');
+    if (clean && d[clean]) return d[clean];
+    const stems = [
+      w.replace(/ies$/, 'y'),
+      w.replace(/es$/, ''),
+      w.replace(/s$/, ''),
+      w.replace(/ied$/, 'y'),
+      w.replace(/ed$/, ''),
+      w.replace(/ed$/, 'e'),
+      w.replace(/ing$/, ''),
+      w.replace(/ing$/, 'e'),
+      w.replace(/er$/, ''),
+      w.replace(/est$/, ''),
+      w.replace(/ly$/, '')
+    ];
+    for (const st of stems) {
+      if (st && st.length >= 2 && d[st]) return d[st];
+    }
+    return null;
+  }
+
+  function closeWordPop() {
+    $('wordPop').hidden = true;
+    if (activeWordSpan) { activeWordSpan.classList.remove('sel'); activeWordSpan = null; }
+    activeWordCtx = null;
+  }
+
+  async function openWordPopup(word, ln, spanEl) {
+    if (activeWordSpan) activeWordSpan.classList.remove('sel');
+    activeWordSpan = spanEl;
+    if (spanEl) spanEl.classList.add('sel');
+    activeWordCtx = { word, lang, sentence: lineText(ln), ko: ln.ko || '' };
+
+    $('wpWord').textContent = word;
+    $('wpIpa').textContent = '';
+    $('wpPr').textContent = '';
+    $('wpKo').textContent = '사전 찾는 중…';
+    $('wpAiOut').hidden = true;
+    $('wpAiOut').textContent = '';
+    $('wordPop').hidden = false;
+
+    speakTTS(word, CODE[lang], 0.95);
+
+    const d = await ensureDict(lang);
+    const hit = lookupInDict(d, word, lang);
+    if (hit) {
+      $('wpIpa').textContent = hit[0] || '';
+      $('wpPr').textContent = hit[1] ? `[${hit[1]}]` : '';
+      $('wpKo').textContent = hit[2] || '';
+    } else if (getGeminiKey()) {
+      $('wpKo').textContent = '✨ 무료 AI로 희귀 어휘 뜻을 확인하는 중…';
+      try {
+        const lName = LANG_NAME[lang] || '영어';
+        const res = await callGeminiJSON(
+          `${lName} 문장 "${lineText(ln)}" 안의 어휘 "${word}"에 대해 발음기호(ipa), 한글발음(pr), 한국어 뜻(ko, 25자 이내)을 JSON {"ipa":"...","pr":"...","ko":"..."} 으로 알려줘.`
+        );
+        if (res && res.ko) {
+          const entry = [res.ipa || '', res.pr || '', res.ko];
+          d[lang === 'en' ? word.toLowerCase() : word] = entry;
+          $('wpIpa').textContent = entry[0];
+          $('wpPr').textContent = entry[1] ? `[${entry[1]}]` : '';
+          $('wpKo').textContent = entry[2];
+        } else {
+          $('wpKo').textContent = '아래 ✨ 버튼을 눌러 문맥 속 뜻을 확인해 보세요.';
+        }
+      } catch {
+        $('wpKo').textContent = '아래 ✨ 버튼을 눌러 문맥 속 뜻을 확인해 보세요.';
+      }
+    } else {
+      $('wpKo').textContent = '희귀 어휘/고유명사입니다. 🔑 AI 키를 등록하면 문맥 속 뜻까지 자동 조회됩니다.';
+    }
+  }
+
+  $('wpSpeak').onclick = () => { if (activeWordCtx) speakTTS(activeWordCtx.word, CODE[activeWordCtx.lang], 0.95); };
+  $('wpSlow').onclick = () => { if (activeWordCtx) speakTTS(activeWordCtx.word, CODE[activeWordCtx.lang], 0.65); };
+  $('wpClose').onclick = closeWordPop;
+
+  function segmentWordsInto(txEl, text, ln) {
+    txEl.innerHTML = '';
+    if (!text) return;
+    if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+      if (!segmenters[lang]) segmenters[lang] = new Intl.Segmenter(lang, { granularity: 'word' });
+      for (const s of segmenters[lang].segment(text)) {
+        if (s.isWordLike && !/^\d+$/.test(s.segment)) {
+          const sp = el('span', 'wd', s.segment);
+          sp.onclick = e => {
+            if (!showDict) return;
+            e.stopPropagation();
+            openWordPopup(s.segment, ln, sp);
+          };
+          txEl.appendChild(sp);
+        } else {
+          txEl.appendChild(document.createTextNode(s.segment));
+        }
+      }
+      return;
+    }
+    // Fallback for older browsers without Intl.Segmenter
+    text.split(/(\s+)/).forEach(tok => {
+      if (!tok || /^\s+$/.test(tok)) { txEl.appendChild(document.createTextNode(tok)); return; }
+      const sp = el('span', 'wd', tok);
+      sp.onclick = e => {
+        if (!showDict) return;
+        e.stopPropagation();
+        openWordPopup(tok.replace(/^[^A-Za-z0-9\u3040-\u9FFF]+|[^A-Za-z0-9\u3040-\u9FFF']+$/g, '') || tok, ln, sp);
+      };
+      txEl.appendChild(sp);
+    });
+  }
+
+  // --- Free Gemini API (Client-only localStorage key, 0 auto-billing) ---
+  function getGeminiKey() { return (get('lb_gemini_key', '') || '').trim(); }
+
+  function updateAiBadges() {
+    const has = !!getGeminiKey();
+    if ($('aiBtn')) $('aiBtn').textContent = has ? '🔑 AI ✓' : '🔑 AI';
+    if ($('aiBtnHome')) $('aiBtnHome').textContent = has ? '🔑 AI 설정 ✓' : '🔑 AI 설정';
+  }
+
+  function openAiModal(onSaved) {
+    pendingAiAction = onSaved || null;
+    $('aiKeyInput').value = getGeminiKey();
+    $('aiKeyInput').type = 'password';
+    $('aiToggleVis').textContent = '키 보기';
+    $('aiModalMsg').textContent = '';
+    $('aiModal').hidden = false;
+  }
+
+  $('aiBtn').onclick = () => openAiModal(null);
+  $('aiBtnHome').onclick = () => openAiModal(null);
+  $('aiCancelBtn').onclick = () => { $('aiModal').hidden = true; pendingAiAction = null; };
+  $('aiModal').onclick = e => { if (e.target === $('aiModal')) { $('aiModal').hidden = true; pendingAiAction = null; } };
+  $('aiToggleVis').onclick = () => {
+    const inp = $('aiKeyInput');
+    inp.type = inp.type === 'password' ? 'text' : 'password';
+    $('aiToggleVis').textContent = inp.type === 'password' ? '키 보기' : '숨기기';
+  };
+  $('aiClearBtn').onclick = () => {
+    put('lb_gemini_key', '');
+    $('aiKeyInput').value = '';
+    updateAiBadges();
+    $('aiModalMsg').style.color = 'var(--mut)';
+    $('aiModalMsg').textContent = '저장된 API 키를 삭제했습니다.';
+  };
+
+  async function callGeminiJSON(promptText, customKey) {
+    const key = (customKey != null ? customKey : getGeminiKey()).trim();
+    if (!key) throw new Error('NO_KEY');
+    const models = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+    let lastStatus = 0;
+    for (const m of models) {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(key)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: promptText }] }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.35 }
+        })
+      });
+      lastStatus = res.status;
+      if (res.status === 404 || res.status === 429 || res.status === 503) continue;
+      if (res.status === 400 || res.status === 403) throw new Error('INVALID_KEY');
+      if (!res.ok) throw new Error(`HTTP_${res.status}`);
+      const data = await res.json();
+      const raw = (((data.candidates || [])[0] || {}).content || {}).parts?.[0]?.text || '';
+      const cleaned = raw.replace(/^```json\s*|\s*```$/g, '').trim();
+      return JSON.parse(cleaned);
+    }
+    if (lastStatus === 429) throw new Error('QUOTA_LIMIT');
+    throw new Error(`HTTP_${lastStatus}`);
+  }
+
+  $('aiSaveBtn').onclick = async () => {
+    const k = $('aiKeyInput').value.trim();
+    if (!k) {
+      $('aiModalMsg').style.color = '#d9534f';
+      $('aiModalMsg').textContent = 'AIza... 로 시작하는 무료 API 키를 입력해 주세요.';
+      return;
+    }
+    $('aiModalMsg').style.color = 'var(--ac)';
+    $('aiModalMsg').textContent = '연결 확인 중…';
+    try {
+      await callGeminiJSON('Return JSON {"ok":true}', k);
+      put('lb_gemini_key', k);
+      updateAiBadges();
+      $('aiModalMsg').style.color = 'var(--ok)';
+      $('aiModalMsg').textContent = '✓ 무료 Gemini API 연결 성공! (자동 과금 없음)';
+      const cb = pendingAiAction;
+      pendingAiAction = null;
+      setTimeout(() => {
+        $('aiModal').hidden = true;
+        if (cb) cb();
+      }, 550);
+    } catch (err) {
+      $('aiModalMsg').style.color = '#d9534f';
+      $('aiModalMsg').textContent = err.message === 'QUOTA_LIMIT'
+        ? '키는 유효하지만 현재 분당/일일 무료 한도가 찼습니다. 그래도 저장해 둘게요!'
+        : 'API 키를 확인해 주세요. (Google AI Studio에서 복사한 AIza... 키인지 확인)';
+      if (err.message === 'QUOTA_LIMIT') { put('lb_gemini_key', k); updateAiBadges(); }
+    }
+  };
+  updateAiBadges();
+
+  $('wpAiBtn').onclick = async () => {
+    if (!activeWordCtx) return;
+    const run = async () => {
+      const ctx = activeWordCtx;
+      const cacheKey = `lb_wctx_${ctx.lang}_${ctx.word}_${ctx.sentence.slice(0, 40)}`;
+      const cached = get(cacheKey, '');
+      const out = $('wpAiOut');
+      out.hidden = false;
+      if (cached) { out.textContent = cached; return; }
+      out.textContent = '✨ 문맥 속 의미를 분석하는 중…';
+      try {
+        const lName = LANG_NAME[ctx.lang] || '영어';
+        const res = await callGeminiJSON(
+          `${lName} 문장 "${ctx.sentence}" (뜻: "${ctx.ko}") 안에서 어휘/표현 "${ctx.word}"의 문맥상 정확한 뜻, 발음 팁, 짧은 응용 예문 1개를 한국어로 간결하게 JSON {"note":"..."} 형식으로 알려줘 (120자 이내).`
+        );
+        const note = res.note || '해설을 불러오지 못했습니다.';
+        put(cacheKey, note);
+        out.textContent = note;
+      } catch (err) {
+        out.textContent = err.message === 'QUOTA_LIMIT'
+          ? '오늘(또는 분당) 무료 AI 한도에 도달했습니다. 과금은 절대 되지 않으며 잠시 후/내일 자동 초기화됩니다.'
+          : 'AI 설정(🔑)에서 무료 API 키를 먼저 확인해 주세요.';
+      }
+    };
+    if (!getGeminiKey()) { openAiModal(run); return; }
+    run();
+  };
+
+  function renderAltItems(box, items, lnLang) {
+    box.innerHTML = '';
+    const head = el('div', 'alt-head');
+    head.appendChild(el('span', '', '🔄 비슷한 다른 표현 3가지'));
+    const clsBtn = el('button', 'yt-btn', '닫기 ✕');
+    clsBtn.onclick = e => { e.stopPropagation(); box.hidden = true; };
+    head.appendChild(clsBtn);
+    box.appendChild(head);
+
+    (items || []).forEach(it => {
+      const row = el('div', 'alt-item');
+      const top = el('div', 'alt-top');
+      top.appendChild(el('span', 'alt-tag', it.tag || '유사 표현'));
+      const spk = el('button', 'yt-btn', '🔊 듣기');
+      spk.onclick = e => { e.stopPropagation(); speakTTS(it.text, CODE[lnLang], 0.95); };
+      top.appendChild(spk);
+      row.appendChild(top);
+      row.appendChild(el('span', 'alt-tx', it.text || ''));
+      if (it.ipa || it.pr) {
+        row.appendChild(el('span', 'alt-pr', [it.ipa, it.pr].filter(Boolean).join(' · ')));
+      }
+      if (it.ko) row.appendChild(el('span', 'alt-ko', it.ko));
+      box.appendChild(row);
+    });
+  }
+
+  async function toggleAltExpressions(card, ln, forceOpen = false) {
+    let box = card.querySelector('.alt-box');
+    if (box && !forceOpen) {
+      box.hidden = !box.hidden;
+      return;
+    }
+    if (!getGeminiKey()) {
+      openAiModal(() => toggleAltExpressions(card, ln, true));
+      return;
+    }
+    if (!box) {
+      box = el('div', 'alt-box');
+      box.onclick = e => e.stopPropagation();
+      card.appendChild(box);
+    }
+    box.hidden = false;
+    const txt = lineText(ln);
+    const lnLang = lang;
+    const cacheKey = `lb_alt1_${lnLang}_${txt.slice(0, 75)}`;
+    const cached = get(cacheKey, '');
+    if (cached) {
+      try { renderAltItems(box, JSON.parse(cached), lnLang); return; } catch {}
+    }
+    box.textContent = '✨ 무료 AI가 비슷한 다른 표현 3가지를 만드는 중…';
+    try {
+      const lSpec = lnLang === 'ja'
+        ? '일본어(ja), ipa에는 띄어쓰기 히라가나 읽기, pr에는 자연스러운 한글 발음'
+        : (lnLang === 'zh'
+          ? '중국어 간체(zh), ipa에는 성조 부호 병음(Pinyin), pr에는 자연스러운 한글 발음'
+          : '미국식 영어(en), ipa에는 미국식 IPA(/.../), pr에는 연음을 살린 자연스러운 한글 발음');
+      const res = await callGeminiJSON(
+        `원문: "${txt}" (한국어 뜻: "${ln.ko || ''}")\n` +
+        `위 문장과 같은 뜻을 가진 자연스러운 ${lSpec} 대체 표현 3가지를 JSON으로 작성해줘.\n` +
+        `형식: {"alts":[{"tag":"쉬운 초보 표현","text":"...","ipa":"...","pr":"...","ko":"한국어 뜻·뉘앙스"},` +
+        `{"tag":"원어민 단골 구어","text":"...","ipa":"...","pr":"...","ko":"..."},` +
+        `{"tag":"정중한 표현","text":"...","ipa":"...","pr":"...","ko":"..."}]}`
+      );
+      if (Array.isArray(res.alts) && res.alts.length) {
+        put(cacheKey, JSON.stringify(res.alts));
+        renderAltItems(box, res.alts, lnLang);
+      } else {
+        box.textContent = '표현을 생성하지 못했습니다. 다시 눌러주세요.';
+      }
+    } catch (err) {
+      box.textContent = err.message === 'QUOTA_LIMIT'
+        ? '⚠️ 오늘(또는 분당) 무료 AI 한도에 도달했습니다. 과금은 0원이며, 잠시 후 또는 내일 다시 시도해 주세요.'
+        : '⚠️ AI 호출에 실패했습니다. 상단 🔑 AI 버튼에서 무료 API 키를 확인해 주세요.';
+    }
+  }
+
   // --- Render Transcript Cards ---
   function renderLines() {
     const sc = $('sc');
@@ -611,16 +960,25 @@
       if (ln.sp) ml.appendChild(el('span', 'sp', ln.sp));
       ml.appendChild(el('span', '', ln.ep || `#${k + 1}`));
       meta.appendChild(ml);
+
+      const acts = el('span', 'ln-acts');
+      const altb = el('button', 'yt-btn', '🔄 표현');
+      altb.title = '이 문장을 비슷한 다른 표현 3가지로 보기';
+      altb.onclick = e => { e.stopPropagation(); toggleAltExpressions(card, ln); };
+      acts.appendChild(altb);
+
       if (ln.vid) {
         const ytb = el('button', 'yt-btn', '🎬 원음');
         ytb.title = '실제 영화 유튜브 클립으로 원음 확인';
         ytb.onclick = e => { e.stopPropagation(); openYouTubeClip(ln); };
-        meta.appendChild(ytb);
+        acts.appendChild(ytb);
       }
+      meta.appendChild(acts);
       card.appendChild(meta);
 
-      const tx = el('span', 'tx', lineText(ln));
+      const tx = el('span', 'tx');
       tx.lang = CODE[lang] || 'en-US';
+      segmentWordsInto(tx, lineText(ln), ln);
       card.appendChild(tx);
       if (ln.ipa) card.appendChild(el('span', 'ipa', ln.ipa));
       if (ln.pr) card.appendChild(el('span', 'pr', ln.pr));
@@ -715,9 +1073,11 @@
     sc.dataset.pr = showPr ? 'on' : 'off';
     sc.dataset.tip = showTip ? 'on' : 'off';
     sc.dataset.blks = showBlks ? 'on' : 'off';
+    sc.dataset.dict = showDict ? 'on' : 'off';
 
     document.querySelectorAll('[data-m]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === mode)));
     document.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === view)));
+    $('dictb').setAttribute('aria-pressed', String(showDict));
     $('ipab').setAttribute('aria-pressed', String(showIpa));
     $('prb').setAttribute('aria-pressed', String(showPr));
     $('tipb').setAttribute('aria-pressed', String(showTip));
@@ -741,6 +1101,7 @@
     put('lb_pr', showPr ? 'on' : 'off');
     put('lb_tip', showTip ? 'on' : 'off');
     put('lb_blks', showBlks ? 'on' : 'off');
+    put('lb_dict', showDict ? 'on' : 'off');
     put('lb_sauto', sceneAuto ? 'on' : 'off');
     put('lb_preset', preset);
     put('lb_slow', slowConfirm ? 'on' : 'off');
@@ -791,6 +1152,7 @@
 
     stopAllTimers();
     closeYouTube(true);
+    closeWordPop();
     au.pause();
     setPlayUI(false);
     ready = false;
@@ -844,6 +1206,7 @@
     put('lb_last_lesson', l.id);
     stopAllTimers();
     closeYouTube(true);
+    closeWordPop();
     au.pause();
     setPlayUI(false);
 
@@ -878,6 +1241,7 @@
   $('back').onclick = () => {
     stopAllTimers();
     closeYouTube(true);
+    closeWordPop();
     au.pause();
     held = false;
     sceneHeld = false;
@@ -1058,6 +1422,12 @@
     applyOpts();
   });
 
+  $('dictb').onclick = () => {
+    showDict = !showDict;
+    if (!showDict) closeWordPop();
+    else ensureDict(lang);
+    applyOpts();
+  };
   $('ipab').onclick = () => { showIpa = !showIpa; applyOpts(); };
   $('prb').onclick = () => { showPr = !showPr; applyOpts(); };
   $('tipb').onclick = () => { showTip = !showTip; applyOpts(); };
