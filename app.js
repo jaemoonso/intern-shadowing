@@ -823,15 +823,27 @@
   async function callGeminiJSON(promptText, customKey) {
     const key = cleanApiKey(customKey != null ? customKey : getGeminiKey());
     if (!key) throw new Error('NO_KEY');
-    const models = (!customKey && cachedModels && cachedModels.length)
-      ? cachedModels
-      : await discoverGeminiModels(key);
-    if (!customKey) cachedModels = models;
+
+    const isAq = /^AQ\./i.test(key);
+    let endpoints = [];
+    if (isAq) {
+      const aqModels = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview', 'gemini-2.0-flash-001'];
+      endpoints = [
+        ...aqModels.map(m => `https://aiplatform.googleapis.com/v1/publishers/google/models/${m}:generateContent?key=${encodeURIComponent(key)}`),
+        ...aqModels.map(m => `https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(key)}`)
+      ];
+    } else {
+      const models = (!customKey && cachedModels && cachedModels.length)
+        ? cachedModels
+        : await discoverGeminiModels(key);
+      if (!customKey) cachedModels = models;
+      endpoints = models.map(m => `https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(key)}`);
+    }
 
     let lastStatus = 0;
     let lastDetail = '';
-    for (const m of models) {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(key)}`, {
+    for (const url of endpoints) {
+      const res = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -840,7 +852,10 @@
         })
       });
       lastStatus = res.status;
-      if (res.status === 404 || res.status === 429 || res.status === 503) continue;
+      if (res.status === 404 || res.status === 429 || res.status === 503 || (isAq && (res.status === 401 || res.status === 403))) {
+        try { const ej = await res.json(); lastDetail = (ej && ej.error && ej.error.message) || lastDetail; } catch {}
+        continue;
+      }
       if (!res.ok) {
         try { const ej = await res.json(); lastDetail = (ej && ej.error && ej.error.message) || ''; } catch {}
         const err = new Error(`HTTP_${res.status}`);
@@ -871,12 +886,16 @@
     $('aiModalMsg').style.color = 'var(--ac)';
     $('aiModalMsg').textContent = '연결 확인 중…';
     try {
-      const models = await discoverGeminiModels(k);
-      cachedModels = models;
+      if (/^AQ\./i.test(k)) {
+        await callGeminiJSON('Return JSON {"ok":true}', k);
+      } else {
+        const models = await discoverGeminiModels(k);
+        cachedModels = models;
+      }
       put('lb_gemini_key', k);
       updateAiBadges();
       $('aiModalMsg').style.color = 'var(--ok)';
-      $('aiModalMsg').textContent = `✓ 무료 Gemini API 연결 성공! (${models[0]})`;
+      $('aiModalMsg').textContent = '✓ 무료 Gemini API 연결 성공!';
       const cb = pendingAiAction;
       pendingAiAction = null;
       setTimeout(() => {
