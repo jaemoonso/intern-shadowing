@@ -563,26 +563,41 @@
 
   function updateSeekBar() {
     const dur = isFinite(au.duration) ? au.duration : ((activeTrack && activeTrack.audioDuration) || (scene && scene.audioDuration) || 0);
-    const cur = ready ? au.currentTime : 0;
+    const cur = inRestGap ? restFrozenTime : (ready ? au.currentTime : 0);
     $('seek').max = dur.toFixed(2);
     $('dur').textContent = clock(dur);
     if (!drag) {
       $('seek').value = cur.toFixed(2);
       $('cur').textContent = clock(cur);
     }
+    if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && dur > 0 && isFinite(cur)) {
+      try {
+        navigator.mediaSession.setPositionState({
+          duration: dur,
+          playbackRate: au.playbackRate || 1,
+          position: Math.max(0, Math.min(dur, cur))
+        });
+      } catch {}
+    }
   }
 
   au.onloadedmetadata = () => {
     ready = true;
     au.playbackRate = au.defaultPlaybackRate = baseRate;
+    syncNativeLoop();
     updateSeekBar();
   };
-  au.onplay = () => { setPlayUI(true); startPoll(); };
+  au.onplay = () => { setPlayUI(true); if (!inRestGap) startPoll(); };
   au.onpause = () => {
     stopPoll();
-    if (!pauseTimer && !held) setPlayUI(false);
+    if (!pauseTimer && !inRestGap && !held) setPlayUI(false);
   };
   au.onended = () => {
+    if (inRestGap) {
+      au.currentTime = 0;
+      au.play().catch(() => {});
+      return;
+    }
     stopPoll();
     if (mode !== 'scene' || singleBlockTarget) {
       handleStepComplete();
@@ -598,13 +613,20 @@
     } else if (loopMode === 'one' && now >= 0 && lines[now]) {
       scheduleSceneRepeat(lines[now].as, lines[now].ae, now);
     } else if (loopMode === 'all') {
-      scheduleSceneRepeat(0, au.duration || 9999, 0);
+      playAudioSegment(0, au.duration || 9999, baseRate);
     } else {
       setPlayUI(false);
       put(`lb_pos_${scene.id}_${lang}`, 0);
     }
   };
-  au.ontimeupdate = updateSeekBar;
+  au.ontimeupdate = () => {
+    if (inRestGap) {
+      if (performance.now() >= restEndAt) finishRestGap();
+      return;
+    }
+    onAudioTick();
+    updateSeekBar();
+  };
 
   // --- Optional On-Demand YouTube Original Clip Drawer (fresh iframe per click!) ---
   function braveUrlFor(vid, startSec) {
