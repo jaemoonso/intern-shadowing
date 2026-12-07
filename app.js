@@ -47,6 +47,7 @@
   if (!['off', 'all', 'one'].includes(loopMode)) loopMode = 'off';
   let sec = +get('lb_sec', 3) || 3;
   let sceneAuto = get('lb_sauto', 'off') === 'on';
+  let contPlay = get('lb_cont', 'off') === 'on';
   let preset = get('lb_preset', 'std'); // 'std' | 'fast' | 'blk'
   let slowConfirm = get('lb_slow', 'on') === 'on';
   let blockGap = get('lb_bgap', '1.5');
@@ -458,6 +459,8 @@
     if (idx >= drillSteps.length) {
       if (loopMode !== 'off' || ab.length === 2 || singleBlockTarget) {
         idx = 0;
+      } else if (contPlay && (mode === 'shadow' ? shadowGap : blockGap) !== 'auto' && advanceToNextLesson()) {
+        return;
       } else {
         stopAllTimers();
         au.pause();
@@ -614,6 +617,8 @@
       scheduleSceneRepeat(lines[now].as, lines[now].ae, now);
     } else if (loopMode === 'all') {
       playAudioSegment(0, au.duration || 9999, baseRate);
+    } else if (contPlay && advanceToNextLesson()) {
+      return;
     } else {
       setPlayUI(false);
       put(`lb_pos_${scene.id}_${lang}`, 0);
@@ -1242,6 +1247,8 @@
     $('barShadow').hidden = mode !== 'shadow';
 
     $('sceneAuto').setAttribute('aria-pressed', String(sceneAuto));
+    if ($('contBtn')) $('contBtn').setAttribute('aria-pressed', String(contPlay));
+    if ($('contBtnScene')) $('contBtnScene').setAttribute('aria-pressed', String(contPlay));
     syncSceneSecUI();
     document.querySelectorAll('[data-p]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.p === preset)));
     $('slowToggle').setAttribute('aria-pressed', String(slowConfirm));
@@ -1257,6 +1264,7 @@
     put('lb_blks', showBlks ? 'on' : 'off');
     put('lb_dict', showDict ? 'on' : 'off');
     put('lb_sauto', sceneAuto ? 'on' : 'off');
+    put('lb_cont', contPlay ? 'on' : 'off');
     put('lb_preset', preset);
     put('lb_slow', slowConfirm ? 'on' : 'off');
     put('lb_bgap', blockGap);
@@ -1299,7 +1307,7 @@
     });
   }
 
-  function activateLang(nextLang, preserveLine = false) {
+  function activateLang(nextLang, preserveLine = false, keepAudioSession = false) {
     const prevIdx = preserveLine ? Math.max(0, now) : 0;
     lang = tracks[nextLang] ? nextLang : (availLangs[0] || 'en');
     if (availLangs.length > 1) put('lb_lang', lang);
@@ -1307,8 +1315,10 @@
     stopAllTimers();
     closeYouTube(true);
     closeWordPop();
-    au.pause();
-    setPlayUI(false);
+    if (!keepAudioSession) {
+      au.pause();
+      setPlayUI(false);
+    }
     ready = false;
     held = false;
     sceneHeld = false;
@@ -1338,10 +1348,13 @@
     }
 
     if ('mediaSession' in navigator && scene) {
+      const grpObj = lesson && (catalog.groups || []).find(g => g.id === lesson.group);
+      const mvObj = (grpObj && (catalog.movies || []).find(m => m.id === grpObj.movie)) || null;
+      const albumText = [mvObj && mvObj.name, grpObj && grpObj.name].filter(Boolean).join(' · ') || '한 장면, 세 언어 · 리스닝 블록';
       navigator.mediaSession.metadata = new MediaMetadata({
         title: `${scene.title} (${LANG_NAME[lang] || lang})`,
         artist: '리스닝 블록 · 3개국어 쉐도잉',
-        album: (lesson && lesson.movie) || '한 장면, 세 언어 · 리스닝 블록',
+        album: albumText,
         artwork: [
           { src: new URL('icon-192.png', location.href).href, sizes: '192x192', type: 'image/png' },
           { src: new URL('icon-512.png', location.href).href, sizes: '512x512', type: 'image/png' }
@@ -1349,9 +1362,86 @@
       });
       setupMediaSession();
     }
+    preloadNextLesson();
   }
 
-  async function openLesson(l) {
+  // --- Continuous Playback (연속듣기: cross-scene & cross-Part auto-advance, iOS Lock Screen safe) ---
+  let preloadedNext = null;
+  let preloadedAudio = null;
+
+  function getOrderedPlaylist() {
+    if (!lesson || !catalog.lessons || !catalog.lessons.length) return [];
+    const curGrp = (catalog.groups || []).find(g => g.id === lesson.group);
+    const curMvId = (curGrp && curGrp.movie) || lesson.movie || movie;
+    const curMv = (catalog.movies || []).find(m => m.id === curMvId);
+    const curCatId = (curMv && curMv.category) || category;
+
+    // 1. Order all groups within the current Series (Part 1 → Part 2 → Part 3 → ...)
+    //    and if part of a multi-series Category (e.g. 생활영어 / 캘리쌤 브이로그), continue across themes in order!
+    let targetGroupIds = [];
+    if (curMvId) {
+      const sameMovieGroups = (catalog.groups || []).filter(g => g.movie === curMvId).map(g => g.id);
+      if (curCatId) {
+        const catMovies = (catalog.movies || []).filter(m => m.category === curCatId);
+        const mvIdx = catMovies.findIndex(m => m.id === curMvId);
+        if (mvIdx >= 0) {
+          const orderedMovies = catMovies.slice(mvIdx).concat(catMovies.slice(0, mvIdx));
+          const mvOrderIds = orderedMovies.map(m => m.id);
+          targetGroupIds = [];
+          mvOrderIds.forEach(mId => {
+            (catalog.groups || []).filter(g => g.movie === mId).forEach(g => targetGroupIds.push(g.id));
+          });
+        } else {
+          targetGroupIds = sameMovieGroups;
+        }
+      } else {
+        targetGroupIds = sameMovieGroups;
+      }
+    }
+
+    if (!targetGroupIds.length) return catalog.lessons.slice();
+    const list = [];
+    targetGroupIds.forEach(gId => {
+      catalog.lessons.filter(l => l.group === gId).forEach(l => list.push(l));
+    });
+    return list.length ? list : catalog.lessons.slice();
+  }
+
+  function getAdjacentLesson(step = 1) {
+    const list = getOrderedPlaylist();
+    if (!list.length || !lesson) return null;
+    const idx = list.findIndex(l => l.id === lesson.id);
+    if (idx < 0) return null;
+    const nextIdx = idx + step;
+    if (nextIdx >= 0 && nextIdx < list.length) return list[nextIdx];
+    // Wrap around from the very last Part/episode back to the beginning ("처음부터 끝까지")
+    if (step > 0 && list.length > 1) return list[0];
+    if (step < 0 && list.length > 1) return list[list.length - 1];
+    return null;
+  }
+
+  function preloadNextLesson() {
+    const nextL = getAdjacentLesson(1);
+    if (!nextL || (preloadedNext && preloadedNext.lesson.id === nextL.id)) return;
+    fetch(`data/${nextL.id}.json`)
+      .then(r => r.json())
+      .then(sc => {
+        preloadedNext = { lesson: nextL, scene: sc };
+        const trks = (sc.langs && typeof sc.langs === 'object') ? sc.langs : { en: { audio: sc.audio || '' } };
+        const pick = (trks[lang] && trks[lang].audio) ? lang : (Object.keys(trks)[0] || 'en');
+        const nextUrl = trks[pick] && trks[pick].audio;
+        if (nextUrl) {
+          if (!preloadedAudio) {
+            preloadedAudio = new Audio();
+            preloadedAudio.preload = 'metadata';
+          }
+          preloadedAudio.src = nextUrl;
+        }
+      })
+      .catch(() => {});
+  }
+
+  function applyLoadedScene(l, scData, autoStart = false) {
     lesson = l;
     if (l.group) {
       group = l.group;
@@ -1366,10 +1456,12 @@
     stopAllTimers();
     closeYouTube(true);
     closeWordPop();
-    au.pause();
-    setPlayUI(false);
+    if (!autoStart) {
+      au.pause();
+      setPlayUI(false);
+    }
 
-    scene = await (await fetch(`data/${l.id}.json`)).json();
+    scene = scData;
     if (scene.langs && typeof scene.langs === 'object') {
       tracks = scene.langs;
     } else {
@@ -1390,10 +1482,73 @@
     $('player').hidden = false;
     scrollTo(0, 0);
 
-    const savedLang = get('lb_lang', 'en');
+    const savedLang = get('lb_lang', lang || 'en');
     const pick = availLangs.includes(savedLang) ? savedLang : (availLangs[0] || 'en');
-    activateLang(pick, false);
+    activateLang(pick, false, autoStart);
     updateSaveBtn();
+
+    if (autoStart) {
+      if (mode === 'scene' && !singleBlockTarget) {
+        syncNativeLoop();
+        au.playbackRate = au.defaultPlaybackRate = baseRate;
+        au.currentTime = 0;
+        au.play().then(() => {
+          setPlayUI(true);
+          startPoll();
+        }).catch(() => {});
+      } else {
+        drillSteps = buildDrillSteps(0);
+        startDrillStep(0, true);
+      }
+    }
+  }
+
+  function advanceToNextLesson(step = 1) {
+    const nextL = getAdjacentLesson(step);
+    if (!nextL) return false;
+    if (step > 0 && lesson) {
+      setDone(lesson.id, true);
+      put(`lb_pos_${lesson.id}_${lang}`, 0);
+    }
+    // Synchronous swap when preloaded -> preserves iOS Lock Screen Background Audio Session 100%!
+    if (preloadedNext && preloadedNext.lesson.id === nextL.id) {
+      const cached = preloadedNext;
+      preloadedNext = null;
+      applyLoadedScene(cached.lesson, cached.scene, true);
+      return true;
+    }
+    // Fallback if network hasn't preloaded next JSON yet: keep <audio> session alive while fetching
+    setPlayUI(true);
+    au.muted = true;
+    au.loop = true;
+    au.currentTime = 0;
+    au.play().catch(() => {});
+    fetch(`data/${nextL.id}.json`)
+      .then(r => r.json())
+      .then(sc => {
+        au.muted = false;
+        au.loop = false;
+        applyLoadedScene(nextL, sc, true);
+      })
+      .catch(() => {
+        au.muted = false;
+        au.loop = false;
+        au.pause();
+        setPlayUI(false);
+      });
+    return true;
+  }
+
+  async function openLesson(l) {
+    stopAllTimers();
+    closeYouTube(true);
+    closeWordPop();
+    au.pause();
+    setPlayUI(false);
+    const scData = (preloadedNext && preloadedNext.lesson.id === l.id)
+      ? preloadedNext.scene
+      : await (await fetch(`data/${l.id}.json`)).json();
+    applyLoadedScene(l, scData, false);
   }
 
   // --- Controls ---
@@ -1431,8 +1586,14 @@
       au.pause();
       setPlayUI(false);
     });
-    safe('previoustrack', () => { $('prevLn').click(); });
-    safe('nexttrack', () => { $('nextLn').click(); });
+    safe('previoustrack', () => {
+      if (contPlay && now <= 0 && au.currentTime < 3 && advanceToNextLesson(-1)) return;
+      $('prevLn').click();
+    });
+    safe('nexttrack', () => {
+      if (contPlay && now >= lines.length - 1 && advanceToNextLesson(1)) return;
+      $('nextLn').click();
+    });
     safe('seekbackward', () => { $('rew').click(); });
     safe('seekforward', () => {
       if (!scene || inRestGap) return;
@@ -1507,6 +1668,7 @@
   $('prevLn').onclick = () => {
     if (!lines.length) return;
     singleBlockTarget = null;
+    if (contPlay && now <= 0 && au.currentTime < 3 && advanceToNextLesson(-1)) return;
     const target = Math.max(0, now <= 0 ? 0 : now - 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
@@ -1520,6 +1682,7 @@
   $('nextLn').onclick = () => {
     if (!lines.length) return;
     singleBlockTarget = null;
+    if (contPlay && now >= lines.length - 1 && advanceToNextLesson(1)) return;
     const target = Math.min(lines.length - 1, now + 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
@@ -1638,6 +1801,7 @@
 
   $('sceneAuto').onclick = () => {
     sceneAuto = !sceneAuto;
+    if (sceneAuto && contPlay) contPlay = false;
     sceneHeld = false;
     if (sceneAuto && pauseTimer) {
       clearPauseWait();
@@ -1649,6 +1813,29 @@
       activeStepEnd = sceneAuto ? lines[now].ae : (au.duration || 9999);
     }
   };
+
+  function toggleContPlay() {
+    contPlay = !contPlay;
+    if (contPlay) {
+      // 연속듣기를 켜면 막힘 없이 다음 장면·다음 Part로 넘어가도록 반복/Auto stop 해제
+      if (loopMode !== 'off') {
+        loopMode = 'off';
+        renderLoopBtn();
+      }
+      if (ab.length) clearAB();
+      if (sceneAuto) {
+        sceneAuto = false;
+        sceneHeld = false;
+        if (!au.paused && mode === 'scene' && !singleBlockTarget) {
+          activeStepEnd = au.duration || 9999;
+        }
+      }
+      preloadNextLesson();
+    }
+    applyOpts();
+  }
+  if ($('contBtn')) $('contBtn').onclick = toggleContPlay;
+  if ($('contBtnScene')) $('contBtnScene').onclick = toggleContPlay;
 
   document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
     preset = b.dataset.p;
