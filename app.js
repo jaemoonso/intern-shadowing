@@ -126,10 +126,22 @@
     blk:  { full1: 0, block: 4, full2: 1 }
   };
 
-  // --- Audio Helpers (0.01s precision, 0 ads) ---
+  // --- Audio Helpers (0.01s precision, 0 ads, iOS Lock Screen safe) ---
+  let inRestGap = false;
+  let restEndAt = 0;
+  let restDoneFn = null;
+  let restFrozenTime = 0;
+
   function setPlayUI(on) {
     $('play').classList.toggle('on', on);
     $('play').setAttribute('aria-label', on ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      try { navigator.mediaSession.playbackState = on ? 'playing' : 'paused'; } catch {}
+    }
+  }
+
+  function syncNativeLoop() {
+    au.loop = !inRestGap && mode === 'scene' && !singleBlockTarget && !sceneAuto && loopMode === 'all' && ab.length < 2;
   }
 
   function startPoll() {
@@ -141,41 +153,78 @@
     if (pollId) { clearInterval(pollId); pollId = null; }
   }
 
-  const isSceneGapMode = () => mode === 'scene' && !sceneAuto && (loopMode !== 'off' || ab.length === 2);
+  const isSceneGapMode = () => mode === 'scene' && !sceneAuto && (loopMode === 'one' || ab.length === 2);
 
   function syncSceneSecUI() {
     const gapMode = isSceneGapMode();
     if ($('sceneBarLbl')) $('sceneBarLbl').textContent = gapMode ? '쉬는 시간' : '뒤로 감기';
     if ($('rew')) $('rew').textContent = gapMode ? `⏱ ${sec}초` : `↺ ${sec}초`;
     document.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === sec)));
+    syncNativeLoop();
   }
 
   function clearPauseWait() {
+    inRestGap = false;
+    restDoneFn = null;
     if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
     if (pauseAnimId) { cancelAnimationFrame(pauseAnimId); pauseAnimId = null; }
+    if (au.muted) au.muted = false;
     $('dbFill').style.width = '0%';
     syncSceneSecUI();
   }
 
-  function scheduleSceneRepeat(startSec, endSec, highlightIdx) {
-    au.pause();
+  function finishRestGap() {
+    if (!inRestGap) return;
+    const fn = restDoneFn;
+    inRestGap = false;
+    restDoneFn = null;
+    if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
+    if (pauseAnimId) { cancelAnimationFrame(pauseAnimId); pauseAnimId = null; }
+    if (au.muted) au.muted = false;
+    $('dbFill').style.width = '0%';
+    syncSceneSecUI();
+    if (fn) fn();
+  }
+
+  function beginRestGap(waitMs, onTickUI, onDone) {
     stopPoll();
     clearPauseWait();
-    const waitMs = Math.max(200, (sec || 3) * 1000);
+    restFrozenTime = au.currentTime || 0;
+    inRestGap = true;
+    restEndAt = performance.now() + waitMs;
+    restDoneFn = onDone;
     setPlayUI(true);
+    // Keep <audio> actively playing while muted so iOS Lock Screen NEVER revokes audio session!
+    au.muted = true;
+    au.loop = true;
+    if (au.paused) {
+      au.currentTime = 0;
+      au.play().catch(() => {});
+    }
     const started = performance.now();
-    const tickRest = ts => {
-      const rem = Math.max(1, Math.ceil((waitMs - (ts - started)) / 1000));
-      $('rew').textContent = `⏱ ${rem}초…`;
-      if (ts - started < waitMs && pauseTimer) pauseAnimId = requestAnimationFrame(tickRest);
+    const anim = ts => {
+      if (!inRestGap) return;
+      if (ts >= restEndAt) { finishRestGap(); return; }
+      if (onTickUI) onTickUI(ts - started, waitMs);
+      pauseAnimId = requestAnimationFrame(anim);
     };
-    pauseTimer = setTimeout(() => {
-      pauseTimer = null;
-      syncSceneSecUI();
-      if (highlightIdx >= 0) highlightActive(highlightIdx, -1, true);
-      playAudioSegment(startSec, endSec, baseRate);
-    }, waitMs);
-    pauseAnimId = requestAnimationFrame(tickRest);
+    pauseTimer = setTimeout(finishRestGap, waitMs);
+    pauseAnimId = requestAnimationFrame(anim);
+  }
+
+  function scheduleSceneRepeat(startSec, endSec, highlightIdx) {
+    const waitMs = Math.max(200, (sec || 3) * 1000);
+    beginRestGap(
+      waitMs,
+      (elapsed, total) => {
+        const rem = Math.max(1, Math.ceil((total - elapsed) / 1000));
+        $('rew').textContent = `⏱ ${rem}초…`;
+      },
+      () => {
+        if (highlightIdx >= 0) highlightActive(highlightIdx, -1, true);
+        playAudioSegment(startSec, endSec, baseRate);
+      }
+    );
   }
 
   function stopAllTimers() {
@@ -189,9 +238,15 @@
     held = false;
     sceneHeld = false;
     activeStepEnd = endSec;
+    syncNativeLoop();
     const spd = playbackRate != null ? playbackRate : baseRate;
     au.playbackRate = au.defaultPlaybackRate = spd;
     au.currentTime = Math.max(0, startSec);
+    if (!au.paused) {
+      setPlayUI(true);
+      startPoll();
+      return;
+    }
     au.play().then(() => {
       setPlayUI(true);
       startPoll();
@@ -422,10 +477,10 @@
   function handleStepComplete() {
     const st = drillSteps[stepIdx];
     const gapSetting = mode === 'shadow' ? shadowGap : blockGap;
-    au.pause();
-    stopPoll();
 
     if (gapSetting === 'auto') {
+      au.pause();
+      stopPoll();
       held = true;
       setPlayUI(false);
       renderDrillBanner(st, 'Auto stop · 따라 말한 뒤 ▶ 재생을 누르세요');
@@ -434,25 +489,26 @@
     }
 
     const waitMs = Math.max(200, (+gapSetting || 1.5) * 1000);
-    setPlayUI(true);
     renderDrillBanner(st, `따라 말해 보세요 (${gapSetting}초)`);
-    const started = performance.now();
-    const anim = ts => {
-      const pct = Math.min(100, ((ts - started) / waitMs) * 100);
-      $('dbFill').style.width = pct + '%';
-      if (pct < 100 && pauseTimer) pauseAnimId = requestAnimationFrame(anim);
-    };
-    pauseTimer = setTimeout(() => {
-      pauseTimer = null;
-      $('dbFill').style.width = '0%';
-      startDrillStep(stepIdx + 1, true);
-    }, waitMs);
-    pauseAnimId = requestAnimationFrame(anim);
+    beginRestGap(
+      waitMs,
+      (elapsed, total) => {
+        $('dbFill').style.width = Math.min(100, (elapsed / total) * 100) + '%';
+      },
+      () => {
+        startDrillStep(stepIdx + 1, true);
+      }
+    );
   }
 
-  // --- 30ms Audio Monitor ---
+  // --- 30ms Audio Monitor (+ iOS background ontimeupdate driver) ---
   function onAudioTick() {
-    if (!scene || au.paused) return;
+    if (!scene) return;
+    if (inRestGap) {
+      if (performance.now() >= restEndAt) finishRestGap();
+      return;
+    }
+    if (au.paused) return;
     const t = au.currentTime;
     updateSeekBar();
 
@@ -1262,9 +1318,14 @@
     if ('mediaSession' in navigator && scene) {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: `${scene.title} (${LANG_NAME[lang] || lang})`,
-        artist: '한 장면, 세 언어 · 리스닝 블록',
-        artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }]
+        artist: '리스닝 블록 · 3개국어 쉐도잉',
+        album: (lesson && lesson.movie) || '한 장면, 세 언어 · 리스닝 블록',
+        artwork: [
+          { src: new URL('icon-192.png', location.href).href, sizes: '192x192', type: 'image/png' },
+          { src: new URL('icon-512.png', location.href).href, sizes: '512x512', type: 'image/png' }
+        ]
       });
+      setupMediaSession();
     }
   }
 
@@ -1334,13 +1395,48 @@
     $('doneBtn').setAttribute('aria-pressed', String(next));
   };
 
+  function setupMediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    const safe = (action, fn) => { try { navigator.mediaSession.setActionHandler(action, fn); } catch {} };
+    safe('play', () => {
+      if (au.paused && !inRestGap) $('play').click();
+    });
+    safe('pause', () => {
+      if (!au.paused || inRestGap || pauseTimer) $('play').click();
+    });
+    safe('stop', () => {
+      stopAllTimers();
+      au.pause();
+      setPlayUI(false);
+    });
+    safe('previoustrack', () => { $('prevLn').click(); });
+    safe('nexttrack', () => { $('nextLn').click(); });
+    safe('seekbackward', () => { $('rew').click(); });
+    safe('seekforward', () => {
+      if (!scene || inRestGap) return;
+      if (mode === 'scene' && !singleBlockTarget && !sceneAuto) {
+        au.currentTime = Math.min(au.duration || 9999, au.currentTime + sec);
+      } else {
+        $('dbSkip').click();
+      }
+    });
+    safe('seekto', d => {
+      if (d && isFinite(d.seekTime) && !inRestGap && mode === 'scene') {
+        au.currentTime = d.seekTime;
+        updateSeekBar();
+      }
+    });
+  }
+  setupMediaSession();
+
   $('play').onclick = () => {
     if (!scene) return;
-    if (pauseTimer) { clearPauseWait(); setPlayUI(false); return; }
+    if (pauseTimer || inRestGap) { clearPauseWait(); au.pause(); setPlayUI(false); return; }
     if (held) { held = false; startDrillStep(stepIdx + 1, true); return; }
     if (!au.paused) { au.pause(); setPlayUI(false); return; }
     if (mode === 'scene' && !singleBlockTarget) {
       closeYouTube(false);
+      syncNativeLoop();
       if (sceneAuto && lines.length) {
         if (sceneHeld) {
           sceneHeld = false;
