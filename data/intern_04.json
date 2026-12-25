@@ -16,17 +16,17 @@
       "pr": "애플리컨츠 머스비 오버 식스티파이브 열저베이지,",
       "ko": "지원자는 만 65세 이상이어야 하며,",
       "tip": "must be → t 탈락 '머스비', years of age → '열저베이지'.",
-      "as": 0.052,
-      "ae": 3.113,
+      "as": 0.03,
+      "ae": 2.84,
       "blocks": [
         {
-          "as": 0.062,
-          "ae": 2.374,
+          "as": 0.03,
+          "ae": 2.057,
           "en": "Applicants must be over 65"
         },
         {
-          "as": 2.375,
-          "ae": 3.073,
+          "as": 2.017,
+          "ae": 2.84,
           "en": "years of age,"
         }
       ]
@@ -42,17 +42,17 @@
       "pr": "해브 올거나이제이셔널 스킬즈, 어 제뉴인 인트러스틴 이커머스,",
       "ko": "정리·조직 능력과 전자상거래에 대한 진정한 관심이 있어야 하고,",
       "tip": "interest in → '인트러스틴', genuine(진정한/진짜의).",
-      "as": 3.964,
-      "ae": 7.767,
+      "as": 3.11,
+      "ae": 6.936,
       "blocks": [
         {
-          "as": 3.974,
-          "ae": 5.653,
+          "as": 3.11,
+          "ae": 5.007,
           "en": "have organizational skills,"
         },
         {
-          "as": 5.729,
-          "ae": 7.727,
+          "as": 4.967,
+          "ae": 6.936,
           "en": "a genuine interest in e-commerce,"
         }
       ]
@@ -68,17 +68,17 @@
       "pr": "워레버 대리즈, 애너 롤업여 슬리브즈 애리툳.",
       "ko": "그게 뭔진 몰라도요, 그리고 팔을 걷어붙이고 일하는 태도를 갖춘 분.",
       "tip": "whatever that is → '워레버 대리즈', roll-up-your-sleeves attitude(발 벗고 나서는 적극적 태도).",
-      "as": 8.62,
-      "ae": 11.785,
+      "as": 7.206,
+      "ae": 10.239,
       "blocks": [
         {
-          "as": 8.63,
-          "ae": 9.736,
+          "as": 7.206,
+          "ae": 8.373,
           "en": "whatever that is,"
         },
         {
-          "as": 9.851,
-          "ae": 11.745,
+          "as": 8.333,
+          "ae": 10.239,
           "en": "and a roll-up-your-sleeves attitude."
         }
       ]
@@ -94,17 +94,17 @@
       "pr": "어바웃더핏 닷컴. 이즌댓 디 아웃핏 댓...",
       "ko": "AboutTheFit.com이라… 거기 그 회사 아니야?",
       "tip": "outfit은 '옷차림' 외에 구어에서 '회사/조직'이라는 뜻으로도 쓰입니다.",
-      "as": 12.628,
-      "ae": 15.676,
+      "as": 10.509,
+      "ae": 13.666,
       "blocks": [
         {
-          "as": 12.638,
-          "ae": 14.056,
+          "as": 10.509,
+          "ae": 12.097,
           "en": "AboutTheFit.com."
         },
         {
-          "as": 14.185,
-          "ae": 15.636,
+          "as": 12.056,
+          "ae": 13.666,
           "en": "Isn't that the outfit that..."
         }
       ]
@@ -120,22 +120,22 @@
       "pr": "예 예 예. 데이 벋 워너 도즈 올 팩토리진 레드훅.",
       "ko": "맞아 맞아. 레드훅에 있는 낡은 공장 하나를 사들였대요.",
       "tip": "one of those → '워너 도즈', factories in → '팩토리진'.",
-      "as": 16.54,
-      "ae": 21.4,
+      "as": 13.936,
+      "ae": 17.837,
       "blocks": [
         {
-          "as": 16.55,
-          "ae": 17.955,
+          "as": 13.936,
+          "ae": 15.453,
           "en": "Yeah, yeah, yeah."
         },
         {
-          "as": 18.776,
-          "ae": 19.918,
+          "as": 15.413,
+          "ae": 16.753,
           "en": "They bought one of those old"
         },
         {
-          "as": 19.92,
-          "ae": 21.36,
+          "as": 16.713,
+          "ae": 17.837,
           "en": "factories in Red Hook."
         }
       ]
@@ -153,28 +153,28 @@
       "tip": "clothes on → '클로존'(th는 거의 묵음), How that works, I have no idea(도대체 어떻게 하는지 감도 안 잡혀).",
       "blocks": [
         {
-          "as": 22.238,
-          "ae": 23.547,
+          "as": 18.107,
+          "ae": 19.334,
           "en": "My daughter says they sell"
         },
         {
-          "as": 23.548,
-          "ae": 24.841,
+          "as": 19.294,
+          "ae": 20.844,
           "en": "clothes on the Internet."
         },
         {
-          "as": 25.662,
-          "ae": 26.575,
+          "as": 20.804,
+          "ae": 21.854,
           "en": "How that works,"
         },
         {
-          "as": 26.664,
-          "ae": 27.764,
+          "as": 21.814,
+          "ae": 22.859,
           "en": "I have no idea."
         }
       ],
-      "as": 22.228,
-      "ae": 27.804
+      "as": 18.107,
+      "ae": 22.859
     },
     {
       "ep": "#37",
@@ -187,12 +187,12 @@
       "pr": "웰, 유 해프터 업로드 디 애플리케이션.",
       "ko": "음, 지원서를 업로드해야 하네.",
       "tip": "have to → '해프터(/ˈhæftə/)', the application → 모음 앞 the는 '디'.",
-      "as": 28.636,
-      "ae": 31.228,
+      "as": 23.129,
+      "ae": 25.452,
       "blocks": [
         {
-          "as": 28.646,
-          "ae": 31.188,
+          "as": 23.129,
+          "ae": 25.452,
           "en": "Well, you have to upload the application."
         }
       ]
@@ -208,17 +208,17 @@
       "pr": "댓 쿠비 챌린징. 리쓴터 디스.",
       "ko": "그거 꽤 만만치 않겠는데. 이거 들어 봐.",
       "tip": "could be → '쿠비', Listen to this → '리쓴터 디스'(상대 주의를 끌 때).",
-      "as": 32.092,
-      "ae": 35.637,
+      "as": 25.722,
+      "ae": 28.213,
       "blocks": [
         {
-          "as": 32.102,
-          "ae": 33.611,
+          "as": 25.722,
+          "ae": 27.219,
           "en": "That could be challenging."
         },
         {
-          "as": 34.432,
-          "ae": 35.597,
+          "as": 27.179,
+          "ae": 28.213,
           "en": "Listen to this."
         }
       ]
@@ -236,21 +236,21 @@
       "tip": "letters are → '레러절', Show us → '쇼어스', with a → '위더'.",
       "blocks": [
         {
-          "as": 36.494,
-          "ae": 38.602,
+          "as": 28.483,
+          "ae": 30.93,
           "en": "Cover letters are so old-fashioned.",
           "ipa": "/ˈkʌvər ˈletərz ər soʊ oʊldˈfæʃənd/",
           "pr": "커버 레러절 쏘 올드패션드.",
           "ko": "자기소개서는 너무 구식이에요."
         },
         {
-          "as": 39.423,
-          "ae": 41.929,
+          "as": 30.89,
+          "ae": 33.691,
           "en": "Show us who you are with a cover-letter video."
         }
       ],
-      "as": 36.484,
-      "ae": 41.969
+      "as": 28.483,
+      "ae": 33.691
     },
     {
       "ep": "#41",
@@ -265,30 +265,30 @@
       "tip": "Upload your → '업로졀', or an → '어런'. (※ #40은 #39와 동일 중복 편이라 생략했습니다.)",
       "blocks": [
         {
-          "as": 42.854,
-          "ae": 43.83,
+          "as": 33.961,
+          "ae": 35.238,
           "en": "Upload your video"
         },
         {
-          "as": 43.833,
-          "ae": 46.265,
+          "as": 35.198,
+          "ae": 37.978,
           "en": "to YouTube or Vimeo using .mov,"
         },
         {
-          "as": 46.268,
-          "ae": 46.629,
+          "as": 37.938,
+          "ae": 38.538,
           "en": ".avi,"
         },
         {
-          "as": 46.77,
-          "ae": 48.261,
+          "as": 38.498,
+          "ae": 40.302,
           "en": "or an .mpg file."
         }
       ],
-      "as": 42.844,
-      "ae": 48.301
+      "as": 33.961,
+      "ae": 40.302
     }
   ],
   "audio": "audio/intern_04.mp3",
-  "audioDuration": 49.1
+  "audioDuration": 40.54
 }

@@ -320,7 +320,7 @@
     }
     $('save').hidden = false;
     try {
-      const c = await caches.open('audio-hq96-v2');
+      const c = await caches.open('audio-kokoro-v1');
       const hits = await Promise.all(urls.map(u => c.match(u)));
       $('save').textContent = hits.every(Boolean) ? '저장 ✓' : '저장';
     } catch {
@@ -333,7 +333,7 @@
     if (!scene || !urls.length) return;
     $('save').textContent = '저장 중…';
     try {
-      const c = await caches.open('audio-hq96-v2');
+      const c = await caches.open('audio-kokoro-v1');
       await Promise.all(urls.map(u => c.add(u)));
       updateSaveBtn();
     } catch {

@@ -1,6 +1,6 @@
 // 앱 쉘·대본 JSON은 네트워크 우선(오프라인 시 캐시 폴백), 음성은 "저장"한 것만 캐시 + HTTP 206 Range 지원
-const SHELL = 'lb-shell-v30';
-const AUDIO_CACHE = 'audio-hq96-v2';
+const SHELL = 'lb-shell-v31';
+const AUDIO_CACHE = 'audio-kokoro-v1';
 const FILES = [
   './',
   'index.html',
@@ -25,7 +25,7 @@ self.addEventListener('activate', e => {
     caches.keys()
       .then(keys => Promise.all(
         keys
-          .filter(k => (k.startsWith('lb-shell-') && k !== SHELL) || k === 'audio' || (k.startsWith('audio-hq96-') && k !== AUDIO_CACHE))
+          .filter(k => (k.startsWith('lb-shell-') && k !== SHELL) || k === 'audio' || k.startsWith('audio-hq96-') || (k.startsWith('audio-kokoro-') && k !== AUDIO_CACHE))
           .map(k => caches.delete(k))
       ))
       .then(() => self.clients.claim())
