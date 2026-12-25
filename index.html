@@ -329,8 +329,18 @@ select.side{-webkit-appearance:none;appearance:none;text-align:center;text-align
         <button data-s="5">5초</button>
         <button data-s="10">10초</button>
       </div>
-      <button class="chip" id="sceneAuto" aria-pressed="false">Auto stop</button>
       <button class="chip" id="contBtnScene" aria-pressed="false" title="반복이 없을 때 다음 장면·다음 Part로 자동 연속 재생">연속듣기</button>
+    </div>
+    <div class="sub-bar" id="barSceneGap" hidden>
+      <span>간격</span>
+      <div class="seg" id="sceneGaps">
+        <button data-cg="off">없음</button>
+        <button data-cg="0.5">0.5초</button>
+        <button data-cg="1">1초</button>
+        <button data-cg="1.5">1.5초</button>
+        <button data-cg="3">3초</button>
+        <button data-cg="auto">Auto stop</button>
+      </div>
     </div>
 
     <!-- 완전 소리튠 리스닝 블록 모드 옵션 -->
@@ -343,6 +353,7 @@ select.side{-webkit-appearance:none;appearance:none;text-align:center;text-align
       <button class="chip" id="slowToggle" aria-pressed="true">0.75×→1×</button>
       <div class="seg" id="blockGaps">
         <button data-bg="0.5">0.5초</button>
+        <button data-bg="1">1초</button>
         <button data-bg="1.5">1.5초</button>
         <button data-bg="3">3초</button>
         <button data-bg="auto">Auto stop</button>
@@ -353,9 +364,10 @@ select.side{-webkit-appearance:none;appearance:none;text-align:center;text-align
     <div class="sub-bar" id="barShadow" hidden>
       <span>간격</span>
       <div class="seg" id="shadowGaps">
+        <button data-sg="0.5">0.5초</button>
         <button data-sg="1">1초</button>
+        <button data-sg="1.5">1.5초</button>
         <button data-sg="3">3초</button>
-        <button data-sg="5">5초</button>
         <button data-sg="auto">Auto stop</button>
       </div>
       <div class="seg" id="shadowReps">

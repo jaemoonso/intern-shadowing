@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-3개 국어(en/ja/zh) 오리지널 드라마 씬 JSON을 읽어 언어별·화자별 Edge Neural TTS MP3와
+3개 국어(en/ja/zh) 오리지널 드라마·브이로그 씬 JSON을 읽어 언어별·화자별 96kbps HQ Neural TTS MP3와
 0.001초 정밀 WordBoundary 소리블록을 생성합니다.
 
-음성 매핑:
-  - en: 남 en-US-AndrewNeural / 여 en-US-AvaNeural
+음성 매핑 (대화형 자연스러운 HQ 보이스):
+  - en: 남 en-US-GuyNeural    / 여 en-US-JennyNeural
   - ja: 남 ja-JP-KeitaNeural  / 여 ja-JP-NanamiNeural
-  - zh: 남 zh-CN-YunxiNeural  / 여 zh-CN-XiaoxiaoNeural
+  - zh: 남 zh-CN-YunyangNeural / 여 zh-CN-XiaoxiaoNeural
 """
 import argparse
 import asyncio
@@ -14,7 +14,16 @@ import json
 import re
 from pathlib import Path
 from typing import List, Dict, Any, Tuple
+import aiohttp
 import edge_tts
+
+# Upgrade Edge Neural TTS stream from 48kbps to 96kbps HQ (audio-24khz-96kbitrate-mono-mp3)
+_orig_ws_send_str = aiohttp.ClientWebSocketResponse.send_str
+async def _hq_ws_send_str(self, data: str, compress=None):
+    if "audio-24khz-48kbitrate-mono-mp3" in data:
+        data = data.replace("audio-24khz-48kbitrate-mono-mp3", "audio-24khz-96kbitrate-mono-mp3")
+    return await _orig_ws_send_str(self, data, compress=compress)
+aiohttp.ClientWebSocketResponse.send_str = _hq_ws_send_str
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -22,9 +31,14 @@ AUDIO_DIR = ROOT / "audio"
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
 VOICES = {
-    "en": {"m": "en-US-AndrewNeural", "f": "en-US-AvaNeural"},
-    "ja": {"m": "ja-JP-KeitaNeural",  "f": "ja-JP-NanamiNeural"},
-    "zh": {"m": "zh-CN-YunxiNeural",  "f": "zh-CN-XiaoxiaoNeural"},
+    "en": {"m": "en-US-GuyNeural",     "f": "en-US-JennyNeural"},
+    "ja": {"m": "ja-JP-KeitaNeural",   "f": "ja-JP-NanamiNeural"},
+    "zh": {"m": "zh-CN-YunyangNeural", "f": "zh-CN-XiaoxiaoNeural"},
+}
+VOICE_RATES = {
+    "en": "-4%",
+    "ja": "-3%",
+    "zh": "-4%",
 }
 
 SPLIT_WORDS_EN = {
@@ -62,13 +76,13 @@ def count_mp3_duration(buf: bytes) -> float:
     return frames * 576 / 24000.0
 
 
-async def synth_with_words(text: str, voice: str, sem: asyncio.Semaphore) -> Tuple[bytes, List[Dict[str, Any]], float]:
+async def synth_with_words(text: str, voice: str, rate: str, sem: asyncio.Semaphore) -> Tuple[bytes, List[Dict[str, Any]], float]:
     clean = text.replace("—", ", ").strip() or "Okay."
     last_err = None
     for attempt in range(4):
         try:
             async with sem:
-                comm = edge_tts.Communicate(clean, voice, boundary="WordBoundary")
+                comm = edge_tts.Communicate(clean, voice, rate=rate, boundary="WordBoundary")
                 audio = bytearray()
                 words = []
                 async for ch in comm.stream():
@@ -286,14 +300,17 @@ async def build_lang_track(scene_id: str, lang: str, lang_obj: Dict[str, Any], s
     async def synth_line(ln):
         g = "f" if str(ln.get("gender", "m")).lower().startswith("f") else "m"
         voice = VOICES[lang][g]
+        rate = VOICE_RATES.get(lang, "+0%")
         tx = ln.get("text") or ln.get("en") or ""
-        return await synth_with_words(tx, voice, sem)
+        return await synth_with_words(tx, voice, rate, sem)
 
     results = await asyncio.gather(*(synth_line(ln) for ln in lines))
 
     full_mp3 = bytearray()
     cur_offset = 0.0
     for ln, (raw, words, line_dur) in zip(lines, results):
+        old_blocks = ln.get("blocks") or []
+        old_ko_by_en = {(b.get("text") or b.get("en") or "").strip(): b.get("ko") for b in old_blocks if b.get("ko")}
         if words:
             sent_s = cur_offset + max(0.0, words[0]["s"] - 0.05)
             sent_e = cur_offset + min(line_dur, words[-1]["e"] + 0.12)
@@ -304,9 +321,16 @@ async def build_lang_track(scene_id: str, lang: str, lang_obj: Dict[str, Any], s
         ln["ae"] = round(sent_e, 3)
         tx = ln.get("text") or ln.get("en") or ""
         if lang == "en":
-            ln["blocks"] = make_blocks_en(tx, words, cur_offset, sent_s, sent_e)
+            new_blocks = make_blocks_en(tx, words, cur_offset, sent_s, sent_e)
         else:
-            ln["blocks"] = make_blocks_cjk(tx, words, cur_offset, sent_s, sent_e, lang)
+            new_blocks = make_blocks_cjk(tx, words, cur_offset, sent_s, sent_e, lang)
+        for idx_b, nb in enumerate(new_blocks):
+            b_txt = (nb.get("text") or nb.get("en") or "").strip()
+            if b_txt in old_ko_by_en:
+                nb["ko"] = old_ko_by_en[b_txt]
+            elif len(new_blocks) == len(old_blocks) and old_blocks[idx_b].get("ko"):
+                nb["ko"] = old_blocks[idx_b]["ko"]
+        ln["blocks"] = new_blocks
         full_mp3.extend(raw)
         cur_offset += line_dur
 

@@ -12,15 +12,25 @@ import json
 import re
 from pathlib import Path
 from typing import List, Dict, Any, Tuple
+import aiohttp
 import edge_tts
+
+# Upgrade Edge Neural TTS stream from 48kbps to 96kbps HQ (audio-24khz-96kbitrate-mono-mp3)
+_orig_ws_send_str = aiohttp.ClientWebSocketResponse.send_str
+async def _hq_ws_send_str(self, data: str, compress=None):
+    if "audio-24khz-48kbitrate-mono-mp3" in data:
+        data = data.replace("audio-24khz-48kbitrate-mono-mp3", "audio-24khz-96kbitrate-mono-mp3")
+    return await _orig_ws_send_str(self, data, compress=compress)
+aiohttp.ClientWebSocketResponse.send_str = _hq_ws_send_str
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 AUDIO_DIR = ROOT / "audio"
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
-VOICE_MALE = "en-US-AndrewNeural"
-VOICE_FEMALE = "en-US-AvaNeural"
+VOICE_MALE = "en-US-GuyNeural"
+VOICE_FEMALE = "en-US-JennyNeural"
+VOICE_RATE = "-4%"
 
 FEMALE_SPEAKERS = {
     "패티", "줄스", "여성", "케리아", "사만다", "피오나", "베키", "페이지",
@@ -93,7 +103,7 @@ async def synth_with_words(text: str, voice: str, sem: asyncio.Semaphore) -> Tup
     for attempt in range(4):
         try:
             async with sem:
-                comm = edge_tts.Communicate(clean_text, voice, boundary="WordBoundary")
+                comm = edge_tts.Communicate(clean_text, voice, rate=VOICE_RATE, boundary="WordBoundary")
                 audio = bytearray()
                 words = []
                 async for chunk in comm.stream():

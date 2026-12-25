@@ -46,12 +46,16 @@
   let loopMode = get('lb_loop', 'off'); // 'off' | 'all' | 'one'
   if (!['off', 'all', 'one'].includes(loopMode)) loopMode = 'off';
   let sec = +get('lb_sec', 3) || 3;
-  let sceneAuto = get('lb_sauto', 'off') === 'on';
+  let sceneGap = get('lb_cgap', get('lb_sauto', 'off') === 'on' ? 'auto' : 'off');
+  if (!['off', '0.5', '1', '1.5', '3', 'auto'].includes(sceneGap)) sceneGap = 'off';
+  let sceneAuto = sceneGap === 'auto';
   let contPlay = get('lb_cont', 'off') === 'on';
   let preset = get('lb_preset', 'std'); // 'std' | 'fast' | 'blk'
   let slowConfirm = get('lb_slow', 'on') === 'on';
   let blockGap = get('lb_bgap', '1.5');
-  let shadowGap = get('lb_sgap', '3');
+  if (!['0.5', '1', '1.5', '3', 'auto'].includes(blockGap)) blockGap = '1.5';
+  let shadowGap = get('lb_sgap', '1.5');
+  if (!['0.5', '1', '1.5', '3', 'auto'].includes(shadowGap)) shadowGap = '1.5';
   let shadowReps = +get('lb_sreps', 1) || 1;
   let baseRate = +get('lb_rate', '1') || 1;
 
@@ -142,7 +146,7 @@
   }
 
   function syncNativeLoop() {
-    au.loop = !inRestGap && mode === 'scene' && !singleBlockTarget && !sceneAuto && loopMode === 'all' && ab.length < 2;
+    au.loop = !inRestGap && mode === 'scene' && !singleBlockTarget && sceneGap === 'off' && loopMode === 'all' && ab.length < 2;
   }
 
   function startPoll() {
@@ -154,7 +158,13 @@
     if (pollId) { clearInterval(pollId); pollId = null; }
   }
 
-  const isSceneGapMode = () => mode === 'scene' && !sceneAuto && (loopMode === 'one' || ab.length === 2);
+  const isSceneGapMode = () => mode === 'scene' && sceneGap === 'off' && (loopMode === 'one' || ab.length === 2);
+
+  function sceneLineEndTarget(idx) {
+    if (sceneGap !== 'off' && lines[idx]) return lines[idx].ae;
+    if (ab.length === 2 && lines[ab[1]]) return lines[ab[1]].ae;
+    return au.duration || 9999;
+  }
 
   function syncSceneSecUI() {
     const gapMode = isSceneGapMode();
@@ -214,16 +224,59 @@
   }
 
   function scheduleSceneRepeat(startSec, endSec, highlightIdx) {
-    const waitMs = Math.max(200, (sec || 3) * 1000);
+    const gapSec = (sceneGap !== 'off' && sceneGap !== 'auto') ? (+sceneGap || 1) : (sec || 3);
+    const waitMs = Math.max(200, gapSec * 1000);
     beginRestGap(
       waitMs,
       (elapsed, total) => {
-        const rem = Math.max(1, Math.ceil((total - elapsed) / 1000));
-        $('rew').textContent = `⏱ ${rem}초…`;
+        const rem = ((total - elapsed) / 1000);
+        $('rew').textContent = rem < 1 ? `⏱ ${Math.max(0.1, rem).toFixed(1)}초…` : `⏱ ${Math.ceil(rem)}초…`;
       },
       () => {
         if (highlightIdx >= 0) highlightActive(highlightIdx, -1, true);
         playAudioSegment(startSec, endSec, baseRate);
+      }
+    );
+  }
+
+  function scheduleSceneNextGap(finishedIdx) {
+    const waitMs = Math.max(200, (+sceneGap || 1) * 1000);
+    beginRestGap(
+      waitMs,
+      (elapsed, total) => {
+        const rem = ((total - elapsed) / 1000);
+        $('rew').textContent = rem < 1 ? `⏱ ${Math.max(0.1, rem).toFixed(1)}초…` : `⏱ ${Math.ceil(rem)}초…`;
+      },
+      () => {
+        if (!lines.length) return;
+        if (loopMode === 'one' && ab.length < 2) {
+          const idx = Math.max(0, Math.min(lines.length - 1, finishedIdx));
+          highlightActive(idx, -1, true);
+          playAudioSegment(lines[idx].as, lines[idx].ae, baseRate);
+          return;
+        }
+        if (ab.length === 2) {
+          const nextIdx = (finishedIdx + 1 > ab[1] || finishedIdx < ab[0]) ? ab[0] : (finishedIdx + 1);
+          highlightActive(nextIdx, -1, true);
+          playAudioSegment(lines[nextIdx].as, lines[nextIdx].ae, baseRate);
+          return;
+        }
+        if (finishedIdx + 1 < lines.length) {
+          const nextIdx = finishedIdx + 1;
+          highlightActive(nextIdx, -1, true);
+          playAudioSegment(lines[nextIdx].as, lines[nextIdx].ae, baseRate);
+          return;
+        }
+        if (loopMode === 'all') {
+          highlightActive(0, -1, true);
+          playAudioSegment(lines[0].as, lines[0].ae, baseRate);
+        } else if (contPlay && advanceToNextLesson(1)) {
+          return;
+        } else {
+          au.pause();
+          setPlayUI(false);
+          put(`lb_pos_${scene.id}_${lang}`, 0);
+        }
       }
     );
   }
@@ -267,7 +320,7 @@
     }
     $('save').hidden = false;
     try {
-      const c = await caches.open('audio');
+      const c = await caches.open('audio-hq96-v2');
       const hits = await Promise.all(urls.map(u => c.match(u)));
       $('save').textContent = hits.every(Boolean) ? '저장 ✓' : '저장';
     } catch {
@@ -280,7 +333,7 @@
     if (!scene || !urls.length) return;
     $('save').textContent = '저장 중…';
     try {
-      const c = await caches.open('audio');
+      const c = await caches.open('audio-hq96-v2');
       await Promise.all(urls.map(u => c.add(u)));
       updateSaveBtn();
     } catch {
@@ -537,6 +590,16 @@
       return;
     }
 
+    // 'scene' mode: Timed sentence gap (0.5s / 1s / 1.5s / 3s pause between every sentence)
+    if (sceneGap !== 'off') {
+      if (now < 0) highlightActive(Math.max(0, findLineAt(t)), -1, false);
+      const curLn = lines[now];
+      if (curLn && t >= curLn.ae - 0.02) {
+        scheduleSceneNextGap(now);
+      }
+      return;
+    }
+
     // Standard 'scene' mode: 1-sentence repeat with rest gap (sec)
     if (loopMode === 'one' && ab.length < 2) {
       if (now < 0) highlightActive(Math.max(0, findLineAt(t)), -1, false);
@@ -609,6 +672,10 @@
     if (sceneAuto) {
       sceneHeld = true;
       setPlayUI(false);
+      return;
+    }
+    if (sceneGap !== 'off') {
+      scheduleSceneNextGap(Math.max(0, now >= 0 ? now : lines.length - 1));
       return;
     }
     if (ab.length === 2) {
@@ -1169,7 +1236,7 @@
         if (mode === 'scene') {
           renderDrillBanner(null);
           highlightActive(k, -1, false);
-          playAudioSegment(ln.as, sceneAuto ? ln.ae : (au.duration || 9999), baseRate);
+          playAudioSegment(ln.as, sceneLineEndTarget(k), baseRate);
         } else {
           drillSteps = buildDrillSteps(k);
           startDrillStep(0, true);
@@ -1189,7 +1256,7 @@
       singleBlockTarget = null;
       if (mode === 'scene') {
         highlightActive(ab[0], -1, true);
-        playAudioSegment(lines[ab[0]].as, sceneAuto ? lines[ab[0]].ae : lines[ab[1]].ae, baseRate);
+        playAudioSegment(lines[ab[0]].as, sceneLineEndTarget(ab[0]), baseRate);
       } else {
         drillSteps = buildDrillSteps(ab[0]);
         startDrillStep(0, true);
@@ -1243,10 +1310,12 @@
     $('blkb').setAttribute('aria-pressed', String(showBlks));
 
     $('barScene').hidden = mode !== 'scene';
+    if ($('barSceneGap')) $('barSceneGap').hidden = mode !== 'scene';
     $('barBlock').hidden = mode !== 'block';
     $('barShadow').hidden = mode !== 'shadow';
 
-    $('sceneAuto').setAttribute('aria-pressed', String(sceneAuto));
+    sceneAuto = sceneGap === 'auto';
+    document.querySelectorAll('[data-cg]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cg === sceneGap)));
     if ($('contBtn')) $('contBtn').setAttribute('aria-pressed', String(contPlay));
     if ($('contBtnScene')) $('contBtnScene').setAttribute('aria-pressed', String(contPlay));
     syncSceneSecUI();
@@ -1264,6 +1333,7 @@
     put('lb_blks', showBlks ? 'on' : 'off');
     put('lb_dict', showDict ? 'on' : 'off');
     put('lb_sauto', sceneAuto ? 'on' : 'off');
+    put('lb_cgap', sceneGap);
     put('lb_cont', contPlay ? 'on' : 'off');
     put('lb_preset', preset);
     put('lb_slow', slowConfirm ? 'on' : 'off');
@@ -1285,7 +1355,7 @@
       renderDrillBanner(null);
       highlightActive(startLn, -1, false);
       if (autoPlay && lines[startLn]) {
-        playAudioSegment(lines[startLn].as, sceneAuto ? lines[startLn].ae : (au.duration || 9999), baseRate);
+        playAudioSegment(lines[startLn].as, sceneLineEndTarget(startLn), baseRate);
       }
     } else {
       drillSteps = buildDrillSteps(startLn);
@@ -1489,13 +1559,18 @@
 
     if (autoStart) {
       if (mode === 'scene' && !singleBlockTarget) {
-        syncNativeLoop();
-        au.playbackRate = au.defaultPlaybackRate = baseRate;
-        au.currentTime = 0;
-        au.play().then(() => {
-          setPlayUI(true);
-          startPoll();
-        }).catch(() => {});
+        if (sceneGap !== 'off' && !sceneAuto && lines.length) {
+          highlightActive(0, -1, false);
+          playAudioSegment(lines[0].as, lines[0].ae, baseRate);
+        } else {
+          syncNativeLoop();
+          au.playbackRate = au.defaultPlaybackRate = baseRate;
+          au.currentTime = 0;
+          au.play().then(() => {
+            setPlayUI(true);
+            startPoll();
+          }).catch(() => {});
+        }
       } else {
         drillSteps = buildDrillSteps(0);
         startDrillStep(0, true);
@@ -1642,7 +1717,7 @@
         }
         return;
       }
-      if (loopMode === 'one' && ab.length < 2 && lines.length) {
+      if ((sceneGap !== 'off' || (loopMode === 'one' && ab.length < 2)) && lines.length) {
         const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
         highlightActive(curIdx, -1, true);
         const curLn = lines[curIdx];
@@ -1672,7 +1747,7 @@
     const target = Math.max(0, now <= 0 ? 0 : now - 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, sceneAuto ? lines[target].ae : (au.duration || 9999), baseRate);
+      playAudioSegment(lines[target].as, sceneLineEndTarget(target), baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -1686,7 +1761,7 @@
     const target = Math.min(lines.length - 1, now + 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, sceneAuto ? lines[target].ae : (au.duration || 9999), baseRate);
+      playAudioSegment(lines[target].as, sceneLineEndTarget(target), baseRate);
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -1696,12 +1771,12 @@
   $('rew').onclick = () => {
     if (!scene) return;
     if (mode !== 'scene' || singleBlockTarget) { startDrillStep(stepIdx, true); return; }
-    if ((sceneAuto || isSceneGapMode()) && lines.length) {
+    if ((sceneGap !== 'off' || isSceneGapMode()) && lines.length) {
       const idx = Math.max(0, now);
       highlightActive(idx, -1, true);
-      const endSec = (sceneAuto || (loopMode === 'one' && ab.length < 2))
+      const endSec = (sceneGap !== 'off' || (loopMode === 'one' && ab.length < 2))
         ? lines[idx].ae
-        : (ab.length === 2 ? lines[ab[1]].ae : (au.duration || 9999));
+        : sceneLineEndTarget(idx);
       playAudioSegment(lines[idx].as, endSec, baseRate);
       return;
     }
@@ -1751,7 +1826,7 @@
     if (mode === 'scene') {
       au.currentTime = t;
       highlightActive(idx, -1, true);
-      if (sceneAuto && lines[idx]) activeStepEnd = lines[idx].ae;
+      if (sceneGap !== 'off' && lines[idx]) activeStepEnd = lines[idx].ae;
     } else {
       drillSteps = buildDrillSteps(idx);
       startDrillStep(0, true);
@@ -1799,31 +1874,43 @@
   document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => pickSec(+b.dataset.s));
   pickSec(sec);
 
-  $('sceneAuto').onclick = () => {
-    sceneAuto = !sceneAuto;
+  document.querySelectorAll('[data-cg]').forEach(b => b.onclick = () => {
+    const nextGap = b.dataset.cg;
+    if (sceneGap === nextGap) return;
+    const wasWaiting = !!pauseTimer || inRestGap;
+    sceneGap = nextGap;
+    sceneAuto = sceneGap === 'auto';
     if (sceneAuto && contPlay) contPlay = false;
     sceneHeld = false;
-    if (sceneAuto && pauseTimer) {
+    if (wasWaiting) {
       clearPauseWait();
-      sceneHeld = true;
-      setPlayUI(false);
+      if (sceneAuto) {
+        au.pause();
+        sceneHeld = true;
+        setPlayUI(false);
+      } else if (lines.length && now >= 0) {
+        const nextIdx = Math.min(lines.length - 1, now + 1);
+        highlightActive(nextIdx, -1, true);
+        playAudioSegment(lines[nextIdx].as, sceneLineEndTarget(nextIdx), baseRate);
+      }
     }
     applyOpts();
     if (!au.paused && mode === 'scene' && !singleBlockTarget && now >= 0 && lines[now]) {
-      activeStepEnd = sceneAuto ? lines[now].ae : (au.duration || 9999);
+      activeStepEnd = sceneLineEndTarget(now);
     }
-  };
+  });
 
   function toggleContPlay() {
     contPlay = !contPlay;
     if (contPlay) {
-      // 연속듣기를 켜면 막힘 없이 다음 장면·다음 Part로 넘어가도록 반복/Auto stop 해제
+      // 연속듣기를 켜면 막힘 없이 다음 장면·다음 Part로 넘어가도록 반복/Auto stop 해제 (시간 간격 0.5~3초는 유지 가능!)
       if (loopMode !== 'off') {
         loopMode = 'off';
         renderLoopBtn();
       }
       if (ab.length) clearAB();
       if (sceneAuto) {
+        sceneGap = 'off';
         sceneAuto = false;
         sceneHeld = false;
         if (!au.paused && mode === 'scene' && !singleBlockTarget) {

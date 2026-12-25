@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/soundlab_02_en.mp3",
-      "audioDuration": 287.69,
+      "audioDuration": 324.34,
       "lines": [
         {
           "ep": "#01",
@@ -19,22 +19,22 @@
           "ipa": "/aɪm soʊkt tə ðə boʊn ænd ðə ˈkɑːnsərt ˈtɪkɪts ˈmʌstəv soʊld aʊt ɪn ten ˈsekəndz/",
           "pr": "암 쏙트 투 더 본, 앤 더 콘서트 티켓츠 머스텁 솔다웃 인 텐 세컨즈!",
           "tip": "'must have'는 '머스트 해브'가 아니라 h가 탈락하고 약화돼 '머스텁(must've)'으로 연음돼요.",
-          "as": 0.05,
-          "ae": 4.32,
+          "as": 0.052,
+          "ae": 4.597,
           "blocks": [
             {
-              "as": 0.06,
-              "ae": 1.267,
+              "as": 0.062,
+              "ae": 1.311,
               "en": "I'm soaked to the bone,"
             },
             {
-              "as": 1.271,
-              "ae": 2.756,
+              "as": 1.452,
+              "ae": 2.933,
               "en": "and the concert tickets must've"
             },
             {
-              "as": 2.757,
-              "ae": 4.28,
+              "as": 2.935,
+              "ae": 4.557,
               "en": "sold out in ten seconds!"
             }
           ]
@@ -48,27 +48,27 @@
           "ipa": "/oʊ noʊ aɪ ˈʃʊdəv ˈtekstɪdʒə tə ɡræb ən ʌmˈbrelə bɪˈfɔːr jə left ðɪs ˈmɔːrnɪŋ/",
           "pr": "오 노, 아이 슈덥 텍스티저 터 그랩 언 엄브렐러 비포 여 레프트 디스 모닝.",
           "tip": "'should have'는 '슈덥(should've)'으로 줄고 'texted you'는 '텍스티저'로 부드럽게 이어져요.",
-          "as": 4.634,
-          "ae": 8.666,
+          "as": 5.428,
+          "ae": 9.7,
           "blocks": [
             {
-              "as": 4.644,
-              "ae": 5.321,
+              "as": 5.438,
+              "ae": 5.984,
               "en": "Oh no,"
             },
             {
-              "as": 5.504,
-              "ae": 6.752,
+              "as": 6.138,
+              "ae": 7.606,
               "en": "I should've texted you to grab"
             },
             {
-              "as": 6.753,
-              "ae": 8.002,
+              "as": 7.608,
+              "ae": 9.018,
               "en": "an umbrella before you left"
             },
             {
-              "as": 8.003,
-              "ae": 8.627,
+              "as": 9.021,
+              "ae": 9.66,
               "en": "this morning."
             }
           ]
@@ -82,27 +82,27 @@
           "ipa": "/ɪts ɑːn mi aɪ ˈkʊdəv ˈiːzəli ɡræbd ɪt baɪ ðə dɔːr aɪ wəz dʒʌst ˈrʌʃɪŋ/",
           "pr": "잇츠 온 미, 아이 쿠덥 이절리 그랩딧 바이 더 도어, 아이 워즈 저스트 러싱.",
           "tip": "'could have'는 '쿠덥(could've)'으로 약화되고 'grabbed it'은 자음+모음 연음으로 '그랩딧'이 돼요.",
-          "as": 8.978,
-          "ae": 13.311,
+          "as": 10.564,
+          "ae": 14.914,
           "blocks": [
             {
-              "as": 8.988,
-              "ae": 9.728,
+              "as": 10.574,
+              "ae": 11.354,
               "en": "It's on me,"
             },
             {
-              "as": 9.811,
-              "ae": 11.159,
+              "as": 11.483,
+              "ae": 12.781,
               "en": "I could've easily grabbed it"
             },
             {
-              "as": 11.16,
-              "ae": 11.953,
+              "as": 12.783,
+              "ae": 13.516,
               "en": "by the door,"
             },
             {
-              "as": 12.073,
-              "ae": 13.271,
+              "as": 13.67,
+              "ae": 14.874,
               "en": "I was just rushing."
             }
           ]
@@ -116,22 +116,22 @@
           "ipa": "/soʊ ˈhaʊdʒə mɪs ðə ˈkɑːnsərt ˈtɪkɪts ðə saɪt ˈmaɪɾəv kræʃt raɪt ət nuːn hʌ/",
           "pr": "쏘 하우저 미스 더 콘서트 티켓츠? 더 싸잇 마이럽 크래시트 라잇 앳 눈, 허?",
           "tip": "'might have'는 t가 플랩T로 바뀌어 '마이럽(might've)'처럼 들리고 'how'd you'는 '하우저'가 돼요.",
-          "as": 13.61,
-          "ae": 18.155,
+          "as": 15.748,
+          "ae": 21.194,
           "blocks": [
             {
-              "as": 13.62,
-              "ae": 15.448,
+              "as": 15.758,
+              "ae": 17.931,
               "en": "So how'd you miss the concert tickets?"
             },
             {
-              "as": 15.73,
-              "ae": 17.091,
+              "as": 18.752,
+              "ae": 20.239,
               "en": "The site might've crashed right"
             },
             {
-              "as": 17.092,
-              "ae": 18.115,
+              "as": 20.242,
+              "ae": 21.154,
               "en": "at noon, huh?"
             }
           ]
@@ -145,22 +145,22 @@
           "ipa": "/aɪ ˈwʊdəv ˈɡɑːtən tuː siːts ət ˈtʃekaʊt ɪf maɪ ˈwaɪfaɪ ˈhædənt ˈfroʊzən ɑːn mi/",
           "pr": "아이 우덥 가튼 투 씻츠 앳 체카웃 이프 마이 와이파이 해든트 프로즌 온 미.",
           "tip": "'would have'는 '우덥(would've)'으로 줄어들며 가정법 과거완료의 핵심 리듬을 만들어 줘요.",
-          "as": 18.458,
-          "ae": 22.416,
+          "as": 22.036,
+          "ae": 25.852,
           "blocks": [
             {
-              "as": 18.468,
-              "ae": 19.839,
+              "as": 22.046,
+              "ae": 23.316,
               "en": "I would've gotten two seats"
             },
             {
-              "as": 19.84,
-              "ae": 21.239,
+              "as": 23.317,
+              "ae": 24.592,
               "en": "at checkout if my Wi-Fi"
             },
             {
-              "as": 21.24,
-              "ae": 22.375,
+              "as": 24.593,
+              "ae": 25.812,
               "en": "hadn't frozen on me."
             }
           ]
@@ -174,27 +174,27 @@
           "ipa": "/jə ˈʃʊdəv ˈtoʊld mi aɪ ˈkʊdəv traɪd ɑːn maɪ ˈlæptɑːp ət ði ɪɡˈzækt seɪm taɪm/",
           "pr": "여 슈덥 톨드 미! 아이 쿠덥 트라이드 온 마이 랩탑 앳 디 이그잭트 쎄임 타임.",
           "tip": "한 문장에 'should've(슈덥)'와 'could've(쿠덥)'가 나란히 나와 두 연음을 비교하며 연습하기 좋아요.",
-          "as": 22.706,
-          "ae": 26.889,
+          "as": 26.692,
+          "ae": 32.046,
           "blocks": [
             {
-              "as": 22.716,
-              "ae": 23.694,
+              "as": 26.702,
+              "ae": 28.055,
               "en": "You should've told me!"
             },
             {
-              "as": 23.976,
-              "ae": 24.712,
+              "as": 28.902,
+              "ae": 29.693,
               "en": "I could've tried"
             },
             {
-              "as": 24.713,
-              "ae": 25.512,
+              "as": 29.694,
+              "ae": 30.526,
               "en": "on my laptop"
             },
             {
-              "as": 25.513,
-              "ae": 26.849,
+              "as": 30.527,
+              "ae": 32.006,
               "en": "at the exact same time."
             }
           ]
@@ -208,17 +208,17 @@
           "ipa": "/aɪ θɔːt jə ˈmaɪɾəv bɪn ɪn ə ˈmiːtɪŋ ænd aɪ ˈɔːlmoʊst klɪkt ə feɪk lɪŋk/",
           "pr": "아이 쏫 여 마이럽 빈 인 어 미팅, 앤 아이 올모스트 클릭트 어 페이크 링크!",
           "tip": "'might've been'은 '마이럽 빈'처럼 플랩T로 가볍게 튕겨 주듯 발음하면 원어민 느낌이 살아요.",
-          "as": 27.194,
-          "ae": 31.002,
+          "as": 32.908,
+          "ae": 36.815,
           "blocks": [
             {
-              "as": 27.204,
-              "ae": 29.061,
+              "as": 32.918,
+              "ae": 34.74,
               "en": "I thought you might've been in a meeting,"
             },
             {
-              "as": 29.065,
-              "ae": 30.962,
+              "as": 34.907,
+              "ae": 36.775,
               "en": "and I almost clicked a fake link!"
             }
           ]
@@ -232,22 +232,22 @@
           "ipa": "/woʊ θæŋk ˈɡʊdnəs jə stɑːpt ɔːr jə ˈwʊdəv lɔːst ə tʌn əv ˈmʌni ɑːn ðæt/",
           "pr": "워, 땡크 굿니스 여 스탑트, 오어 여 우덥 로스트 어 터너브 머니 온 댓.",
           "tip": "'would've lost'는 '우덥 로스트'로, 'a ton of'는 자음 n과 of가 붙어 '어 터너브'로 연음돼요.",
-          "as": 31.298,
-          "ae": 35.456,
+          "as": 37.66,
+          "ae": 41.749,
           "blocks": [
             {
-              "as": 31.308,
-              "ae": 33.236,
+              "as": 37.67,
+              "ae": 39.492,
               "en": "Whoa, thank goodness you stopped,"
             },
             {
-              "as": 33.63,
-              "ae": 34.604,
+              "as": 39.607,
+              "ae": 40.769,
               "en": "or you would've lost a ton"
             },
             {
-              "as": 34.605,
-              "ae": 35.416,
+              "as": 40.771,
+              "ae": 41.709,
               "en": "of money on that."
             }
           ]
@@ -261,22 +261,22 @@
           "ipa": "/weɪt aɪ dʒʌst ɡɑːt ən əˈlɜːrt ðeɪ ˈmʌstəv ˈædɪd ən ˈekstrə ʃoʊ fər ˈsʌndeɪ naɪt/",
           "pr": "웨잇, 아이 저스트 가런 얼럿, 데이 머스텁 애디던 엑스트러 쇼 퍼 썬데이 나잇!",
           "tip": "'must've added'는 '머스텁 애딛'으로 v가 모음과 연음되고 'got an'은 플랩T로 '가런'이 돼요.",
-          "as": 35.762,
-          "ae": 40.707,
+          "as": 42.604,
+          "ae": 47.475,
           "blocks": [
             {
-              "as": 35.772,
-              "ae": 37.749,
+              "as": 42.614,
+              "ae": 44.449,
               "en": "Wait, I just got an alert,"
             },
             {
-              "as": 37.919,
-              "ae": 39.393,
+              "as": 44.564,
+              "ae": 45.954,
               "en": "they must've added an extra"
             },
             {
-              "as": 39.394,
-              "ae": 40.667,
+              "as": 45.956,
+              "ae": 47.435,
               "en": "show for Sunday night!"
             }
           ]
@@ -290,27 +290,27 @@
           "ipa": "/ˈɔːsəm aɪm ˈɡræbɪŋ maɪ ˈlæptɑːp raɪt naʊ soʊ ɡoʊ draɪ ɔːf bɪˈfɔːr ˈpriːseɪl ˈoʊpənz əˈɡen/",
           "pr": "어썸, 암 그래빙 마이 랩탑 라잇 나우, 쏘 고 드라옾 비포 프리세일 오픈즈 어겐!",
           "tip": "'dry off'는 두 모음이 부드럽게 이어지고 'opens again'은 z가 모음에 붙어 '오픈저겐'으로 들려요.",
-          "as": 41.018,
-          "ae": 46.088,
+          "as": 48.316,
+          "ae": 53.291,
           "blocks": [
             {
-              "as": 41.028,
-              "ae": 41.643,
+              "as": 48.326,
+              "ae": 48.859,
               "en": "Awesome,"
             },
             {
-              "as": 41.963,
-              "ae": 43.593,
+              "as": 49.026,
+              "ae": 50.669,
               "en": "I'm grabbing my laptop right now,"
             },
             {
-              "as": 43.763,
-              "ae": 44.499,
+              "as": 50.875,
+              "ae": 51.646,
               "en": "so go dry off"
             },
             {
-              "as": 44.5,
-              "ae": 46.048,
+              "as": 51.649,
+              "ae": 53.251,
               "en": "before presale opens again!"
             }
           ]
@@ -324,27 +324,27 @@
           "ipa": "/aɪl θroʊ ɑn ə ˈtaʊəl ənd bi raɪt bæk, aɪ ˈʃʊdəv seɪvd maɪ kɑrd ˈɪnfoʊ ˈɜrliər/",
           "pr": "아일 쓰로우 아너 타월 앤 비 라잇 백, 아이 슈러브 세이브드 마이 카딘포 얼리어!",
           "tip": "'throw on'(걸치다)과 'should've'의 약화 연음('슈러브')을 살려 자연스럽게 말해보세요.",
-          "as": 46.394,
-          "ae": 51.214,
+          "as": 54.148,
+          "ae": 58.537,
           "blocks": [
             {
-              "as": 46.404,
-              "ae": 47.83,
+              "as": 54.158,
+              "ae": 55.207,
               "en": "I'll throw on a towel"
             },
             {
-              "as": 47.833,
-              "ae": 48.719,
+              "as": 55.208,
+              "ae": 56.162,
               "en": "and be right back,"
             },
             {
-              "as": 48.952,
-              "ae": 50.187,
+              "as": 56.304,
+              "ae": 57.524,
               "en": "I should've saved my card"
             },
             {
-              "as": 50.188,
-              "ae": 51.174,
+              "as": 57.526,
+              "ae": 58.497,
               "en": "info earlier!"
             }
           ]
@@ -358,32 +358,32 @@
           "ipa": "/hoʊld ɑn, aɪ ˈʃʊdəv plʌɡd maɪ kəmˈpjutər ɪn læst naɪt bɪˈkəz ðə ˈbætəriz daʊn tə fɔr pərˈsɛnt/",
           "pr": "홀돈, 아이 슈러브 플러그드 마이 컴퓨터인 라스나잇 비커즈 더 배러리즈 다운터 포 퍼센트!",
           "tip": "'plug ~ in'(전원을 꽂다) 이어동사 어순과 'last night'의 t 탈락('라스나잇')이 핵심입니다.",
-          "as": 51.506,
-          "ae": 56.801,
+          "as": 59.38,
+          "ae": 64.498,
           "blocks": [
             {
-              "as": 51.516,
-              "ae": 52.368,
+              "as": 59.39,
+              "ae": 60.027,
               "en": "Hold on,"
             },
             {
-              "as": 52.739,
-              "ae": 53.974,
+              "as": 60.181,
+              "ae": 61.584,
               "en": "I should've plugged my computer"
             },
             {
-              "as": 53.975,
-              "ae": 54.748,
+              "as": 61.586,
+              "ae": 62.222,
               "en": "in last night"
             },
             {
-              "as": 54.752,
-              "ae": 55.862,
+              "as": 62.224,
+              "ae": 63.4,
               "en": "because the battery's down"
             },
             {
-              "as": 55.863,
-              "ae": 56.761,
+              "as": 63.403,
+              "ae": 64.458,
               "en": "to four percent!"
             }
           ]
@@ -397,27 +397,27 @@
           "ipa": "/jʊr ˈkɪdɪŋ mi, ju ˈkʊdəntəv muvd ðə ˈtʃɑrdʒər fɑr, ɪt ˈmʌstəv ˈfɔlən raɪt bɪˈhaɪnd ðə kaʊtʃ/",
           "pr": "유어 키링미, 유 쿠든터브 무브드 더 차저 파, 잇 머스터브 폴런 라잇 비하인드 더 카우치!",
           "tip": "'couldn't've'(~했을 리 없다)와 'must've'(~했음이 틀림없다)의 축약 연음 흐름을 연습하세요.",
-          "as": 57.098,
-          "ae": 62.706,
+          "as": 65.332,
+          "ae": 70.971,
           "blocks": [
             {
-              "as": 57.108,
-              "ae": 57.923,
+              "as": 65.342,
+              "ae": 66.265,
               "en": "You're kidding me,"
             },
             {
-              "as": 58.118,
-              "ae": 60.223,
+              "as": 66.407,
+              "ae": 68.479,
               "en": "you couldn't've moved the charger far,"
             },
             {
-              "as": 60.406,
-              "ae": 61.979,
+              "as": 68.659,
+              "ae": 70.088,
               "en": "it must've fallen right behind"
             },
             {
-              "as": 61.98,
-              "ae": 62.666,
+              "as": 70.09,
+              "ae": 70.931,
               "en": "the couch!"
             }
           ]
@@ -431,27 +431,27 @@
           "ipa": "/faʊnd ɪt! tɜrn ɑn jʊr foʊn ˈhɑtspɑt tu, ˈʌðərwaɪz ðə kəˈnɛkʃən kəd drɑp aʊt raɪt wɛn wi peɪ/",
           "pr": "파운딧! 터넌 유어 폰 핫스팟 투, 아더와이즈 더 커넥션 쿠드 드랍아웃 라잇 웬 위 페이.",
           "tip": "'drop out'(연결이 끊기다)과 'Found it'의 연음('파운딧'), 'otherwise' 연결을 익힙니다.",
-          "as": 63.002,
-          "ae": 68.684,
+          "as": 71.812,
+          "ae": 78.443,
           "blocks": [
             {
-              "as": 63.012,
-              "ae": 63.564,
+              "as": 71.822,
+              "ae": 72.654,
               "en": "Found it!"
             },
             {
-              "as": 63.847,
-              "ae": 65.59,
+              "as": 73.488,
+              "ae": 75.234,
               "en": "Turn on your phone hotspot too,"
             },
             {
-              "as": 65.834,
-              "ae": 67.57,
+              "as": 75.376,
+              "ae": 77.11,
               "en": "otherwise the connection could drop"
             },
             {
-              "as": 67.571,
-              "ae": 68.644,
+              "as": 77.113,
+              "ae": 78.403,
               "en": "out right when we pay."
             }
           ]
@@ -465,27 +465,27 @@
           "ipa": "/wʌn ˈmɪnɪt lɛft! ɪf aɪ ˈhædənt sɛt ðoʊz əˈlɜrts, wi ˈwʊdəv mɪst ðɪs nu deɪt kəmˈplitli/",
           "pr": "원 미닛 레프트! 이파이 해든트 셋 도우즈 얼러츠, 위 우러브 미스트 디스 뉴 데잇 컴플리틀리.",
           "tip": "가정법 과거완료 'hadn't ~ would've' 구문에서 'would've'를 '우러브'로 가볍게 축약하세요.",
-          "as": 68.978,
-          "ae": 74.46,
+          "as": 79.3,
+          "ae": 85.371,
           "blocks": [
             {
-              "as": 68.988,
-              "ae": 70.04,
+              "as": 79.31,
+              "ae": 80.481,
               "en": "One minute left!"
             },
             {
-              "as": 70.323,
-              "ae": 71.978,
+              "as": 81.301,
+              "ae": 82.983,
               "en": "If I hadn't set those alerts,"
             },
             {
-              "as": 72.148,
-              "ae": 73.384,
+              "as": 83.085,
+              "ae": 84.215,
               "en": "we would've missed this new"
             },
             {
-              "as": 73.385,
-              "ae": 74.42,
+              "as": 84.216,
+              "ae": 85.331,
               "en": "date completely."
             }
           ]
@@ -499,27 +499,27 @@
           "ipa": "/wi ˈkʊdəv bloʊn aʊr ʃɑt ˈtʃeɪsɪŋ ˈfrʌntˌroʊ flɔr sits, soʊ lɛts eɪm streɪt fər ðə ˈbælkəni ɪnˈstɛd/",
           "pr": "위 쿠러브 블로운 아워 샷 체이싱 프런트로우 플로어 시츠, 소우 레츠 에임 스트레이트 퍼 더 발커니 인스테드.",
           "tip": "'blow one's shot'(기회를 날리다)과 'aim for'(~을 노리다), 'could've' 리듬을 익히세요.",
-          "as": 74.762,
-          "ae": 80.157,
+          "as": 86.212,
+          "ae": 91.382,
           "blocks": [
             {
-              "as": 74.772,
-              "ae": 75.98,
+              "as": 86.222,
+              "ae": 87.524,
               "en": "We could've blown our shot"
             },
             {
-              "as": 75.981,
-              "ae": 77.662,
+              "as": 87.526,
+              "ae": 89.033,
               "en": "chasing front-row floor seats,"
             },
             {
-              "as": 77.945,
-              "ae": 78.843,
+              "as": 89.188,
+              "ae": 90.07,
               "en": "so let's aim straight"
             },
             {
-              "as": 78.844,
-              "ae": 80.117,
+              "as": 90.071,
+              "ae": 91.342,
               "en": "for the balcony instead."
             }
           ]
@@ -533,32 +533,32 @@
           "ipa": "/ɪts ˈoʊpən! weɪt, waɪ ɪz maɪ skrin stɪl ˈspɪnɪŋ? ʃʊd aɪ nɑt əv hɪt rɪˈfrɛʃ dʒʌst naʊ/",
           "pr": "이츠 오픈! 웨잇, 와이즈 마이 스크린 스틸 스피닝? 슈다이 나러브 힛 리프레쉬 저스트 나우?",
           "tip": "'should I not have'(~하지 말았어야 했나)의 의문문 어순과 'not have' 연음('나러브')에 주목하세요.",
-          "as": 80.45,
-          "ae": 86.795,
+          "as": 92.236,
+          "ae": 99.283,
           "blocks": [
             {
-              "as": 80.46,
-              "ae": 81.3,
+              "as": 92.246,
+              "ae": 93.052,
               "en": "It's open!"
             },
             {
-              "as": 81.583,
-              "ae": 82.125,
+              "as": 93.873,
+              "ae": 94.395,
               "en": "Wait,"
             },
             {
-              "as": 82.57,
-              "ae": 84.362,
+              "as": 94.563,
+              "ae": 96.349,
               "en": "why is my screen still spinning?"
             },
             {
-              "as": 84.645,
-              "ae": 85.581,
+              "as": 97.167,
+              "ae": 98.075,
               "en": "Should I not have hit"
             },
             {
-              "as": 85.582,
-              "ae": 86.755,
+              "as": 98.077,
+              "ae": 99.243,
               "en": "refresh just now?"
             }
           ]
@@ -572,22 +572,22 @@
           "ipa": "/doʊnt tʌtʃ ˈɛniθɪŋ, aɪm ɪn! ɡʊd θɪŋ aɪ klɪrd maɪ kæʃ ˈɜrliər, ɔr maɪ ˈbraʊzər ˈwʊdəv læɡd tu/",
           "pr": "돈 터치 애니씽, 아임인! 굿씽 아이 클리어드 마이 캐쉬 얼리어, 오어 마이 브라우저 우러브 래그드 투.",
           "tip": "'I'm in!'(접속 성공!)과 'Good thing ~'(~하길 잘했다), 'would've lagged'를 연습하세요.",
-          "as": 87.098,
-          "ae": 92.656,
+          "as": 100.132,
+          "ae": 106.802,
           "blocks": [
             {
-              "as": 87.108,
-              "ae": 88.698,
+              "as": 100.142,
+              "ae": 102.068,
               "en": "Don't touch anything, I'm in!"
             },
             {
-              "as": 88.981,
-              "ae": 90.785,
+              "as": 102.889,
+              "ae": 104.752,
               "en": "Good thing I cleared my cache earlier,"
             },
             {
-              "as": 90.981,
-              "ae": 92.615,
+              "as": 104.933,
+              "ae": 106.762,
               "en": "or my browser would've lagged too."
             }
           ]
@@ -601,27 +601,27 @@
           "ipa": "/oʊ weɪt, maɪ ˈwɑlɪt ɪz stɪl ɪn maɪ bæɡ baɪ ðə dɔr, aɪ ˈʃʊdəv pʊld ɪt aʊt ˈɜrliər/",
           "pr": "오 웨잇, 마이 월릿 이즈 스틸 인 마이 백 바이 더 도어, 아이 슈러브 풀디라우트 얼리어!",
           "tip": "'pulled it out'이 연속 연음되어 '풀디라우트'처럼 들리는 플랩 T 현상과 'should've'를 익힙니다.",
-          "as": 92.954,
-          "ae": 97.749,
+          "as": 107.644,
+          "ae": 112.658,
           "blocks": [
             {
-              "as": 92.964,
-              "ae": 93.638,
+              "as": 107.654,
+              "ae": 108.369,
               "en": "Oh wait,"
             },
             {
-              "as": 93.649,
-              "ae": 94.572,
+              "as": 108.484,
+              "ae": 109.471,
               "en": "my wallet is still"
             },
             {
-              "as": 94.573,
-              "ae": 95.929,
+              "as": 109.472,
+              "ae": 110.778,
               "en": "in my bag by the door,"
             },
             {
-              "as": 96.049,
-              "ae": 97.709,
+              "as": 110.971,
+              "ae": 112.618,
               "en": "I should've pulled it out earlier!"
             }
           ]
@@ -635,32 +635,32 @@
           "ipa": "/fərˈɡɛt ɪt, aɪm ˈpʊtɪŋ ɪt ɑn maɪ kɑrd raɪt naʊ, ɔr ðə ˈtaɪmər ˈwʊdəv rʌn aʊt ɑn ʌs/",
           "pr": "퍼게릿, 아임 푸링잇 온 마이 카드 라잇 나우, 오어 더 타이머 우러브 런아웃 어너스!",
           "tip": "'put it on my card'(내 카드로 결제하다)와 'run out on us'(시간 종료되다) 표현입니다.",
-          "as": 98.042,
-          "ae": 102.299,
+          "as": 113.5,
+          "ae": 118.149,
           "blocks": [
             {
-              "as": 98.052,
-              "ae": 98.667,
+              "as": 113.51,
+              "ae": 114.147,
               "en": "Forget it,"
             },
             {
-              "as": 98.912,
-              "ae": 99.373,
+              "as": 114.353,
+              "ae": 114.916,
               "en": "I'm putting it"
             },
             {
-              "as": 99.374,
-              "ae": 100.542,
+              "as": 114.919,
+              "ae": 116.035,
               "en": "on my card right now,"
             },
             {
-              "as": 100.599,
-              "ae": 101.548,
+              "as": 116.254,
+              "ae": 117.416,
               "en": "or the timer would've run"
             },
             {
-              "as": 101.549,
-              "ae": 102.259,
+              "as": 117.419,
+              "ae": 118.109,
               "en": "out on us!"
             }
           ]
@@ -674,27 +674,27 @@
           "ipa": "/weɪt, dɪd ɪt ˈæktʃuəli ɡoʊ θru? ˈdʒʌdʒɪŋ baɪ ði ˈimeɪl, wi ˈmʌstəv snæɡd ðə læst tu sits/",
           "pr": "웨잇, 디릿 액추얼리 고우 쓰루? 저징 바이 디 이메일, 위 머스터브 스내그드 더 라스트 투 시츠!",
           "tip": "'go through'(결제 승인되다)와 'snag'(재빨리 낚아채다), 'must've'('머스터브') 연음 조합입니다.",
-          "as": 102.602,
-          "ae": 108.972,
+          "as": 118.996,
+          "ae": 125.483,
           "blocks": [
             {
-              "as": 102.612,
-              "ae": 104.639,
+              "as": 119.006,
+              "ae": 121.049,
               "en": "Wait, did it actually go through?"
             },
             {
-              "as": 104.922,
-              "ae": 106.239,
+              "as": 121.87,
+              "ae": 123.109,
               "en": "Judging by the email,"
             },
             {
-              "as": 106.459,
-              "ae": 108.083,
+              "as": 123.146,
+              "ae": 124.588,
               "en": "we must've snagged the last"
             },
             {
-              "as": 108.084,
-              "ae": 108.932,
+              "as": 124.589,
+              "ae": 125.443,
               "en": "two seats!"
             }
           ]
@@ -708,27 +708,27 @@
           "ipa": "/fju, ɪf aɪ ˈhædənt dʒʌmpt ɪn, wi ˈwʊdəv bɪn stʌk ˈwɑtʃɪŋ ˈʃeɪki ˈkɑnsərt klɪps æt hoʊm ɔl ˈsʌndeɪ/",
           "pr": "휴, 이파이 해든트 점프틴, 위 우러브 빈 스턱 와칭 쉐이키 콘서트 클립스 앳 홈 올 선데이!",
           "tip": "'jump in'(뛰어들어 돕다)과 'be stuck -ing'(어쩔 수 없이 ~하다)로 안도감을 살립니다.",
-          "as": 109.274,
-          "ae": 114.506,
+          "as": 126.316,
+          "ae": 131.786,
           "blocks": [
             {
-              "as": 109.284,
-              "ae": 110.924,
+              "as": 126.326,
+              "ae": 128.005,
               "en": "Phew, if I hadn't jumped in,"
             },
             {
-              "as": 111.119,
-              "ae": 112.33,
+              "as": 128.172,
+              "ae": 129.529,
               "en": "we would've been stuck watching"
             },
             {
-              "as": 112.331,
-              "ae": 113.455,
+              "as": 129.531,
+              "ae": 130.695,
               "en": "shaky concert clips"
             },
             {
-              "as": 113.456,
-              "ae": 114.466,
+              "as": 130.696,
+              "ae": 131.746,
               "en": "at home all Sunday!"
             }
           ]
@@ -742,32 +742,32 @@
           "ipa": "/ˈsɪriəsli, θæŋk ju! ɪf aɪd bɪn ɑn maɪ oʊn, aɪ ˈmaɪtəv ˈpænɪkt ənd ˈɡɪvən ʌp ɑn ðə hoʊl θɪŋ/",
           "pr": "시리어슬리, 땡큐! 이파이드 빈 온 마이 오운, 아이 마이러브 패닉트 앤 기븐업 온 더 홀 씽.",
           "tip": "'on my own'(혼자 힘으로)과 'might've'의 플랩 T 약화('마이러브'), 'give up on'을 익힙니다.",
-          "as": 114.818,
-          "ae": 121.088,
+          "as": 132.652,
+          "ae": 139.061,
           "blocks": [
             {
-              "as": 114.828,
-              "ae": 116.518,
+              "as": 132.662,
+              "ae": 134.354,
               "en": "Seriously, thank you!"
             },
             {
-              "as": 116.8,
-              "ae": 118.118,
+              "as": 135.174,
+              "ae": 136.426,
               "en": "If I'd been on my own,"
             },
             {
-              "as": 118.325,
-              "ae": 119.404,
+              "as": 136.58,
+              "ae": 137.541,
               "en": "I might've panicked"
             },
             {
-              "as": 119.407,
-              "ae": 120.111,
+              "as": 137.542,
+              "ae": 138.036,
               "en": "and given up"
             },
             {
-              "as": 120.112,
-              "ae": 121.048,
+              "as": 138.037,
+              "ae": 139.021,
               "en": "on the whole thing."
             }
           ]
@@ -781,32 +781,32 @@
           "ipa": "/ˈɛniˌtaɪm! naʊ drɪŋk ðɪs hɑt ti bɪˈfɔr ju friz, ju ˈkʊdəv kɔt ə ˈnæsti koʊld ˈwɔkɪŋ ɪn ðə reɪn/",
           "pr": "애니타임! 나우 드링크 디스 핫 티 비포어 유 프리즈, 유 쿠러브 코러 내스티 콜드 워킹 인 더 레인.",
           "tip": "'Anytime'(천만에요)과 'catch a nasty cold'(독한 감기에 걸리다), 'caught a'('코러') 연음입니다.",
-          "as": 121.394,
-          "ae": 127.026,
+          "as": 139.9,
+          "ae": 146.687,
           "blocks": [
             {
-              "as": 121.404,
-              "ae": 122.081,
+              "as": 139.91,
+              "ae": 140.794,
               "en": "Anytime!"
             },
             {
-              "as": 122.364,
-              "ae": 123.437,
+              "as": 141.654,
+              "ae": 142.94,
               "en": "Now drink this hot tea"
             },
             {
-              "as": 123.438,
-              "ae": 123.775,
+              "as": 142.941,
+              "ae": 143.284,
               "en": "before you freeze,"
             },
             {
-              "as": 123.776,
-              "ae": 125.675,
+              "as": 143.287,
+              "ae": 145.271,
               "en": "you could've caught a nasty"
             },
             {
-              "as": 125.676,
-              "ae": 126.986,
+              "as": 145.272,
+              "ae": 146.647,
               "en": "cold walking in the rain."
             }
           ]
@@ -820,27 +820,27 @@
           "ipa": "/tru, ənd ɪf ju ˈhædənt snæpt mi ˈaʊt əv ɪt, aɪ ˈwʊdəv taɪpt maɪ ˈditeɪlz ˈɪntə ðæt ˈʃeɪdi saɪt/",
           "pr": "트루, 앤 이퓨 해든트 스냅트 미 아우러빗, 아이 우러브 타입트 마이 디테일즈 인투 댓 쉐이디 사잇!",
           "tip": "'snap ~ out of it'(정신 차리게 하다)과 'shady'(수상한), 'out of it'('아우러빗') 연음입니다.",
-          "as": 127.322,
-          "ae": 132.417,
+          "as": 147.556,
+          "ae": 153.091,
           "blocks": [
             {
-              "as": 127.332,
-              "ae": 129.028,
+              "as": 147.566,
+              "ae": 149.357,
               "en": "True, and if you hadn't snapped"
             },
             {
-              "as": 129.029,
-              "ae": 129.378,
+              "as": 149.358,
+              "ae": 149.812,
               "en": "me out of it,"
             },
             {
-              "as": 129.379,
-              "ae": 131.178,
+              "as": 149.814,
+              "ae": 151.648,
               "en": "I would've typed my details"
             },
             {
-              "as": 131.179,
-              "ae": 132.377,
+              "as": 151.65,
+              "ae": 153.051,
               "en": "into that shady site!"
             }
           ]
@@ -854,32 +854,32 @@
           "ipa": "/ˈɛniˌwʌn ˈkʊdəv ˈfɔlən fər ðæt ɪn ə rʌʃ. baɪ ðə weɪ, du ju θɪŋk ˈsʌndeɪ naɪts ˈɡʌnə steɪ draɪ/",
           "pr": "애니원 쿠러브 폴런 퍼 댓 이너 러쉬. 바이 더 웨이, 두유 띵크 선데이 나이츠 거너 스테이 드라이?",
           "tip": "'fall for'(~에 속아 넘어가다)와 'stay dry'(비가 안 오고 맑다), 'could've'('쿠러브')를 연습합니다.",
-          "as": 132.722,
-          "ae": 137.567,
+          "as": 153.94,
+          "ae": 160.193,
           "blocks": [
             {
-              "as": 132.732,
-              "ae": 133.803,
+              "as": 153.95,
+              "ae": 155.22,
               "en": "Anyone could've fallen"
             },
             {
-              "as": 133.804,
-              "ae": 134.722,
+              "as": 155.221,
+              "ae": 156.306,
               "en": "for that in a rush."
             },
             {
-              "as": 135.004,
-              "ae": 135.718,
+              "as": 157.152,
+              "ae": 157.857,
               "en": "By the way,"
             },
             {
-              "as": 135.729,
-              "ae": 136.703,
+              "as": 157.947,
+              "ae": 159.115,
               "en": "do you think Sunday night's"
             },
             {
-              "as": 136.704,
-              "ae": 137.527,
+              "as": 159.117,
+              "ae": 160.153,
               "en": "gonna stay dry?"
             }
           ]
@@ -893,32 +893,32 @@
           "ipa": "/ðə ˈfɔrkæst sɛz klɪr skaɪz ɔl deɪ, ənd lɛts ɡɛt ðɛr ˈɜrli soʊ ðə mɜrtʃ ˈɪzənt waɪpt aʊt əˈɡɛn/",
           "pr": "더 포캐스트 세즈 클리어 스카이즈 올 데이, 앤 레츠 겟 데어 얼리 소우 더 머치 이즌트 와입타웃 어겐.",
           "tip": "'merch'(공연 굿즈 줄임말)와 'be wiped out'(재고가 싹 동나다)의 연음 '와입타웃'이 포인트입니다.",
-          "as": 137.858,
-          "ae": 143.89,
+          "as": 161.044,
+          "ae": 166.592,
           "blocks": [
             {
-              "as": 137.868,
-              "ae": 139.864,
+              "as": 161.054,
+              "ae": 162.767,
               "en": "The forecast says clear skies"
             },
             {
-              "as": 139.865,
-              "ae": 140.47,
+              "as": 162.768,
+              "ae": 163.41,
               "en": "all day,"
             },
             {
-              "as": 140.603,
-              "ae": 141.889,
+              "as": 163.551,
+              "ae": 164.668,
               "en": "and let's get there early"
             },
             {
-              "as": 141.89,
-              "ae": 143.214,
+              "as": 164.669,
+              "ae": 165.8,
               "en": "so the merch isn't wiped"
             },
             {
-              "as": 143.215,
-              "ae": 143.85,
+              "as": 165.802,
+              "ae": 166.552,
               "en": "out again."
             }
           ]
@@ -932,27 +932,27 @@
           "ipa": "/dil, aɪl sɛt tu əˈlɑrmz fər ˈsʌndeɪ ənd wi kən ɡræb ə baɪt nɪr ðə ˈvɛnju bɪˈfɔr dɔrz ˈoʊpən/",
           "pr": "딜, 아일 셋 투 얼람즈 퍼 선데이 앤 위 컨 그래버 바잇 니어 더 베뉴 비포어 도어즈 오픈.",
           "tip": "'grab a bite'(간단히 요기하다)의 연음('그래버 바잇')과 'venue'(공연장) 단어를 꼭 챙기세요.",
-          "as": 144.194,
-          "ae": 149.476,
+          "as": 167.428,
+          "ae": 172.377,
           "blocks": [
             {
-              "as": 144.204,
-              "ae": 145.925,
+              "as": 167.438,
+              "ae": 168.942,
               "en": "Deal, I'll set two alarms"
             },
             {
-              "as": 145.926,
-              "ae": 147.412,
+              "as": 168.944,
+              "ae": 170.244,
               "en": "for Sunday and we can grab"
             },
             {
-              "as": 147.413,
-              "ae": 148.412,
+              "as": 170.246,
+              "ae": 171.253,
               "en": "a bite near the venue"
             },
             {
-              "as": 148.413,
-              "ae": 149.436,
+              "as": 171.255,
+              "ae": 172.337,
               "en": "before doors open."
             }
           ]
@@ -966,32 +966,32 @@
           "ipa": "/ˈæftər ɔl ðæt ˈkeɪɑs, aɪ ˈkʊdəntəv æskt fər ə ˈbɛtər ˈɛndɪŋ, ənd aɪ ˈsɪriəsli kænt weɪt fər ˈsʌndeɪ/",
           "pr": "애프터 올 댓 케이아스, 아이 쿠든터브 애스크트 퍼러 베러 엔딩, 앤 아이 시리어슬리 캔트 웨잇 퍼 선데이!",
           "tip": "'couldn't've asked for a better ~'(더 바랄 나위 없다) 관용구의 3단 축약을 익히세요.",
-          "as": 149.786,
-          "ae": 155.956,
+          "as": 173.236,
+          "ae": 179.357,
           "blocks": [
             {
-              "as": 149.796,
-              "ae": 151.214,
+              "as": 173.246,
+              "ae": 174.599,
               "en": "After all that chaos,"
             },
             {
-              "as": 151.22,
-              "ae": 152.342,
+              "as": 174.701,
+              "ae": 175.805,
               "en": "I couldn't've asked"
             },
             {
-              "as": 152.343,
-              "ae": 153.361,
+              "as": 175.806,
+              "ae": 176.865,
               "en": "for a better ending,"
             },
             {
-              "as": 153.581,
-              "ae": 155.154,
+              "as": 177.058,
+              "ae": 178.448,
               "en": "and I seriously can't wait"
             },
             {
-              "as": 155.155,
-              "ae": 155.916,
+              "as": 178.45,
+              "ae": 179.317,
               "en": "for Sunday!"
             }
           ]
@@ -1005,27 +1005,27 @@
           "ipa": "/ˈfʌni haʊ fərˈɡɛtɪŋ jʊr ʌmˈbrɛlə ˈmaɪtəv brɔt ʌs ɡʊd lʌk ˈæftər ɔl, soʊ ɡoʊ ɡɛt sʌm rɛst/",
           "pr": "퍼니 하우 포게링 유어 엄브렐라 마이러브 브로러스 굿 럭 애프터 올, 소우 고우 겟 썸 레스트!",
           "tip": "'might've'('마이러브') 연음과 'forgetting'의 플랩 T('포게링'), 'after all'로 마무리합니다.",
-          "as": 156.266,
-          "ae": 160.886,
+          "as": 180.196,
+          "ae": 185.041,
           "blocks": [
             {
-              "as": 156.276,
-              "ae": 157.772,
+              "as": 180.206,
+              "ae": 181.859,
               "en": "Funny how forgetting your umbrella"
             },
             {
-              "as": 157.773,
-              "ae": 158.922,
+              "as": 181.862,
+              "ae": 183.07,
               "en": "might've brought us good luck"
             },
             {
-              "as": 158.923,
-              "ae": 159.541,
+              "as": 183.073,
+              "ae": 183.668,
               "en": "after all,"
             },
             {
-              "as": 159.761,
-              "ae": 160.846,
+              "as": 183.771,
+              "ae": 185.001,
               "en": "so go get some rest!"
             }
           ]
@@ -1039,27 +1039,27 @@
           "ipa": "/weɪt bɪˈfɔr ju hɛd aʊt | ˈɡʊd ˈθɪŋ wi ˈtʃɛkt ðə ˈsiɾɪŋ tʃɑrt | ɔr wi ˈwʊɾəv ˈɛndɪd ʌp bɪˈhaɪnd ə ˈpɪlɚ/",
           "pr": "웨잇 비포어 유 헤드 아웃, 굿 띵 위 첵트 더 시링 찰트, 오어 위 우러브 엔디드 업 비하인드 어 필러!",
           "tip": "would've ended up이 우러브 엔디드 업으로 연음되고 seating은 플랩T로 시링처럼 부드럽게 발음돼요.",
-          "as": 161.186,
-          "ae": 167.206,
+          "as": 185.908,
+          "ae": 191.846,
           "blocks": [
             {
-              "as": 161.196,
-              "ae": 162.748,
+              "as": 185.918,
+              "ae": 187.61,
               "en": "Wait, before you head out,"
             },
             {
-              "as": 163.006,
-              "ae": 164.761,
+              "as": 187.738,
+              "ae": 189.589,
               "en": "good thing we checked the seating chart,"
             },
             {
-              "as": 165.031,
-              "ae": 166.179,
+              "as": 189.743,
+              "ae": 190.756,
               "en": "or we would've ended up"
             },
             {
-              "as": 166.18,
-              "ae": 167.166,
+              "as": 190.757,
+              "ae": 191.806,
               "en": "behind a pillar!"
             }
           ]
@@ -1073,27 +1073,27 @@
           "ipa": "/aɪ ˈæktʃəli zumd ˈɪn ɑn ðə mæp waɪl ðə ˈtʃɛkaʊt peɪdʒ wəz ˈloʊɾɪŋ | ˈʌðɚwaɪz aɪ ˈkʊɾəv klɪkt ðə wɝst roʊ/",
           "pr": "아이 액철리 줌드 인 온 더 맵 와일 더 체카웃 페이지 워즈 로링, 어더와이즈 아이 쿠러브 클릭트 더 월스트 로우.",
           "tip": "actually는 3음절 액철리로 줄고, could've clicked는 쿠러브 클릭트로 가볍게 이어서 발음해요.",
-          "as": 167.498,
-          "ae": 173.055,
+          "as": 192.676,
+          "ae": 198.367,
           "blocks": [
             {
-              "as": 167.508,
-              "ae": 168.504,
+              "as": 192.686,
+              "ae": 193.74,
               "en": "I actually zoomed"
             },
             {
-              "as": 168.505,
-              "ae": 169.154,
+              "as": 193.743,
+              "ae": 194.431,
               "en": "in on the map"
             },
             {
-              "as": 169.155,
-              "ae": 170.748,
+              "as": 194.433,
+              "ae": 196.057,
               "en": "while the checkout page was loading,"
             },
             {
-              "as": 170.968,
-              "ae": 173.016,
+              "as": 196.225,
+              "ae": 198.327,
               "en": "otherwise I could've clicked the worst row."
             }
           ]
@@ -1107,32 +1107,32 @@
           "ipa": "/oʊ weɪt | ðə ˈsʌbweɪ æp sɛz ði ˈɛf treɪn hæz ˈwikɛnd wɝk | soʊ wi ˈʃʊɾəv tʃɛkt ðə raʊt ˈɝliɚ tu/",
           "pr": "오우 웨잇, 더 서브웨이 앱 세즈 디 에프 트레인 해즈 위켄드 월크, 소우 위 슈러브 첵트 더 라웃 얼리어 투!",
           "tip": "says는 [세즈]로 발음하고, should've checked는 슈러브 첵트로 d와 t가 약해지며 매끄럽게 연결돼요.",
-          "as": 173.354,
-          "ae": 179.511,
+          "as": 199.228,
+          "ae": 205.257,
           "blocks": [
             {
-              "as": 173.364,
-              "ae": 174.004,
+              "as": 199.238,
+              "ae": 199.901,
               "en": "Oh wait,"
             },
             {
-              "as": 174.186,
-              "ae": 175.672,
+              "as": 199.977,
+              "ae": 201.354,
               "en": "the subway app says the F"
             },
             {
-              "as": 175.673,
-              "ae": 176.966,
+              "as": 201.356,
+              "ae": 202.753,
               "en": "train has weekend work,"
             },
             {
-              "as": 177.224,
-              "ae": 178.621,
+              "as": 202.907,
+              "ae": 204.245,
               "en": "so we should've checked the route"
             },
             {
-              "as": 178.625,
-              "ae": 179.471,
+              "as": 204.246,
+              "ae": 205.217,
               "en": "earlier too!"
             }
           ]
@@ -1146,32 +1146,32 @@
           "ipa": "/noʊ ˈweɪ | aɪ ˈwʊɾəv hɑpt ˈraɪt ɑn æt maɪ ˈjuʒəl ˈbrʊklɪn stɑp wɪˈðaʊt ˈivən ˈɡlænsɪŋ æt ðə ˈsɝvɪs əˈlɝts/",
           "pr": "노우 웨이, 아이 우러브 합트 라잇 온 앳 마이 유주얼 브루클린 스탑 위다웃 이븐 글랜싱 앳 더 설비스 얼러츠.",
           "tip": "hopped right on은 합트 라잇 온으로 연음되고, usual은 [유주얼]처럼 ʒ 발음을 부드럽게 굴려줘요.",
-          "as": 179.81,
-          "ae": 185.405,
+          "as": 206.092,
+          "ae": 211.809,
           "blocks": [
             {
-              "as": 179.82,
-              "ae": 180.535,
+              "as": 206.102,
+              "ae": 206.752,
               "en": "No way,"
             },
             {
-              "as": 180.692,
-              "ae": 181.553,
+              "as": 206.893,
+              "ae": 207.82,
               "en": "I would've hopped right"
             },
             {
-              "as": 181.554,
-              "ae": 182.753,
+              "as": 207.823,
+              "ae": 209.201,
               "en": "on at my usual Brooklyn"
             },
             {
-              "as": 182.754,
-              "ae": 184.228,
+              "as": 209.203,
+              "ae": 210.549,
               "en": "stop without even glancing"
             },
             {
-              "as": 184.229,
-              "ae": 185.365,
+              "as": 210.55,
+              "ae": 211.769,
               "en": "at the service alerts."
             }
           ]
@@ -1185,32 +1185,32 @@
           "ipa": "/ˈæktʃəli | naʊ ðət ði əˈdrɛnəlɪnz ˈfeɪɾɪŋ | aɪ ˈriəlaɪzd aɪ skɪpt ˈdɪnɚ ænd kʊd ˈizəli ˈpɑlɪʃ ɔf ə hoʊl ˈpitsə/",
           "pr": "액철리, 나우 댓 디 어드레널린즈 페이링, 아이 리얼라이즈드 아이 스킵트 디너 앤 쿷 이절리 폴리시 오프 어 호울 피자.",
           "tip": "polish off(뚝딱 해치우다)는 [폴리시 오프]로 이어 발음하고, fading의 d는 플랩 사운드처럼 가볍게 지나가요.",
-          "as": 185.714,
-          "ae": 192.834,
+          "as": 212.644,
+          "ae": 219.064,
           "blocks": [
             {
-              "as": 185.724,
-              "ae": 186.453,
+              "as": 212.654,
+              "ae": 213.369,
               "en": "Actually,"
             },
             {
-              "as": 186.471,
-              "ae": 188.139,
+              "as": 213.432,
+              "ae": 215.075,
               "en": "now that the adrenaline's fading,"
             },
             {
-              "as": 188.509,
-              "ae": 190.128,
+              "as": 215.216,
+              "ae": 216.736,
               "en": "I realized I skipped dinner"
             },
             {
-              "as": 190.146,
-              "ae": 191.82,
+              "as": 216.738,
+              "ae": 218.025,
               "en": "and could easily polish off"
             },
             {
-              "as": 191.821,
-              "ae": 192.794,
+              "as": 218.027,
+              "ae": 219.024,
               "en": "a whole pizza."
             }
           ]
@@ -1224,32 +1224,32 @@
           "ipa": "/seɪm ˈhɪr | ɪf aɪd ˈnoʊn wid bi ˈfaɪɾɪŋ ə ˈtɪkɪt ˈtaɪmɚ ɔl naɪt | aɪ ˈwʊɾəv ɡræbd ˈteɪkaʊt ɑn maɪ weɪ/",
           "pr": "세임 히어, 이프 아읻 노운 윋 비 파이링 어 티킷 타이머 올 나잇, 아이 우러브 그랩드 테이카웃 온 마이 웨이.",
           "tip": "I'd known(아읻 노운)과 we'd be(윋 비)의 'd 축약 발음을 짧게 처리하고 takeout은 강세를 앞에 둬요.",
-          "as": 193.13,
-          "ae": 198.512,
+          "as": 219.916,
+          "ae": 225.294,
           "blocks": [
             {
-              "as": 193.14,
-              "ae": 193.855,
+              "as": 219.926,
+              "ae": 220.589,
               "en": "Same here"
             },
             {
-              "as": 194.0,
-              "ae": 195.198,
+              "as": 220.691,
+              "ae": 221.983,
               "en": "if I'd known we'd be fighting"
             },
             {
-              "as": 195.199,
-              "ae": 196.505,
+              "as": 221.986,
+              "ae": 223.271,
               "en": "a ticket timer all night,"
             },
             {
-              "as": 196.812,
-              "ae": 197.861,
+              "as": 223.439,
+              "ae": 224.548,
               "en": "I would've grabbed takeout"
             },
             {
-              "as": 197.862,
-              "ae": 198.472,
+              "as": 224.551,
+              "ae": 225.254,
               "en": "on my way."
             }
           ]
@@ -1263,37 +1263,37 @@
           "ipa": "/ˈwɑnə wɔk daʊn tə ðæt ˈleɪtnaɪt ˈnudəl spɑt ɑn ðə ˈkɔrnɚ | ˈɝliɚ ðə laɪn ˈwʊɾəv bɪn weɪ aʊt ðə dɔr/",
           "pr": "워너 웍 다운 터 댓 레잇나잇 누들 스팟 온 더 코너? 얼리어 더 라인 우러브 빈 웨이 아웃 더 도어.",
           "tip": "Wanna(워너)로 자연스럽게 시작하고, way out the door는 강세를 way와 door에 실어 과장감을 줘요.",
-          "as": 198.818,
-          "ae": 204.375,
+          "as": 226.156,
+          "ae": 232.669,
           "blocks": [
             {
-              "as": 198.828,
-              "ae": 199.636,
+              "as": 226.166,
+              "ae": 227.032,
               "en": "Wanna walk down"
             },
             {
-              "as": 199.637,
-              "ae": 200.961,
+              "as": 227.034,
+              "ae": 228.386,
               "en": "to that late-night noodle spot"
             },
             {
-              "as": 200.962,
-              "ae": 201.655,
+              "as": 228.388,
+              "ae": 229.134,
               "en": "on the corner?"
             },
             {
-              "as": 201.938,
-              "ae": 202.563,
+              "as": 229.954,
+              "ae": 230.607,
               "en": "Earlier,"
             },
             {
-              "as": 202.588,
-              "ae": 203.599,
+              "as": 230.683,
+              "ae": 231.813,
               "en": "the line would've been way"
             },
             {
-              "as": 203.6,
-              "ae": 204.335,
+              "as": 231.814,
+              "ae": 232.629,
               "en": "out the door."
             }
           ]
@@ -1307,32 +1307,32 @@
           "ipa": "/oʊ aɪm ˈɪn | rɪˈmɛmbɚ wi ˈɔlmoʊst wɔkt ˈpæst ɪt læst mʌnθ | ænd ðə brɔθ ˈtoʊɾəli blu əs əˈweɪ/",
           "pr": "오우, 아임 인! 리멤버 위 올모스트 웍트 패스트 잇 라스트 먼쓰, 앤 더 브로쓰 토럴리 블루 어스 어웨이?",
           "tip": "walked past it은 [웍트 패스트 잇]으로 연음되고, blew us away는 [블루 어스 어웨이]로 리듬감 있게 붙어요.",
-          "as": 204.674,
-          "ae": 210.269,
+          "as": 233.5,
+          "ae": 240.222,
           "blocks": [
             {
-              "as": 204.684,
-              "ae": 205.699,
+              "as": 233.51,
+              "ae": 234.772,
               "en": "Oh, I'm in!"
             },
             {
-              "as": 205.981,
-              "ae": 207.605,
+              "as": 235.606,
+              "ae": 237.405,
               "en": "Remember we almost walked past"
             },
             {
-              "as": 207.606,
-              "ae": 208.336,
+              "as": 237.408,
+              "ae": 238.12,
               "en": "it last month,"
             },
             {
-              "as": 208.494,
-              "ae": 209.667,
+              "as": 238.249,
+              "ae": 239.535,
               "en": "and the broth totally blew"
             },
             {
-              "as": 209.668,
-              "ae": 210.229,
+              "as": 239.536,
+              "ae": 240.182,
               "en": "us away?"
             }
           ]
@@ -1346,32 +1346,32 @@
           "ipa": "/ˈtoʊɾəli | wi ˈwʊɾəv mɪst ˈaʊt ɑn ə rɪəl ˈneɪbɚhʊd dʒɛm ɪf wid dʒʌdʒd ə ˈbʊk baɪ ɪts ˈkʌvɚ ðæt naɪt/",
           "pr": "토럴리, 위 우러브 미스트 아웃 온 어 리얼 네이버후드 젬 이프 윋 저즈드 어 북 바이 이츠 커버 댓 나잇.",
           "tip": "missed out on은 [미스트 아웃 온]으로 이어지고, judge a book by its cover 관용구는 리듬을 타서 말해요.",
-          "as": 210.578,
-          "ae": 216.123,
+          "as": 241.084,
+          "ae": 246.541,
           "blocks": [
             {
-              "as": 210.588,
-              "ae": 211.228,
+              "as": 241.094,
+              "ae": 241.705,
               "en": "Totally,"
             },
             {
-              "as": 211.273,
-              "ae": 212.234,
+              "as": 241.82,
+              "ae": 242.715,
               "en": "we would've missed out"
             },
             {
-              "as": 212.235,
-              "ae": 213.77,
+              "as": 242.717,
+              "ae": 244.005,
               "en": "on a real neighborhood gem"
             },
             {
-              "as": 213.774,
-              "ae": 214.846,
+              "as": 244.006,
+              "ae": 245.111,
               "en": "if we'd judged a book"
             },
             {
-              "as": 214.847,
-              "ae": 216.083,
+              "as": 245.113,
+              "ae": 246.501,
               "en": "by its cover that night."
             }
           ]
@@ -1385,32 +1385,32 @@
           "ipa": "/dʒʌst ˈɡræb ə draɪ ˈhʊɾi bɪˈfɔr wi hɛd aʊt | ju ˈʃʊdntəv lɛft jʊr soʊkt ˈdʒækɪt ˈsɪɾɪŋ baɪ ðə ˈdræfti dɔr ˈɛniweɪ/",
           "pr": "저스트 그랩 어 드라이 후리 비포어 위 헤드 아웃, 유 슈든터브 레프트 유어 소우크트 재킷 시링 바이 더 드래프티 도어 애니웨이.",
           "tip": "shouldn't've는 [슈든터브]로 축약해 한 단어처럼 발음하고, hoodie와 sitting의 d/tt는 플랩T로 넘겨요.",
-          "as": 216.434,
-          "ae": 222.391,
+          "as": 247.372,
+          "ae": 253.349,
           "blocks": [
             {
-              "as": 216.444,
-              "ae": 217.552,
+              "as": 247.382,
+              "ae": 248.567,
               "en": "Just grab a dry hoodie"
             },
             {
-              "as": 217.553,
-              "ae": 218.546,
+              "as": 248.569,
+              "ae": 249.555,
               "en": "before we head out"
             },
             {
-              "as": 218.779,
-              "ae": 220.177,
+              "as": 249.749,
+              "ae": 251.067,
               "en": "you shouldn't've left your soaked"
             },
             {
-              "as": 220.178,
-              "ae": 221.552,
+              "as": 251.069,
+              "ae": 252.532,
               "en": "jacket sitting by the drafty"
             },
             {
-              "as": 221.553,
-              "ae": 222.351,
+              "as": 252.533,
+              "ae": 253.309,
               "en": "door anyway."
             }
           ]
@@ -1424,27 +1424,27 @@
           "ipa": "/ˈwɔkɪŋ hɪr naʊ | ɪts ˈkreɪzi haʊ wʌn ˈtaɪni ˈhɪkʌp ˈkʊɾəv dɪˈreɪld ðə hoʊl naɪt | jɛt ˈɛvriθɪŋ ˈsʌmhaʊ klɪkt ˈɪntə pleɪs/",
           "pr": "워킹 히어 나우, 이츠 크레이지 하우 원 타이니 히컵 쿠러브 디레일드 더 호울 나잇, 옛 에브리띵 섬하우 클릭트 인투 플레이스.",
           "tip": "hiccup(작은 차질)과 click into place(딱 맞아떨어지다)는 원어민이 상황 반전을 말할 때 자주 쓰는 표현이에요.",
-          "as": 222.698,
-          "ae": 230.018,
+          "as": 254.212,
+          "ae": 261.387,
           "blocks": [
             {
-              "as": 222.708,
-              "ae": 223.793,
+              "as": 254.222,
+              "ae": 255.354,
               "en": "Walking here now,"
             },
             {
-              "as": 223.818,
-              "ae": 225.291,
+              "as": 255.495,
+              "ae": 256.95,
               "en": "it's crazy how one tiny"
             },
             {
-              "as": 225.292,
-              "ae": 227.235,
+              "as": 256.952,
+              "ae": 258.908,
               "en": "hiccup could've derailed the whole night,"
             },
             {
-              "as": 227.555,
-              "ae": 229.978,
+              "as": 259.037,
+              "ae": 261.347,
               "en": "yet everything somehow clicked into place."
             }
           ]
@@ -1458,22 +1458,22 @@
           "ipa": "/jæ | ɪf aɪ ˈhædnt swʌŋ baɪ wɪð jʊr ˈtʃɑrdʒɚ | ju ˈwʊɾəv ˈrɛsəld wɪð ðæt ˈɡlɪtʃi ˈtʃɛkaʊt ɔl əˈloʊn/",
           "pr": "얘, 이프 아이 해든트 스웡 바이 윋 유어 찰저, 유 우러브 레설드 윋 댓 글리치 체카웃 올 얼로운.",
           "tip": "wrestled는 묵음 w와 t가 빠져 [레설드]로 발음하고, swung by(잠깐 들르다)는 하나로 붙여 읽어요.",
-          "as": 230.33,
-          "ae": 235.325,
+          "as": 262.228,
+          "ae": 267.58,
           "blocks": [
             {
-              "as": 230.34,
-              "ae": 232.036,
+              "as": 262.238,
+              "ae": 264.035,
               "en": "Yeah, if I hadn't swung by with your charger,"
             },
             {
-              "as": 232.037,
-              "ae": 233.423,
+              "as": 264.037,
+              "ae": 265.597,
               "en": "you would've wrestled"
             },
             {
-              "as": 233.424,
-              "ae": 235.285,
+              "as": 265.6,
+              "ae": 267.54,
               "en": "with that glitchy checkout all alone."
             }
           ]
@@ -1487,27 +1487,27 @@
           "ipa": "/aɪm soʊ ˈɡlæd ju dɪd | aɪ ˈʃʊɾəv ˈtɛkstɪd ju ðə ˈsɛkənd ɪt kræʃt ɪnˈstɛd əv ˈtraɪɪŋ tə ˈtʌf ɪt aʊt/",
           "pr": "아임 소우 글래드 유 딛, 아이 슈러브 텍스티드 유 더 세컨드 잇 크래시트 인스테드 오브 트라잉 터 터프 잇 아웃.",
           "tip": "tough it out(힘들어도 혼자 버티다)은 [터프 잇 아웃]으로 연음되며, should've는 슈러브로 짧게 눌러줘요.",
-          "as": 235.634,
-          "ae": 240.866,
+          "as": 268.444,
+          "ae": 273.979,
           "blocks": [
             {
-              "as": 235.644,
-              "ae": 236.996,
+              "as": 268.454,
+              "ae": 269.807,
               "en": "I'm so glad you did"
             },
             {
-              "as": 237.241,
-              "ae": 238.652,
+              "as": 270.027,
+              "ae": 271.56,
               "en": "I should've texted you the second"
             },
             {
-              "as": 238.653,
-              "ae": 240.002,
+              "as": 271.561,
+              "ae": 273.018,
               "en": "it crashed instead of trying"
             },
             {
-              "as": 240.003,
-              "ae": 240.826,
+              "as": 273.019,
+              "ae": 273.939,
               "en": "to tough it out."
             }
           ]
@@ -1521,32 +1521,32 @@
           "ipa": "/heɪ ju ˈɔlweɪz traɪ tə ˈkæri ˈɛvriθɪŋ ˈsoʊloʊ | ænd aɪ ˈʃʊdntəv ˈweɪɾɪd | aɪ kʊd hɪr ðə ˈpænɪk ɪn jʊr vɔɪs/",
           "pr": "헤이, 유 올웨이즈 트라이 터 캐리 에브리띵 소울로우, 앤 아이 슈든터브 웨이릿, 아이 쿷 히어 더 패닉 인 유어 보이스.",
           "tip": "shouldn't've waited는 슈든터브 웨이릿으로, waited의 t를 플랩T로 약화시켜 부드럽게 끝맺어요.",
-          "as": 241.178,
-          "ae": 247.448,
+          "as": 274.828,
+          "ae": 280.74,
           "blocks": [
             {
-              "as": 241.188,
-              "ae": 242.609,
+              "as": 274.838,
+              "ae": 276.088,
               "en": "Hey, you always try"
             },
             {
-              "as": 242.61,
-              "ae": 244.015,
+              "as": 276.09,
+              "ae": 277.48,
               "en": "to carry everything solo,"
             },
             {
-              "as": 244.198,
-              "ae": 245.415,
+              "as": 277.596,
+              "ae": 278.756,
               "en": "and I shouldn't've waited"
             },
             {
-              "as": 245.723,
-              "ae": 246.659,
+              "as": 278.911,
+              "ae": 279.897,
               "en": "I could hear the panic"
             },
             {
-              "as": 246.66,
-              "ae": 247.408,
+              "as": 279.898,
+              "ae": 280.7,
               "en": "in your voice."
             }
           ]
@@ -1560,32 +1560,32 @@
           "ipa": "/weɪt ˈsɪriəsli | aɪ ˈθɔt aɪ pleɪd ɪt ˈtoʊɾəli kul | ðoʊ ˈɛniwʌn ˈkʊɾəv ˈnoʊɾɪst maɪ hændz ˈʃeɪkɪŋ æt ˈθɝɾi ˈsɛkəndz/",
           "pr": "웨잇, 시리어슬리? 아이 쏫 아이 플레이드 잇 토럴리 쿨, 도우 애니원 쿠러브 노우티스트 마이 핸즈 셰이킹 앳 써리 세컨즈.",
           "tip": "played it cool(태연한 척하다)과 thirty의 두 t/th 발음을 구분하되 thirty는 써리처럼 플랩으로 처리해요.",
-          "as": 247.754,
-          "ae": 254.924,
+          "as": 281.572,
+          "ae": 289.479,
           "blocks": [
             {
-              "as": 247.764,
-              "ae": 248.954,
+              "as": 281.582,
+              "ae": 283.156,
               "en": "Wait, seriously?"
             },
             {
-              "as": 249.236,
-              "ae": 250.397,
+              "as": 283.977,
+              "ae": 284.859,
               "en": "I thought I played it"
             },
             {
-              "as": 250.398,
-              "ae": 251.291,
+              "as": 284.861,
+              "ae": 285.828,
               "en": "totally cool,"
             },
             {
-              "as": 251.549,
-              "ae": 253.41,
+              "as": 285.969,
+              "ae": 287.763,
               "en": "though anyone could've noticed my hands"
             },
             {
-              "as": 253.411,
-              "ae": 254.884,
+              "as": 287.764,
+              "ae": 289.439,
               "en": "shaking at thirty seconds."
             }
           ]
@@ -1599,27 +1599,27 @@
           "ipa": "/oʊ ˈhʌndrəd pɚˈsɛnt | ænd aɪ ˈwʊɾəv fɛlt ˈɔfəl ɪf aɪd dʒʌst ɡɔn streɪt hoʊm ɪnˈstɛd əv ˈswɪŋɪŋ baɪ jʊr əˈpɑrtmənt/",
           "pr": "오우, 헌드레드 퍼센트, 앤 아이 우러브 펠트 오펄 이프 아읻 저스트 곤 스트레이트 호움 인스테드 오브 스윙잉 바이 유어 어파트먼트.",
           "tip": "hundred percent는 일상에서 '백 퍼센트 맞다'는 맞장구로 자주 쓰며, awful은 [오펄]처럼 ɔ 발음을 길게 내요.",
-          "as": 255.218,
-          "ae": 261.363,
+          "as": 290.308,
+          "ae": 295.973,
           "blocks": [
             {
-              "as": 255.228,
-              "ae": 256.73,
+              "as": 290.318,
+              "ae": 291.619,
               "en": "Oh, hundred percent"
             },
             {
-              "as": 257.05,
-              "ae": 258.161,
+              "as": 291.747,
+              "ae": 292.818,
               "en": "and I would've felt awful"
             },
             {
-              "as": 258.162,
-              "ae": 259.161,
+              "as": 292.82,
+              "ae": 293.885,
               "en": "if I'd just gone straight"
             },
             {
-              "as": 259.162,
-              "ae": 261.323,
+              "as": 293.888,
+              "ae": 295.933,
               "en": "home instead of swinging by your apartment."
             }
           ]
@@ -1633,37 +1633,37 @@
           "ipa": "/θæŋks fɚ ˈʃoʊɪŋ ʌp wɪð hɑt ti ænd ˈseɪvɪŋ ðə naɪt | aɪ ˈkʊdntəv æskt fɚ ə ˈbɛɾɚ frɛnd ɪn nu jɔrk/",
           "pr": "땡스 포어 쇼우잉 업 윋 핫 티 앤 세이빙 더 나잇, 아이 쿠든터브 애스크트 포어 어 베러 프렌드 인 뉴욕.",
           "tip": "couldn't've asked는 쿠든터브 애스크트로 이어지고, better의 tt는 가볍게 튕기는 플랩T [베러]로 발음해요.",
-          "as": 261.674,
-          "ae": 267.681,
+          "as": 296.836,
+          "ae": 302.761,
           "blocks": [
             {
-              "as": 261.684,
-              "ae": 262.68,
+              "as": 296.846,
+              "ae": 297.856,
               "en": "Thanks for showing up"
             },
             {
-              "as": 262.681,
-              "ae": 263.405,
+              "as": 297.857,
+              "ae": 298.637,
               "en": "with hot tea"
             },
             {
-              "as": 263.406,
-              "ae": 264.474,
+              "as": 298.638,
+              "ae": 299.762,
               "en": "and saving the night"
             },
             {
-              "as": 264.744,
-              "ae": 265.942,
+              "as": 299.929,
+              "ae": 301.033,
               "en": "I couldn't've asked"
             },
             {
-              "as": 265.943,
-              "ae": 266.905,
+              "as": 301.034,
+              "ae": 301.866,
               "en": "for a better friend"
             },
             {
-              "as": 266.906,
-              "ae": 267.641,
+              "as": 301.867,
+              "ae": 302.721,
               "en": "in New York."
             }
           ]
@@ -1677,32 +1677,32 @@
           "ipa": "/kʌm ˈɑn | doʊnt ɡɛt ˌsɛntəˈmɛntəl ˈoʊvɚ ˈkɑnsɚt ˈtɪkɪts | aɪ ˈwʊɾəv dræɡd ju aʊt fɚ ˈnudəlz təˈnaɪt ˈivən wɪˈðaʊt ðə sits/",
           "pr": "컴 온, 도운트 겟 센티멘털 오버 콘설트 티키츠, 아이 우러브 드래그드 유 아웃 포어 누들즈 투나잇 이븐 위다웃 더 시츠.",
           "tip": "sentimental은 [세너멘럴]처럼 t가 약해지기도 하며, dragged you out은 [드래그드 유 아웃]으로 자연스럽게 잇습니다.",
-          "as": 267.986,
-          "ae": 274.356,
+          "as": 303.604,
+          "ae": 310.063,
           "blocks": [
             {
-              "as": 267.996,
-              "ae": 268.611,
+              "as": 303.614,
+              "ae": 304.16,
               "en": "Come on,"
             },
             {
-              "as": 268.793,
-              "ae": 270.861,
+              "as": 304.288,
+              "ae": 306.595,
               "en": "don't get sentimental over concert tickets"
             },
             {
-              "as": 271.081,
-              "ae": 272.117,
+              "as": 306.788,
+              "ae": 307.827,
               "en": "I would've dragged you out"
             },
             {
-              "as": 272.118,
-              "ae": 273.642,
+              "as": 307.828,
+              "ae": 309.343,
               "en": "for noodles tonight even without"
             },
             {
-              "as": 273.643,
-              "ae": 274.316,
+              "as": 309.345,
+              "ae": 310.023,
               "en": "the seats."
             }
           ]
@@ -1716,27 +1716,27 @@
           "ipa": "/dil | ðɛn lɛts ˈtoʊst tə ˈzɪroʊ rɪˈɡrɛts ðɪs ˈwikɛnd | ænd ˈprɑmɪs wil ˈnɛvɚ kʌt ɪt ˈðæt kloʊs əˈɡɛn/",
           "pr": "딜, 덴 레츠 토우스트 터 지로우 리그레츠 디스 위켄드, 앤 프로미스 윌 네버 컷 잇 댓 클로우스 어겐.",
           "tip": "cut it close(시간을 아슬아슬하게 맞추다)에서 close는 형용사/부사이므로 [클로우스]로 무성음 발음해요.",
-          "as": 274.658,
-          "ae": 281.028,
+          "as": 310.9,
+          "ae": 316.734,
           "blocks": [
             {
-              "as": 274.668,
-              "ae": 275.889,
+              "as": 310.91,
+              "ae": 312.024,
               "en": "Deal, then let's toast"
             },
             {
-              "as": 275.89,
-              "ae": 277.933,
+              "as": 312.025,
+              "ae": 314.034,
               "en": "to zero regrets this weekend,"
             },
             {
-              "as": 278.166,
-              "ae": 279.851,
+              "as": 314.175,
+              "ae": 315.474,
               "en": "and promise we'll never cut"
             },
             {
-              "as": 279.852,
-              "ae": 280.988,
+              "as": 315.475,
+              "ae": 316.694,
               "en": "it that close again."
             }
           ]
@@ -1750,32 +1750,32 @@
           "ipa": "/ju ˈɡɑɾɪt | noʊ mɔr ˈlæstˌmɪnɪt ˈpænɪks | ðoʊ təˈnaɪts ˈkeɪɑs ɪz ə ˈstɔri wil bi ˈlæfɪŋ əˈbaʊt ɔl ˈsʌndeɪ naɪt/",
           "pr": "유 가릿, 노우 모어 라스트미닛 패닉스, 도우 투나잇츠 케이오스 이즈 어 스토리 윌 비 래핑 어바웃 올 선데이 나잇.",
           "tip": "You got it은 플랩T로 [유 가릿]이라 짧게 넘기고, chaos는 [케이오스]로 첫 음절에 강세를 둬서 말해요.",
-          "as": 281.33,
-          "ae": 287.438,
+          "as": 317.572,
+          "ae": 323.536,
           "blocks": [
             {
-              "as": 281.34,
-              "ae": 281.98,
+              "as": 317.582,
+              "ae": 318.258,
               "en": "You got it"
             },
             {
-              "as": 282.163,
-              "ae": 283.755,
+              "as": 318.334,
+              "ae": 319.821,
               "en": "no more last-minute panics,"
             },
             {
-              "as": 283.813,
-              "ae": 285.461,
+              "as": 319.91,
+              "ae": 321.54,
               "en": "though tonight's chaos is a story"
             },
             {
-              "as": 285.462,
-              "ae": 286.186,
+              "as": 321.543,
+              "ae": 322.263,
               "en": "we'll be laughing"
             },
             {
-              "as": 286.187,
-              "ae": 287.398,
+              "as": 322.265,
+              "ae": 323.496,
               "en": "about all Sunday night."
             }
           ]
@@ -1784,7 +1784,7 @@
     },
     "ja": {
       "audio": "audio/soundlab_02_ja.mp3",
-      "audioDuration": 405.43,
+      "audioDuration": 418.03,
       "lines": [
         {
           "ep": "#01",
@@ -1795,22 +1795,22 @@
           "ipa": "もう びしょぬれに なっちゃったし、こんさーとの ちけっとも じゅうびょうで うりきれちゃった みたい。",
           "pr": "모오 비쇼누레니 낫챳타시, 콘사아토노 치켓토모 쥬우뵤오데 우리키레챳타 미타이.",
           "tip": "'〜てしまった'의 구어 축약 '〜ちゃった(낫챳타/우리키레챳타)'로 속상함과 아쉬움을 생생히 전해요.",
-          "as": 0.075,
-          "ae": 5.695,
+          "as": 0.077,
+          "ae": 5.866,
           "blocks": [
             {
-              "as": 0.085,
-              "ae": 1.938,
+              "as": 0.087,
+              "ae": 1.994,
               "en": "もうびしょ濡れになっちゃったし、"
             },
             {
-              "as": 2.195,
-              "ae": 4.281,
+              "as": 2.262,
+              "ae": 4.411,
               "en": "コンサートのチケットも10秒で"
             },
             {
-              "as": 4.282,
-              "ae": 5.655,
+              "as": 4.413,
+              "ae": 5.826,
               "en": "売り切れちゃったみたい。"
             }
           ]
@@ -1824,22 +1824,22 @@
           "ipa": "うわ、けさ いえを でる まえに、かさ もってけって めっせーじ おくれば よかったよ。",
           "pr": "우와, 케사 이에오 데루 마에니, 카사 못테켓테 멧세에지 오쿠레바 요캇타요.",
           "tip": "'〜ばよかった(그럴 걸 그랬어)'는 과거 일에 대한 아쉬움이나 후회를 말할 때 가장 많이 쓰는 표현이에요.",
-          "as": 6.506,
-          "ae": 11.364,
+          "as": 6.7,
+          "ae": 11.702,
           "blocks": [
             {
-              "as": 6.516,
-              "ae": 8.306,
+              "as": 6.71,
+              "ae": 8.552,
               "en": "うわ、今朝家を出る前に、"
             },
             {
-              "as": 8.639,
-              "ae": 9.643,
+              "as": 8.897,
+              "ae": 9.933,
               "en": "傘持ってけって"
             },
             {
-              "as": 9.643,
-              "ae": 11.324,
+              "as": 9.933,
+              "ae": 11.662,
               "en": "メッセージ送ればよかったよ。"
             }
           ]
@@ -1853,27 +1853,27 @@
           "ipa": "いや、わたしの みすだよ。げんかんの よこに かさ あったのに、ちゃんと もって いけた はずだったんだ。",
           "pr": "이야, 와타시노 미스다요. 겐칸노 요코니 카사 앗타노니, 찬토 못테 이케타 하즈닷탄다.",
           "tip": "'〜はずだった(~할 수 있었는데/그랬을 텐데)'로 충분히 가능했던 일이 어긋난 아쉬움을 나타내요.",
-          "as": 12.137,
-          "ae": 19.207,
+          "as": 12.5,
+          "ae": 19.785,
           "blocks": [
             {
-              "as": 12.147,
-              "ae": 13.999,
+              "as": 12.51,
+              "ae": 14.417,
               "en": "いや、私のミスだよ。"
             },
             {
-              "as": 14.807,
-              "ae": 16.874,
+              "as": 15.254,
+              "ae": 17.382,
               "en": "玄関の横に傘あったのに、"
             },
             {
-              "as": 17.056,
-              "ae": 17.805,
+              "as": 17.573,
+              "ae": 18.343,
               "en": "ちゃんと持って"
             },
             {
-              "as": 17.806,
-              "ae": 19.166,
+              "as": 18.345,
+              "ae": 19.745,
               "en": "行けたはずだったんだ。"
             }
           ]
@@ -1887,22 +1887,22 @@
           "ipa": "てか、ちけっとは どうして のがしたの？しょうご ちょうどに さーばー おちちゃったんじゃない？",
           "pr": "테카, 치켓토와 도오시테 노가시타노? 쇼오고 초오도니 사아바아 오치챳탄자나이?",
           "tip": "'〜ちゃったんじゃない？'는 '~해 버린 거 아니야?'라는 자연스러운 구어 추측 질문 패턴이에요.",
-          "as": 20.018,
-          "ae": 25.675,
+          "as": 20.62,
+          "ae": 26.448,
           "blocks": [
             {
-              "as": 20.028,
-              "ae": 22.468,
+              "as": 20.63,
+              "ae": 23.142,
               "en": "てか、チケットはどうして逃したの？"
             },
             {
-              "as": 23.2,
-              "ae": 24.543,
+              "as": 23.901,
+              "ae": 25.284,
               "en": "正午ちょうどにサーバー"
             },
             {
-              "as": 24.543,
-              "ae": 25.636,
+              "as": 25.284,
+              "ae": 26.408,
               "en": "落ちちゃったんじゃない？"
             }
           ]
@@ -1916,22 +1916,22 @@
           "ipa": "わいふぁいさえ かたまらなければ、けっさいがめんで ふたせきとも とれた はずだったのに。",
           "pr": "와이파이사에 카타마라나케레바, 켓사이가멘데 후타세키토모 토레타 하즈닷타노니.",
           "tip": "'〜はずだったのに'는 '분명 ~될 수 있었는데 아쉽다'는 강한 탄식과 후회의 뉘앙스를 담아요.",
-          "as": 26.451,
-          "ae": 32.046,
+          "as": 27.245,
+          "ae": 33.008,
           "blocks": [
             {
-              "as": 26.461,
-              "ae": 28.426,
+              "as": 27.255,
+              "ae": 29.278,
               "en": "Wi-Fiさえ固まらなければ、"
             },
             {
-              "as": 28.733,
-              "ae": 30.553,
+              "as": 29.598,
+              "ae": 31.473,
               "en": "決済画面で二席とも"
             },
             {
-              "as": 30.571,
-              "ae": 32.006,
+              "as": 31.492,
+              "ae": 32.968,
               "en": "取れたはずだったのに。"
             }
           ]
@@ -1945,22 +1945,22 @@
           "ipa": "いって くれれば よかったのに！おれも ぱそこんから どうじに ちゃれんじ できた はずだよ。",
           "pr": "잇테 쿠레레바 요캇타노니! 오레모 파소콘카라 도오지니 차렌지 데키타 하즈다요.",
           "tip": "'〜てくれればよかったのに'는 '나한테 ~해줬으면 좋았을 텐데'라는 안타까운 원망을 부드럽게 전해요.",
-          "as": 32.858,
-          "ae": 38.178,
+          "as": 33.844,
+          "ae": 39.324,
           "blocks": [
             {
-              "as": 32.868,
-              "ae": 34.433,
+              "as": 33.854,
+              "ae": 35.464,
               "en": "言ってくれればよかったのに！"
             },
             {
-              "as": 35.166,
-              "ae": 36.682,
+              "as": 36.223,
+              "ae": 37.786,
               "en": "俺もパソコンから同時に"
             },
             {
-              "as": 36.684,
-              "ae": 38.138,
+              "as": 37.788,
+              "ae": 39.284,
               "en": "チャレンジできたはずだよ。"
             }
           ]
@@ -1974,22 +1974,22 @@
           "ipa": "かいぎちゅう かもしれないと おもったし、さっきは うっかり さぎりんくを おしちゃいそうに なったよ。",
           "pr": "카이기추우 카모시레나이토 오못타시, 삿키와 웃카리 사기린쿠오 오시챠이소오니 낫타요.",
           "tip": "'〜ちゃいそうになる'는 '하마터면 ~해 버릴 뻔하다'라는 위기일발의 상황을 생동감 있게 묘사해요.",
-          "as": 38.907,
-          "ae": 44.815,
+          "as": 40.085,
+          "ae": 46.17,
           "blocks": [
             {
-              "as": 38.917,
-              "ae": 41.194,
+              "as": 40.095,
+              "ae": 42.44,
               "en": "会議中かもしれないと思ったし、"
             },
             {
-              "as": 41.477,
-              "ae": 43.263,
+              "as": 42.734,
+              "ae": 44.574,
               "en": "さっきはうっかり詐欺リンクを"
             },
             {
-              "as": 43.264,
-              "ae": 44.774,
+              "as": 44.575,
+              "ae": 46.13,
               "en": "押しちゃいそうになったよ。"
             }
           ]
@@ -2003,22 +2003,22 @@
           "ipa": "うわ、ふみとどまって せいかいだよ。おしてたら たいきんを うしなっちゃう ところだったね。",
           "pr": "우와, 후미토도맛테 세이카이다요. 오시테타라 타이킨오 우시낫챠우 토코로닷타네.",
           "tip": "'〜ちゃうところだった'는 '정말 ~할 뻔했다'는 안도감을 나타내며 앞의 '押してたら'와 찰떡궁합이에요.",
-          "as": 45.626,
-          "ae": 51.346,
+          "as": 46.996,
+          "ae": 52.889,
           "blocks": [
             {
-              "as": 45.636,
-              "ae": 48.001,
+              "as": 47.006,
+              "ae": 49.441,
               "en": "うわ、踏みとどまって正解だよ。"
             },
             {
-              "as": 48.709,
-              "ae": 49.813,
+              "as": 50.174,
+              "ae": 51.313,
               "en": "押してたら大金を"
             },
             {
-              "as": 49.813,
-              "ae": 51.306,
+              "as": 51.313,
+              "ae": 52.849,
               "en": "失っちゃうところだったね。"
             }
           ]
@@ -2032,27 +2032,27 @@
           "ipa": "ちょっと まって、いま つうちが きたんだけど、にちようの よるに ついかこうえんが きまった みたい！",
           "pr": "춋토 맛테, 이마 츠우치가 키탄다케도, 니치요오노 요루니 츠이카코오엔가 키맛타 미타이!",
           "tip": "의외의 소식을 전할 때 '〜たんだけど(왔는데 말야)'로 운을 떼고 '〜みたい'로 자연스럽게 추측해요.",
-          "as": 52.131,
-          "ae": 58.163,
+          "as": 53.693,
+          "ae": 59.907,
           "blocks": [
             {
-              "as": 52.141,
-              "ae": 53.006,
+              "as": 53.703,
+              "ae": 54.592,
               "en": "ちょっと待って、"
             },
             {
-              "as": 53.263,
-              "ae": 54.881,
+              "as": 54.86,
+              "ae": 56.525,
               "en": "今通知が来たんだけど、"
             },
             {
-              "as": 55.138,
-              "ae": 57.099,
+              "as": 56.793,
+              "ae": 58.814,
               "en": "日曜の夜に追加公演が"
             },
             {
-              "as": 57.1,
-              "ae": 58.123,
+              "as": 58.815,
+              "ae": 59.867,
               "en": "決まったみたい！"
             }
           ]
@@ -2066,27 +2066,27 @@
           "ipa": "さいこうじゃん！おれも いますぐ ぱそこん ひらくから、さいはん はじまる まえに はやく ぬれたの ふいてきな。",
           "pr": "사이코오잔! 오레모 이마스구 파소콘 히라쿠카라, 사이한 하지마루 마에니 하야쿠 누레타노 후이테키나.",
           "tip": "'最高じゃん(최고잖아)'과 '〜てきな(가서 ~하고 와)'는 친한 룸메이트 사이에서 쓰는 생생한 구어예요.",
-          "as": 58.97,
-          "ae": 65.652,
+          "as": 60.748,
+          "ae": 67.633,
           "blocks": [
             {
-              "as": 58.98,
-              "ae": 59.857,
+              "as": 60.758,
+              "ae": 61.659,
               "en": "最高じゃん！"
             },
             {
-              "as": 60.602,
-              "ae": 62.557,
+              "as": 62.431,
+              "ae": 64.444,
               "en": "俺も今すぐパソコン開くから、"
             },
             {
-              "as": 62.915,
-              "ae": 64.107,
+              "as": 64.816,
+              "ae": 66.044,
               "en": "再販始まる前に"
             },
             {
-              "as": 64.107,
-              "ae": 65.612,
+              "as": 66.044,
+              "ae": 67.593,
               "en": "早く濡れたの拭いてきな。"
             }
           ]
@@ -2100,22 +2100,22 @@
           "ipa": "たおる だけ はおって すぐ もどるね、 さっき かーど じょうほう くらい ほぞんして おけば よかったよ！",
           "pr": "타오루 다케 하옷테 스구 모도루네, 삭키 카아도 죠오호오 쿠라이 호존시테 오케바 요캇타요!",
           "tip": "'羽織る'(걸치다)와 '~ておけばよかった'(~해 둘 걸 그랬어)로 후회의 뉘앙스를 살립니다.",
-          "as": 66.437,
-          "ae": 72.207,
+          "as": 68.457,
+          "ae": 74.4,
           "blocks": [
             {
-              "as": 66.447,
-              "ae": 68.599,
+              "as": 68.467,
+              "ae": 70.683,
               "en": "タオルだけ羽織ってすぐ戻るね、"
             },
             {
-              "as": 68.894,
-              "ae": 71.005,
+              "as": 70.99,
+              "ae": 73.165,
               "en": "さっきカード情報くらい保存して"
             },
             {
-              "as": 71.006,
-              "ae": 72.167,
+              "as": 73.166,
+              "ae": 74.36,
               "en": "おけばよかったよ！"
             }
           ]
@@ -2129,27 +2129,27 @@
           "ipa": "ちょっと まって、 ゆうべ の うちに ぱそこん じゅうでん しとけば よかった、 ばってりー のこり よんぱーせんと だわ！",
           "pr": "춋토 맛테, 유우베노 우치니 파소콘 쥬우덴 시토케바 요캇타, 밧테리이 노코리 욘파아센토 다와!",
           "tip": "'~ておく'가 회화에서 '~とく'로 축약된 'しとけばよかった'(해 둘 걸 그랬네)가 자연스럽습니다.",
-          "as": 73.01,
-          "ae": 79.267,
+          "as": 75.22,
+          "ae": 81.665,
           "blocks": [
             {
-              "as": 73.02,
-              "ae": 73.81,
+              "as": 75.23,
+              "ae": 76.041,
               "en": "ちょっと待って、"
             },
             {
-              "as": 74.242,
-              "ae": 75.547,
+              "as": 76.49,
+              "ae": 77.834,
               "en": "昨夜のうちにパソコン"
             },
             {
-              "as": 75.547,
-              "ae": 76.922,
+              "as": 77.834,
+              "ae": 79.25,
               "en": "充電しとけばよかった、"
             },
             {
-              "as": 77.205,
-              "ae": 79.227,
+              "as": 79.544,
+              "ae": 81.625,
               "en": "バッテリー残り4％だわ！"
             }
           ]
@@ -2163,27 +2163,27 @@
           "ipa": "うそ でしょ、 じゅうでんき そんな とおくに もってった はず ないよ、 そふぁ の うらに おちてるんじゃ ない？",
           "pr": "우소 데쇼, 쥬우덴키 손나 토오쿠니 못텟타 하즈 나이요, 소파노 우라니 오치테룬자 나이?",
           "tip": "'持っていった'의 회화 축약 '持ってった'와 강한 부정 추측 '~はずないよ'의 조합입니다.",
-          "as": 80.056,
-          "ae": 85.926,
+          "as": 82.484,
+          "ae": 88.53,
           "blocks": [
             {
-              "as": 80.066,
-              "ae": 80.794,
+              "as": 82.494,
+              "ae": 83.241,
               "en": "嘘でしょ、"
             },
             {
-              "as": 81.014,
-              "ae": 82.462,
+              "as": 83.47,
+              "ae": 84.962,
               "en": "充電器そんな遠くに"
             },
             {
-              "as": 82.463,
-              "ae": 83.781,
+              "as": 84.964,
+              "ae": 86.321,
               "en": "持ってったはずないよ、"
             },
             {
-              "as": 83.989,
-              "ae": 85.886,
+              "as": 86.538,
+              "ae": 88.49,
               "en": "ソファの裏に落ちてるんじゃない？"
             }
           ]
@@ -2197,22 +2197,22 @@
           "ipa": "あった！ ねんのため すまほ の てざりんぐ も おん に しといて、 また けっさいちゅう に かいせん きれちゃう かもよ。",
           "pr": "앗타! 넨노타메 스마호노 테자린구모 온니 시토이테, 마타 켓사이츄우니 카이센 키레챠우 카모요.",
           "tip": "일본어에서는 핫스팟을 주로 'テザリング'이라 하며, '念のため'(혹시 모르니)는 필수 표현입니다.",
-          "as": 86.738,
-          "ae": 93.52,
+          "as": 89.356,
+          "ae": 96.344,
           "blocks": [
             {
-              "as": 86.748,
-              "ae": 90.05,
+              "as": 89.366,
+              "ae": 92.77,
               "en": "あった！念のためスマホのテザリングもオンに"
             },
             {
-              "as": 90.05,
-              "ae": 90.588,
+              "as": 92.77,
+              "ae": 93.323,
               "en": "しといて、"
             },
             {
-              "as": 90.945,
-              "ae": 93.48,
+              "as": 93.694,
+              "ae": 96.304,
               "en": "また決済中に回線切れちゃうかもよ。"
             }
           ]
@@ -2226,27 +2226,27 @@
           "ipa": "あと いっぷん！ つうち おん に してなかったら、 この ついか にってい に きづかない まま おわってた ところ だったよ。",
           "pr": "아토 입푼! 츠우치 온니 시테나캇타라, 코노 츠이카 닛테이니 키즈카나이 마마 오왓테타 토코로닷타요.",
           "tip": "'~まま終わってたところだった'는 '~한 채로 끝나버릴 뻔했다'라는 구어적 안도감을 전합니다.",
-          "as": 94.301,
-          "ae": 101.696,
+          "as": 97.161,
+          "ae": 104.781,
           "blocks": [
             {
-              "as": 94.311,
-              "ae": 95.238,
+              "as": 97.171,
+              "ae": 98.124,
               "en": "あと一分！"
             },
             {
-              "as": 96.046,
-              "ae": 97.713,
+              "as": 98.961,
+              "ae": 100.677,
               "en": "通知オンにしてなかったら、"
             },
             {
-              "as": 97.971,
-              "ae": 100.094,
+              "as": 100.945,
+              "ae": 103.133,
               "en": "この追加日程に気づかないまま"
             },
             {
-              "as": 100.095,
-              "ae": 101.656,
+              "as": 103.134,
+              "ae": 104.741,
               "en": "終わってたところだったよ。"
             }
           ]
@@ -2260,22 +2260,22 @@
           "ipa": "さっき みたいに ありーな さいぜん ばっか ねらってたら ともだおれ だった かもね、 こんかい は にかいせき の まんなか を ねらおう！",
           "pr": "삭키 미타이니 아리이나 사이젠 박카 네랏테타라 토모다오레닷타 카모네, 콘카이와 니카이세키노 만나카오 네라오오!",
           "tip": "'~ばっか'(~만)는 'ばかり'의 회화형이고, '共倒れ'(같이 망함)는 둘 다 놓치는 상황을 뜻합니다.",
-          "as": 102.506,
-          "ae": 109.288,
+          "as": 105.604,
+          "ae": 112.591,
           "blocks": [
             {
-              "as": 102.516,
-              "ae": 104.818,
+              "as": 105.614,
+              "ae": 107.986,
               "en": "さっきみたいにアリーナ最前ばっか狙って"
             },
             {
-              "as": 104.818,
-              "ae": 106.256,
+              "as": 107.986,
+              "ae": 109.466,
               "en": "たら共倒れだったかもね、"
             },
             {
-              "as": 106.638,
-              "ae": 109.248,
+              "as": 109.863,
+              "ae": 112.551,
               "en": "今回は二階席の真ん中を狙おう！"
             }
           ]
@@ -2289,32 +2289,32 @@
           "ipa": "はじまった！ あれ、 なんで わたし の がめん ずっと ぐるぐる してるの？ さっき こうしん ぼたん おさない ほう が よかった かな？",
           "pr": "하지맛타! 아레, 난데 와타시노 가멘 즛토 구루구루 시테루노? 삭키 코오신 보탄 오사나이 호오가 요캇타 카나?",
           "tip": "로딩이 도는 모습을 의태어 'グルグルしてる'로 표현하고, '~ない方がよかったかな'로 후회합니다.",
-          "as": 110.019,
-          "ae": 119.214,
+          "as": 113.357,
+          "ae": 122.833,
           "blocks": [
             {
-              "as": 110.029,
-              "ae": 112.006,
+              "as": 113.367,
+              "ae": 115.405,
               "en": "始まった！あれ、"
             },
             {
-              "as": 112.264,
-              "ae": 113.937,
+              "as": 115.673,
+              "ae": 117.397,
               "en": "なんで私の画面ずっと"
             },
             {
-              "as": 113.938,
-              "ae": 115.119,
+              "as": 117.398,
+              "ae": 118.613,
               "en": "グルグルしてるの？"
             },
             {
-              "as": 115.926,
-              "ae": 118.162,
+              "as": 119.448,
+              "ae": 121.752,
               "en": "さっき更新ボタン押さない方が"
             },
             {
-              "as": 118.163,
-              "ae": 119.174,
+              "as": 121.754,
+              "ae": 122.793,
               "en": "よかったかな？"
             }
           ]
@@ -2328,27 +2328,27 @@
           "ipa": "そのまま さわらないで、 こっち ざせき がめん に はいれたよ！ さっき きゃっしゅ けしとかないと おれ の ほう も おもかった はず。",
           "pr": "소노마마 사와라나이데, 콧치 자세키 가멘니 하이레타요! 삭키 캿슈 케시토카나이토 오레노 호오모 오모캇타 하즈.",
           "tip": "인터넷 속도가 느릴 때 일본어에선 '重い'(무겁다)라고 하며, '消しとかないと'가 구어적입니다.",
-          "as": 120.026,
-          "ae": 127.258,
+          "as": 123.676,
+          "ae": 131.128,
           "blocks": [
             {
-              "as": 120.036,
-              "ae": 121.313,
+              "as": 123.686,
+              "ae": 125.0,
               "en": "そのまま触らないで、"
             },
             {
-              "as": 121.671,
-              "ae": 123.413,
+              "as": 125.371,
+              "ae": 127.165,
               "en": "こっち座席画面に入れたよ！"
             },
             {
-              "as": 124.133,
-              "ae": 125.288,
+              "as": 127.911,
+              "ae": 129.101,
               "en": "さっきキャッシュ消しとか"
             },
             {
-              "as": 125.288,
-              "ae": 127.218,
+              "as": 129.101,
+              "ae": 131.088,
               "en": "ないと俺の方も重かったはず。"
             }
           ]
@@ -2362,27 +2362,27 @@
           "ipa": "まって、 さいふ まだ げんかん の ばっぐ の なか なんだけど！ さっき ぬれた こーと ぬいだ とき に だしとけば よかった！",
           "pr": "맛테, 사이후 마다 겐칸노 박구노 나카 난다케도! 삭키 누레타 코오토 누이다 토키니 다시토케바 요캇타!",
           "tip": "'~なんだけど'는 상황 설명과 당황을 동시에 전하고, '出しとく'는 '出しておく'의 축약형입니다.",
-          "as": 127.995,
-          "ae": 135.765,
+          "as": 131.885,
+          "ae": 139.892,
           "blocks": [
             {
-              "as": 128.005,
-              "ae": 130.226,
+              "as": 131.895,
+              "ae": 134.183,
               "en": "待って、財布まだ玄関の"
             },
             {
-              "as": 130.227,
-              "ae": 131.67,
+              "as": 134.185,
+              "ae": 135.671,
               "en": "バッグの中なんだけど！"
             },
             {
-              "as": 132.477,
-              "ae": 134.394,
+              "as": 136.507,
+              "ae": 138.482,
               "en": "さっき濡れたコート脱いだ時に"
             },
             {
-              "as": 134.396,
-              "ae": 135.725,
+              "as": 138.485,
+              "ae": 139.852,
               "en": "出しとけばよかった！"
             }
           ]
@@ -2396,22 +2396,22 @@
           "ipa": "いいから おれ の かーど で けっさい するよ！ もたもた してたら せいげん じかん きれて せき が ながれちゃう ところ だった！",
           "pr": "이이카라 오레노 카아도데 켓사이 스루요! 모타모타 시테타라 세이겐 지칸 키레테 세키가 나가레챠우 토코로닷타!",
           "tip": "'もたもたする'(꾸물거리다)와 예매 좌석이 풀리는 걸 뜻하는 '席が流れる'를 함께 익혀두세요.",
-          "as": 136.562,
-          "ae": 143.294,
+          "as": 140.716,
+          "ae": 147.653,
           "blocks": [
             {
-              "as": 136.572,
-              "ae": 138.725,
+              "as": 140.726,
+              "ae": 142.942,
               "en": "いいから俺のカードで決済するよ！"
             },
             {
-              "as": 139.432,
-              "ae": 141.432,
+              "as": 143.675,
+              "ae": 145.736,
               "en": "もたもたしてたら制限時間切れて"
             },
             {
-              "as": 141.457,
-              "ae": 143.255,
+              "as": 145.763,
+              "ae": 147.613,
               "en": "席が流れちゃうところだった！"
             }
           ]
@@ -2425,27 +2425,27 @@
           "ipa": "えっ、 ほんとうに けっさい とおったの？！ かくにん めーる すぐ きた って こと は、 らすと にせき を すべりこみ で かくほ できたんだね！",
           "pr": "엣, 혼토오니 켓사이 토옷타노?! 카쿠닌 메에루 스구 키탓테 코토와, 라스토 니세키오 스베리코미데 카쿠호 데키탄다네!",
           "tip": "'決済が通る'(결제가 통과되다)와 간발의 차로 성공했다는 뜻의 '滑り込みで'가 생생합니다.",
-          "as": 144.077,
-          "ae": 152.76,
+          "as": 148.473,
+          "ae": 157.42,
           "blocks": [
             {
-              "as": 144.087,
-              "ae": 146.552,
+              "as": 148.483,
+              "ae": 151.021,
               "en": "えっ、本当に決済通ったの？！"
             },
             {
-              "as": 147.41,
-              "ae": 149.415,
+              "as": 151.909,
+              "ae": 153.974,
               "en": "確認メールすぐ来たってことは、"
             },
             {
-              "as": 149.697,
-              "ae": 151.42,
+              "as": 154.268,
+              "ae": 156.043,
               "en": "ラスト二席を滑り込みで"
             },
             {
-              "as": 151.421,
-              "ae": 152.72,
+              "as": 156.044,
+              "ae": 157.38,
               "en": "確保できたんだね！"
             }
           ]
@@ -2459,22 +2459,22 @@
           "ipa": "ふう、 おれ が かせい してなかったら、 にちよう の よる は いえ で だれか の きりぬき どうが みてる はめ に なってた ぞ！",
           "pr": "후우, 오레가 카세이 시테나캇타라, 니치요오노 요루와 이에데 다레카노 키리누키 도오가 미테루 하메니 낫테타 조!",
           "tip": "'加勢する'(거들다)와 원치 않는 상황에 처한다는 뜻의 '~羽目になる'(~할 처지가 되다)가 핵심입니다.",
-          "as": 153.554,
-          "ae": 159.986,
+          "as": 158.26,
+          "ae": 164.886,
           "blocks": [
             {
-              "as": 153.564,
-              "ae": 155.804,
+              "as": 158.27,
+              "ae": 160.576,
               "en": "ふう、俺が加勢してなかったら、"
             },
             {
-              "as": 156.149,
-              "ae": 158.254,
+              "as": 160.934,
+              "ae": 163.103,
               "en": "日曜の夜は家で誰かの切り抜き"
             },
             {
-              "as": 158.254,
-              "ae": 159.947,
+              "as": 163.103,
+              "ae": 164.846,
               "en": "動画見てる羽目になってたぞ！"
             }
           ]
@@ -2488,27 +2488,27 @@
           "ipa": "ほんとう に ありがとう！ ひとり だったら ぱにっく に なって、 とちゅう で かんぜん に あきらめちゃってた かも しれない。",
           "pr": "혼토오니 아리가토오! 히토리닷타라 파닛쿠니 낫테, 토츄우데 칸젠니 아키라메챳테타 카모 시레나이.",
           "tip": "'~てしまっていた'가 회화에서 '~ちゃってた'로 줄어들어 아쉬운 가정의 뉘앙스를 자연스럽게 전합니다.",
-          "as": 160.731,
-          "ae": 168.251,
+          "as": 165.677,
+          "ae": 173.426,
           "blocks": [
             {
-              "as": 160.741,
-              "ae": 162.181,
+              "as": 165.687,
+              "ae": 167.169,
               "en": "本当にありがとう！"
             },
             {
-              "as": 162.988,
-              "ae": 164.918,
+              "as": 168.006,
+              "ae": 169.993,
               "en": "一人だったらパニックになって、"
             },
             {
-              "as": 165.163,
-              "ae": 166.799,
+              "as": 170.248,
+              "ae": 171.933,
               "en": "途中で完全にあきらめ"
             },
             {
-              "as": 166.8,
-              "ae": 168.211,
+              "as": 171.934,
+              "ae": 173.386,
               "en": "ちゃってたかもしれない。"
             }
           ]
@@ -2522,27 +2522,27 @@
           "ipa": "どういたしまして！ とりあえず あたたかい おちゃ のんで、 あんな あめ に うたれてたら ひどい かぜ ひいてた かもよ。",
           "pr": "도오이타시마시테! 토리아에즈 아타타카이 오챠 논데, 안나 아메니 우타레테타라 히도이 카제 히이테타 카모요.",
           "tip": "'雨に打たれる'(비를 맞다)와 'ひどい風邪をひく'(심한 감기에 걸리다)는 일상 필수 표현입니다.",
-          "as": 169.058,
-          "ae": 175.965,
+          "as": 174.268,
+          "ae": 181.385,
           "blocks": [
             {
-              "as": 169.068,
-              "ae": 170.145,
+              "as": 174.278,
+              "ae": 175.386,
               "en": "どういたしまして！"
             },
             {
-              "as": 170.89,
-              "ae": 172.708,
+              "as": 176.158,
+              "ae": 178.029,
               "en": "とりあえず温かいお茶飲んで、"
             },
             {
-              "as": 173.078,
-              "ae": 174.12,
+              "as": 178.413,
+              "ae": 179.487,
               "en": "あんな雨に打たれて"
             },
             {
-              "as": 174.12,
-              "ae": 175.925,
+              "as": 179.487,
+              "ae": 181.345,
               "en": "たらひどい風邪ひいてたかもよ。"
             }
           ]
@@ -2556,27 +2556,27 @@
           "ipa": "だよね、 さっき あなた が とめて くれなかったら、 あの あやしい さいと に かーど ばんごう うちこむ ところ だったよ！",
           "pr": "다요네, 삭키 아나타가 토메테 쿠레나캇타라, 아노 아야시이 사이토니 카아도 반고오 우치코무 토코로닷타요!",
           "tip": "'怪しい'(수상한)와 키보드로 정보를 입력한다는 뜻의 '打ち込む'(입력하다)를 결합해 말합니다.",
-          "as": 176.691,
-          "ae": 184.023,
+          "as": 182.141,
+          "ae": 189.697,
           "blocks": [
             {
-              "as": 176.701,
-              "ae": 179.022,
+              "as": 182.151,
+              "ae": 184.542,
               "en": "だよね、さっきあなたが止めて"
             },
             {
-              "as": 179.023,
-              "ae": 179.991,
+              "as": 184.544,
+              "ae": 185.54,
               "en": "くれなかったら、"
             },
             {
-              "as": 180.148,
-              "ae": 181.665,
+              "as": 185.707,
+              "ae": 187.269,
               "en": "あの怪しいサイトに"
             },
             {
-              "as": 181.667,
-              "ae": 183.983,
+              "as": 187.271,
+              "ae": 189.657,
               "en": "カード番号打ち込むところだったよ！"
             }
           ]
@@ -2590,22 +2590,22 @@
           "ipa": "あんなに あせってたら だれでも ひっかかっちゃう よ。 てか、 にちよう の よる は てんき だいじょうぶ そう かな？",
           "pr": "안나니 아셋테타라 다레데모 힛카캇챠우요. 테카, 니치요오노 요루와 텐키 다이죠오부 소오 카나?",
           "tip": "속임수에 넘어가다는 '引っかかる', 화제 전환의 젊은 층 구어 표현은 'てか'(그나저나)를 씁니다.",
-          "as": 184.826,
-          "ae": 191.396,
+          "as": 190.54,
+          "ae": 197.309,
           "blocks": [
             {
-              "as": 184.836,
-              "ae": 185.713,
+              "as": 190.55,
+              "ae": 191.453,
               "en": "あんなに焦って"
             },
             {
-              "as": 185.713,
-              "ae": 188.526,
+              "as": 191.453,
+              "ae": 194.352,
               "en": "たら誰でも引っかかっちゃうよ。てか、"
             },
             {
-              "as": 188.921,
-              "ae": 191.356,
+              "as": 194.762,
+              "ae": 197.269,
               "en": "日曜の夜は天気大丈夫そうかな？"
             }
           ]
@@ -2619,27 +2619,27 @@
           "ipa": "てんき よほう だと いちにちじゅう はれ だって！ それに ぜんかい みたいに ぐっず が ぜんめつ する まえに、 はやめ に ならんで おこう よ。",
           "pr": "텐키 요호오다토 이치니치쥬우 하레닷테! 소레니 젠카이 미타이니 굿즈가 젠메츠 스루 마에니, 하야메니 나란데 오코오요.",
           "tip": "공연 굿즈 품절을 팬덤 회화에선 '全滅する'로 표현하며, '~だって'(전언 '~라더라')를 익힙니다.",
-          "as": 192.208,
-          "ae": 200.741,
+          "as": 198.14,
+          "ae": 206.933,
           "blocks": [
             {
-              "as": 192.218,
-              "ae": 194.758,
+              "as": 198.15,
+              "ae": 200.766,
               "en": "天気予報だと一日中晴れだって！"
             },
             {
-              "as": 195.566,
-              "ae": 197.07,
+              "as": 201.602,
+              "ae": 203.152,
               "en": "それに前回みたいに"
             },
             {
-              "as": 197.072,
-              "ae": 198.821,
+              "as": 203.154,
+              "ae": 204.955,
               "en": "グッズが全滅する前に、"
             },
             {
-              "as": 199.028,
-              "ae": 200.701,
+              "as": 205.172,
+              "ae": 206.893,
               "en": "早めに並んでおこうよ。"
             }
           ]
@@ -2653,22 +2653,22 @@
           "ipa": "りょうかい、 にちよう は あらーむ にこ かけとく よ。 かいじょう の ちかく で はやめ の ばんごはん も すませて から はいろう か。",
           "pr": "료오카이, 니치요오와 아라아무 니코 카케토쿠요. 카이죠오노 치카쿠데 하야메노 반고한모 스마세테카라 하이로오카.",
           "tip": "알람을 맞추다는 'アラームをかける', 식사를 마치고 들어가다는 '済ませてから入る'로 깔끔히 표현합니다.",
-          "as": 201.554,
-          "ae": 208.811,
+          "as": 207.772,
+          "ae": 215.25,
           "blocks": [
             {
-              "as": 201.564,
-              "ae": 204.541,
+              "as": 207.782,
+              "ae": 210.848,
               "en": "了解、日曜はアラーム二個かけとくよ。"
             },
             {
-              "as": 205.236,
-              "ae": 207.016,
+              "as": 211.569,
+              "ae": 213.403,
               "en": "会場の近くで早めの晩ご"
             },
             {
-              "as": 207.016,
-              "ae": 208.771,
+              "as": 213.403,
+              "ae": 215.21,
               "en": "飯も済ませてから入ろうか。"
             }
           ]
@@ -2682,22 +2682,22 @@
           "ipa": "きょう は いろいろ たいへん だった けど、 これ いじょう ない さいこう の けつまつ だね。 にちよう の よる が いま から たのしみ すぎる！",
           "pr": "쿄오와 이로이로 타이헨닷타케도, 코레 이죠오 나이 사이코오노 케츠마츠다네. 니치요오노 요루가 이마카라 타노시미 스기루!",
           "tip": "'これ以上ない'(더할 나위 없는)과 '楽しみすぎる'(너무 기대된다)로 기분 좋은 여운을 남깁니다.",
-          "as": 209.571,
-          "ae": 217.803,
+          "as": 216.053,
+          "ae": 224.537,
           "blocks": [
             {
-              "as": 209.581,
-              "ae": 211.633,
+              "as": 216.063,
+              "ae": 218.177,
               "en": "今日はいろいろ大変だったけど、"
             },
             {
-              "as": 211.866,
-              "ae": 214.271,
+              "as": 218.419,
+              "ae": 220.896,
               "en": "これ以上ない最高の結末だね。"
             },
             {
-              "as": 215.116,
-              "ae": 217.763,
+              "as": 221.771,
+              "ae": 224.497,
               "en": "日曜の夜が今から楽しみすぎる！"
             }
           ]
@@ -2711,22 +2711,22 @@
           "ipa": "ほんと、 かさ を わすれた の が けっか おーらい で こううん を よんだ の かもね。 きょう は もう ゆっくり やすみなよ！",
           "pr": "혼토, 카사오 와스레타노가 켓카 오오라이데 코오운오 욘다노 카모네. 쿄오와 모오 윳쿠리 야스미나요!",
           "tip": "'結果オーライ'(결과가 좋으면 다 좋다)와 다정한 권유형 '休みなよ'(푹 쉬어)로 드라마를 마무리합니다.",
-          "as": 218.594,
-          "ae": 225.314,
+          "as": 225.364,
+          "ae": 232.288,
           "blocks": [
             {
-              "as": 218.604,
-              "ae": 221.344,
+              "as": 225.374,
+              "ae": 228.197,
               "en": "ほんと、傘を忘れたのが結果オーライで"
             },
             {
-              "as": 221.344,
-              "ae": 222.781,
+              "as": 228.197,
+              "ae": 229.677,
               "en": "幸運を呼んだのかもね。"
             },
             {
-              "as": 223.489,
-              "ae": 225.274,
+              "as": 230.411,
+              "ae": 232.248,
               "en": "今日はもうゆっくり休みなよ！"
             }
           ]
@@ -2740,27 +2740,27 @@
           "ipa": "あ かえる まえに ざせきひょう ちぇっく しといて よかったね みてなかったら おおきな はしらの まうしろに なってた ところだったよ",
           "pr": "아, 카에루 마에니 자세키효- 첵쿠 시토이테 요캇타네, 미테나캇타라 오오키나 하시라노 마우시로니 낫테타 토코로닷타요!",
           "tip": "しといて는 しておく의 구어 축약형이고, ところだった는 '~할 뻔했다'는 안도의 뉘앙스를 살려 말해요.",
-          "as": 226.12,
-          "ae": 233.915,
+          "as": 233.108,
+          "ae": 241.14,
           "blocks": [
             {
-              "as": 226.13,
-              "ae": 228.501,
+              "as": 233.118,
+              "ae": 235.561,
               "en": "あ、帰る前に座席表チェック"
             },
             {
-              "as": 228.502,
-              "ae": 229.77,
+              "as": 235.562,
+              "ae": 236.868,
               "en": "しといてよかったね、"
             },
             {
-              "as": 229.878,
-              "ae": 232.464,
+              "as": 236.983,
+              "ae": 239.647,
               "en": "見てなかったら大きな柱の真後ろに"
             },
             {
-              "as": 232.465,
-              "ae": 233.875,
+              "as": 239.649,
+              "ae": 241.1,
               "en": "なってたところだったよ！"
             }
           ]
@@ -2774,27 +2774,27 @@
           "ipa": "じつは おれ けっさい がめんが よみこまれてる あいだに かくだい して かくにん してたんだ じゃないと いちばん みづらい れつを えらんでたかも",
           "pr": "지츠와 오레, 켓사이 가멘가 요미코마레테루 아이다니 카쿠다이 시테 카쿠닌 시테탄다, 쟈나이토 이치방 미즈라이 레츠오 에란데타카모.",
           "tip": "見づらい(미즈라이)는 '보기 어렵다'는 뜻이고, してたんだ는 ~していたのだ의 회화체로 자연스럽게 이어줘요.",
-          "as": 234.722,
-          "ae": 242.617,
+          "as": 241.972,
+          "ae": 250.105,
           "blocks": [
             {
-              "as": 234.732,
-              "ae": 237.934,
+              "as": 241.982,
+              "ae": 245.282,
               "en": "実は俺、決済画面が読み込まれてる間に"
             },
             {
-              "as": 237.934,
-              "ae": 239.534,
+              "as": 245.282,
+              "ae": 246.93,
               "en": "拡大して確認してたんだ、"
             },
             {
-              "as": 239.904,
-              "ae": 241.597,
+              "as": 247.314,
+              "ae": 249.058,
               "en": "じゃないと一番見づらい列を"
             },
             {
-              "as": 241.597,
-              "ae": 242.577,
+              "as": 249.058,
+              "ae": 250.065,
               "en": "選んでたかも。"
             }
           ]
@@ -2808,27 +2808,27 @@
           "ipa": "あ のりかえ あぷり みたら にちようは みどうすじせんが いちぶ こうじ だって はやめに べつるーとも しらべとけば よかったね",
           "pr": "아, 노리카에 아푸리 미타라 니치요-와 미도-스지센가 이치부 코-지닷테! 하야메니 베츠루-토모 시라베토케바 요캇타네.",
           "tip": "調べとけばよかった(~해 둘 걸 그랬다)는 가벼운 후회를 나타내는 회화체로, けば를 한 호흡에 붙여서 말해요.",
-          "as": 243.389,
-          "ae": 252.109,
+          "as": 250.905,
+          "ae": 259.891,
           "blocks": [
             {
-              "as": 243.399,
-              "ae": 245.901,
+              "as": 250.915,
+              "ae": 253.492,
               "en": "あ、乗り換えアプリ見たら日曜は"
             },
             {
-              "as": 245.971,
-              "ae": 248.239,
+              "as": 253.567,
+              "ae": 255.902,
               "en": "御堂筋線が一部工事だって！"
             },
             {
-              "as": 249.046,
-              "ae": 250.42,
+              "as": 256.738,
+              "ae": 258.153,
               "en": "早めに別ルートも"
             },
             {
-              "as": 250.421,
-              "ae": 252.069,
+              "as": 258.154,
+              "ae": 259.851,
               "en": "調べとけばよかったね。"
             }
           ]
@@ -2842,22 +2842,22 @@
           "ipa": "まじで おれなら うんこう じょうほう なんか みも せずに いつもの うめだえきから なにも かんがえず のっちゃう ところだったよ",
           "pr": "마지데? 오레나라 운코- 조-호- 난카 미모 세즈니, 이츠모노 우메다에키카라 나니모 칸가에즈 놋챠우 토코로닷타요.",
           "tip": "見もせずに(보지도 않고)는 강조의 も가 들어간 표현이고, 乗っちゃう는 乗ってしまう의 자연스러운 구어 축약이에요.",
-          "as": 252.914,
-          "ae": 260.459,
+          "as": 260.716,
+          "ae": 268.49,
           "blocks": [
             {
-              "as": 252.924,
-              "ae": 256.464,
+              "as": 260.726,
+              "ae": 264.374,
               "en": "マジで？俺なら運行情報なんか見もせずに、"
             },
             {
-              "as": 256.821,
-              "ae": 258.951,
+              "as": 264.745,
+              "ae": 266.94,
               "en": "いつもの梅田駅から何も考え"
             },
             {
-              "as": 258.951,
-              "ae": 260.419,
+              "as": 266.94,
+              "ae": 268.45,
               "en": "ず乗っちゃうところだったよ。"
             }
           ]
@@ -2871,37 +2871,37 @@
           "ipa": "ていうか きんちょうが とけて きたら きゅうに きづいたんだけど わたし ゆうはん ぬいてて いまなら ぴざ いちまい まるごと たべられそう",
           "pr": "테이우카, 킨쵸-가 토케테 키타라 큐-니 키즈이탄다케도, 와타시 유-항 누이테테, 이마나라 피자 이치마이 마루고토 타베라레소-!",
           "tip": "緊張が解ける(긴장이 풀리다)와 夕飯を抜く(저녁을 거르다)의 동사 조합을 익히고, ていうか는 화제 전환에 써요.",
-          "as": 261.195,
-          "ae": 269.59,
+          "as": 269.237,
+          "ae": 277.888,
           "blocks": [
             {
-              "as": 261.205,
-              "ae": 261.87,
+              "as": 269.247,
+              "ae": 269.93,
               "en": "ていうか、"
             },
             {
-              "as": 262.065,
-              "ae": 263.951,
+              "as": 270.134,
+              "ae": 272.077,
               "en": "緊張が解けてきたら急に"
             },
             {
-              "as": 263.952,
-              "ae": 265.07,
+              "as": 272.078,
+              "ae": 273.229,
               "en": "気づいたんだけど、"
             },
             {
-              "as": 265.265,
-              "ae": 266.595,
+              "as": 273.433,
+              "ae": 274.801,
               "en": "私夕飯抜いてて、"
             },
             {
-              "as": 266.74,
-              "ae": 268.088,
+              "as": 274.955,
+              "ae": 276.344,
               "en": "今ならピザ一枚"
             },
             {
-              "as": 268.089,
-              "ae": 269.55,
+              "as": 276.345,
+              "ae": 277.848,
               "en": "まるごと食べられそう！"
             }
           ]
@@ -2915,32 +2915,32 @@
           "ipa": "おれも だよ ちけっとの かうんとだうんと いちじかんも かくとう するって わかってたら くる とちゅうで ていくあうと かってきてたのに",
           "pr": "오레모 다요. 치켓토노 카운토다운토 이치지칸모 카쿠토- 스룻테 와캇테타라, 쿠루 토츄-데 테이쿠아우토 캇테키테타노니.",
           "tip": "わかってたら(~인 줄 알았더라면)와 문미의 のに(~였을 텐데)가 짝을 이뤄 아쉬운 감정을 잘 드러내요.",
-          "as": 270.386,
-          "ae": 278.193,
+          "as": 278.716,
+          "ae": 286.761,
           "blocks": [
             {
-              "as": 270.396,
-              "ae": 271.223,
+              "as": 278.726,
+              "ae": 279.576,
               "en": "俺もだよ。"
             },
             {
-              "as": 271.918,
-              "ae": 273.273,
+              "as": 280.296,
+              "ae": 281.692,
               "en": "チケットのカウントダウンと"
             },
             {
-              "as": 273.273,
-              "ae": 275.498,
+              "as": 281.692,
+              "ae": 283.985,
               "en": "一時間も格闘するってわかってたら、"
             },
             {
-              "as": 275.781,
-              "ae": 277.436,
+              "as": 284.278,
+              "ae": 285.984,
               "en": "来る途中でテイクアウト買って"
             },
             {
-              "as": 277.436,
-              "ae": 278.153,
+              "as": 285.984,
+              "ae": 286.721,
               "en": "きてたのに。"
             }
           ]
@@ -2954,27 +2954,27 @@
           "ipa": "ね かどに ある しんやまで やってる らーめんやさん いかない さっきの はやい じかんだったら ぜったい だいぎょうれつ だった はずだよ",
           "pr": "네, 카도니 아루 신야마데 얏테루 라-멘야상 이카나이? 삿키노 하야이 지칸닷타라 젯타이 다이교-레츠 닷타 하즈다요.",
           "tip": "やってる(영업 중이다)는 구어에서 営業している 대신 자주 쓰며, はずだよ는 강한 추측을 뜻해요.",
-          "as": 278.931,
-          "ae": 287.688,
+          "as": 287.525,
+          "ae": 296.55,
           "blocks": [
             {
-              "as": 278.941,
-              "ae": 281.299,
+              "as": 287.535,
+              "ae": 289.965,
               "en": "ね、角にある深夜までやってる"
             },
             {
-              "as": 281.3,
-              "ae": 282.756,
+              "as": 289.966,
+              "ae": 291.466,
               "en": "ラーメン屋さん行かない？"
             },
             {
-              "as": 283.563,
-              "ae": 285.41,
+              "as": 292.302,
+              "ae": 294.205,
               "en": "さっきの早い時間だったら"
             },
             {
-              "as": 285.414,
-              "ae": 287.648,
+              "as": 294.209,
+              "ae": 296.51,
               "en": "絶対大行列だったはずだよ。"
             }
           ]
@@ -2988,32 +2988,32 @@
           "ipa": "おお いいね せんげつも さいしょ はいりづらくて すどおり しそうに なったのに すーぷ ひとくち のんで しょうげき うけたの おぼえてる",
           "pr": "오오, 이이네! 센게츠모 사이쇼 하이리즈라쿠테 스도-리 시소-니 낫타노니, 스-푸 히토쿠치 논데 쇼-게키 우케타노 오보에테루?",
           "tip": "素通りする(그냥 지나치다)와 ～そうになる(~할 뻔하다)를 연결하면 아슬아슬했던 경험을 생생하게 표현해요.",
-          "as": 288.482,
-          "ae": 296.777,
+          "as": 297.388,
+          "ae": 305.935,
           "blocks": [
             {
-              "as": 288.492,
-              "ae": 289.694,
+              "as": 297.398,
+              "ae": 298.634,
               "en": "おお、いいね！"
             },
             {
-              "as": 290.539,
-              "ae": 292.15,
+              "as": 299.51,
+              "ae": 301.169,
               "en": "先月も最初入りづらくて"
             },
             {
-              "as": 292.151,
-              "ae": 293.644,
+              "as": 301.17,
+              "ae": 302.708,
               "en": "素通りしそうになったのに、"
             },
             {
-              "as": 294.039,
-              "ae": 295.169,
+              "as": 303.118,
+              "ae": 304.282,
               "en": "スープ一口飲んで"
             },
             {
-              "as": 295.169,
-              "ae": 296.737,
+              "as": 304.282,
+              "ae": 305.895,
               "en": "衝撃受けたの覚えてる？"
             }
           ]
@@ -3027,27 +3027,27 @@
           "ipa": "ほんと それ あのとき みためだけで はんだん してたら きんじょの かくれた めいてんを のがしちゃう ところだった もんね",
           "pr": "혼토 소레! 아노토키 미타메다케데 한단 시테타라, 킨죠노 카쿠레타 메이텐오 노가시챠우 토코로닷타 몬네.",
           "tip": "隠れた名店(숨은 맛집)은 일본 미식 회화의 단골 표현이고, もんね는 상대의 동의를 구하는 부드러운 어미예요.",
-          "as": 297.531,
-          "ae": 305.338,
+          "as": 306.725,
+          "ae": 314.771,
           "blocks": [
             {
-              "as": 297.541,
-              "ae": 298.418,
+              "as": 306.735,
+              "ae": 307.637,
               "en": "ほんとそれ！"
             },
             {
-              "as": 299.263,
-              "ae": 301.543,
+              "as": 308.512,
+              "ae": 310.86,
               "en": "あの時見た目だけで判断してたら、"
             },
             {
-              "as": 301.851,
-              "ae": 303.462,
+              "as": 311.18,
+              "ae": 312.839,
               "en": "近所の隠れた名店を"
             },
             {
-              "as": 303.463,
-              "ae": 305.298,
+              "as": 312.841,
+              "ae": 314.731,
               "en": "逃しちゃうところだったもんね。"
             }
           ]
@@ -3061,27 +3061,27 @@
           "ipa": "でかける まえに かわいた ぱーかー はおりなよ ぬれた こーとも あんな さむい げんかんに おいとくべき じゃなかったね",
           "pr": "데카케루 마에니 카와이타 파-카- 하오리나요. 누레타 코-토모 안나 사무이 겐칸니 오이토쿠베키 쟈나캇타네.",
           "tip": "羽織りなよ(걸쳐 입어)는 친한 사이의 가벼운 권유이고, ～べきじゃなかった(~하지 말았어야 했다)는 후회 표현이에요.",
-          "as": 306.146,
-          "ae": 312.728,
+          "as": 315.604,
+          "ae": 322.386,
           "blocks": [
             {
-              "as": 306.156,
-              "ae": 307.0,
+              "as": 315.614,
+              "ae": 316.483,
               "en": "出かける前に"
             },
             {
-              "as": 307.004,
-              "ae": 308.683,
+              "as": 316.487,
+              "ae": 318.216,
               "en": "乾いたパーカー羽織りなよ。"
             },
             {
-              "as": 309.378,
-              "ae": 311.277,
+              "as": 318.937,
+              "ae": 320.893,
               "en": "濡れたコートもあんな寒い玄関に"
             },
             {
-              "as": 311.278,
-              "ae": 312.688,
+              "as": 320.894,
+              "ae": 322.346,
               "en": "置いとくべきじゃなかったね。"
             }
           ]
@@ -3095,27 +3095,27 @@
           "ipa": "こうして あるいてるとさ ちょっとした はぷにんぐで だいなしに なるとこ だったのに ふしぎと ぜんぶ うまく おさまったよね",
           "pr": "코-시테 아루이테루토사, 춋토시타 하푸닝구데 다이나시니 나루토코 닷타노니, 후시기토 젠부 우마쿠 오사맛타요네.",
           "tip": "台無し(다이나시, 엉망이 됨)와 うまく収まる(잘 해결되다)의 대비를 살리고, とこ는 ところ의 회화 축약이에요.",
-          "as": 313.541,
-          "ae": 320.873,
+          "as": 323.241,
+          "ae": 330.796,
           "blocks": [
             {
-              "as": 313.551,
-              "ae": 314.953,
+              "as": 323.251,
+              "ae": 324.694,
               "en": "こうして歩いてるとさ、"
             },
             {
-              "as": 315.123,
-              "ae": 316.547,
+              "as": 324.872,
+              "ae": 326.338,
               "en": "ちょっとしたハプニングで"
             },
             {
-              "as": 316.548,
-              "ae": 318.278,
+              "as": 326.339,
+              "ae": 328.122,
               "en": "台無しになるとこだったのに、"
             },
             {
-              "as": 318.386,
-              "ae": 320.833,
+              "as": 328.237,
+              "ae": 330.756,
               "en": "不思議と全部うまく収まったよね。"
             }
           ]
@@ -3129,22 +3129,22 @@
           "ipa": "ほんと おれが じゅうでんき とどけに よってなかったら あの ばぐ だらけの がめんと ひとりで かくとう する はめに なってたよな",
           "pr": "혼토, 오레가 쥬-덴키 토도케니 욧테나캇타라, 아노 바구 다라케노 가멘토 히토리데 카쿠토- 스루 하메니 낫테타요나.",
           "tip": "バグだらけ(오류투성이)의 だらけ는 부정적인 가득함을 뜻하고, ～羽目になる는 어쩔 수 없이 처한 상황을 말해요.",
-          "as": 321.674,
-          "ae": 328.669,
+          "as": 331.636,
+          "ae": 338.842,
           "blocks": [
             {
-              "as": 321.684,
-              "ae": 324.837,
+              "as": 331.646,
+              "ae": 334.893,
               "en": "ほんと、俺が充電器届けに寄ってなかったら、"
             },
             {
-              "as": 325.069,
-              "ae": 326.836,
+              "as": 335.135,
+              "ae": 336.956,
               "en": "あのバグだらけの画面と一人で"
             },
             {
-              "as": 326.836,
-              "ae": 328.629,
+              "as": 336.956,
+              "ae": 338.802,
               "en": "格闘する羽目になってたよな。"
             }
           ]
@@ -3158,27 +3158,27 @@
           "ipa": "きてくれて ほんとうに よかったよ いじ はって ひとりで かかえこまずに さいとが おちた しゅんかんに れんらく すればよかった",
           "pr": "키테쿠레테 혼토-니 요캇타요. 이지 핫테 히토리데 카카에코마즈니, 사이트가 오치타 슌칸니 렌라쿠 스레바요캇타.",
           "tip": "意地を張る(고집을 부리다)와 抱え込む(혼자 떠안다)를 이어서 말하면 속마음을 솔직하게 전하는 뉘앙스가 돼요.",
-          "as": 329.403,
-          "ae": 337.923,
+          "as": 339.605,
+          "ae": 348.385,
           "blocks": [
             {
-              "as": 329.413,
-              "ae": 331.553,
+              "as": 339.615,
+              "ae": 341.819,
               "en": "来てくれて本当によかったよ。"
             },
             {
-              "as": 332.398,
-              "ae": 334.528,
+              "as": 342.694,
+              "ae": 344.887,
               "en": "意地張って一人で抱え込まずに、"
             },
             {
-              "as": 334.786,
-              "ae": 336.384,
+              "as": 345.155,
+              "ae": 346.802,
               "en": "サイトが落ちた瞬間に"
             },
             {
-              "as": 336.385,
-              "ae": 337.883,
+              "as": 346.803,
+              "ae": 348.345,
               "en": "連絡すればよかった。"
             }
           ]
@@ -3192,32 +3192,32 @@
           "ipa": "おまえって いつも ひとりで せおいこむ からな おれも またずに すぐ うごけば よかったよ でんわの こえだけで あせってるの まるわかり だったし",
           "pr": "오마엣테 이츠모 히토리데 세오이코무 카라나. 오레모 마타즈니 스구 우고케바 요캇타요, 덴와노 코에다케데 아셋테루노 마루와카리 닷타시.",
           "tip": "丸わかり(완전히 다 들통남)는 회화 강조 표현이고, 焦ってる(당황해하다)의 촉음 っ를 분명히 끊어 발음해요.",
-          "as": 338.714,
-          "ae": 347.084,
+          "as": 349.228,
+          "ae": 357.853,
           "blocks": [
             {
-              "as": 338.724,
-              "ae": 340.007,
+              "as": 349.238,
+              "ae": 350.559,
               "en": "お前っていつも一人で"
             },
             {
-              "as": 340.008,
-              "ae": 340.976,
+              "as": 350.56,
+              "ae": 351.557,
               "en": "背負い込むからな。"
             },
             {
-              "as": 341.684,
-              "ae": 343.877,
+              "as": 352.29,
+              "ae": 354.548,
               "en": "俺も待たずにすぐ動けばよかったよ、"
             },
             {
-              "as": 344.197,
-              "ae": 345.264,
+              "as": 354.881,
+              "ae": 355.98,
               "en": "電話の声だけで"
             },
             {
-              "as": 345.264,
-              "ae": 347.044,
+              "as": 355.98,
+              "ae": 357.813,
               "en": "焦ってるの丸わかりだったし。"
             }
           ]
@@ -3231,32 +3231,32 @@
           "ipa": "えっ ほんと じぶんでは かんぺきに へいせいを よそおってた つもりだったのに のこり さんじゅうびょうの ときは だれが みても てが ふるえてたかも",
           "pr": "엣, 혼토? 지분데와 칸페키니 헤이세이오 요소옷테타 츠모리닷타노니, 노코리 산쥬-뵤-노 토키와 다레가 미테모 테가 후루에테타카모.",
           "tip": "平静を装う(평정을 가장하다)는 약간 격식 있는 관용 표현으로, 앞부분의 가벼운 감탄과 대비되어 재미를 줘요.",
-          "as": 347.849,
-          "ae": 357.894,
+          "as": 358.652,
+          "ae": 369.004,
           "blocks": [
             {
-              "as": 347.858,
-              "ae": 349.011,
+              "as": 358.662,
+              "ae": 359.847,
               "en": "えっ、本当？"
             },
             {
-              "as": 349.819,
-              "ae": 351.817,
+              "as": 360.684,
+              "ae": 362.743,
               "en": "自分では完璧に平静を"
             },
             {
-              "as": 351.818,
-              "ae": 353.661,
+              "as": 362.744,
+              "ae": 364.643,
               "en": "装ってたつもりだったのに、"
             },
             {
-              "as": 353.769,
-              "ae": 356.017,
+              "as": 364.756,
+              "ae": 367.073,
               "en": "残り三十秒の時は誰が"
             },
             {
-              "as": 356.018,
-              "ae": 357.853,
+              "as": 367.074,
+              "ae": 368.964,
               "en": "見ても手が震えてたかも。"
             }
           ]
@@ -3270,27 +3270,27 @@
           "ipa": "そりゃ ばればれ だよ それに おれだって おまえの いえ よらずに そのまま まっすぐ かえってたら ぜったい こうかい してた と おもうし",
           "pr": "소랴 바레바레다요. 소레니 오레닷테, 오마에노 이에 요라즈니 소노마마 맛스구 카엣테타라 젯타이 코-카이 시테타토 오모우시.",
           "tip": "バレバレ(다 들통난 상태)는 회화에서 자주 쓰는 반복어이고, 帰ってたら는 帰っていたら의 구어 축약형이에요.",
-          "as": 358.706,
-          "ae": 366.526,
+          "as": 369.844,
+          "ae": 377.902,
           "blocks": [
             {
-              "as": 358.716,
-              "ae": 359.918,
+              "as": 369.854,
+              "ae": 371.09,
               "en": "そりゃバレバレだよ。"
             },
             {
-              "as": 360.626,
-              "ae": 361.644,
+              "as": 371.824,
+              "ae": 372.87,
               "en": "それに俺だって、"
             },
             {
-              "as": 362.001,
-              "ae": 364.344,
+              "as": 373.241,
+              "ae": 375.655,
               "en": "お前の家寄らずにそのまま真っ直ぐ帰って"
             },
             {
-              "as": 364.344,
-              "ae": 366.486,
+              "as": 375.655,
+              "ae": 377.862,
               "en": "たら絶対後悔してたと思うし。"
             }
           ]
@@ -3304,27 +3304,27 @@
           "ipa": "とにかく あたたかい おちゃ もって かけつけてくれて ありがとう おおさかで あなた いじょうに たよりに なる ともだち なんて いないよ",
           "pr": "토니카쿠 아타타카이 오챠 못테 카케츠케테쿠레테 아리가토-! 오-사카데 아나타 이죠-니 타요리니 나루 토모다치 난테 이나이요.",
           "tip": "駆けつける(급히 달려오다)와 頼りになる(든든하다, 의지가 되다)는 고마움을 진심으로 전할 때 빛나는 표현이에요.",
-          "as": 367.301,
-          "ae": 375.683,
+          "as": 378.705,
+          "ae": 387.343,
           "blocks": [
             {
-              "as": 367.311,
-              "ae": 369.15,
+              "as": 378.715,
+              "ae": 380.609,
               "en": "とにかく温かいお茶持って"
             },
             {
-              "as": 369.152,
-              "ae": 370.938,
+              "as": 380.612,
+              "ae": 382.452,
               "en": "駆けつけてくれてありがとう！"
             },
             {
-              "as": 371.784,
-              "ae": 373.919,
+              "as": 383.327,
+              "ae": 385.528,
               "en": "大阪であなた以上に頼りに"
             },
             {
-              "as": 373.92,
-              "ae": 375.643,
+              "as": 385.529,
+              "ae": 387.303,
               "en": "なる友達なんていないよ。"
             }
           ]
@@ -3338,37 +3338,37 @@
           "ipa": "おいおい らいぶの ちけっと くらいで しめっぽく するなよ せきが とれてなくても どのみち こんやは めしに つれだしてたって",
           "pr": "오이오이, 라이부노 치켓토 쿠라이데 시멧포쿠 스루나요. 세키가 토레테나쿠테모, 도노미치 콘야와 메시니 츠레다시테탓테.",
           "tip": "湿っぽくする(분위기를 축 처지게/감성적으로 만들다)와 どのみち(어차피)를 써서 쑥스러움을 쿨하게 넘기는 말투예요.",
-          "as": 376.49,
-          "ae": 384.697,
+          "as": 388.18,
+          "ae": 396.637,
           "blocks": [
             {
-              "as": 376.5,
-              "ae": 377.165,
+              "as": 388.19,
+              "ae": 388.872,
               "en": "おいおい、"
             },
             {
-              "as": 377.485,
-              "ae": 378.803,
+              "as": 389.205,
+              "ae": 390.562,
               "en": "ライブのチケットくらいで"
             },
             {
-              "as": 378.803,
-              "ae": 379.965,
+              "as": 390.562,
+              "ae": 391.759,
               "en": "湿っぽくするなよ。"
             },
             {
-              "as": 380.66,
-              "ae": 381.865,
+              "as": 392.479,
+              "ae": 393.719,
               "en": "席が取れてなくても、"
             },
             {
-              "as": 382.285,
-              "ae": 383.577,
+              "as": 394.155,
+              "ae": 395.486,
               "en": "どのみち今夜は飯に"
             },
             {
-              "as": 383.577,
-              "ae": 384.657,
+              "as": 395.486,
+              "ae": 396.597,
               "en": "連れ出してたって。"
             }
           ]
@@ -3382,22 +3382,22 @@
           "ipa": "やくそく じゃあ こんしゅうまつは こうかい ぜろに かんぱいだね つぎからは ぜったいに ぎりぎりまで ひきのばさないって ちかおうよ",
           "pr": "야쿠소쿠! 쟈아 콘슈-마츠와 코-카이 제로니 칸파이다네. 츠기카라와 젯타이니 기리기리마데 히키노바사나잇테 치카오-요.",
           "tip": "引き延ばす(질질 끌다, 미루다)와 誓う(맹세하다)의 의지형 誓おう를 써서 유쾌하게 다짐하는 느낌을 줘요.",
-          "as": 385.443,
-          "ae": 395.138,
+          "as": 397.397,
+          "ae": 407.388,
           "blocks": [
             {
-              "as": 385.453,
-              "ae": 390.193,
+              "as": 397.407,
+              "ae": 402.293,
               "en": "約束！じゃあ今週末は後悔ゼロに乾杯だね。"
             },
             {
-              "as": 391.038,
-              "ae": 393.136,
+              "as": 403.166,
+              "ae": 405.328,
               "en": "次からは絶対にギリギリまで"
             },
             {
-              "as": 393.137,
-              "ae": 395.098,
+              "as": 405.33,
+              "ae": 407.348,
               "en": "引き延ばさないって誓おうよ。"
             }
           ]
@@ -3411,27 +3411,27 @@
           "ipa": "りょうかい どたんばの ぱにっくは もう なしな まあでも こんやの どたばたげきは にちようの よるまで ずっと わらいばなしに なるだろうね",
           "pr": "료-카이, 도탄바노 파닉쿠와 모- 나시나! 마아데모, 콘야노 도타바타게키와 니치요-노 요루마데 즛토 와라이바나시니 나루다로-네.",
           "tip": "土壇場(막판, 위기의 순간)와 ドタバタ劇(좌충우돌 소동극)는 회화에서 에피소드를 재밌게 포장할 때 딱 좋아요.",
-          "as": 395.93,
-          "ae": 404.788,
+          "as": 408.22,
+          "ae": 417.347,
           "blocks": [
             {
-              "as": 395.94,
-              "ae": 398.767,
+              "as": 408.23,
+              "ae": 411.142,
               "en": "了解、土壇場のパニックはもう無しな！"
             },
             {
-              "as": 399.475,
-              "ae": 400.08,
+              "as": 411.875,
+              "ae": 412.496,
               "en": "まあでも、"
             },
             {
-              "as": 400.488,
-              "ae": 402.88,
+              "as": 412.919,
+              "ae": 415.384,
               "en": "今夜のドタバタ劇は日曜の夜まで"
             },
             {
-              "as": 402.88,
-              "ae": 404.748,
+              "as": 415.384,
+              "ae": 417.307,
               "en": "ずっと笑い話になるだろうね。"
             }
           ]
@@ -3440,7 +3440,7 @@
     },
     "zh": {
       "audio": "audio/soundlab_02_zh.mp3",
-      "audioDuration": 369.55,
+      "audioDuration": 373.22,
       "lines": [
         {
           "ep": "#01",
@@ -3451,22 +3451,22 @@
           "ipa": "Wǒ dōu lín chéng luòtāngjī le, érqiě yǎnchànghuì ménpiào gūjì shí miǎozhōng jiù bèi qiǎngguāng le!",
           "pr": "워 떠우 린 청 뤄탕지 러, 얼치에 옌창후이 먼퍄오 구지 스 먀오종 지우 베이 창광 러!",
           "tip": "'淋成落汤鸡(물에 빠진 닭처럼 젖다)'는 비에 쫄딱 젖었을 때 원어민이 아주 자주 쓰는 관용 표현이에요.",
-          "as": 0.05,
-          "ae": 5.407,
+          "as": 0.052,
+          "ae": 5.626,
           "blocks": [
             {
-              "as": 0.06,
-              "ae": 1.6,
+              "as": 0.062,
+              "ae": 1.662,
               "en": "我都淋成落汤鸡了，"
             },
             {
-              "as": 1.87,
-              "ae": 3.718,
+              "as": 1.947,
+              "ae": 3.871,
               "en": "而且演唱会门票估计"
             },
             {
-              "as": 3.719,
-              "ae": 5.367,
+              "as": 3.872,
+              "ae": 5.586,
               "en": "十秒钟就被抢光了！"
             }
           ]
@@ -3480,22 +3480,22 @@
           "ipa": "Āiyā, zǎo zhīdào jīntiān xiàyǔ, wǒ zǎoshang chūmén qián jiù gāi gěi nǐ fā xiāoxi ràng nǐ dài sǎn le.",
           "pr": "아이야, 자오 즈다오 진티엔 샤위, 워 자오샹 추먼 치엔 지우 가이 게이 니 파 샤오시 랑 니 다이 산 러.",
           "tip": "'早知道(그럴 줄 미리 알았더라면)'로 시작해 '就该(~했어야 했는데)'로 이어지는 후회 구문이 핵심이에요.",
-          "as": 5.906,
-          "ae": 11.451,
+          "as": 6.148,
+          "ae": 11.709,
           "blocks": [
             {
-              "as": 5.916,
-              "ae": 7.744,
+              "as": 6.158,
+              "ae": 8.071,
               "en": "哎呀，早知道今天下雨，"
             },
             {
-              "as": 8.101,
-              "ae": 9.744,
+              "as": 8.199,
+              "ae": 9.883,
               "en": "我早上出门前就该给"
             },
             {
-              "as": 9.744,
-              "ae": 11.411,
+              "as": 9.883,
+              "ae": 11.669,
               "en": "你发消息让你带伞了。"
             }
           ]
@@ -3509,27 +3509,27 @@
           "ipa": "Guài wǒ zìjǐ, qíshí ménkǒu jiù fàngzhe sǎn, wǒ běnlái kěyǐ shùnshǒu ná shàng de, jiùshì tài gǎn shíjiān le.",
           "pr": "과이 워 쯔지, 치스 먼커우 지우 팡저 산, 워 번라이 커이 슌셔우 나 샹 더, 지우스 타이 간 스지엔 러.",
           "tip": "'本来可以(원래는 ~할 수 있었는데)'는 과거에 가능했지만 못 한 일을 아쉬워할 때 딱 맞는 표현이에요.",
-          "as": 12.242,
-          "ae": 18.474,
+          "as": 12.244,
+          "ae": 18.729,
           "blocks": [
             {
-              "as": 12.252,
-              "ae": 13.18,
+              "as": 12.254,
+              "ae": 13.216,
               "en": "怪我自己，"
             },
             {
-              "as": 13.375,
-              "ae": 14.905,
+              "as": 13.423,
+              "ae": 15.013,
               "en": "其实门口就放着伞，"
             },
             {
-              "as": 15.112,
-              "ae": 16.892,
+              "as": 15.233,
+              "ae": 17.084,
               "en": "我本来可以顺手拿上的，"
             },
             {
-              "as": 17.049,
-              "ae": 18.434,
+              "as": 17.251,
+              "ae": 18.689,
               "en": "就是太赶时间了。"
             }
           ]
@@ -3543,22 +3543,22 @@
           "ipa": "Huàshuō yǎnchànghuì piào zěnme méi qiǎngdào a? Gāi búhuì shí'èr diǎn zhěng wǎngzhàn jiù bēngkuì le ba?",
           "pr": "화슈어 옌창후이 퍄오 전머 메이 창다오 아? 가이 부후이 스얼 디엔 정 왕잔 지우 벙쿠이 러 바?",
           "tip": "'该不会 ~ 了吧(설마 ~한 건 아니지?)'는 상대방에게 조심스럽게 상황을 추측해 물을 때 자주 써요.",
-          "as": 18.986,
-          "ae": 24.518,
+          "as": 19.252,
+          "ae": 24.659,
           "blocks": [
             {
-              "as": 18.996,
-              "ae": 21.411,
+              "as": 19.262,
+              "ae": 21.592,
               "en": "话说演唱会票怎么没抢到啊？"
             },
             {
-              "as": 21.893,
-              "ae": 22.954,
+              "as": 22.087,
+              "ae": 23.229,
               "en": "该不会十二点整"
             },
             {
-              "as": 22.955,
-              "ae": 24.478,
+              "as": 23.231,
+              "ae": 24.619,
               "en": "网站就崩溃了吧？"
             }
           ]
@@ -3572,22 +3572,22 @@
           "ipa": "Yàobushì wúxiànwǎng tūrán kǎzhù le, wǒ zài fùkuǎn yèmiàn běnlái kěyǐ qiǎngdào liǎng zhāng piào de!",
           "pr": "야오부스 우시엔왕 투란 카주 러, 워 짜이 푸콴 예미엔 번라이 커이 창다오 량 장 퍄오 더!",
           "tip": "'要不是(~만 아니었더라면)'와 '本来可以(원래 ~할 수 있었다)'가 짝을 이뤄 아쉬움을 극대화해요.",
-          "as": 25.322,
-          "ae": 30.604,
+          "as": 25.18,
+          "ae": 30.676,
           "blocks": [
             {
-              "as": 25.332,
-              "ae": 27.259,
+              "as": 25.19,
+              "ae": 27.194,
               "en": "要不是无线网突然卡住了，"
             },
             {
-              "as": 27.517,
-              "ae": 29.103,
+              "as": 27.466,
+              "ae": 29.116,
               "en": "我在付款页面本来"
             },
             {
-              "as": 29.104,
-              "ae": 30.564,
+              "as": 29.117,
+              "ae": 30.636,
               "en": "可以抢到两张票的！"
             }
           ]
@@ -3601,22 +3601,22 @@
           "ipa": "Nǐ zǎo gēn wǒ shuō a! Wǒ běnlái yě kěyǐ yòng bǐjìběn diànnǎo tóngshí bāngzhe qiǎng de.",
           "pr": "니 자오 건 워 슈어 아! 워 번라이 예 커이 용 비지번 디엔나오 통스 방저 창 더.",
           "tip": "'早跟我说啊(진작 나한테 말하지)'는 친한 사이에서 안타까움을 표현할 때 아주 자주 쓰는 말투예요.",
-          "as": 31.106,
-          "ae": 35.951,
+          "as": 31.204,
+          "ae": 36.129,
           "blocks": [
             {
-              "as": 31.116,
-              "ae": 32.318,
+              "as": 31.214,
+              "ae": 32.346,
               "en": "你早跟我说啊！"
             },
             {
-              "as": 32.801,
-              "ae": 33.692,
+              "as": 32.841,
+              "ae": 33.976,
               "en": "我本来也可以用"
             },
             {
-              "as": 33.695,
-              "ae": 35.911,
+              "as": 33.979,
+              "ae": 36.089,
               "en": "笔记本电脑同时帮着抢的。"
             }
           ]
@@ -3630,22 +3630,22 @@
           "ipa": "Wǒ yǐwéi nǐ hái zài kāihuì ne, gāngcái wǒ chàdiǎnr jiù diǎnjìn yí gè jiǎ piàowù liànjiē le!",
           "pr": "워 이웨이 니 하이 짜이 카이후이 너, 강차이 워 차디알 지우 디엔진 이 거 쟈 퍄오우 리엔지에 러!",
           "tip": "'差点儿就 ~ 了(하마터면 ~할 뻔했다)'는 부정적인 일을 겨우 피했을 때 쓰는 핵심 구어 패턴이에요.",
-          "as": 36.746,
-          "ae": 41.691,
+          "as": 36.652,
+          "ae": 41.796,
           "blocks": [
             {
-              "as": 36.756,
-              "ae": 38.433,
+              "as": 36.662,
+              "ae": 38.406,
               "en": "我以为你还在开会呢，"
             },
             {
-              "as": 38.728,
-              "ae": 40.277,
+              "as": 38.716,
+              "ae": 40.328,
               "en": "刚才我差点儿就点进"
             },
             {
-              "as": 40.278,
-              "ae": 41.651,
+              "as": 40.329,
+              "ae": 41.756,
               "en": "一个假票务链接了！"
             }
           ]
@@ -3659,22 +3659,22 @@
           "ipa": "Wā, háihǎo nǐ jíshí shāzhù le, bùrán zhèxià chàdiǎnr jiù yào kuī yí dà bǐ qián le.",
           "pr": "와, 하이하오 니 지스 샤주 러, 부란 저샤 차디알 지우 야오 퀘이 이 다 비 치엔 러.",
           "tip": "'还好(다행히)'로 안도하고 '差点儿就要(하마터면 ~할 뻔)'로 아찔했던 가정을 자연스럽게 이어줘요.",
-          "as": 42.194,
-          "ae": 47.352,
+          "as": 42.316,
+          "ae": 47.109,
           "blocks": [
             {
-              "as": 42.204,
-              "ae": 44.606,
+              "as": 42.326,
+              "ae": 44.33,
               "en": "哇，还好你及时刹住了，"
             },
             {
-              "as": 44.914,
-              "ae": 46.087,
+              "as": 44.485,
+              "ae": 45.692,
               "en": "不然这下差点儿"
             },
             {
-              "as": 46.088,
-              "ae": 47.311,
+              "as": 45.694,
+              "ae": 47.069,
               "en": "就要亏一大笔钱了。"
             }
           ]
@@ -3688,22 +3688,22 @@
           "ipa": "Děng yíxià, wǒ gāng shōudào tōngzhī, tāmen kěndìng shì kàn tài huǒ le, Zhōurì wǎnshang jiāchǎng le!",
           "pr": "덩 이샤, 워 강 셔우다오 통즈, 타먼 컨딩 스 칸 타이 훠 러, 저우르 완샹 쟈창 러!",
           "tip": "'肯定是(틀림없이 ~일 거야)'는 강한 추측을 나타내고 '加场(추가 공연하다)'은 콘서트 필수 어휘예요.",
-          "as": 48.146,
-          "ae": 53.691,
+          "as": 47.62,
+          "ae": 53.389,
           "blocks": [
             {
-              "as": 48.156,
-              "ae": 50.183,
+              "as": 47.63,
+              "ae": 49.738,
               "en": "等一下，我刚收到通知，"
             },
             {
-              "as": 50.391,
-              "ae": 52.008,
+              "as": 49.958,
+              "ae": 51.639,
               "en": "他们肯定是看太火了，"
             },
             {
-              "as": 52.253,
-              "ae": 53.651,
+              "as": 51.898,
+              "ae": 53.349,
               "en": "周日晚上加场了！"
             }
           ]
@@ -3717,22 +3717,22 @@
           "ipa": "Tài bàng le! Wǒ xiànzài jiù qù ná bǐjìběn diànnǎo, chènzhe èr cì kāipiào qián nǐ gǎnjǐn bǎ tóufa cāgān!",
           "pr": "타이 방 러! 워 시엔짜이 지우 취 나 비지번 디엔나오, 천저 얼 츠 카이퍄오 치엔 니 간진 바 터우파 차간!",
           "tip": "'现在就(지금 당장)'과 '赶紧把 ~ 擦干(얼른 ~을 닦아 말려)'으로 긴박하면서도 유쾌한 호흡을 살려요.",
-          "as": 54.17,
-          "ae": 60.227,
+          "as": 53.908,
+          "ae": 60.291,
           "blocks": [
             {
-              "as": 54.18,
-              "ae": 57.22,
+              "as": 53.918,
+              "ae": 57.174,
               "en": "太棒了！我现在就去拿笔记本电脑，"
             },
             {
-              "as": 57.515,
-              "ae": 58.976,
+              "as": 57.316,
+              "ae": 58.823,
               "en": "趁着二次开票前你"
             },
             {
-              "as": 58.977,
-              "ae": 60.187,
+              "as": 58.824,
+              "ae": 60.251,
               "en": "赶紧把头发擦干！"
             }
           ]
@@ -3746,22 +3746,22 @@
           "ipa": "Wǒ pī tiáo yùjīn mǎshàng huílái, zǎo zhīdào gāngcái jiù gāi bǎ yínhángkǎ xìnxī xiān bǎocún hǎo le!",
           "pr": "워 피 탸오 위진 마샹 훼이라이, 자오 즈다오 강차이 지우 가이 바 인항카 신시 시엔 바오춘 하오 러!",
           "tip": "'早知道就该...'(진작 ~할 걸 그랬다) 구문과 성조가 겹치는 '银行卡' 발음에 주의하세요.",
-          "as": 61.034,
-          "ae": 66.504,
+          "as": 60.796,
+          "ae": 66.487,
           "blocks": [
             {
-              "as": 61.044,
-              "ae": 62.796,
+              "as": 60.806,
+              "ae": 62.628,
               "en": "我披条浴巾马上回来，"
             },
             {
-              "as": 63.041,
-              "ae": 64.495,
+              "as": 62.886,
+              "ae": 64.399,
               "en": "早知道刚才就该把"
             },
             {
-              "as": 64.498,
-              "ae": 66.464,
+              "as": 64.402,
+              "ae": 66.447,
               "en": "银行卡信息先保存好了！"
             }
           ]
@@ -3775,17 +3775,17 @@
           "ipa": "Zāo le, wǒ zuówǎn jiù gāi bǎ diànnǎo chāshàng diànyuán de, xiànzài diànliàng zhǐ shèng bǎifēnzhī sì le!",
           "pr": "자오 러, 워 줘완 지우 가이 바 디엔나오 차샹 디엔위안 더, 시엔자이 디엔량 즈 셩 바이펀즈 쓰 러!",
           "tip": "'把'자 구문 '把电脑插上电源'(전원을 꽂다)과 퍼센트 표현 '百分之四'를 함께 익혀보세요.",
-          "as": 67.01,
-          "ae": 71.83,
+          "as": 67.012,
+          "ae": 72.052,
           "blocks": [
             {
-              "as": 67.02,
-              "ae": 69.822,
+              "as": 67.022,
+              "ae": 69.99,
               "en": "糟了，我昨晚就该把电脑插上电源的，"
             },
             {
-              "as": 70.08,
-              "ae": 71.79,
+              "as": 70.066,
+              "ae": 72.012,
               "en": "现在电量只剩百分之四了！"
             }
           ]
@@ -3799,17 +3799,17 @@
           "ipa": "Bú shì ba, nǐ kěndìng méi bǎ chōngdiànqì ná yuǎn, tā bāchéng diàodào kètīng shāfā hòumiàn qù le!",
           "pr": "부 스 바, 니 컨딩 메이 바 총디엔치 나 위안, 타 바청 디아오다오 커팅 샤파 호우미엔 취 러!",
           "tip": "'不是吧'(설마)의 놀람 리액션과 추측 부사 '八成'(아마, 십중팔구)을 써서 생동감을 높였습니다.",
-          "as": 72.626,
-          "ae": 78.008,
+          "as": 72.58,
+          "ae": 78.18,
           "blocks": [
             {
-              "as": 72.636,
-              "ae": 75.313,
+              "as": 72.59,
+              "ae": 75.375,
               "en": "不是吧，你肯定没把充电器拿远，"
             },
             {
-              "as": 75.521,
-              "ae": 77.968,
+              "as": 75.595,
+              "ae": 78.14,
               "en": "它八成掉到客厅沙发后面去了！"
             }
           ]
@@ -3823,22 +3823,22 @@
           "ipa": "Zhǎodào le! Shùnbiàn bǎ nǐ shǒujī rèdiǎn yě dǎkāi ba, bùrán dàihuìr fùkuǎn shí wǎngsù yòu diào liànzi zěnme bàn.",
           "pr": "자오다오 러! 슌비엔 바 니 쇼우지 러디엔 예 다카이 바, 부란 다이훼이얼 푸콴 스 왕쑤 요우 디아오 리엔즈 전머 반.",
           "tip": "'掉链子'(결정적 순간에 말썽을 부리다)는 일상 필수 관용구이며 '待会儿'는 얼화를 살립니다.",
-          "as": 78.506,
-          "ae": 85.226,
+          "as": 78.7,
+          "ae": 85.617,
           "blocks": [
             {
-              "as": 78.516,
-              "ae": 81.706,
+              "as": 78.71,
+              "ae": 82.331,
               "en": "找到了！顺便把你手机热点也打开吧，"
             },
             {
-              "as": 82.176,
-              "ae": 83.593,
+              "as": 82.459,
+              "ae": 83.897,
               "en": "不然待会儿付款时"
             },
             {
-              "as": 83.626,
-              "ae": 85.186,
+              "as": 83.918,
+              "ae": 85.577,
               "en": "网速又掉链子怎么办。"
             }
           ]
@@ -3852,27 +3852,27 @@
           "ipa": "Hái yǒu yì fēnzhōng! Xìngkuī wǒ tíqián kāi le kāipiào tíxǐng, bùrán zánliǎ kěndìng wánměi cuòguò zhè chǎng xīn kāi de chǎngcì le.",
           "pr": "하이 요우 이 펀종! 싱퀘이 워 티치엔 카이 러 카이피아오 티싱, 부란 잔리아 컨딩 완메이 춰궈 저 창 신 카이 더 창츠 러.",
           "tip": "'幸亏...不然...'(다행히 ~했지 안 그랬으면) 호응 구문과 친근한 '咱俩'(우리 둘)를 익히세요.",
-          "as": 86.042,
-          "ae": 93.812,
+          "as": 86.164,
+          "ae": 94.253,
           "blocks": [
             {
-              "as": 86.052,
-              "ae": 87.117,
+              "as": 86.174,
+              "ae": 87.28,
               "en": "还有一分钟！"
             },
             {
-              "as": 87.612,
-              "ae": 89.904,
+              "as": 87.801,
+              "ae": 90.185,
               "en": "幸亏我提前开了开票提醒，"
             },
             {
-              "as": 90.162,
-              "ae": 92.162,
+              "as": 90.457,
+              "ae": 92.539,
               "en": "不然咱俩肯定完美错过"
             },
             {
-              "as": 92.187,
-              "ae": 93.772,
+              "as": 92.566,
+              "ae": 94.213,
               "en": "这场新开的场次了。"
             }
           ]
@@ -3886,27 +3886,27 @@
           "ipa": "Guāng dīngzhe nèichǎng qiánpái qiǎng gǎobùhǎo yòu yào quánjūn fùmò, zhè cì zánmen gāncuì zhíjiē qiǎng èrlóu kāntái zhōngjiān ba!",
           "pr": "광 딩저 네이창 치엔파이 치앙 가오부하오 요우 야오 취엔쥔 푸모, 저 츠 잔먼 간췌이 즈지에 치앙 얼로우 칸타이 종지엔 바!",
           "tip": "'搞不好'(자칫하면)와 비유 표현 '全军覆没'(전멸하다), 결단 부사 '干脆'(차라리)를 활용했습니다.",
-          "as": 94.322,
-          "ae": 101.267,
+          "as": 94.78,
+          "ae": 101.747,
           "blocks": [
             {
-              "as": 94.332,
-              "ae": 96.247,
+              "as": 94.79,
+              "ae": 96.718,
               "en": "光盯着内场前排抢搞"
             },
             {
-              "as": 96.247,
-              "ae": 97.972,
+              "as": 96.718,
+              "ae": 98.37,
               "en": "不好又要全军覆没，"
             },
             {
-              "as": 98.304,
-              "ae": 99.69,
+              "as": 98.628,
+              "ae": 100.044,
               "en": "这次咱们干脆直接"
             },
             {
-              "as": 99.691,
-              "ae": 101.227,
+              "as": 100.046,
+              "ae": 101.707,
               "en": "抢二楼看台中间吧！"
             }
           ]
@@ -3920,27 +3920,27 @@
           "ipa": "Kāiqiǎng le! Āi, zěnme wǒ de píngmù yìzhí zhuàn quānquān a? Gāngcái wǒ shì bu shì bù gāi diǎn shuāxīn ànniǔ a?",
           "pr": "카이치앙 러! 아이, 전머 워 더 핑무 이즈 좐 취엔취엔 아? 강차이 워 스 부 스 부 가이 디엔 솨신 안니우 아?",
           "tip": "로딩이 도는 모습을 '转圈圈'이라 하며, '是不是不该...'(~하지 말았어야 했나)로 반문합니다.",
-          "as": 102.074,
-          "ae": 109.356,
+          "as": 102.268,
+          "ae": 109.849,
           "blocks": [
             {
-              "as": 102.084,
-              "ae": 103.811,
+              "as": 102.278,
+              "ae": 104.076,
               "en": "开抢了！哎，"
             },
             {
-              "as": 104.044,
-              "ae": 106.199,
+              "as": 104.321,
+              "ae": 106.563,
               "en": "怎么我的屏幕一直转圈圈啊？"
             },
             {
-              "as": 106.681,
-              "ae": 108.011,
+              "as": 107.069,
+              "ae": 108.453,
               "en": "刚才我是不是不该"
             },
             {
-              "as": 108.011,
-              "ae": 109.316,
+              "as": 108.453,
+              "ae": 109.809,
               "en": "点刷新按钮啊？"
             }
           ]
@@ -3954,27 +3954,27 @@
           "ipa": "Qiānwàn bié dòng, wǒ yǐjīng jìn xuǎnzuò yèmiàn le! Xìnghǎo gāngcái qīng le huǎncún, bùrán wǒ zhè tái kěndìng yě kǎsǐ le.",
           "pr": "치엔완 비에 동, 워 이징 진 쉬엔줘 예미엔 러! 싱하오 강차이 칭 러 환춘, 부란 워 저 타이 컨딩 예 카쓰 러.",
           "tip": "'千万别...'(절대 ~하지 마)로 다급함을 살리고 IT 구어 '清缓存'(캐시 삭제)과 '卡死'를 씁니다.",
-          "as": 109.85,
-          "ae": 116.145,
+          "as": 110.38,
+          "ae": 117.167,
           "blocks": [
             {
-              "as": 109.86,
-              "ae": 110.662,
+              "as": 110.39,
+              "ae": 111.206,
               "en": "千万别动，"
             },
             {
-              "as": 110.895,
-              "ae": 112.162,
+              "as": 111.233,
+              "ae": 112.863,
               "en": "我已经进选座页面了！"
             },
             {
-              "as": 112.645,
-              "ae": 114.187,
+              "as": 113.371,
+              "ae": 115.0,
               "en": "幸好刚才清了缓存，"
             },
             {
-              "as": 114.557,
-              "ae": 116.105,
+              "as": 115.103,
+              "ae": 117.127,
               "en": "不然我这台肯定也卡死了。"
             }
           ]
@@ -3988,22 +3988,22 @@
           "ipa": "Děngxià, wǒ qiánbāo hái zài xuánguān de bāo lǐ ne! Zǎo zhīdào gāngcái tuō shī wàitào de shíhou shùnbiàn tāo chūlái le!",
           "pr": "덩샤, 워 치엔바오 하이 자이 쉬엔관 더 바오 리 너! 자오 즈다오 강차이 퉈 스 와이타오 더 스호우 슌비엔 타오 추라이 러!",
           "tip": "가방이나 주머니에서 꺼낼 때 쓰는 동사 '掏出来'와 결과 보어의 결합 어순을 자연스럽게 익혀보세요.",
-          "as": 116.954,
-          "ae": 124.024,
+          "as": 117.676,
+          "ae": 125.036,
           "blocks": [
             {
-              "as": 116.964,
-              "ae": 119.879,
+              "as": 117.686,
+              "ae": 120.719,
               "en": "等下，我钱包还在玄关的包里呢！"
             },
             {
-              "as": 120.361,
-              "ae": 122.097,
+              "as": 121.227,
+              "ae": 123.034,
               "en": "早知道刚才脱湿外套的"
             },
             {
-              "as": 122.098,
-              "ae": 123.984,
+              "as": 123.035,
+              "ae": 124.996,
               "en": "时候顺便掏出来了！"
             }
           ]
@@ -4017,27 +4017,27 @@
           "ipa": "Guǎn bu liǎo nàme duō le, xiān shuā wǒ de kǎ ba! Bùrán zhīfù dàojìshí yí dào, hǎo bù róngyì xuǎn de zuò jiù méi le!",
           "pr": "관 부 랴오 나머 둬 러, 시엔 솨 워 더 카 바! 부란 즈푸 다오지스 이 다오, 하오 부 롱이 쉬엔 더 줘 지우 메이 러!",
           "tip": "'管不了那么多'(따질 겨를 없다)와 카드 결제 '刷卡', '倒计时'(카운트다운) 표현입니다.",
-          "as": 124.514,
-          "ae": 131.246,
+          "as": 125.548,
+          "ae": 132.517,
           "blocks": [
             {
-              "as": 124.524,
-              "ae": 125.664,
+              "as": 125.558,
+              "ae": 126.791,
               "en": "管不了那么多了，"
             },
             {
-              "as": 125.959,
-              "ae": 127.201,
+              "as": 126.818,
+              "ae": 128.07,
               "en": "先刷我的卡吧！"
             },
             {
-              "as": 127.684,
-              "ae": 129.289,
+              "as": 128.578,
+              "ae": 130.312,
               "en": "不然支付倒计时一到，"
             },
             {
-              "as": 129.584,
-              "ae": 131.207,
+              "as": 130.453,
+              "ae": 132.477,
               "en": "好不容易选的座就没了！"
             }
           ]
@@ -4051,27 +4051,27 @@
           "ipa": "Wa, zhēn de fùkuǎn chénggōng le ma?! Quèrèn yóujiàn miǎo dào, kànlái zánliǎ kěndìng shì jiǎnlòu qiǎngdào zuìhòu liǎng zhāng le!",
           "pr": "와, 전더 푸콴 청공 러 마?! 취에런 요우지엔 먀오 다오, 칸라이 잔리아 컨딩 스 지엔로우 치앙다오 줴이호우 량 장 러!",
           "tip": "'秒到'(1초 만에 도착)와 운 좋게 남은 걸 줍다는 뜻의 유행어 '捡漏'가 재미있게 어우러집니다.",
-          "as": 132.05,
-          "ae": 139.195,
+          "as": 133.036,
+          "ae": 140.474,
           "blocks": [
             {
-              "as": 132.06,
-              "ae": 134.15,
+              "as": 133.046,
+              "ae": 135.219,
               "en": "哇，真的付款成功了吗？！"
             },
             {
-              "as": 134.632,
-              "ae": 135.887,
+              "as": 135.727,
+              "ae": 137.031,
               "en": "确认邮件秒到，"
             },
             {
-              "as": 136.095,
-              "ae": 137.55,
+              "as": 137.251,
+              "ae": 138.765,
               "en": "看来咱俩肯定是捡"
             },
             {
-              "as": 137.55,
-              "ae": 139.155,
+              "as": 138.765,
+              "ae": 140.434,
               "en": "漏抢到最后两张了！"
             }
           ]
@@ -4085,22 +4085,22 @@
           "ipa": "Hū, xìngkuī wǒ jíshí jiùchǎng, bùrán Zhōurì wǎnshang zánliǎ jiù zhǐ néng wō zài jiālǐ shuā yǎnchànghuì lùxiàng jiěchán le!",
           "pr": "후, 싱퀘이 워 지스 지우창, 부란 조우리 완샹 잔리아 지우 즈 넝 워 자이 지아리 솨 얀창훼이 루샹 지에찬 러!",
           "tip": "'救场'(급한 상황을 구하다), '窝在家里'(집에 틀어박히다), '解馋'(갈증을 달래다) 모두 알짜 구어입니다.",
-          "as": 139.706,
-          "ae": 147.126,
+          "as": 141.004,
+          "ae": 148.036,
           "blocks": [
             {
-              "as": 139.716,
-              "ae": 142.006,
+              "as": 141.014,
+              "ae": 143.161,
               "en": "呼，幸亏我及时救场，"
             },
             {
-              "as": 142.438,
-              "ae": 145.043,
+              "as": 143.29,
+              "ae": 145.794,
               "en": "不然周日晚上咱俩就只能窝"
             },
             {
-              "as": 145.043,
-              "ae": 147.086,
+              "as": 145.794,
+              "ae": 147.996,
               "en": "在家里刷演唱会录像解馋了！"
             }
           ]
@@ -4114,22 +4114,22 @@
           "ipa": "Zhēn shì tài xièxie nǐ le! Gāngcái yàoshi wǒ yígè rén dāndǎ dúdòu, gūjì zǎo jiù huāng de zhíjiē fàngqì le.",
           "pr": "전 스 타이 시에시에 니 러! 강차이 야오스 워 이거 런 단다 두도우, 구지 자오 지우 황 더 즈지에 팡치 러.",
           "tip": "사자성어 '单打独斗'(혼자 고군분투하다)와 정도보어 '慌得...'(당황해서 ~할 지경이다)를 활용했습니다.",
-          "as": 147.938,
-          "ae": 154.37,
+          "as": 148.564,
+          "ae": 155.26,
           "blocks": [
             {
-              "as": 147.948,
-              "ae": 149.275,
+              "as": 148.574,
+              "ae": 149.953,
               "en": "真是太谢谢你了！"
             },
             {
-              "as": 149.745,
-              "ae": 152.063,
+              "as": 150.448,
+              "ae": 152.859,
               "en": "刚才要是我一个人单打独斗，"
             },
             {
-              "as": 152.283,
-              "ae": 154.331,
+              "as": 153.091,
+              "ae": 155.22,
               "en": "估计早就慌得直接放弃了。"
             }
           ]
@@ -4143,22 +4143,22 @@
           "ipa": "Kèqi shá! Kuài hē kǒu rèchá nuǎnnuan shēnzi, gāngcái lín le nàme jiǔ yǔ, nòngbùhǎo zhēn huì zháoliáng gǎnmào de.",
           "pr": "커치 샤! 콰이 허 코우 러차 놘놘 션즈, 강차이 린 러 나머 지우 위, 농부하오 전 훼이 자오량 간마오 더.",
           "tip": "'客气啥'(별말씀을)라는 다정한 대꾸와 '暖暖身子'(몸을 녹이다), '着凉'(찬 기운 들다) 표현입니다.",
-          "as": 154.874,
-          "ae": 161.481,
+          "as": 155.788,
+          "ae": 162.796,
           "blocks": [
             {
-              "as": 154.884,
-              "ae": 158.024,
+              "as": 155.798,
+              "ae": 159.002,
               "en": "客气啥！快喝口热茶暖暖身子，"
             },
             {
-              "as": 158.331,
-              "ae": 159.561,
+              "as": 159.143,
+              "ae": 160.578,
               "en": "刚才淋了那么久雨，"
             },
             {
-              "as": 159.781,
-              "ae": 161.441,
+              "as": 160.667,
+              "ae": 162.756,
               "en": "弄不好真会着凉感冒的。"
             }
           ]
@@ -4172,27 +4172,27 @@
           "ipa": "Kě bú shì ma, gāngcái yàobushì nǐ lāzhù wǒ, wǒ chàdiǎnr jiù bǎ yínhángkǎ hào shūjìn nàge diàoyú wǎngzhàn le!",
           "pr": "커 부 스 마, 강차이 야오부스 니 라주 워, 워 차디엔얼 지우 바 인항카 하오 슈진 나거 디아오위 왕잔 러!",
           "tip": "'可不是嘛'(그러게 말이야)의 강한 공감과 피싱 사이트를 뜻하는 '钓鱼网站' 표현을 알아두세요.",
-          "as": 162.29,
-          "ae": 168.735,
+          "as": 163.3,
+          "ae": 170.007,
           "blocks": [
             {
-              "as": 162.3,
-              "ae": 163.153,
+              "as": 163.31,
+              "ae": 164.194,
               "en": "可不是嘛，"
             },
             {
-              "as": 163.435,
-              "ae": 165.065,
+              "as": 164.492,
+              "ae": 166.187,
               "en": "刚才要不是你拉住我，"
             },
             {
-              "as": 165.222,
-              "ae": 166.992,
+              "as": 166.354,
+              "ae": 168.196,
               "en": "我差点儿就把银行卡号"
             },
             {
-              "as": 167.01,
-              "ae": 168.695,
+              "as": 168.216,
+              "ae": 169.967,
               "en": "输进那个钓鱼网站了！"
             }
           ]
@@ -4206,27 +4206,27 @@
           "ipa": "Gāngcái nàme zháojí, huàn shéi dōu kěnéng zhòngzhāo de. Duìle, nǐ chá le méi, Zhōurì wǎnshang bú huì hái xiàyǔ ba?",
           "pr": "강차이 나머 자오지, 환 셰이 도우 커넝 종자오 더. 뒈이러, 니 차 러 메이, 조우리 완샹 부 훼이 하이 샤위 바?",
           "tip": "'中招'(함정에 걸려들다)와 '换谁都...'(누구라도 ~할 것이다) 구어 표현을 익히면 활용도가 높습니다.",
-          "as": 169.226,
-          "ae": 176.121,
+          "as": 170.524,
+          "ae": 177.207,
           "blocks": [
             {
-              "as": 169.236,
-              "ae": 170.464,
+              "as": 170.534,
+              "ae": 171.767,
               "en": "刚才那么着急，"
             },
             {
-              "as": 170.646,
-              "ae": 173.064,
+              "as": 171.794,
+              "ae": 174.451,
               "en": "换谁都可能中招的。对了，"
             },
             {
-              "as": 173.346,
-              "ae": 174.089,
+              "as": 174.478,
+              "ae": 175.249,
               "en": "你查了没，"
             },
             {
-              "as": 174.421,
-              "ae": 176.081,
+              "as": 175.403,
+              "ae": 177.167,
               "en": "周日晚上不会还下雨吧？"
             }
           ]
@@ -4240,27 +4240,27 @@
           "ipa": "Tiānqì yùbào shuō nà tiān quán tiān qínglǎng! Búguò zánmen zhè cì děi zǎodiǎnr qù páiduì, miǎnde zhōubiān yòu xiàng shàngcì nàyàng bèi qiǎngkōng le.",
           "pr": "티엔치 위바오 숴 나 티엔 취엔 티엔 칭랑! 부궈 잔먼 저 츠 데이 자오디엔얼 취 파이뒈이, 미엔더 조우비엔 요우 샹 상츠 나양 베이 치앙콩 러.",
           "tip": "'免得...'(~하지 않도록), 공연 굿즈 '周边', '被抢空'(동나다)으로 자연스러운 피동문을 구사합니다.",
-          "as": 176.93,
-          "ae": 185.675,
+          "as": 177.724,
+          "ae": 186.828,
           "blocks": [
             {
-              "as": 176.94,
-              "ae": 179.38,
+              "as": 177.734,
+              "ae": 180.272,
               "en": "天气预报说那天全天晴朗！"
             },
             {
-              "as": 179.875,
-              "ae": 182.505,
+              "as": 180.793,
+              "ae": 183.529,
               "en": "不过咱们这次得早点儿去排队，"
             },
             {
-              "as": 182.8,
-              "ae": 184.186,
+              "as": 183.84,
+              "ae": 185.282,
               "en": "免得周边又像上次"
             },
             {
-              "as": 184.187,
-              "ae": 185.635,
+              "as": 185.283,
+              "ae": 186.788,
               "en": "那样被抢空了。"
             }
           ]
@@ -4274,22 +4274,22 @@
           "ipa": "Méi wèntí, Zhōurì wǒ dìng liǎng gè nàozhōng, shùnbiàn zài chǎngguǎn fùjìn chī dùn wǎnfàn zài jìnchǎng ba.",
           "pr": "메이 원티, 조우리 워 딩 량 거 나오종, 슌비엔 자이 창관 푸진 츠 둔 완판 자이 진창 바.",
           "tip": "알람을 맞추다 '定闹钟', 공연장 '场馆', 식사 양사 '顿'을 연결한 일상 약속 회화 패턴입니다.",
-          "as": 186.17,
-          "ae": 191.69,
+          "as": 187.348,
+          "ae": 192.805,
           "blocks": [
             {
-              "as": 186.18,
-              "ae": 188.708,
+              "as": 187.358,
+              "ae": 189.505,
               "en": "没问题，周日我定两个闹钟，"
             },
             {
-              "as": 189.078,
-              "ae": 190.37,
+              "as": 189.595,
+              "ae": 191.304,
               "en": "顺便在场馆附近吃"
             },
             {
-              "as": 190.37,
-              "ae": 191.65,
+              "as": 191.304,
+              "ae": 192.765,
               "en": "顿晚饭再进场吧。"
             }
           ]
@@ -4303,22 +4303,22 @@
           "ipa": "Jīntiān zhēn shì zhuàngkuàng bǎichū, búguò jiéjú jiǎnzhí bù néng zài wánměi le, wǒ xiànzài jiù yǐjīng kāishǐ qīdài Zhōurì le!",
           "pr": "진티엔 전 스 좡쾅 바이추, 부궈 지에쥐 지엔즈 부 넝 자이 완메이 러, 워 시엔자이 지우 이징 카이스 치다이 조우리 러!",
           "tip": "'状况百出'(온갖 돌발 상황 발생)와 최상급 강조 '不能再完美了'(더없이 완벽하다)가 돋보입니다.",
-          "as": 192.482,
-          "ae": 199.39,
+          "as": 193.324,
+          "ae": 200.512,
           "blocks": [
             {
-              "as": 192.492,
-              "ae": 194.12,
+              "as": 193.334,
+              "ae": 195.026,
               "en": "今天真是状况百出，"
             },
             {
-              "as": 194.34,
-              "ae": 196.457,
+              "as": 195.258,
+              "ae": 197.461,
               "en": "不过结局简直不能再完美了，"
             },
             {
-              "as": 196.74,
-              "ae": 199.35,
+              "as": 197.758,
+              "ae": 200.472,
               "en": "我现在就已经开始期待周日了！"
             }
           ]
@@ -4332,27 +4332,27 @@
           "ipa": "Jiùshì shuō a, jīntiān wàng dài sǎn méizhǔnr hái zhēn shì Sàiwēng shīmǎ ne. Gǎnjǐn qù hǎohao xiūxi ba!",
           "pr": "지우스 숴 아, 진티엔 왕 다이 산 메이쥔얼 하이 전 스 싸이웡 스마 너. 간진 취 하오하오 시우시 바!",
           "tip": "'就是说啊'(내 말이 그 말이야)와 전화위복 사자성어 '塞翁失马'(새옹지마)로 여운을 남깁니다.",
-          "as": 199.898,
-          "ae": 206.268,
+          "as": 201.052,
+          "ae": 207.136,
           "blocks": [
             {
-              "as": 199.908,
-              "ae": 200.698,
+              "as": 201.062,
+              "ae": 201.803,
               "en": "就是说啊，"
             },
             {
-              "as": 201.043,
-              "ae": 202.861,
+              "as": 201.905,
+              "ae": 203.513,
               "en": "今天忘带伞没准儿"
             },
             {
-              "as": 202.893,
-              "ae": 204.236,
+              "as": 203.533,
+              "ae": 205.071,
               "en": "还真是塞翁失马呢。"
             },
             {
-              "as": 204.718,
-              "ae": 206.228,
+              "as": 205.566,
+              "ae": 207.096,
               "en": "赶紧去好好休息吧！"
             }
           ]
@@ -4366,27 +4366,27 @@
           "ipa": "Duìle, zǒu zhīqián xìngkuī zánmen kànle yī yǎn zuòwèitú, bùrán xuǎndào zhùzi zhèng hòufāng dehuà, zhōurì kě jiù bái pǎo yī tàng le!",
           "pr": "뚜이러, 저우 즈치앤 싱쿠이 잔먼 칸러 이 이앤 쭈어웨이투, 부란 쉬앤따오 주즈 정 호우팡 더화, 조우르 커 지우 바이 파오 이 탕 러!",
           "tip": "幸亏(xìngkuī)는 '다행히', 白跑一趟(bái pǎo yī tàng)은 '헛걸음하다'로 3성과 4성 대비를 또렷이 내세요.",
-          "as": 207.074,
-          "ae": 214.707,
+          "as": 207.652,
+          "ae": 215.596,
           "blocks": [
             {
-              "as": 207.084,
-              "ae": 209.398,
+              "as": 207.662,
+              "ae": 210.071,
               "en": "对了，走之前幸亏咱们"
             },
             {
-              "as": 209.4,
-              "ae": 210.724,
+              "as": 210.073,
+              "ae": 211.45,
               "en": "看了一眼座位图，"
             },
             {
-              "as": 210.931,
-              "ae": 212.762,
+              "as": 211.669,
+              "ae": 213.572,
               "en": "不然选到柱子正后方的话，"
             },
             {
-              "as": 212.919,
-              "ae": 214.667,
+              "as": 213.74,
+              "ae": 215.556,
               "en": "周日可就白跑一趟了！"
             }
           ]
@@ -4400,27 +4400,27 @@
           "ipa": "Qíshí gāngcái wǎngyè zhuànquān de shíhou wǒ jiù fàngdà kànguo le, yàobùrán zhēn kěnéng shǒuhuá diǎndào zuì piān de nà yī pái.",
           "pr": "치스 깡차이 왕예 좐취앤 더 스허우 워 지우 팡따 칸구어 러, 야오부란 전 커넝 서우화 디앤따오 쭈이 피앤 더 나 이 파이.",
           "tip": "转圈(zhuànquān, 로딩이 돌다)과 手滑(shǒuhuá, 잘못 누르다)은 IT 상황에서 자주 쓰는 생생한 구어 표현이에요.",
-          "as": 215.21,
-          "ae": 221.468,
+          "as": 216.124,
+          "ae": 222.7,
           "blocks": [
             {
-              "as": 215.22,
-              "ae": 216.478,
+              "as": 216.134,
+              "ae": 217.599,
               "en": "其实刚才网页转圈的"
             },
             {
-              "as": 216.479,
-              "ae": 218.148,
+              "as": 217.601,
+              "ae": 219.297,
               "en": "时候我就放大看过了，"
             },
             {
-              "as": 218.505,
-              "ae": 220.303,
+              "as": 219.529,
+              "ae": 221.323,
               "en": "要不然真可能手滑点"
             },
             {
-              "as": 220.304,
-              "ae": 221.428,
+              "as": 221.324,
+              "ae": 222.66,
               "en": "到最偏的那一排。"
             }
           ]
@@ -4434,22 +4434,22 @@
           "ipa": "Āiyā, gāng shuādào sānhàoxiàn zhōumò jiǎnxiū de tōngzhī, zǎo zhīdào gāngcái shùnbiàn bǎ qù Tiānhé chǎngguǎn de bèixuǎn lùxiàn yě chá hǎo le!",
           "pr": "아이야, 깡 솨따오 산하오시앤 조우모 지앤시우 더 통즈, 자오 즈따오 깡차이 순비앤 바 취 티앤허 창관 더 베이쉬앤 루시앤 예 차 하오 러!",
           "tip": "刷到(shuādào, 피드에서 우연히 보다)와 早知道(zǎo zhīdào, ~할 걸 그랬다)로 아쉽고 자연스러운 어조를 살려요.",
-          "as": 222.266,
-          "ae": 230.149,
+          "as": 223.228,
+          "ae": 231.434,
           "blocks": [
             {
-              "as": 222.276,
-              "ae": 225.716,
+              "as": 223.238,
+              "ae": 226.818,
               "en": "哎呀，刚刷到三号线周末检修的通知，"
             },
             {
-              "as": 225.849,
-              "ae": 227.984,
+              "as": 226.961,
+              "ae": 229.184,
               "en": "早知道刚才顺便把去天河"
             },
             {
-              "as": 227.985,
-              "ae": 230.109,
+              "as": 229.186,
+              "ae": 231.394,
               "en": "场馆的备选路线也查好了！"
             }
           ]
@@ -4463,22 +4463,22 @@
           "ipa": "Bùshì ba? Huànzuò wǒ kěndìng kàn dōu bù kàn gōnggào, zhíjiē jiù zài Zhūjiāng Xīnchéng zhàn shǎshǎ de shuākǎ jìnzhàn le.",
           "pr": "부스 바? 환쭈어 워 컨딩 칸 떠우 부 칸 꽁까오, 즈지에 지우 짜이 주지앙 신청 잔 사사 더 솨카 진잔 러.",
           "tip": "换作我(huànzuò wǒ, 나 같으면)와 看都不看(kàn dōu bù kàn, 아예 보지도 않다)의 리듬을 살려 말하세요.",
-          "as": 230.642,
-          "ae": 237.075,
+          "as": 231.964,
+          "ae": 238.907,
           "blocks": [
             {
-              "as": 230.652,
-              "ae": 233.73,
+              "as": 231.974,
+              "ae": 235.217,
               "en": "不是吧？换作我肯定看都不看公告，"
             },
             {
-              "as": 234.025,
-              "ae": 235.68,
+              "as": 235.398,
+              "ae": 237.238,
               "en": "直接就在珠江新城站"
             },
             {
-              "as": 235.68,
-              "ae": 237.035,
+              "as": 237.238,
+              "ae": 238.867,
               "en": "傻傻地刷卡进站了。"
             }
           ]
@@ -4492,27 +4492,27 @@
           "ipa": "Huàshuō gāngcái yī jǐnzhāng méi juéde, xiànzài sōng kǒuqì cái fāxiàn wǒ wǎnfàn hái méi chī ne, è de néng yīgèrén xuànwán yī zhěng zhāng pīsà!",
           "pr": "화수어 깡차이 이 진장 메이 쥐에더, 시앤자이 쏭 커우치 차이 파시앤 워 완판 하이 메이 츠 너, 어 더 능 이거런 쉬앤완 이 정 장 피사!",
           "tip": "松口气(sōng kǒuqì, 한숨 돌리다)와 구어체 炫完(xuànwán, 싹 먹어 치우다)의 4성 억양에 힘을 실어주세요.",
-          "as": 237.866,
-          "ae": 245.624,
+          "as": 239.428,
+          "ae": 247.504,
           "blocks": [
             {
-              "as": 237.876,
-              "ae": 239.791,
+              "as": 239.438,
+              "ae": 241.429,
               "en": "话说刚才一紧张没觉得，"
             },
             {
-              "as": 240.099,
-              "ae": 241.748,
+              "as": 241.753,
+              "ae": 243.47,
               "en": "现在松口气才发现"
             },
             {
-              "as": 241.774,
-              "ae": 243.079,
+              "as": 243.498,
+              "ae": 244.854,
               "en": "我晚饭还没吃呢，"
             },
             {
-              "as": 243.211,
-              "ae": 245.584,
+              "as": 244.997,
+              "ae": 247.464,
               "en": "饿得能一个人炫完一整张披萨！"
             }
           ]
@@ -4526,27 +4526,27 @@
           "ipa": "Wǒ yěshì! Zǎo zhīdào yào gēn qiǎngpiào dàojìshí sǐkē zhème jiǔ, wǒ lái de shíhou shùnlù jiù gāi xiān bǎ wàimài dǎbāo dài shàng le.",
           "pr": "워 예스! 자오 즈따오 야오 껀 치앙피아오 따오지스 쓰커 저머 지우, 워 라이 더 스허우 순루 지우 까이 시앤 바 와이마이 다바오 따이 상 러.",
           "tip": "死磕(sǐkē, 끝까지 매달려 씨름하다)는 회화에서 몰입감을 주는 생생한 동사이며 3성 반삼성을 주의해요.",
-          "as": 246.146,
-          "ae": 254.241,
+          "as": 248.044,
+          "ae": 256.094,
           "blocks": [
             {
-              "as": 246.156,
-              "ae": 248.677,
+              "as": 248.054,
+              "ae": 250.615,
               "en": "我也是！早知道要跟抢票"
             },
             {
-              "as": 248.678,
-              "ae": 250.359,
+              "as": 250.616,
+              "ae": 252.261,
               "en": "倒计时死磕这么久，"
             },
             {
-              "as": 250.728,
-              "ae": 252.659,
+              "as": 252.48,
+              "ae": 254.205,
               "en": "我来的时候顺路就该"
             },
             {
-              "as": 252.691,
-              "ae": 254.201,
+              "as": 254.225,
+              "ae": 256.054,
               "en": "先把外卖打包带上了。"
             }
           ]
@@ -4560,27 +4560,27 @@
           "ipa": "Nà zánmen qù lùkǒu nà jiā kāi dào bànyè de niúnǎn miànguǎn ba? Gāngcái fàndiǎn de shíhou qù, duì kěndìng zǎo dōu pái dào dà mǎlù shàng le.",
           "pr": "나 잔먼 취 루커우 나 지아 카이 따오 반예 더 니우난 미앤관 바? 깡차이 판디앤 더 스허우 취, 뚜이 컨딩 자오 떠우 파이 따오 따 마루 상 러.",
           "tip": "开到半夜(밤늦게까지 열다)와 饭点(식사 시간대)은 광저우 일상 회화에서 먹거리를 논할 때 필수 어휘예요.",
-          "as": 255.05,
-          "ae": 263.045,
+          "as": 256.612,
+          "ae": 264.935,
           "blocks": [
             {
-              "as": 255.06,
-              "ae": 256.975,
+              "as": 256.622,
+              "ae": 258.615,
               "en": "那咱们去路口那家开到"
             },
             {
-              "as": 256.975,
-              "ae": 258.5,
+              "as": 258.615,
+              "ae": 260.202,
               "en": "半夜的牛腩面馆吧？"
             },
             {
-              "as": 258.983,
-              "ae": 260.562,
+              "as": 260.71,
+              "ae": 262.352,
               "en": "刚才饭点的时候去，"
             },
             {
-              "as": 260.733,
-              "ae": 263.005,
+              "as": 262.533,
+              "ae": 264.895,
               "en": "队肯定早都排到大马路上了。"
             }
           ]
@@ -4594,27 +4594,27 @@
           "ipa": "Xíng a! Nǐ hái jìde shàng ge yuè zánliǎ chàdiǎnr kàn tā ménmiàn xiǎo méi jìnqù, jiéguǒ yī hē nà kǒu tāng zhíjiē jīngyàn dào le ma?",
           "pr": "싱 아! 니 하이 지더 상 거 위에 잔리야 차디알 칸 타 먼미앤 시아오 메이 진취, 지에구어 이 허 나 커우 탕 즈지에 징이앤 따오 러 마?",
           "tip": "差点儿(chàdiǎnr)의 얼화음은 '차디알'처럼 굴리고, 惊艳到(jīngyàn dào)로 깜짝 놀란 감탄을 표현해요.",
-          "as": 263.546,
-          "ae": 271.303,
+          "as": 265.468,
+          "ae": 273.075,
           "blocks": [
             {
-              "as": 263.556,
-              "ae": 266.989,
+              "as": 265.478,
+              "ae": 268.169,
               "en": "行啊！你还记得上个月咱俩"
             },
             {
-              "as": 266.99,
-              "ae": 268.483,
+              "as": 268.171,
+              "ae": 270.075,
               "en": "差点儿看它门面小没进去，"
             },
             {
-              "as": 268.816,
-              "ae": 270.071,
+              "as": 270.269,
+              "ae": 271.681,
               "en": "结果一喝那口汤"
             },
             {
-              "as": 270.103,
-              "ae": 271.263,
+              "as": 271.701,
+              "ae": 273.035,
               "en": "直接惊艳到了吗？"
             }
           ]
@@ -4628,27 +4628,27 @@
           "ipa": "Kěbùshì ma! Nà wǎn yàoshi guāng kàn wàibiǎo jiù zǒu le, zánmen kě jiù cuòguò Tiānhé zhè piānr de bǎozàng xiǎodiàn le.",
           "pr": "커부스 마! 나 완 야오스 꽝 칸 와이뱌오 지우 저우 러, 잔먼 커 지우 추어구어 티앤허 저 피알 더 바오짱 시아오디앤 러.",
           "tip": "可不是嘛(그러게 말이야)로 강하게 맞장구치고, 这片儿(zhè piānr, 이 근방)는 얼화를 살짝 붙여 발음해요.",
-          "as": 272.114,
-          "ae": 279.234,
+          "as": 273.604,
+          "ae": 281.016,
           "blocks": [
             {
-              "as": 272.124,
-              "ae": 273.051,
+              "as": 273.614,
+              "ae": 274.576,
               "en": "可不是嘛！"
             },
             {
-              "as": 273.534,
-              "ae": 275.964,
+              "as": 275.084,
+              "ae": 277.612,
               "en": "那晚要是光看外表就走了，"
             },
             {
-              "as": 276.234,
-              "ae": 277.801,
+              "as": 277.897,
+              "ae": 279.529,
               "en": "咱们可就错过天河这"
             },
             {
-              "as": 277.801,
-              "ae": 279.194,
+              "as": 279.529,
+              "ae": 280.976,
               "en": "片儿的宝藏小店了。"
             }
           ]
@@ -4662,22 +4662,22 @@
           "ipa": "Chūmén qián jìde ná jiàn gān wèiyī chuān shàng, gāngcái nà jiàn shī wàitào běnlái jiù bù gāi rēng zài lòufēng de xuánguān bù guǎn.",
           "pr": "추먼 치앤 지더 나 지앤 깐 웨이이 좐 상, 깡차이 나 지앤 스 와이타오 번라이 지우 부 까이 렁 짜이 러우펑 더 쉬앤관 부 관.",
           "tip": "本来就不该(běnlái jiù bù gāi)은 '원래 ~하지 말았어야 했다'는 뜻으로 가벼운 잔소리 뉘앙스가 담겨요.",
-          "as": 279.746,
-          "ae": 286.391,
+          "as": 281.548,
+          "ae": 288.307,
           "blocks": [
             {
-              "as": 279.756,
-              "ae": 282.159,
+              "as": 281.558,
+              "ae": 283.914,
               "en": "出门前记得拿件干卫衣穿上，"
             },
             {
-              "as": 282.503,
-              "ae": 284.314,
+              "as": 284.133,
+              "ae": 285.992,
               "en": "刚才那件湿外套本来就"
             },
             {
-              "as": 284.315,
-              "ae": 286.351,
+              "as": 285.993,
+              "ae": 288.267,
               "en": "不该扔在漏风的玄关不管。"
             }
           ]
@@ -4691,32 +4691,32 @@
           "ipa": "Xiànzài zǒu guòlái xiǎngxiang, gāngcái chàdiǎnr yīnwèi yīgè xiǎo chāqǔ bǎ jīnwǎn quán jiǎohuáng le, jiéguǒ mòmíngqímiào yīqiè dōu shùnlǐchéngzhāng le.",
           "pr": "시앤자이 저우 구어라이 시앙시앙, 깡차이 차디알 인웨이 이거 시아오 차취 바 진완 취앤 지아오황 러, 지에구어 모밍치미아오 이치에 떠우 순리청장 러.",
           "tip": "搅黄(jiǎohuáng, 일을 망치다)은 구어에서 매우 자주 쓰며, 顺理成章(순리대로 잘 풀리다)과 대조를 이뤄요.",
-          "as": 287.21,
-          "ae": 295.617,
+          "as": 288.844,
+          "ae": 297.597,
           "blocks": [
             {
-              "as": 287.22,
-              "ae": 288.647,
+              "as": 288.854,
+              "ae": 290.337,
               "en": "现在走过来想想，"
             },
             {
-              "as": 288.868,
-              "ae": 290.347,
+              "as": 290.57,
+              "ae": 292.11,
               "en": "刚才差点儿因为一个小"
             },
             {
-              "as": 290.347,
-              "ae": 292.472,
+              "as": 292.11,
+              "ae": 294.322,
               "en": "插曲把今晚全搅黄了，"
             },
             {
-              "as": 292.592,
-              "ae": 294.366,
+              "as": 294.452,
+              "ae": 296.298,
               "en": "结果莫名其妙一切"
             },
             {
-              "as": 294.367,
-              "ae": 295.577,
+              "as": 296.299,
+              "ae": 297.557,
               "en": "都顺理成章了。"
             }
           ]
@@ -4730,32 +4730,32 @@
           "ipa": "Kěbùshì ma, yàobùshì wǒ gānghǎo shùnlù guòlái gěi nǐ sòng chōngdiànqì, jīnwǎn nǐ kěndìng děi yīgèrén duìzhe kǎdùn de yèmiàn gān zháojí.",
           "pr": "커부스 마, 야오부스 워 깡하오 순루 구어라이 게이 니 쏭 총디앤치, 진완 니 컨딩 데이 이거런 뚜이저 카둔 더 예미앤 간 자오지.",
           "tip": "卡顿(kǎdùn, 화면이 버벅거리다)과 干着急(gān zháojí, 뾰족한 수 없이 애만 태우다)의 성조를 살려 읽어요.",
-          "as": 296.114,
-          "ae": 303.484,
+          "as": 298.132,
+          "ae": 305.477,
           "blocks": [
             {
-              "as": 296.124,
-              "ae": 297.026,
+              "as": 298.142,
+              "ae": 298.935,
               "en": "可不是嘛，"
             },
             {
-              "as": 297.397,
-              "ae": 298.52,
+              "as": 299.064,
+              "ae": 300.219,
               "en": "要不是我刚好顺路"
             },
             {
-              "as": 298.521,
-              "ae": 300.114,
+              "as": 300.221,
+              "ae": 301.761,
               "en": "过来给你送充电器，"
             },
             {
-              "as": 300.434,
-              "ae": 301.763,
+              "as": 301.98,
+              "ae": 303.545,
               "en": "今晚你肯定得一个人"
             },
             {
-              "as": 301.765,
-              "ae": 303.444,
+              "as": 303.548,
+              "ae": 305.437,
               "en": "对着卡顿的页面干着急。"
             }
           ]
@@ -4769,27 +4769,27 @@
           "ipa": "Xìnghǎo nǐ guòlái le! Wǒ zǎo gāi zài wǎngyè bēngdiào de nà yī miǎo jiù gěi nǐ fā xiāoxi, bù gāi yìngchēngzhe zìjǐ sǐkáng de.",
           "pr": "싱하오 니 구어라이 러! 워 자오 까이 짜이 왕예 뻥따오 더 나 이 미아오 지우 게이 니 파 시아오시, 부 까이 잉청저 즈지 쓰캉 더.",
           "tip": "崩掉(bēngdiào, 서버/사이트가 터지다)와 硬撑(yìngchēng, 무리해서 버티다)으로 구어 감정을 강조하세요.",
-          "as": 304.298,
-          "ae": 311.568,
+          "as": 306.028,
+          "ae": 313.596,
           "blocks": [
             {
-              "as": 304.308,
-              "ae": 305.486,
+              "as": 306.038,
+              "ae": 307.261,
               "en": "幸好你过来了！"
             },
             {
-              "as": 305.956,
-              "ae": 307.516,
+              "as": 307.756,
+              "ae": 309.38,
               "en": "我早该在网页崩掉的"
             },
             {
-              "as": 307.517,
-              "ae": 309.348,
+              "as": 309.382,
+              "ae": 311.286,
               "en": "那一秒就给你发消息，"
             },
             {
-              "as": 309.606,
-              "ae": 311.528,
+              "as": 311.558,
+              "ae": 313.556,
               "en": "不该硬撑着自己死扛的。"
             }
           ]
@@ -4803,27 +4803,27 @@
           "ipa": "Nǐ lǎoshì ài yīgèrén yìngkáng, qíshí wǒ yě bù gāi děng nǐ shuō chūkǒu, gāngcái tīng nǐ diànhuà lǐ de shēngyīn wǒ jiù tīngchū bù duìjìn le.",
           "pr": "니 라오스 아이 이거런 잉캉, 치스 워 예 부 까이 덩 니 수어 추커우, 깡차이 팅 니 디앤화 리 더 성인 워 지우 팅추 부 뚜이진 러.",
           "tip": "老是(lǎoshì, 늘)와 不对劲(bù duìjìn, 뭔가 이상하다)을 자연스럽게 이어 말하면 걱정하는 톤이 잘 살아요.",
-          "as": 312.074,
-          "ae": 318.444,
+          "as": 314.116,
+          "ae": 320.979,
           "blocks": [
             {
-              "as": 312.084,
-              "ae": 313.637,
+              "as": 314.126,
+              "ae": 315.766,
               "en": "你老是爱一个人硬扛，"
             },
             {
-              "as": 313.932,
-              "ae": 315.549,
+              "as": 315.92,
+              "ae": 317.836,
               "en": "其实我也不该等你说出口，"
             },
             {
-              "as": 315.807,
-              "ae": 317.281,
+              "as": 317.977,
+              "ae": 319.611,
               "en": "刚才听你电话里的声音"
             },
             {
-              "as": 317.307,
-              "ae": 318.404,
+              "as": 319.631,
+              "ae": 320.939,
               "en": "我就听出不对劲了。"
             }
           ]
@@ -4837,27 +4837,27 @@
           "ipa": "A? Zhēn de jiǎ de? Wǒ hái yǐwéi zìjǐ zhuāng de tǐng zhèndìng de ne, bùguò zuìhòu sānshí miǎo nà huìr gūjì shéi dōu néng kànchū wǒ shǒu zài dǒu ba.",
           "pr": "아? 전 더 지아 더? 워 하이 이웨이 즈지 좡 더 팅 전딩 더 너, 부구어 쭈이허우 산스 미아오 나 화얼 꾸지 세이 떠우 능 칸추 워 서우 짜이 더우 바.",
           "tip": "真的假的(진짜야?)는 짧게 치고, 镇定(zhèndìng, 침착하다)의 4성 두 글자를 또렷이 눌러 발음하세요.",
-          "as": 319.25,
-          "ae": 328.495,
+          "as": 321.484,
+          "ae": 331.109,
           "blocks": [
             {
-              "as": 319.26,
-              "ae": 321.113,
+              "as": 321.494,
+              "ae": 323.422,
               "en": "啊？真的假的？"
             },
             {
-              "as": 321.608,
-              "ae": 323.85,
+              "as": 323.941,
+              "ae": 326.274,
               "en": "我还以为自己装得挺镇定的呢，"
             },
             {
-              "as": 324.145,
-              "ae": 326.243,
+              "as": 326.584,
+              "ae": 328.769,
               "en": "不过最后三十秒那会儿估计"
             },
             {
-              "as": 326.244,
-              "ae": 328.455,
+              "as": 328.77,
+              "ae": 331.069,
               "en": "谁都能看出我手在抖吧。"
             }
           ]
@@ -4871,32 +4871,32 @@
           "ipa": "Nà tài míngxiǎn le! Zàishuō wǒ yàoshi méi lái nǐ zhèr, zhíjiē huíjiā le, xīnlǐ kěndìng yě děi yīzhí diànjìzhe shuì bu zháo.",
           "pr": "나 타이 밍시앤 러! 짜이수어 워 야오스 메이 라이 니 절, 즈지에 후이지아 러, 신리 컨딩 예 데이 이즈 디앤지저 수이 부 자오.",
           "tip": "你这儿(니 절)에 얼화를 넣고, 惦记(diànjì, 계속 걱정하며 마음에 두다)와 睡不着(잠이 안 오다)를 자연스레 잇습니다.",
-          "as": 328.994,
-          "ae": 335.989,
+          "as": 331.636,
+          "ae": 338.97,
           "blocks": [
             {
-              "as": 329.004,
-              "ae": 330.119,
+              "as": 331.646,
+              "ae": 332.83,
               "en": "那太明显了！"
             },
             {
-              "as": 330.601,
-              "ae": 332.481,
+              "as": 333.325,
+              "ae": 335.277,
               "en": "再说我要是没来你这儿、"
             },
             {
-              "as": 332.689,
-              "ae": 333.669,
+              "as": 335.304,
+              "ae": 336.269,
               "en": "直接回家了，"
             },
             {
-              "as": 334.026,
-              "ae": 335.037,
+              "as": 336.424,
+              "ae": 337.827,
               "en": "心里肯定也得一直"
             },
             {
-              "as": 335.038,
-              "ae": 335.949,
+              "as": 337.828,
+              "ae": 338.93,
               "en": "惦记着睡不着。"
             }
           ]
@@ -4910,27 +4910,27 @@
           "ipa": "Fǎnzhèng xièxie nǐ dàizhe rèchá guòlái jiùchǎng! Zài Guǎngzhōu néng jiāodào nǐ zhème kàopǔ de péngyou, wǒ zhēn shì zhuàndào le.",
           "pr": "판정 시에시에 니 따이저 러차 구어라이 지우창! 짜이 광저우 능 지아오따오 니 저머 카오푸 더 펑여우, 워 전 스 좐따오 러.",
           "tip": "靠谱(kàopǔ, 믿음직하다)와 赚到了(zhuàndào le, 횡재했다/복 받았다)는 중국 젊은 층이 극찬할 때 자주 써요.",
-          "as": 336.794,
-          "ae": 344.039,
+          "as": 339.508,
+          "ae": 347.05,
           "blocks": [
             {
-              "as": 336.804,
-              "ae": 339.506,
+              "as": 339.518,
+              "ae": 342.329,
               "en": "反正谢谢你带着热茶过来救场！"
             },
             {
-              "as": 340.002,
-              "ae": 341.443,
+              "as": 342.851,
+              "ae": 344.351,
               "en": "在广州能交到你"
             },
             {
-              "as": 341.445,
-              "ae": 342.669,
+              "as": 344.353,
+              "ae": 345.626,
               "en": "这么靠谱的朋友，"
             },
             {
-              "as": 342.801,
-              "ae": 343.999,
+              "as": 345.767,
+              "ae": 347.01,
               "en": "我真是赚到了。"
             }
           ]
@@ -4944,27 +4944,27 @@
           "ipa": "Xíng le a, mǎi ge yǎnchànghuì ménpiào bié zhème shānqíng, jiùsuàn méi qiǎngdào zuò, jīnwǎn wǒ yě yīyàng huì lā nǐ chūlái chī xiāoyè de.",
           "pr": "싱 러 아, 마이 거 이앤창후이 먼피아오 비에 저머 산칭, 지우쏸 메이 치앙따오 쭈어, 진완 워 예 이양 후이 라 니 추라이 츠 시아오예 더.",
           "tip": "煽情(shānqíng, 감정을 자극하다/감성적으로 굴다)과 吃宵夜(야식을 먹다)로 광저우 특유의 야식 문화를 살려요.",
-          "as": 344.522,
-          "ae": 351.38,
+          "as": 347.572,
+          "ae": 354.786,
           "blocks": [
             {
-              "as": 344.532,
-              "ae": 347.697,
+              "as": 347.582,
+              "ae": 350.459,
               "en": "行了啊，买个演唱会门票别这么煽情，"
             },
             {
-              "as": 347.904,
-              "ae": 349.047,
+              "as": 350.561,
+              "ae": 351.917,
               "en": "就算没抢到座，"
             },
             {
-              "as": 349.38,
-              "ae": 350.359,
+              "as": 352.045,
+              "ae": 353.534,
               "en": "今晚我也一样会拉"
             },
             {
-              "as": 350.359,
-              "ae": 351.339,
+              "as": 353.534,
+              "ae": 354.746,
               "en": "你出来吃宵夜的。"
             }
           ]
@@ -4978,32 +4978,32 @@
           "ipa": "Yīyánwéidìng! Nà zánmen jiù wèi zhège zhōumò líng yíhàn gānbēi, shuōhǎole xiàcì kě bù néng zài tuōdào zuìhòu yī miǎo cái qiǎng le!",
           "pr": "이이앤웨이딩! 나 잔먼 지우 웨이 저거 조우모 링 이한 깐베이, 수어하오러 시아츠 커 부 능 짜이 투어따오 쭈이허우 이 미아오 차이 치앙 러!",
           "tip": "一言为定(한 말은 꼭 지킨다/약속!)은 네 글자를 힘 있게 끊어 읽고 零遗憾(후회 제로)을 또박또박 발음해요.",
-          "as": 352.178,
-          "ae": 360.073,
+          "as": 355.3,
+          "ae": 363.519,
           "blocks": [
             {
-              "as": 352.188,
-              "ae": 353.166,
+              "as": 355.31,
+              "ae": 356.325,
               "en": "一言为定！"
             },
             {
-              "as": 353.661,
-              "ae": 355.009,
+              "as": 356.846,
+              "ae": 358.249,
               "en": "那咱们就为这个"
             },
             {
-              "as": 355.01,
-              "ae": 356.578,
+              "as": 358.25,
+              "ae": 359.881,
               "en": "周末零遗憾干杯，"
             },
             {
-              "as": 356.861,
-              "ae": 358.403,
+              "as": 360.179,
+              "ae": 361.784,
               "en": "说好了下次可不能再"
             },
             {
-              "as": 358.403,
-              "ae": 360.033,
+              "as": 361.784,
+              "ae": 363.479,
               "en": "拖到最后一秒才抢了！"
             }
           ]
@@ -5017,32 +5017,32 @@
           "ipa": "Chéngjiāo! Yǐhòu zài yě bù gǎo zhèzhǒng kǎdiǎn xīntiào jú le, bùguò jīnwǎn zhè tòng zhēteng, zánliǎ dào zhōurì wǎnshang dōu hái néng náchūlái xiào bàntiān ne!",
           "pr": "청지아오! 이허우 짜이 예 부 까오 저종 카디앤 신티아오 쥐 러, 부구어 진완 저 통 저텅, 잔리야 따오 조우르 완상 떠우 하이 능 나추라이 시아오 반티앤 너!",
           "tip": "折腾(zhēteng, 한바탕 볶아대며 소동을 겪다)에서 腾은 경성으로 가볍게 내리고 成交!(콜!)은 경쾌하게 외쳐요.",
-          "as": 360.578,
-          "ae": 368.81,
+          "as": 364.036,
+          "ae": 372.737,
           "blocks": [
             {
-              "as": 360.588,
-              "ae": 362.878,
+              "as": 364.046,
+              "ae": 366.38,
               "en": "成交！以后再也不搞这"
             },
             {
-              "as": 362.878,
-              "ae": 364.04,
+              "as": 366.38,
+              "ae": 367.68,
               "en": "种卡点心跳局了，"
             },
             {
-              "as": 364.323,
-              "ae": 365.553,
+              "as": 367.873,
+              "ae": 369.36,
               "en": "不过今晚这通折腾，"
             },
             {
-              "as": 365.911,
-              "ae": 367.615,
+              "as": 369.527,
+              "ae": 371.341,
               "en": "咱俩到周日晚上都还"
             },
             {
-              "as": 367.615,
-              "ae": 368.77,
+              "as": 371.341,
+              "ae": 372.697,
               "en": "能拿出来笑半天呢！"
             }
           ]
