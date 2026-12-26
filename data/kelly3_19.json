@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/kelly3_19_en.mp3",
-      "audioDuration": 206.06,
+      "audioDuration": 160.27,
       "lines": [
         {
           "ep": "#01",
@@ -22,22 +22,22 @@
           "ipa": "/ðə ˈwɪntər mʌnθs ˈtʃænsɪz ɑːr jʊr ˈɡʌnə ɪnˈkaʊntər sʌm koʊld ˈwɛðər/",
           "pr": "더 윈터 먼쓰, 챈시즈 아 유어 거너 인카운터 섬 콜드 웨더.",
           "tip": "'chances are (that)~'는 '아마 ~일 거예요'라는 원어민 필수 추측 표현입니다.",
-          "as": 0.052,
-          "ae": 3.946,
+          "as": 0.03,
+          "ae": 4.004,
           "blocks": [
             {
-              "as": 0.062,
-              "ae": 1.09,
+              "as": 0.03,
+              "ae": 1.267,
               "en": "The winter months,"
             },
             {
-              "as": 1.127,
-              "ae": 2.113,
+              "as": 1.227,
+              "ae": 2.027,
               "en": "chances are you're going"
             },
             {
-              "as": 2.114,
-              "ae": 3.906,
+              "as": 1.987,
+              "ae": 4.004,
               "en": "to encounter some cold weather."
             }
           ]
@@ -54,27 +54,27 @@
           "ipa": "/ðɪs jɪr ˈivɪn wɔːrm ˈwɛðər steɪts laɪk ˈtɛksəs ən ˈflɔːrɪdə ən ˈdʒɔːrdʒə ɡɑːt sʌm snoʊ/",
           "pr": "디스 이어, 이븐 웜 웨더 스테이츠 라잌 텍서스 언 플로리다 언 조지아 갓 섬 스노우.",
           "tip": "'even'으로 예외를 강조하고 'and'는 강세를 빼고 약하게 '언'처럼 발음합니다.",
-          "as": 4.78,
-          "ae": 10.328,
+          "as": 4.274,
+          "ae": 9.712,
           "blocks": [
             {
-              "as": 4.79,
-              "ae": 5.528,
+              "as": 4.274,
+              "ae": 5.001,
               "en": "This year,"
             },
             {
-              "as": 5.555,
-              "ae": 7.654,
+              "as": 4.961,
+              "ae": 7.211,
               "en": "even warm weather states like Texas,"
             },
             {
-              "as": 7.769,
-              "ae": 8.578,
+              "as": 7.171,
+              "ae": 8.181,
               "en": "and Florida,"
             },
             {
-              "as": 8.706,
-              "ae": 10.288,
+              "as": 8.141,
+              "ae": 9.712,
               "en": "and Georgia got some snow."
             }
           ]
@@ -91,22 +91,22 @@
           "ipa": "/soʊ təˈdeɪ aɪ æm ˈɡʌnə titʃ ju sʌm koʊld ˈwɛðər ˈɪŋɡlɪʃ/",
           "pr": "쏘우, 투데이 아이 앰 거너 티치 유 섬 콜드 웨더 잉글리쉬.",
           "tip": "'going to'를 회화에서는 '거너(gonna)'로 줄여 자연스럽게 연결합니다.",
-          "as": 11.164,
-          "ae": 14.628,
+          "as": 9.982,
+          "ae": 13.524,
           "blocks": [
             {
-              "as": 11.174,
-              "ae": 12.639,
+              "as": 9.982,
+              "ae": 11.569,
               "en": "So, today I am going"
             },
             {
-              "as": 12.641,
-              "ae": 13.642,
+              "as": 11.529,
+              "ae": 12.639,
               "en": "to teach you some cold"
             },
             {
-              "as": 13.643,
-              "ae": 14.588,
+              "as": 12.599,
+              "ae": 13.524,
               "en": "weather English."
             }
           ]
@@ -123,22 +123,22 @@
           "ipa": "/təˈdeɪ aɪ æm æt ə bɪɡ ˈfɛstɪvəl ɪn ˈnɔːrðərn ˈmɪʃɪɡən kɔːld ˈtɪpʌp taʊn/",
           "pr": "투데이 아이 앰 애러 빅 페스티벌 인 노던 미시간 콜드 티펍 타운.",
           "tip": "'at a'가 연음되면서 t가 플랩되어 '애러'처럼 부드럽게 발음됩니다.",
-          "as": 15.46,
-          "ae": 19.367,
+          "as": 13.794,
+          "ae": 18.095,
           "blocks": [
             {
-              "as": 15.47,
-              "ae": 16.089,
+              "as": 13.794,
+              "ae": 14.401,
               "en": "Today I am"
             },
             {
-              "as": 16.09,
-              "ae": 17.104,
+              "as": 14.361,
+              "ae": 15.721,
               "en": "at a big festival"
             },
             {
-              "as": 17.106,
-              "ae": 19.327,
+              "as": 15.681,
+              "ae": 18.095,
               "en": "in Northern Michigan called Tip-Up Town."
             }
           ]
@@ -155,32 +155,32 @@
           "ipa": "/aɪm ɔːl ˈbʌndəld ʌp bɪˈkʌz ðə ˈwɛðər ɪz ˈfrizɪŋ koʊld bət ðɛr ɑːr ə tʌn əv ˈpipəl hɪr ˈrɛdi tu ɪnˈdʒɔɪ ðə ˈfɛstɪvəl/",
           "pr": "아임 올 번들덥 비커즈 더 웨더 이즈 프리징 콜드, 벗 데어 아 어 턴 어브 피플 히어 레디 투 인조이 더 페스티벌.",
           "tip": "'bundled up'은 옷을 껴입었다는 뜻이고, 'a ton of'는 '엄청 많은'입니다.",
-          "as": 20.212,
-          "ae": 26.372,
+          "as": 18.365,
+          "ae": 24.868,
           "blocks": [
             {
-              "as": 20.222,
-              "ae": 21.297,
+              "as": 18.365,
+              "ae": 19.442,
               "en": "I'm all bundled up"
             },
             {
-              "as": 21.298,
-              "ae": 23.112,
+              "as": 19.402,
+              "ae": 21.642,
               "en": "because the weather is freezing cold,"
             },
             {
-              "as": 23.214,
-              "ae": 23.992,
+              "as": 21.602,
+              "ae": 22.272,
               "en": "but there are a ton"
             },
             {
-              "as": 23.993,
-              "ae": 24.955,
+              "as": 22.232,
+              "ae": 23.302,
               "en": "of people here ready"
             },
             {
-              "as": 24.957,
-              "ae": 26.332,
+              "as": 23.262,
+              "ae": 24.868,
               "en": "to enjoy the festival."
             }
           ]
@@ -197,12 +197,12 @@
           "ipa": "/ɪts maɪ fɜːrst taɪm əˈtɛndɪŋ/",
           "pr": "잇츠 마이 퍼스트 타임 어텐딩.",
           "tip": "'It's my first time ~ing'는 '~하는 건 이번이 처음이에요'라는 핵심 패턴입니다.",
-          "as": 27.22,
-          "ae": 28.979,
+          "as": 25.138,
+          "ae": 26.711,
           "blocks": [
             {
-              "as": 27.23,
-              "ae": 28.939,
+              "as": 25.138,
+              "ae": 26.711,
               "en": "It's my first time attending."
             }
           ]
@@ -219,27 +219,27 @@
           "ipa": "/aɪ hæv noʊ aɪˈdiə wʌt tu ɪkˈspɛkt bət aɪm ˈvɛri ɪkˈsaɪtɪd bɪˈkʌz təˈdeɪ ɪz ˈæktʃuəli ðə ˈsɛvənti fɪfθ ˌænəˈvɜːrsəri əv ðɪs ˈwɪntər ˈfɛstɪvəl/",
           "pr": "아이 해브 노 아이디어 왓 투 익스펙트, 벗 아임 베리 익사이티드 비커즈 투데이 이즈 액추얼리 더 세븐티 핍쓰 애니버서리 어브 디스 윈터 페스티벌.",
           "tip": "'have no idea what to expect'는 '뭘 기대해야 할지 전혀 모르겠다'입니다.",
-          "as": 29.812,
-          "ae": 37.482,
+          "as": 26.981,
+          "ae": 34.96,
           "blocks": [
             {
-              "as": 29.822,
-              "ae": 31.839,
+              "as": 26.981,
+              "ae": 29.298,
               "en": "I have no idea what to expect,"
             },
             {
-              "as": 31.928,
-              "ae": 33.097,
+              "as": 29.258,
+              "ae": 30.558,
               "en": "but I'm very excited"
             },
             {
-              "as": 33.098,
-              "ae": 35.402,
+              "as": 30.518,
+              "ae": 32.908,
               "en": "because today is actually the 75th"
             },
             {
-              "as": 35.403,
-              "ae": 37.442,
+              "as": 32.868,
+              "ae": 34.96,
               "en": "anniversary of this winter festival."
             }
           ]
@@ -256,22 +256,22 @@
           "ipa": "/aɪ hæv maɪ ˈbʌtən wɪtʃ ɡrænts mi ˈɛntri tə ðə ˈfɛstɪvəl/",
           "pr": "아이 해브 마이 버튼, 위치 그랜츠 미 엔트리 투 더 페스티벌.",
           "tip": "'button'은 행사 입장용 배지를 뜻하며, 'grant entry'는 입장을 허용하다는 말입니다.",
-          "as": 38.332,
-          "ae": 41.588,
+          "as": 35.23,
+          "ae": 38.287,
           "blocks": [
             {
-              "as": 38.342,
-              "ae": 39.331,
+              "as": 35.23,
+              "ae": 36.357,
               "en": "I have my button,"
             },
             {
-              "as": 39.446,
-              "ae": 40.549,
+              "as": 36.317,
+              "ae": 37.437,
               "en": "which grants me entry"
             },
             {
-              "as": 40.551,
-              "ae": 41.548,
+              "as": 37.397,
+              "ae": 38.287,
               "en": "to the festival."
             }
           ]
@@ -288,17 +288,17 @@
           "ipa": "/soʊ lɛts ɡoʊ si wʌt ðeɪ hæv ɪn stɔːr fɔːr ʌs təˈdeɪ/",
           "pr": "쏘우, 렛츠 고우 씨 왓 데이 해빈 스토어 포러스 투데이.",
           "tip": "'have ~ in store for us'는 '~을 준비해 두다'라는 뜻의 관용 표현입니다.",
-          "as": 42.436,
-          "ae": 45.484,
+          "as": 38.557,
+          "ae": 41.36,
           "blocks": [
             {
-              "as": 42.446,
-              "ae": 44.523,
+              "as": 38.557,
+              "ae": 40.644,
               "en": "So, let's go see what they have in store"
             },
             {
-              "as": 44.525,
-              "ae": 45.444,
+              "as": 40.604,
+              "ae": 41.36,
               "en": "for us today."
             }
           ]
@@ -315,17 +315,17 @@
           "ipa": "/ðə fɜːrst ɪˈvɛnt wi keɪm tə si ɪz kɔːld ðə ˈpoʊlər plʌndʒ/",
           "pr": "더 퍼스트 이벤트 위 케임 투 씨 이즈 콜드 더 폴라 플런지.",
           "tip": "'Polar Plunge'는 한겨울 차가운 물에 뛰어드는 북극곰 수영 대회를 말합니다.",
-          "as": 46.324,
-          "ae": 49.437,
+          "as": 41.63,
+          "ae": 44.796,
           "blocks": [
             {
-              "as": 46.334,
-              "ae": 47.5,
+              "as": 41.63,
+              "ae": 42.717,
               "en": "The first event we came"
             },
             {
-              "as": 47.501,
-              "ae": 49.397,
+              "as": 42.677,
+              "ae": 44.796,
               "en": "to see is called the Polar Plunge."
             }
           ]
@@ -342,47 +342,47 @@
           "ipa": "/ˈɛvri ˈwɪntər ðə leɪk ˈfrizɪz ˈoʊvər ən ðeɪ kʌt ə hoʊl ɪn ði aɪs ən ˈpipəl hu ɑːr ˈkreɪzi ɪˈnʌf tə saɪn ʌp fɔːr ðɪs dʒʌmp ɪn ðə ˈfrizɪŋ koʊld ˈwɔːtər/",
           "pr": "에브리 윈터, 더 레이크 프리징 오버 언 데이 커러 홀 인 디 아이스, 언 피플 후 아 크레이지 이너프 투 사인 업 포 디스 점프 인 더 프리징 콜드 워터.",
           "tip": "'freeze over'는 호수 표면이 꽁꽁 얼어붙는다는 뜻이고, 'sign up for'는 신청하다입니다.",
-          "as": 50.284,
-          "ae": 58.553,
+          "as": 45.066,
+          "ae": 53.886,
           "blocks": [
             {
-              "as": 50.294,
-              "ae": 51.191,
+              "as": 45.066,
+              "ae": 46.033,
               "en": "Every winter,"
             },
             {
-              "as": 51.268,
-              "ae": 52.554,
+              "as": 45.993,
+              "ae": 47.603,
               "en": "the lake freezes over"
             },
             {
-              "as": 52.555,
-              "ae": 53.335,
+              "as": 47.563,
+              "ae": 48.253,
               "en": "and they cut a hole"
             },
             {
-              "as": 53.336,
-              "ae": 54.108,
+              "as": 48.213,
+              "ae": 49.263,
               "en": "in the ice,"
             },
             {
-              "as": 54.262,
-              "ae": 55.47,
+              "as": 49.223,
+              "ae": 50.733,
               "en": "and people who are crazy"
             },
             {
-              "as": 55.471,
-              "ae": 56.369,
+              "as": 50.693,
+              "ae": 51.723,
               "en": "enough to sign up"
             },
             {
-              "as": 56.37,
-              "ae": 57.02,
+              "as": 51.683,
+              "ae": 52.293,
               "en": "for this jump"
             },
             {
-              "as": 57.021,
-              "ae": 58.513,
+              "as": 52.253,
+              "ae": 53.886,
               "en": "in the freezing cold water."
             }
           ]
@@ -399,22 +399,22 @@
           "ipa": "/ˈæktʃuəli aɪ dɪd ðɪs jɪrz əˈɡoʊ wɛn aɪ wəz ɪn ˈhaɪ skul/",
           "pr": "액추얼리, 아이 딛 디스 이어즈 어고우 웬 아이 워즈 인 하이 스쿨.",
           "tip": "'years ago'는 몇 년 전이라는 뜻이며 'when I was in high school'과 짝을 이룹니다.",
-          "as": 59.404,
-          "ae": 62.699,
+          "as": 54.156,
+          "ae": 57.304,
           "blocks": [
             {
-              "as": 59.414,
-              "ae": 60.142,
+              "as": 54.156,
+              "ae": 54.903,
               "en": "Actually,"
             },
             {
-              "as": 60.192,
-              "ae": 61.283,
+              "as": 54.863,
+              "ae": 56.023,
               "en": "I did this years ago"
             },
             {
-              "as": 61.284,
-              "ae": 62.659,
+              "as": 55.983,
+              "ae": 57.304,
               "en": "when I was in high school."
             }
           ]
@@ -431,12 +431,12 @@
           "ipa": "/wʌn taɪm ɪz ɪˈnʌf ðoʊ/",
           "pr": "원 타임 이즈 이너프, 도우.",
           "tip": "문장 끝 'though'는 '그래도 ~하긴 해요'라며 앞말에 반전이나 여운을 더합니다.",
-          "as": 63.532,
-          "ae": 65.408,
+          "as": 57.574,
+          "ae": 58.929,
           "blocks": [
             {
-              "as": 63.542,
-              "ae": 65.368,
+              "as": 57.574,
+              "ae": 58.929,
               "en": "One time is enough, though."
             }
           ]
@@ -453,17 +453,17 @@
           "ipa": "/aɪ wɪl ˈnɛvər ˈrɛdʒɪstər tə pɑːrˈtɪsɪpeɪt ɪn ðɪs ɪˈvɛnt əˈɡɛn/",
           "pr": "아이 윌 네버 레지스터 투 파르티시페이트 인 디스 이벤트 어겐.",
           "tip": "'register to ~'는 '~하려고 등록하다', 'participate in'은 '~에 참가하다'입니다.",
-          "as": 66.244,
-          "ae": 69.422,
+          "as": 59.199,
+          "ae": 62.568,
           "blocks": [
             {
-              "as": 66.254,
-              "ae": 67.407,
+              "as": 59.199,
+              "ae": 60.486,
               "en": "I will never register"
             },
             {
-              "as": 67.408,
-              "ae": 69.382,
+              "as": 60.446,
+              "ae": 62.568,
               "en": "to participate in this event again."
             }
           ]
@@ -480,17 +480,17 @@
           "ipa": "/ðə ˈkreɪziəst pɑːrt ɪz ðæt ˈpipəl peɪ tə du ðɪs/",
           "pr": "더 크레이지스트 파트 이즈 댓 피플 페이 투 두 디스.",
           "tip": "'The craziest part is that~'은 '가장 황당한/대단한 점은 ~라는 거예요'입니다.",
-          "as": 70.252,
-          "ae": 73.104,
+          "as": 62.838,
+          "ae": 65.562,
           "blocks": [
             {
-              "as": 70.262,
-              "ae": 71.988,
+              "as": 62.838,
+              "ae": 64.405,
               "en": "The craziest part is that people"
             },
             {
-              "as": 71.989,
-              "ae": 73.064,
+              "as": 64.365,
+              "ae": 65.562,
               "en": "pay to do this."
             }
           ]
@@ -507,27 +507,27 @@
           "ipa": "/aɪ noʊ koʊld ˈplʌndʒɪz ɑːr ə θɪŋ ɪn ðə hɛlθ ən ˈwɛlnəs wɜːrld naʊ bət aɪm ˈʃɪvərɪŋ dʒʌst ˈwɑːtʃɪŋ ðɛm/",
           "pr": "아이 노우 콜드 플런지즈 아 어 씽 인 더 헬쓰 언 웰니스 월드 나우, 벗 아임 쉬버링 저스트 왓칭 뎀.",
           "tip": "'be a thing'은 '요즘 유행하다/인기다', 'shiver'는 '추워서 벌벌 떨다'입니다.",
-          "as": 73.948,
-          "ae": 79.405,
+          "as": 65.832,
+          "ae": 71.524,
           "blocks": [
             {
-              "as": 73.958,
-              "ae": 75.566,
+              "as": 65.832,
+              "ae": 67.499,
               "en": "I know cold plunges are a thing"
             },
             {
-              "as": 75.568,
-              "ae": 76.126,
+              "as": 67.459,
+              "ae": 68.159,
               "en": "in the health"
             },
             {
-              "as": 76.128,
-              "ae": 77.381,
+              "as": 68.119,
+              "ae": 69.389,
               "en": "and wellness world now,"
             },
             {
-              "as": 77.497,
-              "ae": 79.365,
+              "as": 69.349,
+              "ae": 71.524,
               "en": "but I'm shivering just watching them."
             }
           ]
@@ -544,22 +544,22 @@
           "ipa": "/aɪd hæv tə hæv ə lɑːt əv drɪŋks bɪˈfɔːr ˈdʒʌmpɪŋ ɪn ðæt ˈwɔːtər/",
           "pr": "아이드 해프투 해버 랏 어브 드링크스 비포어 점핑 인 댓 워터.",
           "tip": "'have to'가 겹칠 때 앞의 'have to'는 '해프투'로 무성음화해 발음합니다.",
-          "as": 80.236,
-          "ae": 83.479,
+          "as": 71.794,
+          "ae": 75.007,
           "blocks": [
             {
-              "as": 80.246,
-              "ae": 81.269,
+              "as": 71.794,
+              "ae": 72.911,
               "en": "I'd have to have a lot"
             },
             {
-              "as": 81.27,
-              "ae": 82.584,
+              "as": 72.871,
+              "ae": 74.161,
               "en": "of drinks before jumping"
             },
             {
-              "as": 82.585,
-              "ae": 83.439,
+              "as": 74.121,
+              "ae": 75.007,
               "en": "in that water."
             }
           ]
@@ -576,32 +576,32 @@
           "ipa": "/wɪr ɔːlˈrɛdi ˈmeɪkɪŋ ə pɪt stɑːp bæk æt ðə kɑːr bɪˈkʌz ˈsʌmwʌn aɪ doʊnt wɑːnt tə ˈmɛnʃən ˈɛni neɪmz/",
           "pr": "위어 올레디 메이킹 어 핏 스탑 백 앳 더 카 비커즈 섬원—아이 돈 워너 멘션 에니 네임즈—",
           "tip": "'make a pit stop'은 이동 중 잠깐 들러 정비·휴식을 취한다는 뜻입니다.",
-          "as": 84.316,
-          "ae": 89.838,
+          "as": 75.277,
+          "ae": 80.513,
           "blocks": [
             {
-              "as": 84.326,
-              "ae": 85.713,
+              "as": 75.277,
+              "ae": 76.644,
               "en": "We're already making a pit"
             },
             {
-              "as": 85.714,
-              "ae": 86.898,
+              "as": 76.604,
+              "ae": 77.874,
               "en": "stop back at the car"
             },
             {
-              "as": 86.899,
-              "ae": 87.749,
+              "as": 77.834,
+              "ae": 78.634,
               "en": "because someone"
             },
             {
-              "as": 87.891,
-              "ae": 88.382,
+              "as": 78.594,
+              "ae": 79.194,
               "en": "I don't want"
             },
             {
-              "as": 88.384,
-              "ae": 89.798,
+              "as": 79.154,
+              "ae": 80.513,
               "en": "to mention any names"
             }
           ]
@@ -618,12 +618,12 @@
           "ipa": "/ˈkæmrəmæn dɪd nɑːt drɛs wɔːrm ɪˈnʌf/",
           "pr": "캐머라맨 딛 낫 드레스 웜 이너프.",
           "tip": "'dress warm enough'는 '충분히 따뜻하게 입다'라는 일상 구어 표현입니다.",
-          "as": 90.676,
-          "ae": 92.877,
+          "as": 80.783,
+          "ae": 82.69,
           "blocks": [
             {
-              "as": 90.686,
-              "ae": 92.837,
+              "as": 80.783,
+              "ae": 82.69,
               "en": "Cameraman did not dress warm enough."
             }
           ]
@@ -640,27 +640,27 @@
           "ipa": "/aɪ kən tɛl hiz nɑːt just tə ˈmɪʃɪɡən ˈwɪntərz laɪk maɪ ˈmʌðər ənd aɪ aɪm frʌm buˈsɑːn/",
           "pr": "아이 컨 텔 히즈 낫 유스트 투 미시간 윈터즈 라잌 마이 마더 앤 아이. 아임 프롬 부산.",
           "tip": "'be used to ~'는 '~에 익숙하다'라는 뜻이고, 'tell'은 '알아차리다'입니다.",
-          "as": 93.724,
-          "ae": 99.248,
+          "as": 82.96,
+          "ae": 87.879,
           "blocks": [
             {
-              "as": 93.734,
-              "ae": 94.783,
+              "as": 82.96,
+              "ae": 83.947,
               "en": "I can tell he's not"
             },
             {
-              "as": 94.784,
-              "ae": 96.02,
+              "as": 83.907,
+              "ae": 84.937,
               "en": "used to Michigan winters"
             },
             {
-              "as": 96.021,
-              "ae": 97.236,
+              "as": 84.897,
+              "ae": 86.487,
               "en": "like my mother and I."
             },
             {
-              "as": 98.056,
-              "ae": 99.208,
+              "as": 86.447,
+              "ae": 87.879,
               "en": "I'm from Busan."
             }
           ]
@@ -677,17 +677,17 @@
           "ipa": "/maɪ mɑːm ənd aɪ ɑːr drɛst ɪn ˈleɪərz/",
           "pr": "마이 맘 앤 아이 아 드레스트 인 레이어즈.",
           "tip": "'be dressed in layers'는 추위에 대비해 '옷을 여러 겹 껴입다'라는 뜻입니다.",
-          "as": 100.084,
-          "ae": 102.22,
+          "as": 88.149,
+          "ae": 90.092,
           "blocks": [
             {
-              "as": 100.094,
-              "ae": 101.377,
+              "as": 88.149,
+              "ae": 89.426,
               "en": "My mom and I are dressed"
             },
             {
-              "as": 101.378,
-              "ae": 102.18,
+              "as": 89.386,
+              "ae": 90.092,
               "en": "in layers."
             }
           ]
@@ -704,17 +704,17 @@
           "ipa": "/bət ðə ˈkæmrəmæn ˈɪzənt ˈivɪn ˈwɛrɪŋ buts/",
           "pr": "벗 더 캐머라맨 이즌 이븐 웨어링 부츠.",
           "tip": "'isn't even ~ing'는 '심지어 ~조차 안 하고 있다'라며 놀라움을 강조합니다.",
-          "as": 103.06,
-          "ae": 105.548,
+          "as": 90.362,
+          "ae": 92.756,
           "blocks": [
             {
-              "as": 103.07,
-              "ae": 104.574,
+              "as": 90.362,
+              "ae": 91.719,
               "en": "But the cameraman isn't even"
             },
             {
-              "as": 104.576,
-              "ae": 105.508,
+              "as": 91.679,
+              "ae": 92.756,
               "en": "wearing boots."
             }
           ]
@@ -731,22 +731,22 @@
           "ipa": "/aɪ keɪm prɪˈpɛrd wɪð ˈmɪtənz ə hæt ˈhittɛk θɪk wɔːrm sɑːks buts skɑːrf/",
           "pr": "아이 케임 프리페어드 윋 미튼즈, 어 햇, 히트텍, 씩 웜 싹스, 부츠, 스카프.",
           "tip": "'come prepared with ~'는 '~을 잘 챙겨서 준비해 오다'라는 표현이고 'mittens'는 벙어리장갑입니다.",
-          "as": 106.396,
-          "ae": 112.113,
+          "as": 93.026,
+          "ae": 97.74,
           "blocks": [
             {
-              "as": 106.406,
-              "ae": 107.967,
+              "as": 93.026,
+              "ae": 94.423,
               "en": "I came prepared with mittens,"
             },
             {
-              "as": 108.057,
-              "ae": 109.439,
+              "as": 94.383,
+              "ae": 95.613,
               "en": "a hat, Heattech,"
             },
             {
-              "as": 109.541,
-              "ae": 112.073,
+              "as": 95.573,
+              "ae": 97.74,
               "en": "thick warm socks, boots, scarf."
             }
           ]
@@ -763,17 +763,17 @@
           "ipa": "/ɡʊd θɪŋ wi pækt sʌm ˈbækʌp buːts ɪn ðə kɑːr/",
           "pr": "굿 띵 위 팩썸 백업 부츠 인 더 카",
           "tip": "Good thing ~는 '다행히 ~했네'라는 구어체 표현으로 packed some은 연음되어 '팩썸'처럼 들려요.",
-          "as": 112.948,
-          "ae": 115.618,
+          "as": 98.01,
+          "ae": 100.445,
           "blocks": [
             {
-              "as": 112.958,
-              "ae": 114.527,
+              "as": 98.01,
+              "ae": 99.597,
               "en": "Good thing we packed some backup"
             },
             {
-              "as": 114.529,
-              "ae": 115.578,
+              "as": 99.557,
+              "ae": 100.445,
               "en": "boots in the car."
             }
           ]
@@ -790,22 +790,22 @@
           "ipa": "/wiːl teɪk ker əv juː ˈkæmrəmæn buːts wɔːrm ɡlʌvz/",
           "pr": "윌 테익 케러브 유, 캐머라맨. 부츠. 웜 글러브즈.",
           "tip": "take care of ~는 '~를 챙겨주다'라는 뜻이고, care of는 '케러브'로 부드럽게 연음돼요.",
-          "as": 116.452,
-          "ae": 122.041,
+          "as": 100.715,
+          "ae": 103.77,
           "blocks": [
             {
-              "as": 116.462,
-              "ae": 118.648,
+              "as": 100.715,
+              "ae": 102.182,
               "en": "We'll take care of you, cameraman."
             },
             {
-              "as": 119.469,
-              "ae": 120.122,
+              "as": 102.142,
+              "ae": 102.922,
               "en": "Boots."
             },
             {
-              "as": 120.94,
-              "ae": 122.001,
+              "as": 102.882,
+              "ae": 103.77,
               "en": "Warm gloves."
             }
           ]
@@ -822,22 +822,22 @@
           "ipa": "/soʊ koʊld naʊ juː lʊk laɪk ə ˈnɔːrðərn ˈmɪʃɪɡən bɔɪ/",
           "pr": "쏘우 콜드. 나우 유 룩 라이커 노던 미시건 보이.",
           "tip": "look like a는 '루클라이커'처럼 이어 발음하며 '~처럼 보인다'는 외모 묘사에 쓰여요.",
-          "as": 122.884,
-          "ae": 126.884,
+          "as": 104.04,
+          "ae": 107.268,
           "blocks": [
             {
-              "as": 122.894,
-              "ae": 123.856,
+              "as": 104.04,
+              "ae": 105.197,
               "en": "So cold."
             },
             {
-              "as": 124.677,
-              "ae": 125.299,
+              "as": 105.157,
+              "ae": 105.947,
               "en": "Now you look"
             },
             {
-              "as": 125.3,
-              "ae": 126.844,
+              "as": 105.907,
+              "ae": 107.268,
               "en": "like a northern Michigan boy."
             }
           ]
@@ -854,22 +854,22 @@
           "ipa": "/wɪr ˈteɪkɪŋ ə breɪk ən ˈwɔːrmɪŋ ʌp ɪn ðə kɑːr/",
           "pr": "위어 테이킹어 브레잌 앤 워밍업 인 더 카.",
           "tip": "warm up은 '몸을 녹이다'라는 뜻이며 taking a break는 '테이킹어 브레잌'으로 연결돼요.",
-          "as": 127.732,
-          "ae": 130.311,
+          "as": 107.538,
+          "ae": 110.012,
           "blocks": [
             {
-              "as": 127.742,
-              "ae": 128.791,
+              "as": 107.538,
+              "ae": 108.625,
               "en": "We're taking a break"
             },
             {
-              "as": 128.792,
-              "ae": 129.455,
+              "as": 108.585,
+              "ae": 109.345,
               "en": "and warming up"
             },
             {
-              "as": 129.456,
-              "ae": 130.271,
+              "as": 109.305,
+              "ae": 110.012,
               "en": "in the car."
             }
           ]
@@ -886,12 +886,12 @@
           "ipa": "/ɔːl ˈraɪt juː ˈbeɪbiz/",
           "pr": "올라잇, 유 베이비즈.",
           "tip": "you babies는 가족이나 친구끼리 '이 엄살쟁이들아' 하고 장난스레 놀릴 때 쓰는 말이에요.",
-          "as": 131.14,
-          "ae": 132.82,
+          "as": 110.282,
+          "ae": 111.579,
           "blocks": [
             {
-              "as": 131.15,
-              "ae": 132.78,
+              "as": 110.282,
+              "ae": 111.579,
               "en": "All right, you babies."
             }
           ]
@@ -908,17 +908,17 @@
           "ipa": "/æt ˈtɪpʌp taʊn læst ˈwiːkend ɪt wəz ˈmaɪnəs eɪt/",
           "pr": "앳 팁업 타운 라스트 위켄드, 잇 워즈 마이너스 에잇.",
           "tip": "미국에서 기온이 영하일 때는 'minus + 숫자' 또는 '숫자 below zero'라고 읽어요.",
-          "as": 133.66,
-          "ae": 136.773,
+          "as": 111.849,
+          "ae": 114.751,
           "blocks": [
             {
-              "as": 133.67,
-              "ae": 135.414,
+              "as": 111.849,
+              "ae": 113.526,
               "en": "At Tip-Up Town last weekend,"
             },
             {
-              "as": 135.49,
-              "ae": 136.733,
+              "as": 113.486,
+              "ae": 114.751,
               "en": "it was -8."
             }
           ]
@@ -935,12 +935,12 @@
           "ipa": "/soʊ təˈdeɪ ˈbiːɪŋ ʌm wʌt/",
           "pr": "쏘우 투데이 비잉, 엄, 왓?",
           "tip": "말하다가 숫자나 단어가 바로 안 떠오를 때 '음, 뭐더라?' 느낌으로 what?을 붙여요.",
-          "as": 137.62,
-          "ae": 139.808,
+          "as": 115.021,
+          "ae": 116.76,
           "blocks": [
             {
-              "as": 137.63,
-              "ae": 139.768,
+              "as": 115.021,
+              "ae": 116.76,
               "en": "So today being, um, what?"
             }
           ]
@@ -957,12 +957,12 @@
           "ipa": "/ˈtwenti eɪt ɪts ə ˈhiːt weɪv/",
           "pr": "트웨니 에잇, 잇츠어 히트 웨이브.",
           "tip": "twenty는 원어민 발음에서 t가 탈락해 '트웨니'로 발음되고 heat wave는 폭염이에요.",
-          "as": 140.644,
-          "ae": 142.728,
+          "as": 117.03,
+          "ae": 118.683,
           "blocks": [
             {
-              "as": 140.654,
-              "ae": 142.688,
+              "as": 117.03,
+              "ae": 118.683,
               "en": "28, it's a heat wave."
             }
           ]
@@ -979,17 +979,17 @@
           "ipa": "/waʊ mɑːm ɪz ˈθroʊɪŋ sʌm ʃeɪd/",
           "pr": "와우. 맘 이즈 쓰로잉 섬 쉐이드.",
           "tip": "throw shade는 '은근히 디스하다·뼈 있는 농담을 던지다'라는 인기 구어 슬랭이에요.",
-          "as": 143.572,
-          "ae": 146.609,
+          "as": 118.953,
+          "ae": 121.007,
           "blocks": [
             {
-              "as": 143.582,
-              "ae": 144.141,
+              "as": 118.953,
+              "ae": 119.58,
               "en": "Wow."
             },
             {
-              "as": 144.961,
-              "ae": 146.569,
+              "as": 119.54,
+              "ae": 121.007,
               "en": "Mom is throwing some shade."
             }
           ]
@@ -1006,12 +1006,12 @@
           "ipa": "/mɑːm ɪz ˈʃeɪmɪŋ ʌs/",
           "pr": "맘 이즈 쉐이밍 어스.",
           "tip": "shame은 명사로 '수치'이지만 동사로 쓰면 '창피 주다·면박 주다'라는 뜻이 돼요.",
-          "as": 147.436,
-          "ae": 148.895,
+          "as": 121.277,
+          "ae": 122.591,
           "blocks": [
             {
-              "as": 147.446,
-              "ae": 148.855,
+              "as": 121.277,
+              "ae": 122.591,
               "en": "Mom is shaming us."
             }
           ]
@@ -1028,27 +1028,27 @@
           "ipa": "/oʊ hɔːŋ haʊ jə ˈɡʌnə ˈaɪs fɪʃ ən ɡoʊ ɑːn ə ˈsnoʊməbiːl/",
           "pr": "오, 홍, 하우 여 거너 아이스 피쉬 앤 고우 온 어 스노우모빌?",
           "tip": "회화에서는 how are you going to를 줄여 '하우 여 거너'처럼 빠르게 말해요.",
-          "as": 149.74,
-          "ae": 153.361,
+          "as": 122.861,
+          "ae": 126.213,
           "blocks": [
             {
-              "as": 149.75,
-              "ae": 150.765,
+              "as": 122.861,
+              "ae": 123.788,
               "en": "Oh, Hong,"
             },
             {
-              "as": 150.893,
-              "ae": 151.398,
+              "as": 123.748,
+              "ae": 124.368,
               "en": "how you going"
             },
             {
-              "as": 151.399,
-              "ae": 152.062,
+              "as": 124.328,
+              "ae": 125.068,
               "en": "to ice fish"
             },
             {
-              "as": 152.063,
-              "ae": 153.321,
+              "as": 125.028,
+              "ae": 126.213,
               "en": "and go on a snowmobile?"
             }
           ]
@@ -1065,22 +1065,22 @@
           "ipa": "/ˈpɪtɪfəl ˈpɪtɪfəl juː wɔːr ˈswɪm trʌŋks ˌʌndərˈniːθ/",
           "pr": "피리풀. 피리풀. 유 워 스윔 트렁크스 언더니쓰?",
           "tip": "pitiful의 t는 모음 사이라 플랩 T로 '피리풀'처럼 발음되며 swim trunks는 남성 수영복이에요.",
-          "as": 154.204,
-          "ae": 159.259,
+          "as": 126.483,
+          "ae": 129.725,
           "blocks": [
             {
-              "as": 154.214,
-              "ae": 154.968,
+              "as": 126.483,
+              "ae": 127.19,
               "en": "Pitiful."
             },
             {
-              "as": 155.789,
-              "ae": 156.533,
+              "as": 127.15,
+              "ae": 128.23,
               "en": "Pitiful."
             },
             {
-              "as": 157.351,
-              "ae": 159.219,
+              "as": 128.19,
+              "ae": 129.725,
               "en": "You wore swim trunks underneath?"
             }
           ]
@@ -1097,22 +1097,22 @@
           "ipa": "/jeə aɪ θɔːt aɪ wəz ˈɡʌnə dʒʌmp/",
           "pr": "예아. 아이 쏫 아이 워즈 거너 점프.",
           "tip": "I thought I was going to ~는 '내가 ~할 줄 알았어(하려고 했어)'라는 과거 계획 표현이에요.",
-          "as": 160.108,
-          "ae": 163.275,
+          "as": 129.995,
+          "ae": 132.18,
           "blocks": [
             {
-              "as": 160.118,
-              "ae": 160.768,
+              "as": 129.995,
+              "ae": 130.622,
               "en": "Yeah."
             },
             {
-              "as": 161.576,
-              "ae": 162.575,
+              "as": 130.582,
+              "ae": 131.702,
               "en": "I thought I was going"
             },
             {
-              "as": 162.576,
-              "ae": 163.235,
+              "as": 131.662,
+              "ae": 132.18,
               "en": "to jump."
             }
           ]
@@ -1129,12 +1129,12 @@
           "ipa": "/ðæts nɑːt ˈɡʌnə ˈhæpən/",
           "pr": "댓츠 낫 거너 해픈.",
           "tip": "That's not gonna happen은 '어림도 없어·그럴 일은 절대 없어'라는 단호한 표현이에요.",
-          "as": 164.116,
-          "ae": 165.575,
+          "as": 132.45,
+          "ae": 133.721,
           "blocks": [
             {
-              "as": 164.126,
-              "ae": 165.535,
+              "as": 132.45,
+              "ae": 133.721,
               "en": "That's not gonna happen."
             }
           ]
@@ -1151,17 +1151,17 @@
           "ipa": "/juː hæd sʌm haɪ ˌæspəˈreɪʃənz fər təˈdeɪ hʌ/",
           "pr": "유 해드 섬 하이 애스퍼레이션즈 포 투데이, 허?",
           "tip": "high aspirations는 '원대한 포부·큰 기대'라는 뜻으로 장난스럽게 놀릴 때도 써요.",
-          "as": 166.42,
-          "ae": 169.064,
+          "as": 133.991,
+          "ae": 136.406,
           "blocks": [
             {
-              "as": 166.43,
-              "ae": 167.908,
+              "as": 133.991,
+              "ae": 135.518,
               "en": "You had some high aspirations"
             },
             {
-              "as": 167.91,
-              "ae": 169.024,
+              "as": 135.478,
+              "ae": 136.406,
               "en": "for today, huh?"
             }
           ]
@@ -1178,17 +1178,17 @@
           "ipa": "/ɑːr juː wɔːrm jet lets ˈhɪt ɪt/",
           "pr": "아 유 웜 옛? 렛츠 히릿.",
           "tip": "Let's hit it은 '자, 시작하자·출발하자!'라는 뜻이며 hit it은 '히릿'으로 연음돼요.",
-          "as": 169.9,
-          "ae": 172.781,
+          "as": 136.676,
+          "ae": 138.407,
           "blocks": [
             {
-              "as": 169.91,
-              "ae": 171.003,
+              "as": 136.676,
+              "ae": 137.663,
               "en": "Are you warm yet?"
             },
             {
-              "as": 171.823,
-              "ae": 172.741,
+              "as": 137.623,
+              "ae": 138.407,
               "en": "Let's hit it."
             }
           ]
@@ -1205,12 +1205,12 @@
           "ipa": "/ɡɑːd mɑːmz ˈɔːf roʊdɪŋ ɪt/",
           "pr": "갓, 맘즈 오프로딩 잇.",
           "tip": "off-road를 동사로 쓰면 '거친 눈길·비포장도로를 거침없이 달리다'라는 뜻이 돼요.",
-          "as": 173.62,
-          "ae": 175.535,
+          "as": 138.677,
+          "ae": 140.436,
           "blocks": [
             {
-              "as": 173.63,
-              "ae": 175.495,
+              "as": 138.677,
+              "ae": 140.436,
               "en": "God, Mom's off-roading it."
             }
           ]
@@ -1227,22 +1227,22 @@
           "ipa": "/ʃiːz ˈfɪrləs oʊ ɪts ˈæktʃuəli nɑːt tuː bæd aʊt/",
           "pr": "쉬즈 피얼레스. 오, 잇츠 액츄얼리 낫 투 배드 아웃.",
           "tip": "not too bad out은 '밖에 생각보다 날씨가 괜찮네·견딜 만하네'라는 뜻으로 자주 써요.",
-          "as": 176.38,
-          "ae": 180.667,
+          "as": 140.706,
+          "ae": 143.758,
           "blocks": [
             {
-              "as": 176.39,
-              "ae": 177.496,
+              "as": 140.706,
+              "ae": 141.833,
               "en": "She's fearless."
             },
             {
-              "as": 178.316,
-              "ae": 178.778,
+              "as": 141.793,
+              "ae": 142.523,
               "en": "Oh,"
             },
             {
-              "as": 178.798,
-              "ae": 180.627,
+              "as": 142.483,
+              "ae": 143.758,
               "en": "it's actually not too bad out."
             }
           ]
@@ -1259,27 +1259,27 @@
           "ipa": "/ɪts dʒʌst wen juː ɡet sʌm əv ðæt wɪnd ðen ɪt ɡets ˈbɪtər koʊld ˈkʌvər jər feɪs/",
           "pr": "잇츠 저스트 웬 유 겟 섬 어브 댓 윈드, 덴 잇 겟츠 비터 콜드. 커버 여 페이스.",
           "tip": "bitter cold는 '살을 에는 듯한 혹한'이라는 뜻이고 cover your face는 '얼굴 가려'예요.",
-          "as": 181.516,
-          "ae": 186.883,
+          "as": 144.028,
+          "ae": 148.572,
           "blocks": [
             {
-              "as": 181.526,
-              "ae": 182.509,
+              "as": 144.028,
+              "ae": 144.875,
               "en": "It's just when you get"
             },
             {
-              "as": 182.511,
-              "ae": 183.387,
+              "as": 144.835,
+              "ae": 145.735,
               "en": "some of that wind,"
             },
             {
-              "as": 183.489,
-              "ae": 184.819,
+              "as": 145.695,
+              "ae": 147.205,
               "en": "then it gets bitter cold."
             },
             {
-              "as": 185.64,
-              "ae": 186.844,
+              "as": 147.165,
+              "ae": 148.572,
               "en": "Cover your face."
             }
           ]
@@ -1296,12 +1296,12 @@
           "ipa": "/juː lʊk laɪk ði əˈbɑːmɪnəbəl ˈsnoʊmæn/",
           "pr": "유 룩 라이크 디 어바머너블 스노우맨.",
           "tip": "abominable 앞에서 the는 모음 앞이라 '디'로 발음되며 전설의 설인을 뜻해요.",
-          "as": 187.732,
-          "ae": 189.855,
+          "as": 148.842,
+          "ae": 150.724,
           "blocks": [
             {
-              "as": 187.742,
-              "ae": 189.815,
+              "as": 148.842,
+              "ae": 150.724,
               "en": "You look like the abominable snowman."
             }
           ]
@@ -1318,17 +1318,17 @@
           "ipa": "/ɪkˈskjuːz miː duː juː teɪk kɑːrd/",
           "pr": "익스큐즈 미. 두 유 테잌 카드?",
           "tip": "결제 시 '카드 되나요?'는 Do you accept credit card? 대신 Do you take card?면 충분해요.",
-          "as": 190.684,
-          "ae": 193.591,
+          "as": 150.994,
+          "ae": 152.802,
           "blocks": [
             {
-              "as": 190.694,
-              "ae": 191.67,
+              "as": 150.994,
+              "ae": 151.901,
               "en": "Excuse me."
             },
             {
-              "as": 192.49,
-              "ae": 193.551,
+              "as": 151.861,
+              "ae": 152.802,
               "en": "Do you take card?"
             }
           ]
@@ -1345,22 +1345,22 @@
           "ipa": "/wiː doʊnt teɪk kɑːrd bʌt wiː duː teɪk ˈkæʃ æp ˈpeɪpæl ˈvenmoʊ/",
           "pr": "위 돈트 테잌 카드, 벗 위 두 테잌 캐쉬 앱, 페이팔, 벤모.",
           "tip": "동사 앞에 강조의 do를 넣어 we do take라고 하면 '~는 정말 받아요'라는 강조가 돼요.",
-          "as": 194.428,
-          "ae": 198.504,
+          "as": 153.072,
+          "ae": 156.585,
           "blocks": [
             {
-              "as": 194.438,
-              "ae": 195.557,
+              "as": 153.072,
+              "ae": 154.059,
               "en": "We don't take card,"
             },
             {
-              "as": 195.607,
-              "ae": 197.054,
+              "as": 154.019,
+              "ae": 155.429,
               "en": "but we do take Cash App,"
             },
             {
-              "as": 197.117,
-              "ae": 198.464,
+              "as": 155.389,
+              "ae": 156.585,
               "en": "PayPal, Venmo."
             }
           ]
@@ -1377,22 +1377,22 @@
           "ipa": "/oʊˈkeɪ oʊˈkeɪ ˈθæŋk juː/",
           "pr": "오케이. 오케이. 땡큐.",
           "tip": "안내를 듣고 수긍하며 고마움을 전할 때는 짧게 Okay, thank you로 가볍게 답해요.",
-          "as": 199.348,
-          "ae": 203.127,
+          "as": 156.855,
+          "ae": 158.616,
           "blocks": [
             {
-              "as": 199.358,
-              "ae": 200.021,
+              "as": 156.855,
+              "ae": 157.432,
               "en": "Okay."
             },
             {
-              "as": 200.842,
-              "ae": 201.494,
+              "as": 157.392,
+              "ae": 157.972,
               "en": "Okay."
             },
             {
-              "as": 202.313,
-              "ae": 203.087,
+              "as": 157.932,
+              "ae": 158.616,
               "en": "Thank you."
             }
           ]
@@ -1409,12 +1409,12 @@
           "ipa": "/aɪ wɑːnt ðə ˈmʌʃruːm/",
           "pr": "아이 원트 더 머쉬룸.",
           "tip": "메뉴판에서 특정 메뉴를 콕 집어 주문할 때는 정관사 the를 붙여 I want the ~라고 해요.",
-          "as": 203.956,
-          "ae": 205.285,
+          "as": 158.886,
+          "ae": 160.029,
           "blocks": [
             {
-              "as": 203.966,
-              "ae": 205.245,
+              "as": 158.886,
+              "ae": 160.029,
               "en": "I want the mushroom."
             }
           ]
@@ -1423,7 +1423,7 @@
     },
     "ja": {
       "audio": "audio/kelly3_19_ja.mp3",
-      "audioDuration": 265.39,
+      "audioDuration": 217.05,
       "lines": [
         {
           "ep": "#01",
@@ -1437,22 +1437,22 @@
           "ipa": "ふゆ の じき は、 やっぱり さむい てんき に あたる こと が おおい です よ ね。",
           "pr": "후유 노 지키 와, 얏빠리 사무이 텐키 니 아타루 코토 가 오오이 데스 요 네.",
           "tip": "'〜ことが多いです'는 '~하는 경우가 많아요'라는 빈도를 나타낼 때 자주 씁니다.",
-          "as": 0.077,
-          "ae": 4.693,
+          "as": 0.03,
+          "ae": 4.652,
           "blocks": [
             {
-              "as": 0.087,
-              "ae": 1.157,
+              "as": 0.03,
+              "ae": 1.327,
               "en": "冬の時期は、"
             },
             {
-              "as": 1.36,
-              "ae": 2.826,
+              "as": 1.287,
+              "ae": 2.677,
               "en": "やっぱり寒い天気に"
             },
             {
-              "as": 2.828,
-              "ae": 4.653,
+              "as": 2.637,
+              "ae": 4.652,
               "en": "当たることが多いですよね。"
             }
           ]
@@ -1469,22 +1469,22 @@
           "ipa": "ことし は てきさす や ふろりだ、 じょーじあ みたい な あたたかい しゅう でも ゆき が ふった ん です よ。",
           "pr": "코토시 와 테키사스 야 후로리다, 조지아 미타이 나 아타타카이 슈 데모 유키 가 훗탄 데스 요.",
           "tip": "'〜みたいな'는 '~같은'이라는 뜻으로 구체적인 예시를 부드럽게 들 때 활용합니다.",
-          "as": 5.588,
-          "ae": 11.518,
+          "as": 4.922,
+          "ae": 10.952,
           "blocks": [
             {
-              "as": 5.598,
-              "ae": 7.505,
+              "as": 4.922,
+              "ae": 7.119,
               "en": "今年はテキサスやフロリダ、"
             },
             {
-              "as": 7.786,
-              "ae": 9.484,
+              "as": 7.079,
+              "ae": 8.879,
               "en": "ジョージアみたいな暖かい"
             },
             {
-              "as": 9.485,
-              "ae": 11.478,
+              "as": 8.839,
+              "ae": 10.952,
               "en": "州でも雪が降ったんですよ。"
             }
           ]
@@ -1501,22 +1501,22 @@
           "ipa": "なので きょう は、 さむい てんき に かんする えいご ひょうげん を いくつか ごしょうかい します ね。",
           "pr": "나노데 쿄 와, 사무이 텐키 니 칸스루 에이고 효겐 오 이쿠츠카 고쇼카이 시마스 네.",
           "tip": "'〜に関する'은 '~에 관한'이라는 뜻으로 브이로그 주제를 소개할 때 깔끔합니다.",
-          "as": 12.365,
-          "ae": 18.18,
+          "as": 11.222,
+          "ae": 16.891,
           "blocks": [
             {
-              "as": 12.375,
-              "ae": 13.458,
+              "as": 11.222,
+              "ae": 12.519,
               "en": "なので今日は、"
             },
             {
-              "as": 13.674,
-              "ae": 16.277,
+              "as": 12.479,
+              "ae": 14.929,
               "en": "寒い天気に関する英語表現を"
             },
             {
-              "as": 16.29,
-              "ae": 18.14,
+              "as": 14.889,
+              "ae": 16.891,
               "en": "いくつかご紹介しますね。"
             }
           ]
@@ -1533,17 +1533,17 @@
           "ipa": "きょう は みしがん ほくぶ で ひらかれて いる 「てぃっぷあっぷ・たうん」 という おおきな おまつり に きて います。",
           "pr": "쿄 와 미시간 호쿠부 데 히라카레테 이루 '팁푸압푸 타운' 토 이우 오오키나 오마츠리 니 키테 이마스.",
           "tip": "'〜という'는 축제나 장소의 이름을 처음 소개하며 말할 때 쓰는 기본 패턴입니다.",
-          "as": 19.076,
-          "ae": 25.895,
+          "as": 17.161,
+          "ae": 23.262,
           "blocks": [
             {
-              "as": 19.086,
-              "ae": 22.121,
+              "as": 17.161,
+              "ae": 19.898,
               "en": "今日はミシガン北部で開かれている「ティップ"
             },
             {
-              "as": 22.123,
-              "ae": 25.855,
+              "as": 19.858,
+              "ae": 23.262,
               "en": "アップ・タウン」という大きなお祭りに来ています。"
             }
           ]
@@ -1560,27 +1560,27 @@
           "ipa": "こごえる ほど さむい ので しっかり きこんで います が、 おまつり を たのしみ に きた ひと が たくさん います ね。",
           "pr": "코고에루 호도 사무이 노데 싯카리 키콘데 이마스 가, 오마츠리 오 타노시미 니 키타 히토 가 타쿠산 이마스 네.",
           "tip": "'着込む(きこむ)'는 추위를 대비해 옷을 두껍게 껴입는다는 뜻의 동사입니다.",
-          "as": 26.78,
-          "ae": 33.329,
+          "as": 23.532,
+          "ae": 29.992,
           "blocks": [
             {
-              "as": 26.79,
-              "ae": 28.259,
+              "as": 23.532,
+              "ae": 25.069,
               "en": "凍えるほど寒いので"
             },
             {
-              "as": 28.262,
-              "ae": 29.844,
+              "as": 25.029,
+              "ae": 26.759,
               "en": "しっかり着込んでいますが、"
             },
             {
-              "as": 30.086,
-              "ae": 32.068,
+              "as": 26.719,
+              "ae": 28.709,
               "en": "お祭りを楽しみに来た人が"
             },
             {
-              "as": 32.069,
-              "ae": 33.289,
+              "as": 28.669,
+              "ae": 29.992,
               "en": "たくさんいますね。"
             }
           ]
@@ -1597,17 +1597,17 @@
           "ipa": "この おまつり に さんか する の は こんかい が はじめて なんです。",
           "pr": "코노 오마츠리 니 산카 스루 노 와 콘카이 가 하지메테 난데스.",
           "tip": "'〜のは初めてです'는 어떤 경험을 처음 해볼 때 가장 자연스럽게 쓰는 말입니다.",
-          "as": 34.233,
-          "ae": 38.114,
+          "as": 30.262,
+          "ae": 33.782,
           "blocks": [
             {
-              "as": 34.243,
-              "ae": 36.168,
+              "as": 30.262,
+              "ae": 32.119,
               "en": "このお祭りに参加するのは"
             },
             {
-              "as": 36.174,
-              "ae": 38.074,
+              "as": 32.079,
+              "ae": 33.782,
               "en": "今回が初めてなんです。"
             }
           ]
@@ -1624,27 +1624,27 @@
           "ipa": "どんな かんじ か まったく そうぞう が つきません が、 じつ は きょう が この ふゆまつり の ななじゅうご しゅうねん なので とても わくわく して います。",
           "pr": "돈나 칸지 카 맛타쿠 소조 가 츠키마센 가, 지츠 와 쿄 가 코노 후유마츠리 노 나나주고 슈넨 나노데 토테모 와쿠와쿠 시테 이마스.",
           "tip": "'想像がつかない'는 '전혀 상상이 안 가다, 감이 안 오다'라는 자연스러운 관용구입니다.",
-          "as": 38.981,
-          "ae": 47.826,
+          "as": 34.052,
+          "ae": 42.862,
           "blocks": [
             {
-              "as": 38.991,
-              "ae": 41.073,
+              "as": 34.052,
+              "ae": 36.249,
               "en": "どんな感じか全く想像が"
             },
             {
-              "as": 41.074,
-              "ae": 42.032,
+              "as": 36.209,
+              "ae": 37.269,
               "en": "つきませんが、"
             },
             {
-              "as": 42.147,
-              "ae": 45.926,
+              "as": 37.229,
+              "ae": 41.059,
               "en": "実は今日がこの冬祭りの75周年なので"
             },
             {
-              "as": 45.974,
-              "ae": 47.786,
+              "as": 41.019,
+              "ae": 42.862,
               "en": "とてもワクワクしています。"
             }
           ]
@@ -1661,17 +1661,17 @@
           "ipa": "おまつり に にゅうじょう できる きねん ばっじ も ちゃんと もって います よ。",
           "pr": "오마츠리 니 뉴조 데키루 키넨 밧지 모 찬토 못테 이마스 요.",
           "tip": "'ちゃんと持っている'는 빠뜨리지 않고 제대로 챙겨 갖고 있다는 뉘앙스를 줍니다.",
-          "as": 48.716,
-          "ae": 52.752,
+          "as": 43.132,
+          "ae": 46.863,
           "blocks": [
             {
-              "as": 48.726,
-              "ae": 51.198,
+              "as": 43.132,
+              "ae": 45.329,
               "en": "お祭りに入場できる記念バッジも"
             },
             {
-              "as": 51.21,
-              "ae": 52.712,
+              "as": 45.289,
+              "ae": 46.863,
               "en": "ちゃんと持っていますよ。"
             }
           ]
@@ -1688,17 +1688,17 @@
           "ipa": "では、 きょう どんな たのしみ が ようい されて いる の か み に いきましょう。",
           "pr": "데와, 쿄 돈나 타노시미 가 요이 사레테 이루 노 카 미 니 이키마쇼.",
           "tip": "'〜を見に行きましょう'는 브이로그에서 다음 장소로 이동할 때 쓰는 단골 멘트입니다.",
-          "as": 53.597,
-          "ae": 58.174,
+          "as": 47.133,
+          "ae": 51.144,
           "blocks": [
             {
-              "as": 53.607,
-              "ae": 56.488,
+              "as": 47.133,
+              "ae": 49.68,
               "en": "では、今日どんな楽しみが用意されて"
             },
             {
-              "as": 56.489,
-              "ae": 58.134,
+              "as": 49.64,
+              "ae": 51.144,
               "en": "いるのか見に行きましょう。"
             }
           ]
@@ -1715,17 +1715,17 @@
           "ipa": "さいしょ に み に きた いべんと は 「ぽーらー・ぷらんじ」 と いいます。",
           "pr": "사이쇼 니 미 니 키타 이벤토 와 '포라 푸란지' 토 이이마스.",
           "tip": "'〜といいます'는 행사명이나 용어를 정중하게 소개할 때 기본으로 씁니다.",
-          "as": 59.021,
-          "ae": 63.405,
+          "as": 51.414,
+          "ae": 55.223,
           "blocks": [
             {
-              "as": 59.031,
-              "ae": 60.951,
+              "as": 51.414,
+              "ae": 53.251,
               "en": "最初に見に来たイベントは「"
             },
             {
-              "as": 61.18,
-              "ae": 63.365,
+              "as": 53.211,
+              "ae": 55.223,
               "en": "ポーラー・プランジ」といいます。"
             }
           ]
@@ -1742,27 +1742,27 @@
           "ipa": "まいとし ふゆ に なる と みずうみ が こおる ので こおり に あな を あけて、 もうしこむ ほど ゆうかんな ひとたち が こごえる ほど つめたい みず に とびこむ ん です。",
           "pr": "마이토시 후유 니 나루 토 미즈우미 가 코오루 노데 코오리 니 아나 오 아케테, 모시코무 호도 유칸나 히토타치 가 코고에루 호도 츠메타이 미즈 니 토비코문 데스.",
           "tip": "'飛び込む(とびこむ)'는 물속으로 풍덩 뛰어든다는 동작을 생생하게 나타냅니다.",
-          "as": 64.253,
-          "ae": 74.167,
+          "as": 55.493,
+          "ae": 65.192,
           "blocks": [
             {
-              "as": 64.263,
-              "ae": 66.474,
+              "as": 55.493,
+              "ae": 57.7,
               "en": "毎年冬になると湖が"
             },
             {
-              "as": 66.475,
-              "ae": 68.786,
+              "as": 57.66,
+              "ae": 60.02,
               "en": "凍るので氷に穴を開けて、"
             },
             {
-              "as": 68.901,
-              "ae": 71.218,
+              "as": 59.98,
+              "ae": 62.47,
               "en": "申し込むほど勇敢な人たちが"
             },
             {
-              "as": 71.219,
-              "ae": 74.127,
+              "as": 62.43,
+              "ae": 65.192,
               "en": "凍えるほど冷たい水に飛び込むんです。"
             }
           ]
@@ -1779,22 +1779,22 @@
           "ipa": "じつ は わたし も なんねん か まえ、 こうこうせい の ころ に これ を やった こと が ある ん です。",
           "pr": "지츠 와 와타시 모 난넨 카 마에, 코코세이 노 코로 니 코레 오 얏타 코토 가 아룬 데스.",
           "tip": "'〜たことがある'는 과거의 경험을 말할 때 사용하는 가장 기본적인 문형입니다.",
-          "as": 75.029,
-          "ae": 80.637,
+          "as": 65.462,
+          "ae": 71.179,
           "blocks": [
             {
-              "as": 75.039,
-              "ae": 77.101,
+              "as": 65.462,
+              "ae": 67.709,
               "en": "実は私も何年か前、"
             },
             {
-              "as": 77.33,
-              "ae": 79.067,
+              "as": 67.669,
+              "ae": 69.489,
               "en": "高校生の頃にこれを"
             },
             {
-              "as": 79.068,
-              "ae": 80.597,
+              "as": 69.449,
+              "ae": 71.179,
               "en": "やったことがあるんです。"
             }
           ]
@@ -1811,12 +1811,12 @@
           "ipa": "でも、 いっかい で じゅうぶん です ね。",
           "pr": "데모, 잇카이 데 주분 데스 네.",
           "tip": "'一回で十分'은 '한 번이면 충분하다'라는 뜻으로 재도전 의사가 없음을 전합니다.",
-          "as": 81.485,
-          "ae": 84.001,
+          "as": 71.449,
+          "ae": 73.454,
           "blocks": [
             {
-              "as": 81.485,
-              "ae": 84.001,
+              "as": 71.449,
+              "ae": 73.454,
               "en": "でも、一回で十分ですね。"
             }
           ]
@@ -1833,17 +1833,17 @@
           "ipa": "にどと この いべんと に さんか とうろく する こと は ない と おもいます。",
           "pr": "니도토 코노 이벤토 니 산카 토로쿠 스루 코토 와 나이 토 오모이마스.",
           "tip": "'二度と〜ない'는 '두 번 다시 ~하지 않겠다'는 강한 다짐을 표현할 때 씁니다.",
-          "as": 84.845,
-          "ae": 89.126,
+          "as": 73.724,
+          "ae": 77.65,
           "blocks": [
             {
-              "as": 84.855,
-              "ae": 86.349,
+              "as": 73.724,
+              "ae": 75.231,
               "en": "二度とこのイベントに"
             },
             {
-              "as": 86.354,
-              "ae": 89.086,
+              "as": 75.191,
+              "ae": 77.65,
               "en": "参加登録することはないと思います。"
             }
           ]
@@ -1860,22 +1860,22 @@
           "ipa": "いちばん すごい の は、 みん な おかね を はらって これ を やる っていう ところ です。",
           "pr": "이치방 스고이 노 와, 민나 오카네 오 하랏테 코레 오 야룻테 이우 토코로 데스.",
           "tip": "'お金を払ってやる'는 돈을 지불하고서라도 직접 해본다는 놀라움을 강조합니다.",
-          "as": 89.981,
-          "ae": 94.984,
+          "as": 77.92,
+          "ae": 82.741,
           "blocks": [
             {
-              "as": 89.991,
-              "ae": 91.383,
+              "as": 77.92,
+              "ae": 79.547,
               "en": "一番すごいのは、"
             },
             {
-              "as": 91.625,
-              "ae": 93.375,
+              "as": 79.507,
+              "ae": 81.107,
               "en": "みんなお金を払ってこれを"
             },
             {
-              "as": 93.376,
-              "ae": 94.944,
+              "as": 81.067,
+              "ae": 82.741,
               "en": "やるっていうところです。"
             }
           ]
@@ -1892,22 +1892,22 @@
           "ipa": "さいきん けんこう や うぇるねす の ぶんや で れいすいよく が はやって いる の は しって います が、 みて いる だけ で ふるえて きます。",
           "pr": "사이킨 켄코 야 웨루네스 노 분야 데 레이스이요쿠 가 하얏테 이루 노 와 싯테 이마스 가, 미테 이루 다케 데 후루에테 키마스.",
           "tip": "'見ているだけで'는 '바라보고만 있어도'라는 뜻으로 간접 체감을 표현합니다.",
-          "as": 95.837,
-          "ae": 103.586,
+          "as": 83.011,
+          "ae": 90.647,
           "blocks": [
             {
-              "as": 95.847,
-              "ae": 99.373,
+              "as": 83.011,
+              "ae": 86.618,
               "en": "最近健康やウェルネスの分野で冷水浴が"
             },
             {
-              "as": 99.374,
-              "ae": 101.375,
+              "as": 86.578,
+              "ae": 88.568,
               "en": "流行っているのは知っていますが、"
             },
             {
-              "as": 101.49,
-              "ae": 103.546,
+              "as": 88.528,
+              "ae": 90.647,
               "en": "見ているだけで震えてきます。"
             }
           ]
@@ -1924,22 +1924,22 @@
           "ipa": "あの みず に とびこむ まえ に は、 かなり おさけ を のまない と いけなさそう です。",
           "pr": "아노 미즈 니 토비코무 마에 니 와, 카나리 오사케 오 노마나이 토 이케나사소 데스.",
           "tip": "'〜ないといけなさそうです'는 '~해야만 할 것 같다'는 추측성 의무 표현입니다.",
-          "as": 104.453,
-          "ae": 109.417,
+          "as": 90.917,
+          "ae": 95.99,
           "blocks": [
             {
-              "as": 104.463,
-              "ae": 106.396,
+              "as": 90.917,
+              "ae": 93.164,
               "en": "あの水に飛び込む前には、"
             },
             {
-              "as": 106.638,
-              "ae": 107.589,
+              "as": 93.124,
+              "ae": 94.134,
               "en": "かなりお酒を"
             },
             {
-              "as": 107.59,
-              "ae": 109.377,
+              "as": 94.094,
+              "ae": 95.99,
               "en": "飲まないといけなさそうです。"
             }
           ]
@@ -1956,22 +1956,22 @@
           "ipa": "はやくも いちど くるま に もどって います。 だれ と は いいません が、 ある ひと が…",
           "pr": "하야쿠모 이치도 쿠루마 니 모돗테 이마스. 다레 토 와 이이마센 가, 아루 히토 가...",
           "tip": "'誰とは言いませんが'는 '누구라고 말하진 않겠지만'이라는 재치 있는 표현입니다.",
-          "as": 110.285,
-          "ae": 116.256,
+          "as": 96.26,
+          "ae": 101.216,
           "blocks": [
             {
-              "as": 110.295,
-              "ae": 112.86,
+              "as": 96.26,
+              "ae": 98.777,
               "en": "早くも一度車に戻っています。"
             },
             {
-              "as": 113.696,
-              "ae": 115.103,
+              "as": 98.737,
+              "ae": 100.447,
               "en": "誰とは言いませんが、"
             },
             {
-              "as": 115.333,
-              "ae": 116.216,
+              "as": 100.407,
+              "ae": 101.216,
               "en": "ある人が…"
             }
           ]
@@ -1988,17 +1988,17 @@
           "ipa": "かめらまん が じゅうぶん あたたかい かっこう を して こなかった ん です。",
           "pr": "카메라만 가 주분 아타타카이 칵코 오 시테 코나캇탄 데스.",
           "tip": "'暖かい格好をする'는 '따뜻한 차림새를 하다'라는 자연스러운 일본어 표현입니다.",
-          "as": 117.101,
-          "ae": 121.099,
+          "as": 101.486,
+          "ae": 105.28,
           "blocks": [
             {
-              "as": 117.111,
-              "ae": 119.631,
+              "as": 101.486,
+              "ae": 103.813,
               "en": "カメラマンが十分暖かい格好を"
             },
             {
-              "as": 119.633,
-              "ae": 121.059,
+              "as": 103.773,
+              "ae": 105.28,
               "en": "してこなかったんです。"
             }
           ]
@@ -2015,22 +2015,22 @@
           "ipa": "わたし や はは の よう に みしがん の ふゆ に なれて いない の が わかります ね。「わたし は ぷさん しゅっしん なんです。」",
           "pr": "와타시 야 하하 노 요 니 미시간 노 후유 니 나레테 이나이 노 가 와카리마스 네. '와타시 와 부산 슛신 난데스.'",
           "tip": "'〜に慣れている'는 '~에 익숙하다'라는 뜻으로 환경 적응을 말할 때 씁니다.",
-          "as": 121.949,
-          "ae": 129.672,
+          "as": 105.55,
+          "ae": 112.676,
           "blocks": [
             {
-              "as": 121.959,
-              "ae": 124.544,
+              "as": 105.55,
+              "ae": 107.947,
               "en": "私や母のようにミシガンの冬に"
             },
             {
-              "as": 124.545,
-              "ae": 126.469,
+              "as": 107.907,
+              "ae": 110.147,
               "en": "慣れていないのが分かりますね。"
             },
             {
-              "as": 127.306,
-              "ae": 129.632,
+              "as": 110.107,
+              "ae": 112.676,
               "en": "「私は釜山出身なんです。"
             }
           ]
@@ -2047,17 +2047,17 @@
           "ipa": "わたし と はは は しっかり かさねぎ を して います。",
           "pr": "와타시 토 하하 와 싯카리 카사네기 오 시테 이마스.",
           "tip": "'重ね着(かさねぎ)'는 겨울철에 옷을 여러 겹 겹쳐 입는 것을 가리키는 명사입니다.",
-          "as": 130.517,
-          "ae": 133.857,
+          "as": 112.946,
+          "ae": 115.647,
           "blocks": [
             {
-              "as": 130.527,
-              "ae": 133.009,
+              "as": 112.946,
+              "ae": 115.123,
               "en": "私と母はしっかり重ね着を"
             },
             {
-              "as": 133.01,
-              "ae": 133.817,
+              "as": 115.083,
+              "ae": 115.647,
               "en": "しています。"
             }
           ]
@@ -2074,17 +2074,17 @@
           "ipa": "なのに かめらまん は ぶーつ さえ はいて いない ん です。",
           "pr": "나노니 카메라만 와 부츠 사에 하이테 이나인 데스.",
           "tip": "'〜さえ…ない'는 '심지어 ~조차 하지 않다'라는 강조 표현으로 자주 쓰입니다.",
-          "as": 134.717,
-          "ae": 138.148,
+          "as": 115.917,
+          "ae": 118.946,
           "blocks": [
             {
-              "as": 134.727,
-              "ae": 136.099,
+              "as": 115.917,
+              "ae": 117.214,
               "en": "なのにカメラマンは"
             },
             {
-              "as": 136.103,
-              "ae": 138.108,
+              "as": 117.174,
+              "ae": 118.946,
               "en": "ブーツさえ履いていないんです。"
             }
           ]
@@ -2101,32 +2101,32 @@
           "ipa": "わたし は みとん に ぼうし、 ひーとてっく、 あつで の あたたかい くつした、 ぶーつ、 まふらー まで しっかり じゅんび して きました。",
           "pr": "와타시 와 미톤 니 보시, 히토텟쿠, 아츠데 노 아타타카이 쿠츠시타, 부츠, 마후라 마데 싯카리 준비 시테 키마시타.",
           "tip": "'厚手(あつで)'는 천이나 양말 등의 소재가 '두툼한 것'을 말할 때 유용합니다.",
-          "as": 139.013,
-          "ae": 147.883,
+          "as": 119.216,
+          "ae": 127.52,
           "blocks": [
             {
-              "as": 139.023,
-              "ae": 140.724,
+              "as": 119.216,
+              "ae": 121.103,
               "en": "私はミトンに帽子、"
             },
             {
-              "as": 140.992,
-              "ae": 141.923,
+              "as": 121.063,
+              "ae": 122.053,
               "en": "ヒートテック、"
             },
             {
-              "as": 142.178,
-              "ae": 144.861,
+              "as": 122.013,
+              "ae": 124.783,
               "en": "厚手の暖かい靴下、ブーツ、"
             },
             {
-              "as": 144.976,
-              "ae": 146.532,
+              "as": 124.743,
+              "ae": 126.163,
               "en": "マフラーまでしっかり"
             },
             {
-              "as": 146.533,
-              "ae": 147.843,
+              "as": 126.123,
+              "ae": 127.52,
               "en": "準備してきました。"
             }
           ]
@@ -2143,17 +2143,17 @@
           "ipa": "くるま に よび の ブーツ を いれて きて よかった です",
           "pr": "쿠루마니 요비노 부츠오 이레테 키테 요캇타데스",
           "tip": "「〜てきてよかったです」는 '~해 와서 다행이에요'라는 뜻으로 여행 브이로그에서 자주 써요.",
-          "as": 148.772,
-          "ae": 151.996,
+          "as": 127.79,
+          "ae": 130.648,
           "blocks": [
             {
-              "as": 148.782,
-              "ae": 150.361,
+              "as": 127.79,
+              "ae": 129.087,
               "en": "車に予備のブーツを"
             },
             {
-              "as": 150.363,
-              "ae": 151.956,
+              "as": 129.047,
+              "ae": 130.648,
               "en": "入れてきてよかったです。"
             }
           ]
@@ -2170,17 +2170,17 @@
           "ipa": "カメラマン も しっかり ぼうかん します よ ブーツ に あたたかい てぶくろ です",
           "pr": "카메라만모 싯카리 보칸시마스요. 부츠니 아타타카이 테부쿠로데스.",
           "tip": "「防寒(ぼうかん)する」는 '방한 대책을 세우다'라는 뜻으로 겨울 여행에서 필수 단어예요.",
-          "as": 152.9,
-          "ae": 158.613,
+          "as": 130.918,
+          "ae": 135.824,
           "blocks": [
             {
-              "as": 152.91,
-              "ae": 155.474,
+              "as": 130.918,
+              "ae": 133.445,
               "en": "カメラマンもしっかり防寒しますよ。"
             },
             {
-              "as": 156.311,
-              "ae": 158.573,
+              "as": 133.405,
+              "ae": 135.824,
               "en": "ブーツに暖かい手袋です。"
             }
           ]
@@ -2197,22 +2197,22 @@
           "ipa": "すごく さむい です ね すっかり きた ミシガン の おとこのこ みたい です",
           "pr": "스고쿠 사무이데스네. 슷카리 키타 미시간노 오토코노코 미타이데스.",
           "tip": "「〜みたいです」는 '~처럼 보여요·~ 같아요'라는 뜻으로 겉모습을 비유할 때 자연스러워요.",
-          "as": 159.461,
-          "ae": 164.891,
+          "as": 136.094,
+          "ae": 140.51,
           "blocks": [
             {
-              "as": 159.471,
-              "ae": 160.953,
+              "as": 136.094,
+              "ae": 137.691,
               "en": "すごく寒いですね。"
             },
             {
-              "as": 161.79,
-              "ae": 163.372,
+              "as": 137.651,
+              "ae": 139.401,
               "en": "すっかり北ミシガンの"
             },
             {
-              "as": 163.373,
-              "ae": 164.851,
+              "as": 139.361,
+              "ae": 140.51,
               "en": "男の子みたいです。"
             }
           ]
@@ -2229,17 +2229,17 @@
           "ipa": "ちょっと きゅうけい して くるま の なか で からだ を あたためて います",
           "pr": "춋토 큐케이시테, 쿠루마노 나카데 카라다오 아타타메테 이마스.",
           "tip": "「体を温める(からだをあたためる)」는 추울 때 '몸을 녹이다·따뜻하게 하다'라는 표현이에요.",
-          "as": 165.749,
-          "ae": 170.172,
+          "as": 140.78,
+          "ae": 144.896,
           "blocks": [
             {
-              "as": 165.759,
-              "ae": 167.086,
+              "as": 140.78,
+              "ae": 142.217,
               "en": "ちょっと休憩して、"
             },
             {
-              "as": 167.367,
-              "ae": 170.132,
+              "as": 142.177,
+              "ae": 144.896,
               "en": "車の中で体を温めています。"
             }
           ]
@@ -2256,17 +2256,17 @@
           "ipa": "はいはい あまえんぼう さん たち です ね",
           "pr": "하이하이, 아마엔보산타치데스네.",
           "tip": "「甘えん坊(あまえんぼう)」는 응석받이·엄살쟁이라는 뜻으로 장난스럽게 부를 때 써요.",
-          "as": 171.029,
-          "ae": 173.828,
+          "as": 145.166,
+          "ae": 147.251,
           "blocks": [
             {
-              "as": 171.039,
-              "ae": 171.645,
+              "as": 145.166,
+              "ae": 145.793,
               "en": "はいはい、"
             },
             {
-              "as": 171.874,
-              "ae": 173.788,
+              "as": 145.753,
+              "ae": 147.251,
               "en": "甘えん坊さんたちですね。"
             }
           ]
@@ -2283,17 +2283,17 @@
           "ipa": "せんしゅう の ティップ アップ タウン は かし マイナス はちど だった ん です よ",
           "pr": "센슈노 팁푸 압푸 타운와 카시 마이나스 하치도닷탄데스요.",
           "tip": "미국 화씨 온도를 말할 때는 앞에 「華氏(かし)」를 붙이면 시청자가 헷갈리지 않아요.",
-          "as": 174.677,
-          "ae": 179.886,
+          "as": 147.521,
+          "ae": 151.624,
           "blocks": [
             {
-              "as": 174.687,
-              "ae": 177.58,
+              "as": 147.521,
+              "ae": 149.768,
               "en": "先週のティップ・アップ・タウンは"
             },
             {
-              "as": 177.584,
-              "ae": 179.846,
+              "as": 149.728,
+              "ae": 151.624,
               "en": "華氏マイナス8度だったんですよ。"
             }
           ]
@@ -2310,17 +2310,17 @@
           "ipa": "だから きょう は えっと なんど かな",
           "pr": "다카라 쿄와, 엣토, 난도카나?",
           "tip": "「えっと」는 말이 잠시 막힐 때 '음, 저기'처럼 쓰는 일본어 대표 간투사예요.",
-          "as": 180.788,
-          "ae": 183.832,
+          "as": 151.894,
+          "ae": 154.058,
           "blocks": [
             {
-              "as": 180.798,
-              "ae": 182.615,
+              "as": 151.894,
+              "ae": 153.181,
               "en": "だから今日は、えっと、"
             },
             {
-              "as": 182.883,
-              "ae": 183.792,
+              "as": 153.141,
+              "ae": 154.058,
               "en": "何度かな？"
             }
           ]
@@ -2337,17 +2337,17 @@
           "ipa": "にじゅうはちど なんて もう もうしょ みたい な もの です ね",
           "pr": "니주하치도난테, 모 모쇼 미타이나 모노데스네.",
           "tip": "「〜みたいなものですね」는 '거의 ~나 다름없네요'라고 비유적으로 말할 때 유용해요.",
-          "as": 184.685,
-          "ae": 188.348,
+          "as": 154.328,
+          "ae": 157.976,
           "blocks": [
             {
-              "as": 184.695,
-              "ae": 186.048,
+              "as": 154.328,
+              "ae": 155.925,
               "en": "28度なんて、"
             },
             {
-              "as": 186.316,
-              "ae": 188.308,
+              "as": 155.885,
+              "ae": 157.976,
               "en": "もう猛暑みたいなものですね。"
             }
           ]
@@ -2364,17 +2364,17 @@
           "ipa": "わあ おかあさん が さらっと ひにく を いって きます ね",
           "pr": "와아, 오카상가 사랏토 히니쿠오 잇테 키마스네.",
           "tip": "「皮肉を言う(ひにくをいう)」는 비꼬거나 은근히 디스할 때 쓰는 자연스러운 표현이에요.",
-          "as": 189.197,
-          "ae": 192.589,
+          "as": 158.246,
+          "ae": 161.422,
           "blocks": [
             {
-              "as": 189.207,
-              "ae": 191.508,
+              "as": 158.246,
+              "ae": 160.303,
               "en": "わあ、お母さんがさらっと皮肉を"
             },
             {
-              "as": 191.51,
-              "ae": 192.549,
+              "as": 160.263,
+              "ae": 161.422,
               "en": "言ってきますね。"
             }
           ]
@@ -2391,12 +2391,12 @@
           "ipa": "おかあさん に からかわれて います ね",
           "pr": "오카상니 카라카와레테 이마스네.",
           "tip": "「からかう」는 '놀리다'라는 뜻이고, 수동형 「からかわれる」는 '놀림당하다'예요.",
-          "as": 193.42,
-          "ae": 195.432,
+          "as": 161.692,
+          "ae": 164.14,
           "blocks": [
             {
-              "as": 193.42,
-              "ae": 195.432,
+              "as": 161.692,
+              "ae": 164.14,
               "en": "お母さんにからかわれていますね。"
             }
           ]
@@ -2413,22 +2413,22 @@
           "ipa": "もう ホン さん それで どうやって ワカサギづり や スノーモービル を する ん です か",
           "pr": "모, 홍상, 소레데 도얏테 와카사기즈리야 스노모비루오 스룬데스카?",
           "tip": "「どうやって〜するんですか」는 '도대체 어떻게 ~하려고요?' 하고 되물을 때 좋아요.",
-          "as": 196.268,
-          "ae": 201.464,
+          "as": 164.41,
+          "ae": 169.59,
           "blocks": [
             {
-              "as": 196.278,
-              "ae": 197.373,
+              "as": 164.41,
+              "ae": 165.647,
               "en": "もう、ホンさん、"
             },
             {
-              "as": 197.602,
-              "ae": 199.538,
+              "as": 165.607,
+              "ae": 167.837,
               "en": "それでどうやってワカサギ釣りや"
             },
             {
-              "as": 199.541,
-              "ae": 201.424,
+              "as": 167.797,
+              "ae": 169.59,
               "en": "スノーモービルをするんですか？"
             }
           ]
@@ -2445,22 +2445,22 @@
           "ipa": "なさけない です ね なか に みずぎ の トランクス まで はいて きた ん です か",
           "pr": "나사케나이데스네. 나카니 미즈기노 토랑쿠스마데 하이테 키탄데스카?",
           "tip": "「〜まで履いてきた」의 「まで」를 쓰면 '~까지 입고 왔다니'라는 놀람이 살아나요.",
-          "as": 202.325,
-          "ae": 207.716,
+          "as": 169.86,
+          "ae": 174.561,
           "blocks": [
             {
-              "as": 202.335,
-              "ae": 203.65,
+              "as": 169.86,
+              "ae": 171.357,
               "en": "情けないですね。"
             },
             {
-              "as": 204.486,
-              "ae": 206.738,
+              "as": 171.317,
+              "ae": 173.667,
               "en": "中に水着のトランクスまで履いて"
             },
             {
-              "as": 206.74,
-              "ae": 207.676,
+              "as": 173.627,
+              "ae": 174.561,
               "en": "きたんですか？"
             }
           ]
@@ -2477,17 +2477,17 @@
           "ipa": "ええ かんちゅうすいえい に とびこむ つもり だった ん です よ",
           "pr": "에에. 칸추수이에이니 토비코무 츠모리닷탄데스요.",
           "tip": "「〜つもりだったんです」는 '원래 ~할 생각·예정이었어요'를 말할 때 자주 써요.",
-          "as": 208.54,
-          "ae": 212.59,
+          "as": 174.831,
+          "ae": 178.37,
           "blocks": [
             {
-              "as": 208.55,
-              "ae": 211.259,
+              "as": 174.831,
+              "ae": 177.098,
               "en": "ええ。寒中水泳に飛び込む"
             },
             {
-              "as": 211.259,
-              "ae": 212.55,
+              "as": 177.058,
+              "ae": 178.37,
               "en": "つもりだったんですよ。"
             }
           ]
@@ -2504,12 +2504,12 @@
           "ipa": "それ は ぜったい に むり です ね",
           "pr": "소레와 젯타이니 무리데스네.",
           "tip": "「絶対に無理(ぜったいにむり)」는 상대방의 계획이 불가능할 때 단호하게 말해요.",
-          "as": 213.365,
-          "ae": 215.455,
+          "as": 178.64,
+          "ae": 180.579,
           "blocks": [
             {
-              "as": 213.365,
-              "ae": 215.455,
+              "as": 178.64,
+              "ae": 180.579,
               "en": "それは絶対に無理ですね。"
             }
           ]
@@ -2526,17 +2526,17 @@
           "ipa": "きょう は ずいぶん たかい こころざし を もって いた ん です ね",
           "pr": "쿄와 즈이분 타카이 코코로자시오 못테 이탄데스네.",
           "tip": "「高い志(たかいこころざし)」는 '높은 뜻·큰 포부'라는 뜻으로 유머러스하게 쓰기도 해요.",
-          "as": 216.317,
-          "ae": 219.799,
+          "as": 180.849,
+          "ae": 184.122,
           "blocks": [
             {
-              "as": 216.327,
-              "ae": 218.448,
+              "as": 180.849,
+              "ae": 182.906,
               "en": "今日はずいぶん高い志を"
             },
             {
-              "as": 218.449,
-              "ae": 219.759,
+              "as": 182.866,
+              "ae": 184.122,
               "en": "持っていたんですね。"
             }
           ]
@@ -2553,17 +2553,17 @@
           "ipa": "もう あたたまり ました か そろそろ いき ましょう",
           "pr": "모 아타타마리마시타카? 소로소로 이키마쇼.",
           "tip": "「そろそろ行きましょう」는 준비를 마치고 '슬슬 가봅시다'라고 할 때 자연스러워요.",
-          "as": 220.661,
-          "ae": 224.815,
+          "as": 184.392,
+          "ae": 187.631,
           "blocks": [
             {
-              "as": 220.671,
-              "ae": 222.424,
+              "as": 184.392,
+              "ae": 186.159,
               "en": "もう温まりましたか？"
             },
             {
-              "as": 223.26,
-              "ae": 224.775,
+              "as": 186.119,
+              "ae": 187.631,
               "en": "そろそろ行きましょう。"
             }
           ]
@@ -2580,17 +2580,17 @@
           "ipa": "わあ おかあさん が オフロード を どんどん すすんで います ね",
           "pr": "와아, 오카상가 오푸로도오 돈돈 스슨데 이마스네.",
           "tip": "「どんどん進む」는 망설임 없이 거침없이 앞으로 나아가는 모습을 생생하게 묘사해요.",
-          "as": 225.677,
-          "ae": 229.456,
+          "as": 187.901,
+          "ae": 191.28,
           "blocks": [
             {
-              "as": 225.687,
-              "ae": 227.769,
+              "as": 187.901,
+              "ae": 189.858,
               "en": "わあ、お母さんがオフロードを"
             },
             {
-              "as": 227.77,
-              "ae": 229.416,
+              "as": 189.818,
+              "ae": 191.28,
               "en": "どんどん進んでいますね。"
             }
           ]
@@ -2607,17 +2607,17 @@
           "ipa": "こわいもの しらず です ね あれ そと は いがい と わるく ない です ね",
           "pr": "코와이모노시라즈데스네. 아레, 소토와 이가이토 와루쿠나이데스네.",
           "tip": "「怖いもの知らず」는 '겁이 없다·무서운 게 없다'라는 관용 표현으로 정말 유용해요.",
-          "as": 230.348,
-          "ae": 235.764,
+          "as": 191.55,
+          "ae": 195.898,
           "blocks": [
             {
-              "as": 230.358,
-              "ae": 233.272,
+              "as": 191.55,
+              "ae": 194.107,
               "en": "怖いもの知らずですね。あれ、"
             },
             {
-              "as": 233.54,
-              "ae": 235.724,
+              "as": 194.067,
+              "ae": 195.898,
               "en": "外は意外と悪くないですね。"
             }
           ]
@@ -2634,22 +2634,22 @@
           "ipa": "ただ かぜ が ふいて くると いっき に さす ような さむさ に なります ね かお を かくして ください",
           "pr": "타다 카제가 후이테 쿠루토, 잇키니 사스요나 사무사니 나리마스네. 카오오 카쿠시테 쿠다사이.",
           "tip": "「刺すような寒さ」는 살을 에는 듯이 찌르는 추위를 묘사할 때 쓰는 생생한 표현이에요.",
-          "as": 236.621,
-          "ae": 243.661,
+          "as": 196.168,
+          "ae": 202.352,
           "blocks": [
             {
-              "as": 236.631,
-              "ae": 238.319,
+              "as": 196.168,
+              "ae": 197.825,
               "en": "ただ風が吹いてくると、"
             },
             {
-              "as": 238.574,
-              "ae": 241.154,
+              "as": 197.785,
+              "ae": 200.675,
               "en": "一気に刺すような寒さになりますね。"
             },
             {
-              "as": 242.029,
-              "ae": 243.621,
+              "as": 200.635,
+              "ae": 202.352,
               "en": "顔を隠してください。"
             }
           ]
@@ -2666,12 +2666,12 @@
           "ipa": "まるで でんせつ の ゆきおとこ みたい です ね",
           "pr": "마루데 덴세츠노 유키오토코 미타이데스네.",
           "tip": "「まるで〜みたいですね」는 '마치 ~와 똑같네요'라며 과장되게 비유할 때 잘 어울려요.",
-          "as": 244.517,
-          "ae": 247.252,
+          "as": 202.622,
+          "ae": 205.203,
           "blocks": [
             {
-              "as": 244.517,
-              "ae": 247.252,
+              "as": 202.622,
+              "ae": 205.203,
               "en": "まるで伝説の雪男みたいですね。"
             }
           ]
@@ -2688,17 +2688,17 @@
           "ipa": "すみません カード は つかえます か",
           "pr": "스미마센. 카도와 츠카에마스카?",
           "tip": "해외 매장에서 카드 가능 여부를 물을 때 「カードは使えますか」만 알면 완벽해요.",
-          "as": 248.117,
-          "ae": 251.42,
+          "as": 205.473,
+          "ae": 207.671,
           "blocks": [
             {
-              "as": 248.127,
-              "ae": 249.042,
+              "as": 205.473,
+              "ae": 206.32,
               "en": "すみません。"
             },
             {
-              "as": 249.93,
-              "ae": 251.38,
+              "as": 206.28,
+              "ae": 207.671,
               "en": "カードは使えますか？"
             }
           ]
@@ -2715,22 +2715,22 @@
           "ipa": "カード は つかえません が キャッシュアップ と ペイパル ベンモ は つかえます よ",
           "pr": "카도와 츠카에마센가, 캿슈압푸토 페이파루, 벤모와 츠카에마스요.",
           "tip": "「〜は使えませんが、〜は使えます」로 안 되는 것과 되는 결제 수단을 대비해 말해요.",
-          "as": 252.308,
-          "ae": 257.426,
+          "as": 207.941,
+          "ae": 212.043,
           "blocks": [
             {
-              "as": 252.318,
-              "ae": 253.851,
+              "as": 207.941,
+              "ae": 209.408,
               "en": "カードは使えませんが、"
             },
             {
-              "as": 254.029,
-              "ae": 255.642,
+              "as": 209.368,
+              "ae": 210.688,
               "en": "Cash AppとPayPal、"
             },
             {
-              "as": 255.91,
-              "ae": 257.386,
+              "as": 210.648,
+              "ae": 212.043,
               "en": "Venmoは使えますよ。"
             }
           ]
@@ -2747,17 +2747,17 @@
           "ipa": "わかり ました ありがとう ございます",
           "pr": "와카리마시타. 아리가토 고자이마스.",
           "tip": "상대방의 설명을 이해했을 때는 「わかりました」로 정중하게 대답하면 깔끔해요.",
-          "as": 258.293,
-          "ae": 261.622,
+          "as": 212.313,
+          "ae": 214.563,
           "blocks": [
             {
-              "as": 258.303,
-              "ae": 259.295,
+              "as": 212.313,
+              "ae": 213.19,
               "en": "わかりました。"
             },
             {
-              "as": 260.171,
-              "ae": 261.582,
+              "as": 213.15,
+              "ae": 214.563,
               "en": "ありがとうございます。"
             }
           ]
@@ -2774,12 +2774,12 @@
           "ipa": "わたし は マッシュルーム に します",
           "pr": "와타시와 맛슈루무니 시마스.",
           "tip": "음식을 주문할 때 「〜にします」를 쓰면 '~로 할게요'라는 가장 자연스러운 표현이 돼요.",
-          "as": 262.469,
-          "ae": 264.611,
+          "as": 214.833,
+          "ae": 216.811,
           "blocks": [
             {
-              "as": 262.469,
-              "ae": 264.611,
+              "as": 214.833,
+              "ae": 216.811,
               "en": "私はマッシュルームにします。"
             }
           ]
@@ -2788,7 +2788,7 @@
     },
     "zh": {
       "audio": "audio/kelly3_19_zh.mp3",
-      "audioDuration": 208.78,
+      "audioDuration": 174.18,
       "lines": [
         {
           "ep": "#01",
@@ -2802,17 +2802,17 @@
           "ipa": "dào le dōngtiān, shíyǒubājiǔ dōu huì yùdào hánlěng de tiānqì.",
           "pr": "따오 러 똥티엔, 스여우빠지우 떠우 후이 위따오 한렁 더 티엔치.",
           "tip": "'十有八九(shíyǒubājiǔ)'는 '십중팔구, 열에 여덟아홉'이라는 자연스러운 구어 표현입니다.",
-          "as": 0.052,
-          "ae": 3.894,
+          "as": 0.03,
+          "ae": 3.417,
           "blocks": [
             {
-              "as": 0.062,
-              "ae": 0.998,
+              "as": 0.03,
+              "ae": 0.907,
               "en": "到了冬天，"
             },
             {
-              "as": 1.192,
-              "ae": 3.854,
+              "as": 0.867,
+              "ae": 3.417,
               "en": "十有八九都会遇到寒冷的天气。"
             }
           ]
@@ -2829,22 +2829,22 @@
           "ipa": "jīnnián lián Dékèsàsī, Fóluólǐdá, Zuǒzhìyà zhèxiē wēnnuǎn de zhōu dōu xiàxuě le.",
           "pr": "진니엔 리엔 더커사쓰, 포루오리다, 쭈어즈야 쩌시에 원누안 더 저우 떠우 샤쉬에 러.",
           "tip": "'连…都…' 구문은 '~조차도 모두'라는 뜻으로 의외의 사실을 강조할 때 씁니다.",
-          "as": 4.444,
-          "ae": 10.187,
+          "as": 3.687,
+          "ae": 8.524,
           "blocks": [
             {
-              "as": 4.454,
-              "ae": 6.133,
+              "as": 3.687,
+              "ae": 5.294,
               "en": "今年连得克萨斯、"
             },
             {
-              "as": 6.287,
-              "ae": 7.187,
+              "as": 5.254,
+              "ae": 6.204,
               "en": "佛罗里达、"
             },
             {
-              "as": 7.381,
-              "ae": 10.147,
+              "as": 6.164,
+              "ae": 8.524,
               "en": "佐治亚这些温暖的州都下雪了。"
             }
           ]
@@ -2861,17 +2861,17 @@
           "ipa": "suǒyǐ jīntiān wǒ yào jiāo dàjiā yīxiē hé hánlěng tiānqì yǒuguān de Yīngyǔ biǎodá.",
           "pr": "수오이 진티엔 워 야오 지아오 따지아 이시에 허 한렁 티엔치 여우관 더 잉위 비아오다.",
           "tip": "'和…有关的'는 '~와 관련된'이라는 뜻으로 영상 주제를 설명할 때 유용합니다.",
-          "as": 10.708,
-          "ae": 15.553,
+          "as": 8.794,
+          "ae": 13.402,
           "blocks": [
             {
-              "as": 10.718,
-              "ae": 13.342,
+              "as": 8.794,
+              "ae": 11.191,
               "en": "所以今天我要教大家一些和"
             },
             {
-              "as": 13.343,
-              "ae": 15.513,
+              "as": 11.151,
+              "ae": 13.402,
               "en": "寒冷天气有关的英语表达。"
             }
           ]
@@ -2888,17 +2888,17 @@
           "ipa": "jīntiān wǒ láidào le Mìxiēgēn běibù yī gè jiào Tip-Up Town de dàxíng dōngjì qìngdiǎn.",
           "pr": "진티엔 워 라이따오 러 미시에건 베이부 이거 지아오 팁업 타운 더 따싱 똥지 칭디엔.",
           "tip": "'一个叫…的'는 '~라고 불리는 하나의 …'라는 뜻으로 장소를 소개할 때 씁니다.",
-          "as": 16.084,
-          "ae": 21.502,
+          "as": 13.672,
+          "ae": 18.131,
           "blocks": [
             {
-              "as": 16.094,
-              "ae": 19.102,
+              "as": 13.672,
+              "ae": 16.129,
               "en": "今天我来到了密歇根北部一个叫"
             },
             {
-              "as": 19.104,
-              "ae": 21.461,
+              "as": 16.089,
+              "ae": 18.131,
               "en": "Tip-Up Town的大型冬季庆典。"
             }
           ]
@@ -2915,27 +2915,27 @@
           "ipa": "tiānqì lěng de cìgǔ, wǒ guǒ de yányánshíshí de, bùguò zhèlǐ yǒu hěn duō rén zhǔnbèi hǎohǎo xiǎngshòu zhège qìngdiǎn.",
           "pr": "티엔치 렁 더 츠구, 워 구어 더 이엔이엔스스 더, 부구어 저리 여우 헌 뚜오 런 준베이 하오하오 시앙서우 저거 칭디엔.",
           "tip": "'裹得严严实实'는 옷을 빈틈없이 꽁꽁 싸매고 껴입었다는 생생한 묘사입니다.",
-          "as": 22.036,
-          "ae": 29.185,
+          "as": 18.401,
+          "ae": 24.822,
           "blocks": [
             {
-              "as": 22.046,
-              "ae": 23.36,
+              "as": 18.401,
+              "ae": 19.718,
               "en": "天气冷得刺骨，"
             },
             {
-              "as": 23.567,
-              "ae": 25.144,
+              "as": 19.678,
+              "ae": 21.368,
               "en": "我裹得严严实实的，"
             },
             {
-              "as": 25.442,
-              "ae": 27.514,
+              "as": 21.328,
+              "ae": 23.458,
               "en": "不过这里有很多人准备"
             },
             {
-              "as": 27.517,
-              "ae": 29.145,
+              "as": 23.418,
+              "ae": 24.822,
               "en": "好好享受这个庆典。"
             }
           ]
@@ -2952,12 +2952,12 @@
           "ipa": "wǒ yě shì dì-yī cì lái cānjiā.",
           "pr": "워 예 스 띠이츠 라이 찬지아.",
           "tip": "'第一次来+동사'는 '처음으로 ~하러 오다'라는 간단한 여행 회화 패턴입니다.",
-          "as": 29.716,
-          "ae": 31.566,
+          "as": 25.092,
+          "ae": 26.799,
           "blocks": [
             {
-              "as": 29.716,
-              "ae": 31.566,
+              "as": 25.092,
+              "ae": 26.799,
               "en": "我也是第一次来参加。"
             }
           ]
@@ -2974,27 +2974,27 @@
           "ipa": "wǒ wánquán bù zhīdào huì shì shénme yàngzi, dàn tèbié xīngfèn, yīnwèi jīntiān zhènghǎo shì zhège dōngjì qìngdiǎn de qīshíwǔ zhōunián.",
           "pr": "워 완취안 부 즈따오 후이 스 선머 양즈, 딴 터비에 싱펀, 인웨이 진티엔 정하오 스 저거 똥지 칭디엔 더 치스우 저우니엔.",
           "tip": "'正好是'는 '마침 ~이다, 딱 ~에 해당하다'라는 뜻으로 기념일 등을 강조합니다.",
-          "as": 32.116,
-          "ae": 40.033,
+          "as": 27.069,
+          "ae": 34.386,
           "blocks": [
             {
-              "as": 32.126,
-              "ae": 34.612,
+              "as": 27.069,
+              "ae": 29.566,
               "en": "我完全不知道会是什么样子，"
             },
             {
-              "as": 34.87,
-              "ae": 36.018,
+              "as": 29.526,
+              "ae": 30.766,
               "en": "但特别兴奋，"
             },
             {
-              "as": 36.303,
-              "ae": 38.324,
+              "as": 30.726,
+              "ae": 32.756,
               "en": "因为今天正好是这个冬季"
             },
             {
-              "as": 38.326,
-              "ae": 39.993,
+              "as": 32.716,
+              "ae": 34.386,
               "en": "庆典的75周年。"
             }
           ]
@@ -3011,17 +3011,17 @@
           "ipa": "wǒ yǐjīng nádào le huīzhāng, píng tā kěyǐ jìnrù qìngdiǎn xiànchǎng.",
           "pr": "워 이징 나따오 러 후이장, 핑 타 커이 진루 칭디엔 시엔창.",
           "tip": "'凭(píng)+입장권/배지'는 '~을 제시하여/지참하여 입장하다'라는 실용 표현입니다.",
-          "as": 40.564,
-          "ae": 44.341,
+          "as": 34.656,
+          "ae": 38.197,
           "blocks": [
             {
-              "as": 40.574,
-              "ae": 42.031,
+              "as": 34.656,
+              "ae": 36.213,
               "en": "我已经拿到了徽章，"
             },
             {
-              "as": 42.277,
-              "ae": 44.301,
+              "as": 36.173,
+              "ae": 38.197,
               "en": "凭它可以进入庆典现场。"
             }
           ]
@@ -3038,17 +3038,17 @@
           "ipa": "nà wǒmen qù kànkan jīntiān dōu wèi wǒmen zhǔnbèi le shénme jīngcǎi nèiróng ba.",
           "pr": "나 워먼 취 칸칸 진티엔 떠우 웨이 워먼 준베이 러 선머 징차이 네이롱 바.",
           "tip": "'去看看…吧'는 '가서 ~좀 보자'라는 뜻으로 화면 전환 시 자주 씁니다.",
-          "as": 44.884,
-          "ae": 48.973,
+          "as": 38.467,
+          "ae": 42.627,
           "blocks": [
             {
-              "as": 44.894,
-              "ae": 47.12,
+              "as": 38.467,
+              "ae": 40.824,
               "en": "那我们去看看今天都为我们"
             },
             {
-              "as": 47.123,
-              "ae": 48.933,
+              "as": 40.784,
+              "ae": 42.627,
               "en": "准备了什么精彩内容吧。"
             }
           ]
@@ -3065,17 +3065,17 @@
           "ipa": "wǒmen lái kàn de dì-yī gè huódòng jiàozuò “Jídì Dōngyǒng”.",
           "pr": "워먼 라이 칸 더 띠이 거 후오똥 지아오쭈어 지디 똥용.",
           "tip": "'第一个活动叫做…'는 '첫 번째 행사는 ~라고 부른다'는 순서 소개 표현입니다.",
-          "as": 49.492,
-          "ae": 52.618,
+          "as": 42.897,
+          "ae": 45.905,
           "blocks": [
             {
-              "as": 49.502,
-              "ae": 51.198,
+              "as": 42.897,
+              "ae": 44.464,
               "en": "我们来看的第一个活动"
             },
             {
-              "as": 51.218,
-              "ae": 52.578,
+              "as": 44.424,
+              "ae": 45.905,
               "en": "叫做“极地冬泳”。"
             }
           ]
@@ -3092,27 +3092,27 @@
           "ipa": "měinián dōngtiān húmiàn jiébīng hòu, rénmen huì zài bīng shàng záo gè dòng, bàomíng cānjiā de yǒngzhě jiù huì tiàojìn bīnglěng de shuǐ lǐ.",
           "pr": "메이니엔 똥티엔 후미엔 지에삥 허우, 런먼 후이 짜이 삥 상 짜오 거 똥, 바오밍 찬지아 더 용저 지우 후이 티아오진 삥렁 더 수이 리.",
           "tip": "'报名参加'는 행사나 대회에 '신청해서 참가하다'라는 뜻의 필수 표현입니다.",
-          "as": 53.164,
-          "ae": 60.938,
+          "as": 46.175,
+          "ae": 53.087,
           "blocks": [
             {
-              "as": 53.174,
-              "ae": 55.204,
+              "as": 46.175,
+              "ae": 48.172,
               "en": "每年冬天湖面结冰后，"
             },
             {
-              "as": 55.424,
-              "ae": 57.105,
+              "as": 48.132,
+              "ae": 49.752,
               "en": "人们会在冰上凿个洞，"
             },
             {
-              "as": 57.416,
-              "ae": 59.113,
+              "as": 49.712,
+              "ae": 51.442,
               "en": "报名参加的勇者就"
             },
             {
-              "as": 59.113,
-              "ae": 60.898,
+              "as": 51.402,
+              "ae": 53.087,
               "en": "会跳进冰冷的水里。"
             }
           ]
@@ -3129,17 +3129,17 @@
           "ipa": "qíshí wǒ jǐ nián qián shàng gāozhōng de shíhou yě cānjiā guò zhège.",
           "pr": "치스 워 지 니엔 치엔 상 가오종 더 스허우 예 찬지아 구어 저거.",
           "tip": "'…过(guò)'를 동사 뒤에 붙이면 '~해 본 적이 있다'는 경험 표현이 됩니다.",
-          "as": 61.468,
-          "ae": 65.219,
+          "as": 53.357,
+          "ae": 57.155,
           "blocks": [
             {
-              "as": 61.478,
-              "ae": 63.295,
+              "as": 53.357,
+              "ae": 55.104,
               "en": "其实我几年前上高中的"
             },
             {
-              "as": 63.296,
-              "ae": 65.179,
+              "as": 55.064,
+              "ae": 57.155,
               "en": "时候也参加过这个。"
             }
           ]
@@ -3156,12 +3156,12 @@
           "ipa": "bùguò tǐyàn yī cì jiù gòu le.",
           "pr": "부구어 티이엔 이츠 지우 거우 러.",
           "tip": "'…一次就够了'는 '한 번이면 족하다, 더는 못 하겠다'는 말투로 자주 씁니다.",
-          "as": 65.764,
-          "ae": 67.64,
+          "as": 57.425,
+          "ae": 59.233,
           "blocks": [
             {
-              "as": 65.764,
-              "ae": 67.64,
+              "as": 57.425,
+              "ae": 59.233,
               "en": "不过体验一次就够了。"
             }
           ]
@@ -3178,17 +3178,17 @@
           "ipa": "wǒ juéduì bù huì zài bàomíng cānjiā zhège huódòng le.",
           "pr": "워 쥐에뚜이 부 후이 짜이 바오밍 찬지아 저거 후오똥 러.",
           "tip": "'绝对不会再…了'는 '절대 다시는 ~하지 않을 것이다'라는 단호한 표현입니다.",
-          "as": 68.164,
-          "ae": 71.225,
+          "as": 59.503,
+          "ae": 62.639,
           "blocks": [
             {
-              "as": 68.174,
-              "ae": 69.797,
+              "as": 59.503,
+              "ae": 61.3,
               "en": "我绝对不会再报名"
             },
             {
-              "as": 69.825,
-              "ae": 71.185,
+              "as": 61.26,
+              "ae": 62.639,
               "en": "参加这个活动了。"
             }
           ]
@@ -3205,17 +3205,17 @@
           "ipa": "zuì ràng rén bùkěsīyì de shì, dàjiā hái yào huāqián lái zuò zhè jiàn shì.",
           "pr": "쭈이 랑 런 부커쓰이 더 스, 따지아 하이 야오 화치엔 라이 쭈어 저 지엔 스.",
           "tip": "'最让人…的是'는 '가장 사람들을 ~(하)게 만드는 것은'이라는 강조 구문입니다.",
-          "as": 71.764,
-          "ae": 75.958,
+          "as": 62.909,
+          "ae": 67.066,
           "blocks": [
             {
-              "as": 71.774,
-              "ae": 73.466,
+              "as": 62.909,
+              "ae": 64.776,
               "en": "最让人不可思议的是，"
             },
             {
-              "as": 73.711,
-              "ae": 75.918,
+              "as": 64.736,
+              "ae": 67.066,
               "en": "大家还要花钱来做这件事。"
             }
           ]
@@ -3232,22 +3232,22 @@
           "ipa": "wǒ zhīdào xiànzài zài jiànkāng yǎngshēng jiè hěn liúxíng lěngshuǐyù, dàn wǒ guāng shì kànzhe jiù zhí dǎduōsuo.",
           "pr": "워 즈따오 시엔짜이 짜이 지엔캉 양성 지에 헌 리우싱 렁수이위, 딴 워 구앙 스 칸저 지우 즈 다뚜오수어.",
           "tip": "'打哆嗦(dǎduōsuo)'는 추위나 긴장으로 '부르르 떨다'라는 입말 표현입니다.",
-          "as": 76.492,
-          "ae": 83.199,
+          "as": 67.336,
+          "ae": 73.117,
           "blocks": [
             {
-              "as": 76.502,
-              "ae": 78.28,
+              "as": 67.336,
+              "ae": 68.843,
               "en": "我知道现在在健康"
             },
             {
-              "as": 78.281,
-              "ae": 80.433,
+              "as": 68.803,
+              "ae": 70.913,
               "en": "养生界很流行冷水浴，"
             },
             {
-              "as": 80.757,
-              "ae": 83.159,
+              "as": 70.873,
+              "ae": 73.117,
               "en": "但我光是看着就直打哆嗦。"
             }
           ]
@@ -3264,17 +3264,17 @@
           "ipa": "tiàojìn nà shuǐ lǐ zhīqián, wǒ pà shì děi hē bùshǎo jiǔ zhuàngzhuàngdǎn cái xíng.",
           "pr": "티아오진 나 수이 리 즈치엔, 워 파 스 데이 허 부사오 지우 주앙주앙단 차이 싱.",
           "tip": "'壮壮胆(zhuàngzhuàngdǎn)'은 겁을 없애고 '담력을 키우다, 용기를 내다'입니다.",
-          "as": 83.74,
-          "ae": 88.467,
+          "as": 73.387,
+          "ae": 77.633,
           "blocks": [
             {
-              "as": 83.75,
-              "ae": 85.324,
+              "as": 73.387,
+              "ae": 74.964,
               "en": "跳进那水里之前，"
             },
             {
-              "as": 85.518,
-              "ae": 88.427,
+              "as": 74.924,
+              "ae": 77.633,
               "en": "我怕是得喝不少酒壮壮胆才行。"
             }
           ]
@@ -3291,22 +3291,22 @@
           "ipa": "wǒmen yǐjīng xiān zhéhuí chē lǐ yī tàng le, yīnwèi mǒu gè rén — wǒ jiù bù diǎnmíng le —",
           "pr": "워먼 이징 시엔 저후이 처 리 이탕 러, 인웨이 머우 거 런, 워 지우 부 디엔밍 러",
           "tip": "'不点名(bù diǎnmíng)'은 이름을 직접 거론하지 않는다는 유머러스한 말입니다.",
-          "as": 88.996,
-          "ae": 93.658,
+          "as": 77.903,
+          "ae": 82.404,
           "blocks": [
             {
-              "as": 89.006,
-              "ae": 91.153,
+              "as": 77.903,
+              "ae": 80.2,
               "en": "我们已经先折回车里一趟了，"
             },
             {
-              "as": 91.412,
-              "ae": 92.653,
+              "as": 80.16,
+              "ae": 81.33,
               "en": "因为某个人——我"
             },
             {
-              "as": 92.653,
-              "ae": 93.618,
+              "as": 81.29,
+              "ae": 82.404,
               "en": "就不点名了——"
             }
           ]
@@ -3323,12 +3323,12 @@
           "ipa": "shèyǐngshī chuān de bù gòu nuǎnhuo.",
           "pr": "서잉스 추안 더 부 거우 누안후오.",
           "tip": "'穿得不够…'는 '입은 것이 충분히 ~하지 않다'라는 정도 보어 표현입니다.",
-          "as": 94.18,
-          "ae": 96.277,
+          "as": 82.674,
+          "ae": 84.672,
           "blocks": [
             {
-              "as": 94.18,
-              "ae": 96.277,
+              "as": 82.674,
+              "ae": 84.672,
               "en": "摄影师穿得不够暖和。"
             }
           ]
@@ -3345,27 +3345,27 @@
           "ipa": "wǒ kàn de chūlái, tā bù xiàng wǒ hé māma nàyàng xíguàn Mìxiēgēn de dōngtiān. “Wǒ shì Fǔshān rén.”",
           "pr": "워 칸 더 추라이, 타 부 시앙 워 허 마마 나양 시관 미시에건 더 똥티엔. 워 스 푸산 런.",
           "tip": "'看得出来'는 겉모습이나 행동을 보고 '척 보면 알아차릴 수 있다'는 표현입니다.",
-          "as": 96.82,
-          "ae": 103.281,
+          "as": 84.942,
+          "ae": 90.288,
           "blocks": [
             {
-              "as": 96.83,
-              "ae": 97.884,
+              "as": 84.942,
+              "ae": 85.989,
               "en": "我看得出来，"
             },
             {
-              "as": 98.09,
-              "ae": 99.795,
+              "as": 85.949,
+              "ae": 87.539,
               "en": "他不像我和妈妈那样"
             },
             {
-              "as": 99.822,
-              "ae": 101.477,
+              "as": 87.499,
+              "ae": 89.089,
               "en": "习惯密歇根的冬天。"
             },
             {
-              "as": 101.985,
-              "ae": 103.241,
+              "as": 89.049,
+              "ae": 90.288,
               "en": "“我是釜山人。"
             }
           ]
@@ -3382,12 +3382,12 @@
           "ipa": "wǒ hé māma dōu chuān le hǎo jǐ céng.",
           "pr": "워 허 마마 떠우 추안 러 하오 지 청.",
           "tip": "'穿了好几层'는 추위를 막기 위해 '옷을 여러 겹이나 껴입었다'는 뜻입니다.",
-          "as": 103.804,
-          "ae": 105.992,
+          "as": 90.558,
+          "ae": 92.704,
           "blocks": [
             {
-              "as": 103.804,
-              "ae": 105.992,
+              "as": 90.558,
+              "ae": 92.704,
               "en": "我和妈妈都穿了好几层。"
             }
           ]
@@ -3404,12 +3404,12 @@
           "ipa": "dàn shèyǐngshī shènzhì lián xuēzi dōu méi chuān.",
           "pr": "딴 서잉스 선즈 리엔 쉬에즈 떠우 메이 추안.",
           "tip": "'甚至连…都没…'은 '심지어 ~조차도 …하지 않았다'라는 강한 강조 구문입니다.",
-          "as": 106.54,
-          "ae": 109.301,
+          "as": 92.975,
+          "ae": 95.551,
           "blocks": [
             {
-              "as": 106.54,
-              "ae": 109.301,
+              "as": 92.975,
+              "ae": 95.551,
               "en": "但摄影师甚至连靴子都没穿。"
             }
           ]
@@ -3426,27 +3426,27 @@
           "ipa": "wǒ kěshì zuòzú le zhǔnbèi, dài le liánzhǐ shǒutào, màozi, bǎonuǎn nèiyī, hòu wàzi, xuēzi hé wéijīn.",
           "pr": "워 커스 쭈어쭈 러 준베이, 따이 러 리엔즈 서우타오, 마오즈, 바오누안 네이이, 허우 와즈, 쉬에즈 허 웨이진.",
           "tip": "'做足了准备'는 '준비를 철저히/충분히 했다'라는 뜻으로 여행 전 짐 챙길 때 씁니다.",
-          "as": 109.828,
-          "ae": 117.199,
+          "as": 95.821,
+          "ae": 101.529,
           "blocks": [
             {
-              "as": 109.838,
-              "ae": 111.347,
+              "as": 95.821,
+              "ae": 97.158,
               "en": "我可是做足了准备，"
             },
             {
-              "as": 111.567,
-              "ae": 113.665,
+              "as": 97.118,
+              "ae": 99.018,
               "en": "带了连指手套、帽子、"
             },
             {
-              "as": 113.819,
-              "ae": 115.787,
+              "as": 98.978,
+              "ae": 100.668,
               "en": "保暖内衣、厚袜子、"
             },
             {
-              "as": 116.007,
-              "ae": 117.159,
+              "as": 100.628,
+              "ae": 101.529,
               "en": "靴子和围巾。"
             }
           ]
@@ -3463,17 +3463,17 @@
           "ipa": "xìnghǎo wǒmen zài chē lǐ bèile yī shuāng bèiyòng xuēzi",
           "pr": "싱하오 워먼 짜이 처 리 베일러 이솽 베이융 쉬에쯔",
           "tip": "「幸好(xìnghǎo)」는 '다행히 ~하다'라는 뜻으로 안도감을 표현할 때 유용한 부사예요.",
-          "as": 117.724,
-          "ae": 120.785,
+          "as": 101.799,
+          "ae": 104.679,
           "blocks": [
             {
-              "as": 117.734,
-              "ae": 119.179,
+              "as": 101.799,
+              "ae": 103.236,
               "en": "幸好我们在车里"
             },
             {
-              "as": 119.182,
-              "ae": 120.745,
+              "as": 103.196,
+              "ae": 104.679,
               "en": "备了一双备用靴子。"
             }
           ]
@@ -3490,17 +3490,17 @@
           "ipa": "wǒmen yě huì zhàogù hǎo shèyǐngshī de xuēzi hé bǎonuǎn shǒutào",
           "pr": "워먼 예 후이 자오구 하오 서잉스 더. 쉬에쯔 허 바오누안 서우타오.",
           "tip": "「照顾好(zhàogù hǎo)」는 '잘 챙기다·돌보다'라는 뜻의 결과보어 결합 표현이에요.",
-          "as": 121.324,
-          "ae": 125.65,
+          "as": 104.949,
+          "ae": 108.576,
           "blocks": [
             {
-              "as": 121.334,
-              "ae": 123.39,
+              "as": 104.949,
+              "ae": 106.796,
               "en": "我们也会照顾好摄影师的。"
             },
             {
-              "as": 123.898,
-              "ae": 125.61,
+              "as": 106.756,
+              "ae": 108.576,
               "en": "靴子和保暖手套。"
             }
           ]
@@ -3517,17 +3517,17 @@
           "ipa": "hǎo lěng a xiànzài nǐ kàn qǐlái zhēn xiàng gè běi Mìxiēgēn nánhái le",
           "pr": "하오 렁 아. 시엔자이 니 칸 치라이 전 시앙 거 베이 미시에건 난하이 러.",
           "tip": "「看起来像(kàn qǐlái xiàng)」은 '겉보기에 ~같다'라는 뜻의 회화 필수 패턴이에요.",
-          "as": 126.196,
-          "ae": 131.199,
+          "as": 108.846,
+          "ae": 112.628,
           "blocks": [
             {
-              "as": 126.206,
-              "ae": 129.647,
+              "as": 108.846,
+              "ae": 111.603,
               "en": "好冷啊。现在你看起来真像"
             },
             {
-              "as": 129.647,
-              "ae": 131.159,
+              "as": 111.563,
+              "ae": 112.628,
               "en": "个北密歇根男孩了。"
             }
           ]
@@ -3544,17 +3544,17 @@
           "ipa": "wǒmen zài chē lǐ xiūxi yīxià shùnbiàn nuǎnhuo nuǎnhuo",
           "pr": "워먼 짜이 처 리 시우시 이시아, 순비엔 누안훠 누안훠.",
           "tip": "형용사 중첩 「暖和暖和」는 '좀 따뜻하게 몸을 녹이다'라는 부드러운 구어 표현이에요.",
-          "as": 131.716,
-          "ae": 135.05,
+          "as": 112.898,
+          "ae": 116.056,
           "blocks": [
             {
-              "as": 131.726,
-              "ae": 133.418,
+              "as": 112.898,
+              "ae": 114.665,
               "en": "我们在车里休息一下，"
             },
             {
-              "as": 133.611,
-              "ae": 135.01,
+              "as": 114.625,
+              "ae": 116.056,
               "en": "顺便暖和暖和。"
             }
           ]
@@ -3571,17 +3571,17 @@
           "ipa": "hǎo le hǎo le nǐmen zhè qún jiāoqì bāo",
           "pr": "하오 러 하오 러, 니먼 저 췬 지아오치 바오.",
           "tip": "「娇气包(jiāoqì bāo)」는 추위나 힘든 걸 잘 못 참는 '엄살쟁이'를 귀엽게 부르는 말이에요.",
-          "as": 135.604,
-          "ae": 138.053,
+          "as": 116.326,
+          "ae": 118.496,
           "blocks": [
             {
-              "as": 135.614,
-              "ae": 136.485,
+              "as": 116.326,
+              "ae": 117.183,
               "en": "好了好了，"
             },
             {
-              "as": 136.744,
-              "ae": 138.013,
+              "as": 117.143,
+              "ae": 118.496,
               "en": "你们这群娇气包。"
             }
           ]
@@ -3598,17 +3598,17 @@
           "ipa": "shàng zhōumò zài Dìpǔ Āpǔ zhèn qìwēn kěshì língxià bā Huáshìdù ne",
           "pr": "상저우모 짜이 디푸 아푸 전, 치원 커스 링시아 바 화스두 너.",
           "tip": "기온의 영하는 「零下(língxià)」, 화씨는 「华氏度(Huáshìdù)」로 정확히 구분해요.",
-          "as": 138.58,
-          "ae": 143.268,
+          "as": 118.766,
+          "ae": 123.007,
           "blocks": [
             {
-              "as": 138.59,
-              "ae": 140.646,
+              "as": 118.766,
+              "ae": 120.793,
               "en": "上周末在蒂普阿普镇，"
             },
             {
-              "as": 140.918,
-              "ae": 143.228,
+              "as": 120.753,
+              "ae": 123.007,
               "en": "气温可是零下8华氏度呢。"
             }
           ]
@@ -3625,17 +3625,17 @@
           "ipa": "suǒyǐ jīntiān ń dàgài duōshǎo dù láizhe",
           "pr": "수오이 진티엔, 응, 다까이 뚜어사오 두 라이저?",
           "tip": "문장 끝 「来着(láizhe)」는 잠깐 기억이 안 날 때 '~였더라?' 하고 되묻는 구어 표현이에요.",
-          "as": 143.788,
-          "ae": 146.888,
+          "as": 123.277,
+          "ae": 125.73,
           "blocks": [
             {
-              "as": 143.798,
-              "ae": 145.281,
+              "as": 123.277,
+              "ae": 124.554,
               "en": "所以今天，嗯，"
             },
             {
-              "as": 145.462,
-              "ae": 146.848,
+              "as": 124.514,
+              "ae": 125.73,
               "en": "大概多少度来着？"
             }
           ]
@@ -3652,12 +3652,12 @@
           "ipa": "èrshíbā dù jiǎnzhí suàn de shàng shì rèlàng le",
           "pr": "얼스바 두 지엔즈 솬 더 상 스 러랑 러.",
           "tip": "「简直算得上是(jiǎnzhí suàn de shàng shì)」는 '거의 ~라고 할 만하다'는 과장 표현이에요.",
-          "as": 147.436,
-          "ae": 150.314,
+          "as": 126.0,
+          "ae": 128.559,
           "blocks": [
             {
-              "as": 147.436,
-              "ae": 150.314,
+              "as": 126.0,
+              "ae": 128.559,
               "en": "28度简直算得上是热浪了。"
             }
           ]
@@ -3674,12 +3674,12 @@
           "ipa": "wā māma zhè shì zài àn'àn tǔcáo wǒmen ne",
           "pr": "와, 마마 저 스 짜이 안안 투차오 워먼 너.",
           "tip": "「吐槽(tǔcáo)」는 브이로그에서 '디스하다·태클 걸다'의 뜻으로 아주 자주 쓰여요.",
-          "as": 150.844,
-          "ae": 153.892,
+          "as": 128.829,
+          "ae": 131.178,
           "blocks": [
             {
-              "as": 150.844,
-              "ae": 153.892,
+              "as": 128.829,
+              "ae": 131.178,
               "en": "哇，妈妈这是在暗暗吐槽我们呢。"
             }
           ]
@@ -3696,12 +3696,12 @@
           "ipa": "māma zhè shì zài xiánqì wǒmen ne",
           "pr": "마마 저 스 짜이 시엔치 워먼 너.",
           "tip": "「嫌弃(xiánqì)」는 장난스럽게 못마땅해하며 구박하거나 타박할 때도 잘 써요.",
-          "as": 154.42,
-          "ae": 156.361,
+          "as": 131.448,
+          "ae": 133.421,
           "blocks": [
             {
-              "as": 154.42,
-              "ae": 156.361,
+              "as": 131.448,
+              "ae": 133.421,
               "en": "妈妈这是在嫌弃我们呢。"
             }
           ]
@@ -3718,17 +3718,17 @@
           "ipa": "āiyā Hóng nǐ zhèyàng hái zěnme qù bīngdiào hé kāi xuědì mótuō a",
           "pr": "아이야, 홍, 니 저양 하이 전머 취 빙디아오 허 카이 쉬에디 모투어 아?",
           "tip": "「还怎么…啊」는 '이 상태로 어떻게 ~하겠어?'라며 반문할 때 쓰는 구어 패턴이에요.",
-          "as": 156.868,
-          "ae": 161.179,
+          "as": 133.691,
+          "ae": 137.572,
           "blocks": [
             {
-              "as": 156.878,
-              "ae": 159.777,
+              "as": 133.691,
+              "ae": 136.458,
               "en": "哎呀，洪，你这样还怎么去冰钓"
             },
             {
-              "as": 159.805,
-              "ae": 161.139,
+              "as": 136.418,
+              "ae": 137.572,
               "en": "和开雪地摩托啊？"
             }
           ]
@@ -3745,17 +3745,17 @@
           "ipa": "zhēn ràng rén xīnténg yòu hǎoxiào nǐ lǐmiàn hái chuānle yǒngkù ma",
           "pr": "전 랑 런 신텅 여우 하오시아오. 니 리미엔 하이 촨러 용쿠 마?",
           "tip": "「里面还穿了…吗」는 옷 안쪽에 뭘 껴입었는지 물을 때 유용한 실생활 문형이에요.",
-          "as": 161.692,
-          "ae": 165.849,
+          "as": 137.842,
+          "ae": 141.256,
           "blocks": [
             {
-              "as": 161.702,
-              "ae": 163.472,
+              "as": 137.842,
+              "ae": 139.549,
               "en": "真让人心疼又好笑。"
             },
             {
-              "as": 163.98,
-              "ae": 165.809,
+              "as": 139.509,
+              "ae": 141.256,
               "en": "你里面还穿了泳裤吗？"
             }
           ]
@@ -3772,12 +3772,12 @@
           "ipa": "duì a wǒ běnlái yǐwéi zìjǐ huì tiào xiàqù ne",
           "pr": "뚜이 아. 워 번라이 이웨이 쯔지 후이 티아오 시아취 너.",
           "tip": "「本来以为(běnlái yǐwéi)」는 '원래 ~할 줄 알았다'라는 착각·계획을 나타낼 때 필수예요.",
-          "as": 166.372,
-          "ae": 169.721,
+          "as": 141.526,
+          "ae": 144.239,
           "blocks": [
             {
-              "as": 166.372,
-              "ae": 169.721,
+              "as": 141.526,
+              "ae": 144.239,
               "en": "对啊。我本来以为自己会跳下去呢。"
             }
           ]
@@ -3794,12 +3794,12 @@
           "ipa": "nà shì bù kěnéng de shì",
           "pr": "나 스 부 커넝 더 스.",
           "tip": "「那是不可能的事」는 '그건 절대 불가능한 일이야'라고 단호히 선을 그을 때 써요.",
-          "as": 170.236,
-          "ae": 171.838,
+          "as": 144.509,
+          "ae": 145.912,
           "blocks": [
             {
-              "as": 170.236,
-              "ae": 171.838,
+              "as": 144.509,
+              "ae": 145.912,
               "en": "那是不可能的事。"
             }
           ]
@@ -3816,12 +3816,12 @@
           "ipa": "nǐ jīntiān de yěxīn kě zhēn bù xiǎo a shì ba",
           "pr": "니 진티엔 더 예시인 커 전 부 시아오 아, 스 바?",
           "tip": "「野心不小(yěxīn bù xiǎo)」는 '포부·야심이 크네'라고 농담 섞어 말할 때 딱 좋아요.",
-          "as": 172.372,
-          "ae": 175.355,
+          "as": 146.182,
+          "ae": 148.758,
           "blocks": [
             {
-              "as": 172.372,
-              "ae": 175.355,
+              "as": 146.182,
+              "ae": 148.758,
               "en": "你今天的野心可真不小啊，是吧？"
             }
           ]
@@ -3838,17 +3838,17 @@
           "ipa": "nuǎnhuo guòlái le ma wǒmen chūfā ba",
           "pr": "누안훠 궈라이 러 마? 워먼 추파 바.",
           "tip": "「暖和过来(nuǎnhuo guòlái)」는 추웠다가 다시 따뜻해져 회복되었다는 뉘앙스예요.",
-          "as": 175.876,
-          "ae": 178.717,
+          "as": 149.028,
+          "ae": 151.191,
           "blocks": [
             {
-              "as": 175.886,
-              "ae": 177.044,
+              "as": 149.028,
+              "ae": 150.195,
               "en": "暖和过来了吗？"
             },
             {
-              "as": 177.552,
-              "ae": 178.677,
+              "as": 150.155,
+              "ae": 151.191,
               "en": "我们出发吧。"
             }
           ]
@@ -3865,12 +3865,12 @@
           "ipa": "tiān na māma zhíjiē kāiqǐ yuèyě móshì le",
           "pr": "티엔 나, 마마 즈지에 카이치 위에예 모스 러.",
           "tip": "「越野(yuèyě)」는 '오프로드'를 뜻하며 「开启…模式」로 브이로그식 유머를 살려줘요.",
-          "as": 179.236,
-          "ae": 182.219,
+          "as": 151.461,
+          "ae": 154.128,
           "blocks": [
             {
-              "as": 179.236,
-              "ae": 182.219,
+              "as": 151.461,
+              "ae": 154.128,
               "en": "天哪，妈妈直接开启越野模式了。"
             }
           ]
@@ -3887,17 +3887,17 @@
           "ipa": "tā zhēn shì wúsuǒ wèijù a āi qíshí wàimiàn yě méi nàme lěng ma",
           "pr": "타 전 스 우숴 웨이쥐 아. 아이, 치스 와이미엔 예 메이 나머 렁 마.",
           "tip": "「无所畏惧(wúsuǒ wèijù)」는 어떤 상황에서도 '두려워하는 게 없다'는 멋진 성어예요.",
-          "as": 182.74,
-          "ae": 187.404,
+          "as": 154.398,
+          "ae": 157.979,
           "blocks": [
             {
-              "as": 182.75,
-              "ae": 185.303,
+              "as": 154.398,
+              "ae": 156.495,
               "en": "她真是无所畏惧啊。哎，"
             },
             {
-              "as": 185.562,
-              "ae": 187.364,
+              "as": 156.455,
+              "ae": 157.979,
               "en": "其实外面也没那么冷嘛。"
             }
           ]
@@ -3914,22 +3914,22 @@
           "ipa": "zhǐshì fēng yī chuī guòlái jiù huì cìgǔ de lěng kuài bǎ liǎn zhēzhù",
           "pr": "즈스 펑 이 추이 궈라이, 지우 후이 츠구 더 렁. 콰이 바 리엔 저주.",
           "tip": "「刺骨地冷(cìgǔ de lěng)」는 '뼈에 사무치게 춥다'라는 겨울철 핵심 묘사 표현이에요.",
-          "as": 187.924,
-          "ae": 192.588,
+          "as": 158.249,
+          "ae": 161.961,
           "blocks": [
             {
-              "as": 187.934,
-              "ae": 189.43,
+              "as": 158.249,
+              "ae": 159.666,
               "en": "只是风一吹过来，"
             },
             {
-              "as": 189.572,
-              "ae": 190.811,
+              "as": 159.626,
+              "ae": 160.906,
               "en": "就会刺骨地冷。"
             },
             {
-              "as": 191.319,
-              "ae": 192.548,
+              "as": 160.866,
+              "ae": 161.961,
               "en": "快把脸遮住。"
             }
           ]
@@ -3946,12 +3946,12 @@
           "ipa": "nǐ kàn qǐlái jiǎnzhí xiàng gè xuěguài",
           "pr": "니 칸 치라이 지엔즈 시앙 거 쉬에과이.",
           "tip": "「雪怪(xuěguài)」는 '설인·예티'를 뜻하며 꽁꽁 싸맨 모습을 놀릴 때 쓰기 좋아요.",
-          "as": 193.132,
-          "ae": 195.503,
+          "as": 162.231,
+          "ae": 164.428,
           "blocks": [
             {
-              "as": 193.132,
-              "ae": 195.503,
+              "as": 162.231,
+              "ae": 164.428,
               "en": "你看起来简直像个雪怪。"
             }
           ]
@@ -3968,17 +3968,17 @@
           "ipa": "bù hǎoyìsi qǐngwèn kěyǐ shuākǎ ma",
           "pr": "부 하오이스, 칭원 커이 솨카 마?",
           "tip": "「可以刷卡吗(kěyǐ shuākǎ ma)」는 '카드 결제 되나요?'라는 여행 필수 질문이에요.",
-          "as": 196.036,
-          "ae": 198.563,
+          "as": 164.698,
+          "ae": 166.889,
           "blocks": [
             {
-              "as": 196.046,
-              "ae": 196.943,
+              "as": 164.698,
+              "ae": 165.615,
               "en": "不好意思，"
             },
             {
-              "as": 197.163,
-              "ae": 198.523,
+              "as": 165.575,
+              "ae": 166.889,
               "en": "请问可以刷卡吗？"
             }
           ]
@@ -3995,22 +3995,22 @@
           "ipa": "wǒmen bù shōu yínhángkǎ bùguò kěyǐ yòng Cash App PayPal hé Venmo",
           "pr": "워먼 부 서우 인항카, 부궈 커이 용 캐시앱, 페이팔 허 벤모.",
           "tip": "매장에서 '결제 수단을 받다'라고 할 때는 동사 「收(shōu)」를 쓰면 아주 자연스러워요.",
-          "as": 199.084,
-          "ae": 203.994,
+          "as": 167.159,
+          "ae": 170.632,
           "blocks": [
             {
-              "as": 199.094,
-              "ae": 200.473,
+              "as": 167.159,
+              "ae": 168.206,
               "en": "我们不收银行卡，"
             },
             {
-              "as": 200.693,
-              "ae": 202.27,
+              "as": 168.166,
+              "ae": 169.576,
               "en": "不过可以用 Cash App、"
             },
             {
-              "as": 202.411,
-              "ae": 203.954,
+              "as": 169.536,
+              "ae": 170.632,
               "en": "PayPal 和 Venmo。"
             }
           ]
@@ -4027,12 +4027,12 @@
           "ipa": "hǎo de hǎo de xièxie",
           "pr": "하오 더 하오 더, 시에시에.",
           "tip": "가게에서 안내를 듣고 가볍게 수긍할 때 「好的好的」를 두 번 겹쳐 쓰면 친근해요.",
-          "as": 204.532,
-          "ae": 206.343,
+          "as": 170.902,
+          "ae": 172.209,
           "blocks": [
             {
-              "as": 204.532,
-              "ae": 206.343,
+              "as": 170.902,
+              "ae": 172.209,
               "en": "好的好的，谢谢。"
             }
           ]
@@ -4049,12 +4049,12 @@
           "ipa": "wǒ yào zhège mógu de",
           "pr": "워 야오 저거 모구 더.",
           "tip": "메뉴를 가리키며 주문할 때는 「我要这个…」만 말해도 현지 식당에서 바로 통해요.",
-          "as": 206.86,
-          "ae": 208.293,
+          "as": 172.479,
+          "ae": 173.942,
           "blocks": [
             {
-              "as": 206.86,
-              "ae": 208.293,
+              "as": 172.479,
+              "ae": 173.942,
               "en": "我要这个蘑菇的。"
             }
           ]
