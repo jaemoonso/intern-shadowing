@@ -137,6 +137,139 @@
   let restDoneFn = null;
   let restFrozenTime = 0;
 
+  // --- Zero-Stutter Spaced WAV Engine (inserts true digital 0-silence blanks between sentences like original app!) ---
+  const SPACED_HZ = 24000;
+  const pcmCache = new Map(); // url -> Float32Array (24kHz mono)
+  let spacedBuildSeq = 0;
+  let spacedActive = false;
+  let spacedBlobUrl = '';
+  let spacedCues = []; // [{ as, ae }]
+
+  const wantSpacedScene = () =>
+    mode === 'scene' && !singleBlockTarget && sceneGap !== 'off' && sceneGap !== 'auto' && loopMode !== 'one';
+
+  const lineStart = k => (spacedActive && spacedCues[k]) ? spacedCues[k].as : (lines[k] ? lines[k].as : 0);
+  const lineEnd = k => (spacedActive && spacedCues[k]) ? spacedCues[k].ae : (lines[k] ? lines[k].ae : 0);
+
+  function buildSpacedWavBlob(parts, totalSamples) {
+    const buf = new ArrayBuffer(44 + totalSamples * 2);
+    const v = new DataView(buf);
+    const str = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
+    str(0, 'RIFF');
+    v.setUint32(4, 36 + totalSamples * 2, true);
+    str(8, 'WAVEfmt ');
+    v.setUint32(16, 16, true);
+    v.setUint16(20, 1, true);
+    v.setUint16(22, 1, true);
+    v.setUint32(24, SPACED_HZ, true);
+    v.setUint32(28, SPACED_HZ * 2, true);
+    v.setUint16(32, 2, true);
+    v.setUint16(34, 16, true);
+    str(36, 'data');
+    v.setUint32(40, totalSamples * 2, true);
+    const i16 = new Int16Array(buf, 44, totalSamples);
+    const fadeLen = Math.min(120, Math.floor(SPACED_HZ * 0.005)); // 5ms micro-fade -> 0 click!
+    for (let p = 0; p < parts.length; p++) {
+      const at = parts[p][0];
+      const a = parts[p][1];
+      const len = a.length;
+      for (let i = 0; i < len; i++) {
+        let s = a[i];
+        if (i < fadeLen) s *= (i / fadeLen);
+        else if (i > len - fadeLen) s *= ((len - i) / fadeLen);
+        i16[at + i] = s <= -1 ? -32768 : (s >= 1 ? 32767 : (s * 32767) | 0);
+      }
+    }
+    return new Blob([buf], { type: 'audio/wav' });
+  }
+
+  async function decodeTrackPcm(url) {
+    if (pcmCache.has(url)) return pcmCache.get(url);
+    let res = null;
+    if ('caches' in window) {
+      try { res = await (await caches.open('audio-kokoro-v1')).match(url); } catch {}
+    }
+    if (!res) res = await fetch(url);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const arr = await res.arrayBuffer();
+    const OfflineCtx = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const ctx = new OfflineCtx(1, 1, SPACED_HZ);
+    const audioBuf = await new Promise((ok, no) => ctx.decodeAudioData(arr, ok, no));
+    const pcm = new Float32Array(audioBuf.getChannelData(0));
+    if (pcmCache.size >= 4) {
+      const oldest = pcmCache.keys().next().value;
+      pcmCache.delete(oldest);
+    }
+    pcmCache.set(url, pcm);
+    return pcm;
+  }
+
+  function clearSpacedTrack(restoreOriginalSrc = true) {
+    spacedBuildSeq++;
+    const wasSpaced = spacedActive;
+    spacedActive = false;
+    spacedCues = [];
+    if (spacedBlobUrl) {
+      URL.revokeObjectURL(spacedBlobUrl);
+      spacedBlobUrl = '';
+    }
+    if (wasSpaced && restoreOriginalSrc && activeTrack && activeTrack.audio) {
+      ready = false;
+      au.src = activeTrack.audio;
+      au.playbackRate = au.defaultPlaybackRate = baseRate;
+    }
+  }
+
+  async function ensureSpacedSceneTrack(targetLineIdx = 0, autoPlayAfter = false) {
+    if (!wantSpacedScene() || !activeTrack || !activeTrack.audio || !lines.length) {
+      if (spacedActive) clearSpacedTrack(true);
+      return false;
+    }
+    const mySeq = ++spacedBuildSeq;
+    const url = activeTrack.audio;
+    const gapSec = +sceneGap || 1;
+    try {
+      const pcm = await decodeTrackPcm(url);
+      if (mySeq !== spacedBuildSeq || !wantSpacedScene()) return false;
+      // Scale silence samples by baseRate so real wall-clock pause is always exact gapSec!
+      const quietSamples = Math.max(240, Math.round(gapSec * (baseRate || 1) * SPACED_HZ));
+      const leadPad = Math.round(0.025 * SPACED_HZ);
+      const parts = [];
+      const cues = [];
+      let at = leadPad;
+      for (let k = 0; k < lines.length; k++) {
+        const rawFrom = Math.max(0, Math.round((lines[k].as - 0.02) * SPACED_HZ));
+        const maxNext = (k + 1 < lines.length) ? Math.round(lines[k + 1].as * SPACED_HZ) : pcm.length;
+        const rawTo = Math.min(pcm.length, Math.min(maxNext, Math.round((lines[k].ae + 0.05) * SPACED_HZ)));
+        const slice = pcm.subarray(rawFrom, Math.max(rawFrom, rawTo));
+        const sTime = at / SPACED_HZ;
+        const eTime = (at + slice.length) / SPACED_HZ;
+        parts.push([at, slice]);
+        cues.push({ as: sTime, ae: eTime });
+        at += slice.length + quietSamples;
+      }
+      if (spacedBlobUrl) URL.revokeObjectURL(spacedBlobUrl);
+      spacedBlobUrl = URL.createObjectURL(buildSpacedWavBlob(parts, at));
+      spacedCues = cues;
+      spacedActive = true;
+      ready = false;
+      au.src = spacedBlobUrl;
+      au.playbackRate = au.defaultPlaybackRate = baseRate;
+      syncNativeLoop();
+      const idx = Math.max(0, Math.min(cues.length - 1, targetLineIdx));
+      highlightActive(idx, -1, false);
+      au.currentTime = Math.max(0, cues[idx].as);
+      if (autoPlayAfter) {
+        au.play().then(() => { setPlayUI(true); startPoll(); }).catch(() => {});
+      }
+      return true;
+    } catch {
+      spacedActive = false;
+      spacedCues = [];
+      return false;
+    }
+  }
+
   function setPlayUI(on) {
     $('play').classList.toggle('on', on);
     $('play').setAttribute('aria-label', on ? '일시정지' : '재생');
@@ -146,7 +279,7 @@
   }
 
   function syncNativeLoop() {
-    au.loop = !inRestGap && mode === 'scene' && !singleBlockTarget && sceneGap === 'off' && loopMode === 'all' && ab.length < 2;
+    au.loop = !inRestGap && mode === 'scene' && !singleBlockTarget && (sceneGap === 'off' || spacedActive) && loopMode === 'all' && ab.length < 2;
   }
 
   function startPoll() {
@@ -161,8 +294,14 @@
   const isSceneGapMode = () => mode === 'scene' && sceneGap === 'off' && (loopMode === 'one' || ab.length === 2);
 
   function sceneLineEndTarget(idx) {
-    if (sceneGap !== 'off' && lines[idx]) return lines[idx].ae;
-    if (ab.length === 2 && lines[ab[1]]) return lines[ab[1]].ae;
+    if (spacedActive) {
+      if (ab.length === 2 && spacedCues[ab[1]]) {
+        return ab[1] + 1 < spacedCues.length ? spacedCues[ab[1] + 1].as - 0.04 : (au.duration || 9999);
+      }
+      return au.duration || 9999;
+    }
+    if (sceneGap !== 'off' && lines[idx]) return lineEnd(idx);
+    if (ab.length === 2 && lines[ab[1]]) return lineEnd(ab[1]);
     return au.duration || 9999;
   }
 
@@ -174,12 +313,12 @@
     syncNativeLoop();
   }
 
-  function clearPauseWait() {
+  function clearPauseWait(keepMuted = false) {
     inRestGap = false;
     restDoneFn = null;
     if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
     if (pauseAnimId) { cancelAnimationFrame(pauseAnimId); pauseAnimId = null; }
-    if (au.muted) au.muted = false;
+    if (!keepMuted && au.muted) au.muted = false;
     $('dbFill').style.width = '0%';
     syncSceneSecUI();
   }
@@ -191,10 +330,11 @@
     restDoneFn = null;
     if (pauseTimer) { clearTimeout(pauseTimer); pauseTimer = null; }
     if (pauseAnimId) { cancelAnimationFrame(pauseAnimId); pauseAnimId = null; }
-    if (au.muted) au.muted = false;
     $('dbFill').style.width = '0%';
     syncSceneSecUI();
+    // Leave au.muted = true until fn() pauses & seeks to target startSec, so zero residual buffer bleeds out!
     if (fn) fn();
+    else if (au.muted) au.muted = false;
   }
 
   function beginRestGap(waitMs, onTickUI, onDone) {
@@ -288,14 +428,20 @@
 
   function playAudioSegment(startSec, endSec, playbackRate) {
     closeYouTube(false);
-    clearPauseWait();
+    const wasMutedKeeper = au.muted || inRestGap;
+    clearPauseWait(true);
     held = false;
     sceneHeld = false;
     activeStepEnd = endSec;
     syncNativeLoop();
     const spd = playbackRate != null ? playbackRate : baseRate;
     au.playbackRate = au.defaultPlaybackRate = spd;
+    // Pause while still muted BEFORE seeking so MP3 decoder flushes old buffer with zero stutter ("아아아이")!
+    if (wasMutedKeeper && !au.paused) {
+      au.pause();
+    }
     au.currentTime = Math.max(0, startSec);
+    au.muted = false;
     if (!au.paused) {
       setPlayUI(true);
       startPoll();
@@ -590,8 +736,21 @@
       return;
     }
 
-    // 'scene' mode: Timed sentence gap (0.5s / 1s / 1.5s / 3s pause between every sentence)
+    // 'scene' mode: Timed sentence gap (0.5s / 1s / 1.5s / 3s)
+    // When spacedActive is true, digital silence blanks are already baked into the WAV stream -> 0 stutter, 0 seek!
     if (sceneGap !== 'off') {
+      if (spacedActive) {
+        const idx = findLineAt(t);
+        highlightActive(idx, -1, true);
+        if (ab.length === 2 && spacedCues[ab[1]]) {
+          const abWrapAt = (ab[1] + 1 < spacedCues.length) ? (spacedCues[ab[1] + 1].as - 0.04) : ((au.duration || 9999) - 0.04);
+          if (t >= abWrapAt) {
+            highlightActive(ab[0], -1, true);
+            au.currentTime = Math.max(0, spacedCues[ab[0]].as);
+          }
+        }
+        return;
+      }
       if (now < 0) highlightActive(Math.max(0, findLineAt(t)), -1, false);
       const curLn = lines[now];
       if (curLn && t >= curLn.ae - 0.02) {
@@ -619,9 +778,10 @@
   }
 
   function findLineAt(t) {
+    const srcCues = (spacedActive && spacedCues.length === lines.length) ? spacedCues : lines;
     let k = -1;
-    for (let i = 0; i < lines.length; i++) {
-      if (lines[i].as <= t + 0.08) k = i;
+    for (let i = 0; i < srcCues.length; i++) {
+      if (srcCues[i].as <= t + 0.08) k = i;
       else break;
     }
     return k;
@@ -674,8 +834,14 @@
       setPlayUI(false);
       return;
     }
-    if (sceneGap !== 'off') {
+    if (sceneGap !== 'off' && !spacedActive) {
       scheduleSceneNextGap(Math.max(0, now >= 0 ? now : lines.length - 1));
+      return;
+    }
+    if (spacedActive && ab.length === 2 && spacedCues[ab[0]]) {
+      highlightActive(ab[0], -1, true);
+      au.currentTime = Math.max(0, spacedCues[ab[0]].as);
+      au.play().catch(() => {});
       return;
     }
     if (ab.length === 2) {
@@ -1220,6 +1386,7 @@
           btn.onclick = e => {
             e.stopPropagation();
             if (view === 'hide') card.classList.toggle('reveal');
+            if (spacedActive) clearSpacedTrack(true);
             singleBlockTarget = { lineIdx: k, blockIdx: bi };
             drillSteps = buildDrillSteps(k);
             startDrillStep(0, true);
@@ -1236,7 +1403,11 @@
         if (mode === 'scene') {
           renderDrillBanner(null);
           highlightActive(k, -1, false);
-          playAudioSegment(ln.as, sceneLineEndTarget(k), baseRate);
+          if (wantSpacedScene() && !spacedActive) {
+            ensureSpacedSceneTrack(k, true);
+          } else {
+            playAudioSegment(lineStart(k), sceneLineEndTarget(k), baseRate);
+          }
         } else {
           drillSteps = buildDrillSteps(k);
           startDrillStep(0, true);
@@ -1256,7 +1427,11 @@
       singleBlockTarget = null;
       if (mode === 'scene') {
         highlightActive(ab[0], -1, true);
-        playAudioSegment(lines[ab[0]].as, sceneLineEndTarget(ab[0]), baseRate);
+        if (wantSpacedScene() && !spacedActive) {
+          ensureSpacedSceneTrack(ab[0], true);
+        } else {
+          playAudioSegment(lineStart(ab[0]), sceneLineEndTarget(ab[0]), baseRate);
+        }
       } else {
         drillSteps = buildDrillSteps(ab[0]);
         startDrillStep(0, true);
@@ -1354,10 +1529,16 @@
     if (mode === 'scene') {
       renderDrillBanner(null);
       highlightActive(startLn, -1, false);
-      if (autoPlay && lines[startLn]) {
-        playAudioSegment(lines[startLn].as, sceneLineEndTarget(startLn), baseRate);
+      if (wantSpacedScene()) {
+        ensureSpacedSceneTrack(startLn, autoPlay);
+      } else {
+        if (spacedActive) clearSpacedTrack(true);
+        if (autoPlay && lines[startLn]) {
+          playAudioSegment(lineStart(startLn), sceneLineEndTarget(startLn), baseRate);
+        }
       }
     } else {
+      if (spacedActive) clearSpacedTrack(true);
       drillSteps = buildDrillSteps(startLn);
       stepIdx = 0;
       renderDrillBanner(drillSteps[0]);
@@ -1399,6 +1580,7 @@
     activeTrack = tracks[lang] || { audio: '', audioDuration: 0, lines: [] };
     lines = activeTrack.lines || [];
 
+    clearSpacedTrack(false);
     au.src = activeTrack.audio || '';
     au.playbackRate = au.defaultPlaybackRate = baseRate;
 
@@ -1415,6 +1597,9 @@
       renderDrillBanner(drillSteps[0]);
     } else {
       renderDrillBanner(null);
+      if (wantSpacedScene() && !keepAudioSession) {
+        ensureSpacedSceneTrack(startIdx, false);
+      }
     }
 
     if ('mediaSession' in navigator && scene) {
@@ -1559,9 +1744,11 @@
 
     if (autoStart) {
       if (mode === 'scene' && !singleBlockTarget) {
-        if (sceneGap !== 'off' && !sceneAuto && lines.length) {
+        if (wantSpacedScene() && lines.length) {
+          ensureSpacedSceneTrack(0, true);
+        } else if (sceneGap !== 'off' && !sceneAuto && lines.length) {
           highlightActive(0, -1, false);
-          playAudioSegment(lines[0].as, lines[0].ae, baseRate);
+          playAudioSegment(lineStart(0), lineEnd(0), baseRate);
         } else {
           syncNativeLoop();
           au.playbackRate = au.defaultPlaybackRate = baseRate;
@@ -1717,12 +1904,23 @@
         }
         return;
       }
+      if (wantSpacedScene() && lines.length) {
+        if (!spacedActive) {
+          const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
+          ensureSpacedSceneTrack(curIdx, true);
+          return;
+        }
+        au.playbackRate = au.defaultPlaybackRate = baseRate;
+        au.play().catch(() => {});
+        return;
+      }
       if ((sceneGap !== 'off' || (loopMode === 'one' && ab.length < 2)) && lines.length) {
         const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
         highlightActive(curIdx, -1, true);
-        const curLn = lines[curIdx];
-        const resumeMid = au.currentTime > curLn.as + 0.05 && au.currentTime < curLn.ae - 0.08;
-        playAudioSegment(resumeMid ? au.currentTime : curLn.as, curLn.ae, baseRate);
+        const s0 = lineStart(curIdx);
+        const e0 = lineEnd(curIdx);
+        const resumeMid = au.currentTime > s0 + 0.05 && au.currentTime < e0 - 0.08;
+        playAudioSegment(resumeMid ? au.currentTime : s0, e0, baseRate);
         return;
       }
       au.playbackRate = au.defaultPlaybackRate = baseRate;
@@ -1747,7 +1945,11 @@
     const target = Math.max(0, now <= 0 ? 0 : now - 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, sceneLineEndTarget(target), baseRate);
+      if (wantSpacedScene() && !spacedActive) {
+        ensureSpacedSceneTrack(target, true);
+      } else {
+        playAudioSegment(lineStart(target), sceneLineEndTarget(target), baseRate);
+      }
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -1761,7 +1963,11 @@
     const target = Math.min(lines.length - 1, now + 1);
     if (mode === 'scene') {
       highlightActive(target, -1, true);
-      playAudioSegment(lines[target].as, sceneLineEndTarget(target), baseRate);
+      if (wantSpacedScene() && !spacedActive) {
+        ensureSpacedSceneTrack(target, true);
+      } else {
+        playAudioSegment(lineStart(target), sceneLineEndTarget(target), baseRate);
+      }
     } else {
       drillSteps = buildDrillSteps(target);
       startDrillStep(0, true);
@@ -1774,10 +1980,14 @@
     if ((sceneGap !== 'off' || isSceneGapMode()) && lines.length) {
       const idx = Math.max(0, now);
       highlightActive(idx, -1, true);
-      const endSec = (sceneGap !== 'off' || (loopMode === 'one' && ab.length < 2))
-        ? lines[idx].ae
+      if (wantSpacedScene() && !spacedActive) {
+        ensureSpacedSceneTrack(idx, true);
+        return;
+      }
+      const endSec = (!spacedActive && (sceneGap !== 'off' || (loopMode === 'one' && ab.length < 2)))
+        ? lineEnd(idx)
         : sceneLineEndTarget(idx);
-      playAudioSegment(lines[idx].as, endSec, baseRate);
+      playAudioSegment(lineStart(idx), endSec, baseRate);
       return;
     }
     au.currentTime = Math.max(0, au.currentTime - sec);
@@ -1792,24 +2002,37 @@
     syncSceneSecUI();
   }
   $('loop').onclick = () => {
+    const wasPlaying = !au.paused || !!pauseTimer || inRestGap;
     loopMode = loopMode === 'off' ? 'all' : (loopMode === 'all' ? 'one' : 'off');
     renderLoopBtn();
-    if (mode === 'scene' && pauseTimer && loopMode === 'off') {
-      clearPauseWait();
-      setPlayUI(false);
-    } else if (mode !== 'scene' && !singleBlockTarget && lines.length) {
-      const wasActive = !au.paused || !!pauseTimer;
-      resetDrillForCurrentLine(wasActive);
+    if (mode === 'scene') {
+      if (loopMode === 'one' && spacedActive) {
+        const curIdx = Math.max(0, now);
+        clearSpacedTrack(true);
+        if (wasPlaying && lines[curIdx]) playAudioSegment(lines[curIdx].as, lines[curIdx].ae, baseRate);
+      } else if (wantSpacedScene() && !spacedActive) {
+        ensureSpacedSceneTrack(Math.max(0, now), wasPlaying);
+      } else if (pauseTimer && loopMode === 'off') {
+        clearPauseWait();
+        setPlayUI(false);
+      }
+    } else if (!singleBlockTarget && lines.length) {
+      resetDrillForCurrentLine(wasPlaying);
     }
   };
   renderLoopBtn();
 
   $('rate').value = String(baseRate);
   $('rate').onchange = () => {
+    const wasPlaying = !au.paused || !!pauseTimer || inRestGap;
     baseRate = +$('rate').value || 1;
     put('lb_rate', baseRate);
     au.playbackRate = au.defaultPlaybackRate = baseRate;
-    if (mode !== 'scene') resetDrillForCurrentLine(!au.paused || !!pauseTimer);
+    if (mode === 'scene' && wantSpacedScene()) {
+      ensureSpacedSceneTrack(Math.max(0, now), wasPlaying);
+    } else if (mode !== 'scene') {
+      resetDrillForCurrentLine(wasPlaying);
+    }
   };
 
   $('seek').oninput = () => {
@@ -1826,7 +2049,7 @@
     if (mode === 'scene') {
       au.currentTime = t;
       highlightActive(idx, -1, true);
-      if (sceneGap !== 'off' && lines[idx]) activeStepEnd = lines[idx].ae;
+      if (sceneGap !== 'off' && !spacedActive && lines[idx]) activeStepEnd = lineEnd(idx);
     } else {
       drillSteps = buildDrillSteps(idx);
       startDrillStep(0, true);
@@ -1877,26 +2100,32 @@
   document.querySelectorAll('[data-cg]').forEach(b => b.onclick = () => {
     const nextGap = b.dataset.cg;
     if (sceneGap === nextGap) return;
-    const wasWaiting = !!pauseTimer || inRestGap;
+    const wasPlaying = !au.paused || !!pauseTimer || inRestGap;
+    const curIdx = Math.max(0, now >= 0 ? now : findLineAt(au.currentTime));
+    clearPauseWait();
     sceneGap = nextGap;
     sceneAuto = sceneGap === 'auto';
     if (sceneAuto && contPlay) contPlay = false;
     sceneHeld = false;
-    if (wasWaiting) {
-      clearPauseWait();
-      if (sceneAuto) {
-        au.pause();
-        sceneHeld = true;
-        setPlayUI(false);
-      } else if (lines.length && now >= 0) {
-        const nextIdx = Math.min(lines.length - 1, now + 1);
-        highlightActive(nextIdx, -1, true);
-        playAudioSegment(lines[nextIdx].as, sceneLineEndTarget(nextIdx), baseRate);
-      }
-    }
     applyOpts();
-    if (!au.paused && mode === 'scene' && !singleBlockTarget && now >= 0 && lines[now]) {
-      activeStepEnd = sceneLineEndTarget(now);
+    if (mode === 'scene' && !singleBlockTarget && lines.length) {
+      if (wantSpacedScene()) {
+        ensureSpacedSceneTrack(curIdx, wasPlaying);
+      } else {
+        if (spacedActive) clearSpacedTrack(true);
+        if (sceneAuto) {
+          if (wasPlaying) {
+            highlightActive(curIdx, -1, true);
+            playAudioSegment(lines[curIdx].as, lines[curIdx].ae, baseRate);
+          } else {
+            au.pause();
+            setPlayUI(false);
+          }
+        } else if (wasPlaying && lines[curIdx]) {
+          highlightActive(curIdx, -1, true);
+          playAudioSegment(lines[curIdx].as, sceneLineEndTarget(curIdx), baseRate);
+        }
+      }
     }
   });
 
