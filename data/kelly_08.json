@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/kelly_08_en.mp3",
-      "audioDuration": 183.41,
+      "audioDuration": 158.21,
       "lines": [
         {
           "ep": "#01",
@@ -22,22 +22,22 @@
           "ipa": "/ɪt hæz noʊ sɔɪ, noʊ ˈdɛri, ənd ðɛrz ˈtwɛnti fɔr ɡræmz əv ˈproʊtin pɜr skup/",
           "pr": "잍 해즈 노 소이, 노 데리, 앤 데얼즈 트웨니 폴 그램즈 어브 프로틴 펄 스쿱.",
           "tip": "per scoop은 '한 스쿱당' 뜻! and는 약화돼서 '앤'처럼 가볍게 이어 발음해요.",
-          "as": 0.052,
-          "ae": 4.688,
+          "as": 0.03,
+          "ae": 4.465,
           "blocks": [
             {
-              "as": 0.062,
-              "ae": 1.923,
+              "as": 0.03,
+              "ae": 1.887,
               "en": "It has no soy, no dairy,"
             },
             {
-              "as": 1.999,
-              "ae": 3.871,
+              "as": 1.847,
+              "ae": 3.607,
               "en": "and there's 24g of protein"
             },
             {
-              "as": 3.872,
-              "ae": 4.648,
+              "as": 3.567,
+              "ae": 4.465,
               "en": "per scoop."
             }
           ]
@@ -54,12 +54,12 @@
           "ipa": "/lʊk æt ði ɪnˈɡridiənts/",
           "pr": "루깯 디 인그리디언츠.",
           "tip": "Look at은 '루깯'으로 연음되고 모음 앞 the는 '디'로 발음돼요. ingredient는 복수형으로 써요.",
-          "as": 5.524,
-          "ae": 7.048,
+          "as": 4.735,
+          "ae": 6.035,
           "blocks": [
             {
-              "as": 5.534,
-              "ae": 7.008,
+              "as": 4.735,
+              "ae": 6.035,
               "en": "Look at the ingredients."
             }
           ]
@@ -76,12 +76,12 @@
           "ipa": "/ɪts ˈlɪtərəli wʌn ɪnˈɡridiənt/",
           "pr": "이츠 리터럴리 원 인그리디언트.",
           "tip": "literally는 '말 그대로, 진짜로' 뜻으로 일상 브이로그에서 강조할 때 정말 자주 써요.",
-          "as": 7.9,
-          "ae": 9.763,
+          "as": 6.305,
+          "ae": 7.98,
           "blocks": [
             {
-              "as": 7.91,
-              "ae": 9.723,
+              "as": 6.305,
+              "ae": 7.98,
               "en": "It's literally one ingredient."
             }
           ]
@@ -98,12 +98,12 @@
           "ipa": "/ɪts dʒʌst ˈjɛloʊ pi ˈproʊtin ˈaɪsəˌleɪt/",
           "pr": "이츠 저슽 옐로우 피 프로틴 아이솔레잍.",
           "tip": "just 뒤 t는 다음 자음 앞에서 약해져 '저슽'처럼 들리고 isolate는 '분리물' 뜻이에요.",
-          "as": 10.612,
-          "ae": 13.009,
+          "as": 8.25,
+          "ae": 10.418,
           "blocks": [
             {
-              "as": 10.622,
-              "ae": 12.969,
+              "as": 8.25,
+              "ae": 10.418,
               "en": "It's just yellow pea protein isolate."
             }
           ]
@@ -120,17 +120,17 @@
           "ipa": "/ˈvɛri klin, bʌt ɪt teɪsts laɪk kræp/",
           "pr": "베리 클린, 버릳 테이슽슬라잌 크랲.",
           "tip": "but it은 플랩T로 '버릳'처럼 굴려 발음하고, taste like는 '~맛이 나다'예요.",
-          "as": 13.852,
-          "ae": 16.366,
+          "as": 10.688,
+          "ae": 12.836,
           "blocks": [
             {
-              "as": 13.862,
-              "ae": 14.759,
+              "as": 10.688,
+              "ae": 11.565,
               "en": "Very clean,"
             },
             {
-              "as": 14.836,
-              "ae": 16.326,
+              "as": 11.525,
+              "ae": 12.836,
               "en": "but it tastes like crap."
             }
           ]
@@ -147,17 +147,17 @@
           "ipa": "/ðæts waɪ aɪ mɪks ɪt ɪn wɪð maɪ ˈsmuði/",
           "pr": "댓츠 와이 아이 믹시린 윋 마이 스무디.",
           "tip": "That's why는 '그래서 ~해요' 패턴이고, mix it in은 '믹시린'으로 이어 발음해요.",
-          "as": 17.212,
-          "ae": 19.439,
+          "as": 13.106,
+          "ae": 15.025,
           "blocks": [
             {
-              "as": 17.222,
-              "ae": 18.245,
+              "as": 13.106,
+              "ae": 13.893,
               "en": "That's why I mix it"
             },
             {
-              "as": 18.246,
-              "ae": 19.399,
+              "as": 13.853,
+              "ae": 15.025,
               "en": "in with my smoothie."
             }
           ]
@@ -174,22 +174,22 @@
           "ipa": "/aɪ teɪk wʌn skup ənd pʊt ɪt ɪn ðə ˈblɛndər/",
           "pr": "아이 테잌 원 스쿱 앤 푸리린 더 블렌더.",
           "tip": "put it in은 플랩T 연음이 두 번 겹쳐 '푸리린'처럼 아주 매끄럽게 이어져요.",
-          "as": 20.284,
-          "ae": 22.681,
+          "as": 15.295,
+          "ae": 17.55,
           "blocks": [
             {
-              "as": 20.294,
-              "ae": 21.382,
+              "as": 15.295,
+              "ae": 16.422,
               "en": "I take one scoop"
             },
             {
-              "as": 21.383,
-              "ae": 21.798,
+              "as": 16.382,
+              "ae": 16.632,
               "en": "and put it"
             },
             {
-              "as": 21.8,
-              "ae": 22.641,
+              "as": 16.592,
+              "ae": 17.55,
               "en": "in the blender."
             }
           ]
@@ -206,17 +206,17 @@
           "ipa": "/ðɛn aɪ du wʌn ˈteɪbəlˌspun əv flæks sidz/",
           "pr": "덴 아이 두 원 테이블스푼 어브 플랙스 시즈.",
           "tip": "재료 넣을 때 add 대신 가볍게 I do ~라고도 많이 말해요. of는 '어브/어'로 약화돼요.",
-          "as": 23.524,
-          "ae": 26.155,
+          "as": 17.82,
+          "ae": 20.283,
           "blocks": [
             {
-              "as": 23.534,
-              "ae": 24.934,
+              "as": 17.82,
+              "ae": 19.107,
               "en": "Then I do one tablespoon"
             },
             {
-              "as": 24.935,
-              "ae": 26.115,
+              "as": 19.067,
+              "ae": 20.283,
               "en": "of flax seeds."
             }
           ]
@@ -233,17 +233,17 @@
           "ipa": "/ðiz ɑr ˈvɛri ˈhɛlθi, ɪˈspɛʃəli fɔr ˈwɪmənz ˈhɔrmoʊnz/",
           "pr": "디즈 알 베리 헬씨, 이스페셜리 폴 위민즈 홀몬즈.",
           "tip": "women's는 '우먼즈'가 아니라 '위민즈'로 발음하는 점 꼭 주의하세요!",
-          "as": 27.004,
-          "ae": 30.312,
+          "as": 20.553,
+          "ae": 23.743,
           "blocks": [
             {
-              "as": 27.014,
-              "ae": 28.263,
+              "as": 20.553,
+              "ae": 21.9,
               "en": "These are very healthy,"
             },
             {
-              "as": 28.365,
-              "ae": 30.272,
+              "as": 21.86,
+              "ae": 23.743,
               "en": "especially for women's hormones."
             }
           ]
@@ -260,12 +260,12 @@
           "ipa": "/ænd wʌn skup əv ˈtʃiə sidz/",
           "pr": "앤 원 스쿱 어브 치아 시즈.",
           "tip": "And가 앞뒤 낱말을 이어줄 때는 끝의 d가 탈락해 가볍게 '앤'처럼 발음돼요.",
-          "as": 31.156,
-          "ae": 33.136,
+          "as": 24.013,
+          "ae": 25.615,
           "blocks": [
             {
-              "as": 31.166,
-              "ae": 33.096,
+              "as": 24.013,
+              "ae": 25.615,
               "en": "And one scoop of chia seeds."
             }
           ]
@@ -282,17 +282,17 @@
           "ipa": "/ðiz ɑr ə ɡreɪt sɔrs əv ˈfaɪbər/",
           "pr": "디즈 알 어 그레잍 솔스 어브 파이버.",
           "tip": "a great source of ~는 '~의 훌륭한 공급원이다' 뜻으로 영양 설명에 꼭 쓰여요.",
-          "as": 33.988,
-          "ae": 35.916,
+          "as": 25.885,
+          "ae": 27.526,
           "blocks": [
             {
-              "as": 33.998,
-              "ae": 35.138,
+              "as": 25.885,
+              "ae": 27.022,
               "en": "These are a great source"
             },
             {
-              "as": 35.139,
-              "ae": 35.876,
+              "as": 26.982,
+              "ae": 27.526,
               "en": "of fiber."
             }
           ]
@@ -309,32 +309,32 @@
           "ipa": "/aɪ laɪk tə juz ˈɑmənd mɪlk bɪˈkɔz ɪts ə ˈlɪtəl bɪt ˈloʊər ˈkæləri ənd ˈloʊər fæt ðæn sʌm ˈʌðər nɑn ˈdɛri mɪlk/",
           "pr": "아이 라잌 투 유즈 아먼드 밀크 비커즈 이츠 어 리를빝 로월 칼로리 앤 로월 팻 댄 썸 아더 난데리 밀크.",
           "tip": "almond는 l이 묵음이라 '아먼드'로 발음하고, little bit은 '리를빝'으로 이어져요.",
-          "as": 36.748,
-          "ae": 42.712,
+          "as": 27.796,
+          "ae": 34.235,
           "blocks": [
             {
-              "as": 36.758,
-              "ae": 37.911,
+              "as": 27.796,
+              "ae": 29.173,
               "en": "I like to use almond"
             },
             {
-              "as": 37.912,
-              "ae": 39.148,
+              "as": 29.133,
+              "ae": 30.443,
               "en": "milk because it's a little"
             },
             {
-              "as": 39.149,
-              "ae": 40.202,
+              "as": 30.403,
+              "ae": 31.563,
               "en": "bit lower calorie"
             },
             {
-              "as": 40.204,
-              "ae": 41.049,
+              "as": 31.523,
+              "ae": 32.513,
               "en": "and lower fat"
             },
             {
-              "as": 41.05,
-              "ae": 42.672,
+              "as": 32.473,
+              "ae": 34.235,
               "en": "than some other non-dairy milk."
             }
           ]
@@ -351,12 +351,12 @@
           "ipa": "/aɪ dʒʌst ˈaɪbɔl ɪt/",
           "pr": "아이 저슽 아이볼맅.",
           "tip": "eyeball it은 계량하지 않고 '눈대중으로 맞추다'라는 아주 유용한 원어민 동사예요.",
-          "as": 43.564,
-          "ae": 44.841,
+          "as": 34.505,
+          "ae": 35.677,
           "blocks": [
             {
-              "as": 43.574,
-              "ae": 44.801,
+              "as": 34.505,
+              "ae": 35.677,
               "en": "I just eyeball it."
             }
           ]
@@ -373,17 +373,17 @@
           "ipa": "/ˈaɪbɔl ɪt minz aɪ doʊnt ˈmɛʒər ɪt aʊt/",
           "pr": "아이볼맅 민즈 아이 돈 메절리라웉.",
           "tip": "measure it out은 '정확히 계량하다' 뜻이고, 연음되면 '메절리라웉'처럼 들려요.",
-          "as": 45.676,
-          "ae": 47.773,
+          "as": 35.947,
+          "ae": 38.154,
           "blocks": [
             {
-              "as": 45.686,
-              "ae": 47.138,
+              "as": 35.947,
+              "ae": 37.384,
               "en": "\"Eyeball it\" means I don't measure"
             },
             {
-              "as": 47.14,
-              "ae": 47.733,
+              "as": 37.344,
+              "ae": 38.154,
               "en": "it out."
             }
           ]
@@ -400,22 +400,22 @@
           "ipa": "/aɪ dʒʌst lʊk æt ɪt ənd ɡɛs haʊ mʌtʃ aɪ nid/",
           "pr": "아이 저슽 루캐릳 앤 게스 하우 머차이 니드.",
           "tip": "look at it은 플랩T가 이어져 '루캐릳'처럼 되고, guess how는 '어림짐작하다'예요.",
-          "as": 48.604,
-          "ae": 50.962,
+          "as": 38.424,
+          "ae": 40.908,
           "blocks": [
             {
-              "as": 48.614,
-              "ae": 49.298,
+              "as": 38.424,
+              "ae": 39.321,
               "en": "I just look"
             },
             {
-              "as": 49.299,
-              "ae": 50.118,
+              "as": 39.281,
+              "ae": 39.911,
               "en": "at it and guess how"
             },
             {
-              "as": 50.12,
-              "ae": 50.922,
+              "as": 39.871,
+              "ae": 40.908,
               "en": "much I need."
             }
           ]
@@ -432,22 +432,22 @@
           "ipa": "/aɪ pʊt ðə tɑp ɑn maɪ ˈblɛndər ənd plʌɡ ɪt ɪn/",
           "pr": "아이 풑 더 탑 온 마이 블렌더 앤 플러기린.",
           "tip": "plug it in은 '코드를 꽂다' 뜻의 구동사로 연음돼서 '플러기린'처럼 매끈하게 발음해요.",
-          "as": 51.796,
-          "ae": 54.31,
+          "as": 41.178,
+          "ae": 43.468,
           "blocks": [
             {
-              "as": 51.806,
-              "ae": 52.542,
+              "as": 41.178,
+              "ae": 41.835,
               "en": "I put the top"
             },
             {
-              "as": 52.543,
-              "ae": 53.336,
+              "as": 41.795,
+              "ae": 42.655,
               "en": "on my blender"
             },
             {
-              "as": 53.338,
-              "ae": 54.27,
+              "as": 42.615,
+              "ae": 43.468,
               "en": "and plug it in."
             }
           ]
@@ -464,17 +464,17 @@
           "ipa": "/aɪ hɪt ðə swɪtʃ tə tɜrn ɪt ɑn/",
           "pr": "아이 힡 더 스위치 투 터니론.",
           "tip": "hit the switch는 '스위치를 누르다', turn it on은 '터니론'으로 자연스레 연음돼요.",
-          "as": 55.156,
-          "ae": 56.967,
+          "as": 43.738,
+          "ae": 45.355,
           "blocks": [
             {
-              "as": 55.166,
-              "ae": 56.006,
+              "as": 43.738,
+              "ae": 44.535,
               "en": "I hit the switch"
             },
             {
-              "as": 56.008,
-              "ae": 56.927,
+              "as": 44.495,
+              "ae": 45.355,
               "en": "to turn it on."
             }
           ]
@@ -491,22 +491,22 @@
           "ipa": "/ænd aɪ ˈjuʒuəli laɪk tə blɛnd ɪt æt ə ˈvɛri haɪ spid/",
           "pr": "앤 아이 유주얼리 라잌 투 블렌디래러 베리 하이 스피드.",
           "tip": "blend it at a는 플랩T가 연달아 '블렌디래러'처럼 들리고 at ~ speed로 속도를 말해요.",
-          "as": 57.796,
-          "ae": 60.766,
+          "as": 45.624,
+          "ae": 48.514,
           "blocks": [
             {
-              "as": 57.806,
-              "ae": 58.594,
+              "as": 45.624,
+              "ae": 46.541,
               "en": "And I usually"
             },
             {
-              "as": 58.595,
-              "ae": 59.401,
+              "as": 46.501,
+              "ae": 47.191,
               "en": "like to blend it"
             },
             {
-              "as": 59.403,
-              "ae": 60.726,
+              "as": 47.151,
+              "ae": 48.514,
               "en": "at a very high speed."
             }
           ]
@@ -523,22 +523,22 @@
           "ipa": "/bʌt bɪˈwɛr, ðɪs ˈblɛndər ɪz ˈvɛri strɔŋ, bʌt ɪts ɪnˈkrɛdəbli laʊd/",
           "pr": "벋 비웨어, 디스 블렌더 이즈 베리 스트롱, 버맃츠 인크레더블리 라우드.",
           "tip": "beware는 '조심하세요'라는 경고 표현이고, incredibly는 '엄청나게'라는 강조 부사예요.",
-          "as": 61.612,
-          "ae": 65.871,
+          "as": 48.784,
+          "ae": 52.605,
           "blocks": [
             {
-              "as": 61.622,
-              "ae": 62.454,
+              "as": 48.784,
+              "ae": 49.701,
               "en": "But beware,"
             },
             {
-              "as": 62.505,
-              "ae": 64.212,
+              "as": 49.661,
+              "ae": 51.201,
               "en": "this blender is very strong,"
             },
             {
-              "as": 64.314,
-              "ae": 65.831,
+              "as": 51.161,
+              "ae": 52.605,
               "en": "but it's incredibly loud."
             }
           ]
@@ -555,22 +555,22 @@
           "ipa": "/aɪ θɪŋk maɪ ˈneɪbərz ˈprɑbəbli heɪt mi wɛn aɪ meɪk maɪ ˈsmuði/",
           "pr": "아이 띵크 마이 네이버즈 프라버블리 헤잍 미 웬 아이 메잌 마이 스무디.",
           "tip": "probably는 빠르게 말하면 '프라블리'처럼 줄어들고, hate me는 t가 약해져 '헤잍미'가 돼요.",
-          "as": 66.7,
-          "ae": 70.008,
+          "as": 52.875,
+          "ae": 56.409,
           "blocks": [
             {
-              "as": 66.71,
-              "ae": 68.24,
+              "as": 52.875,
+              "ae": 54.652,
               "en": "I think my neighbors probably"
             },
             {
-              "as": 68.242,
-              "ae": 69.139,
+              "as": 54.612,
+              "ae": 55.602,
               "en": "hate me when I make"
             },
             {
-              "as": 69.14,
-              "ae": 69.968,
+              "as": 55.562,
+              "ae": 56.409,
               "en": "my smoothie."
             }
           ]
@@ -587,12 +587,12 @@
           "ipa": "/aɪ fərˈɡɑːt wʌn ɪnˈɡriːdiənt/",
           "pr": "아이 퍼갓 원 인그리디언트",
           "tip": "ingredient는 '재료'라는 뜻이며, forgot의 끝 t는 약하게 묵음처럼 처리돼요.",
-          "as": 70.852,
-          "ae": 72.519,
+          "as": 56.679,
+          "ae": 58.285,
           "blocks": [
             {
-              "as": 70.862,
-              "ae": 72.479,
+              "as": 56.679,
+              "ae": 58.285,
               "en": "I forgot one ingredient."
             }
           ]
@@ -609,17 +609,17 @@
           "ipa": "/aɪ ˈjuːʒuəli laɪk tə æd ɪn sʌm ˈsɪnəmən ˈpaʊdər/",
           "pr": "아이 유주얼리 라익 터 애딘 섬 시너먼 파우더",
           "tip": "add in은 '넣다/추가하다'라는 뜻이고, add와 in이 이어져 '애딘'으로 연음돼요.",
-          "as": 73.372,
-          "ae": 76.042,
+          "as": 58.555,
+          "ae": 60.978,
           "blocks": [
             {
-              "as": 73.382,
-              "ae": 74.261,
+              "as": 58.555,
+              "ae": 59.342,
               "en": "I usually like"
             },
             {
-              "as": 74.263,
-              "ae": 76.002,
+              "as": 59.302,
+              "ae": 60.978,
               "en": "to add in some cinnamon powder."
             }
           ]
@@ -636,12 +636,12 @@
           "ipa": "/ɪts ˈprɪti ˈɛmpti raɪt naʊ/",
           "pr": "이츠 프리리 엠티 라잇 나우",
           "tip": "pretty는 여기서 '예쁜'이 아니라 '꽤, 상당히'라는 강조 부사로 쓰였어요.",
-          "as": 76.876,
-          "ae": 78.531,
+          "as": 61.248,
+          "ae": 62.839,
           "blocks": [
             {
-              "as": 76.886,
-              "ae": 78.49,
+              "as": 61.248,
+              "ae": 62.839,
               "en": "It's pretty empty right now."
             }
           ]
@@ -658,32 +658,32 @@
           "ipa": "/ˈjuːʒuəli aɪ dʒʌst ˈsprɪŋkəl ə ˈlɪtəl bɪt ɪn ðɛr bʌt sɪns ɪts ˈɔːlmoʊst ɡɔːn aɪm ˈɡoʊɪŋ tə dʌmp ɪt ɔːl/",
           "pr": "유주얼리 아이 저스트 스프링컬 어 리를 비린 데어, 벗 신스 이츠 올모스트 곤 암 거너 덤피롤",
           "tip": "going to는 '거너', dump it all은 '덤피롤'처럼 부드럽게 연음해 보세요.",
-          "as": 79.372,
-          "ae": 85.05,
+          "as": 63.109,
+          "ae": 68.539,
           "blocks": [
             {
-              "as": 79.382,
-              "ae": 80.149,
+              "as": 63.109,
+              "ae": 63.886,
               "en": "Usually,"
             },
             {
-              "as": 80.199,
-              "ae": 81.342,
+              "as": 63.846,
+              "ae": 64.946,
               "en": "I just sprinkle a little"
             },
             {
-              "as": 81.343,
-              "ae": 82.037,
+              "as": 64.906,
+              "ae": 65.746,
               "en": "bit in there,"
             },
             {
-              "as": 82.139,
-              "ae": 83.587,
+              "as": 65.706,
+              "ae": 67.246,
               "en": "but since it's almost gone,"
             },
             {
-              "as": 83.728,
-              "ae": 85.01,
+              "as": 67.206,
+              "ae": 68.539,
               "en": "I'm going to dump it all."
             }
           ]
@@ -700,27 +700,27 @@
           "ipa": "/aɪ ɡræb ə ɡlæs aʊt ænd juːz ə ˈrʌbər ˈspætʃələ tə pʊt ðə ˈsmuːði ɪn ðə ɡlæs/",
           "pr": "아이 그래버 글래사웃 앤 유저 러버 스패출러 터 풋 더 스무디 인 더 글래스",
           "tip": "grab out은 '꺼내다', rubber spatula는 요리할 때 쓰는 '실리콘 주걱'이에요.",
-          "as": 85.9,
-          "ae": 90.276,
+          "as": 68.809,
+          "ae": 73.203,
           "blocks": [
             {
-              "as": 85.91,
-              "ae": 87.18,
+              "as": 68.809,
+              "ae": 70.026,
               "en": "I grab a glass out"
             },
             {
-              "as": 87.181,
-              "ae": 88.508,
+              "as": 69.986,
+              "ae": 71.346,
               "en": "and use a rubber spatula"
             },
             {
-              "as": 88.509,
-              "ae": 89.315,
+              "as": 71.306,
+              "ae": 72.176,
               "en": "to put the smoothie"
             },
             {
-              "as": 89.317,
-              "ae": 90.236,
+              "as": 72.136,
+              "ae": 73.203,
               "en": "in the glass."
             }
           ]
@@ -737,12 +737,12 @@
           "ipa": "/uː ɪts ˈprɪti θɪk/",
           "pr": "우, 이츠 프리리 씩",
           "tip": "음식이나 음료에 쓰는 thick은 '되직하다, 걸쭉하다'라는 뜻으로 아주 많이 써요.",
-          "as": 91.108,
-          "ae": 92.84,
+          "as": 73.473,
+          "ae": 74.774,
           "blocks": [
             {
-              "as": 91.118,
-              "ae": 92.8,
+              "as": 73.473,
+              "ae": 74.774,
               "en": "Ooh, it's pretty thick."
             }
           ]
@@ -759,12 +759,12 @@
           "ipa": "/dʒʌst haʊ aɪ laɪk ɪt/",
           "pr": "저스트 하우 아이 라이킷",
           "tip": "Just how I like it은 '딱 내가 좋아하는 스타일이야'라는 원어민 단골 표현이에요.",
-          "as": 93.676,
-          "ae": 95.018,
+          "as": 75.044,
+          "ae": 76.307,
           "blocks": [
             {
-              "as": 93.686,
-              "ae": 94.978,
+              "as": 75.044,
+              "ae": 76.307,
               "en": "Just how I like it."
             }
           ]
@@ -781,22 +781,22 @@
           "ipa": "/aɪ niːd tu iːt ɪt wɪð ə spuːn bɪˈkɔːz ɪts soʊ θɪk ænd ˈkriːmi/",
           "pr": "아이 니드 투 이릿 위더 스푼 비커즈 이츠 소 씩 앤 크리미",
           "tip": "eat it with a spoon은 '이릿 위더 스푼'처럼 t와 th가 부드럽게 이어져요.",
-          "as": 95.86,
-          "ae": 99.103,
+          "as": 76.577,
+          "ae": 79.842,
           "blocks": [
             {
-              "as": 95.87,
-              "ae": 96.58,
+              "as": 76.577,
+              "ae": 77.424,
               "en": "I need to eat it"
             },
             {
-              "as": 96.581,
-              "ae": 97.296,
+              "as": 77.384,
+              "ae": 78.144,
               "en": "with a spoon"
             },
             {
-              "as": 97.297,
-              "ae": 99.063,
+              "as": 78.104,
+              "ae": 79.842,
               "en": "because it's so thick and creamy."
             }
           ]
@@ -813,12 +813,12 @@
           "ipa": "/ðɪs wʌn ɪz ˈpɜːrfɪkt/",
           "pr": "디스 원 이즈 퍼펙트",
           "tip": "one은 앞의 스무디를 가리키는 대명사로, This one is~는 물건 칭찬에 만능이에요.",
-          "as": 99.94,
-          "ae": 101.399,
+          "as": 80.112,
+          "ae": 81.427,
           "blocks": [
             {
-              "as": 99.95,
-              "ae": 101.359,
+              "as": 80.112,
+              "ae": 81.427,
               "en": "This one is perfect."
             }
           ]
@@ -835,17 +835,17 @@
           "ipa": "/ɪts nɑːt tuː swiːt bʌt ɪts stɪl dɪˈlɪʃəs/",
           "pr": "이츠 낫 투 스윗, 벗 이츠 스틸 딜리셔스",
           "tip": "not too ~는 '너무 ~하지 않다'라는 뜻이고, still은 '그래도 여전히'라는 뉘앙스예요.",
-          "as": 102.244,
-          "ae": 104.992,
+          "as": 81.697,
+          "ae": 84.077,
           "blocks": [
             {
-              "as": 102.254,
-              "ae": 103.399,
+              "as": 81.697,
+              "ae": 82.844,
               "en": "It's not too sweet,"
             },
             {
-              "as": 103.501,
-              "ae": 104.952,
+              "as": 82.804,
+              "ae": 84.077,
               "en": "but it's still delicious."
             }
           ]
@@ -862,22 +862,22 @@
           "ipa": "/ænd ˈiːvən ðoʊ ɪt ˈdʌzənt lʊk laɪk ə lɑːt ɪts ˈvɛri ˈfɪlɪŋ/",
           "pr": "앤 이븐 도우 잇 더즌 룩 라이커 랏, 이츠 베리 필링",
           "tip": "filling은 음식이 '배부르다, 든든하다'라는 뜻으로 식단 브이로그 필수 단어예요.",
-          "as": 105.844,
-          "ae": 109.243,
+          "as": 84.347,
+          "ae": 87.414,
           "blocks": [
             {
-              "as": 105.854,
-              "ae": 106.981,
+              "as": 84.347,
+              "ae": 85.534,
               "en": "And even though it doesn't"
             },
             {
-              "as": 106.982,
-              "ae": 107.91,
+              "as": 85.494,
+              "ae": 86.344,
               "en": "look like a lot,"
             },
             {
-              "as": 108.065,
-              "ae": 109.203,
+              "as": 86.304,
+              "ae": 87.414,
               "en": "it's very filling."
             }
           ]
@@ -894,22 +894,22 @@
           "ipa": "/lɛts hɛd tə ðə ˈlɪvɪŋ ruːm soʊ aɪ kæn ɪnˈdʒɔɪ maɪ ˈbrɛkfəst/",
           "pr": "레츠 헤드 투 더 리빙 룸 소우 아이 캔 인조이 마이 브렉퍼스트",
           "tip": "head to는 go to보다 자연스럽게 '~로 향하다/이동하다'라는 뜻으로 자주 써요.",
-          "as": 110.092,
-          "ae": 113.296,
+          "as": 87.684,
+          "ae": 90.999,
           "blocks": [
             {
-              "as": 110.102,
-              "ae": 111.203,
+              "as": 87.684,
+              "ae": 88.981,
               "en": "Let's head to the living"
             },
             {
-              "as": 111.204,
-              "ae": 112.244,
+              "as": 88.941,
+              "ae": 89.911,
               "en": "room so I can enjoy"
             },
             {
-              "as": 112.246,
-              "ae": 113.256,
+              "as": 89.871,
+              "ae": 90.999,
               "en": "my breakfast."
             }
           ]
@@ -926,37 +926,37 @@
           "ipa": "/aɪm ə hjuːdʒ ˈbʊkwɜːrm ænd aɪ ˈjuːʒuəli stɑːrt maɪ deɪ ænd ɛnd maɪ deɪ baɪ ˈriːdɪŋ ænd aɪ lʌv tə ɡɛt ə ˈkʌpəl əv ˈpeɪdʒɪz ɪn waɪl aɪ ɪnˈdʒɔɪ maɪ ˈbrɛkfəst/",
           "pr": "아머 휴지 북웜 앤 아이 유주얼리 스타트 마이 데이 앤 엔 마이 데이 바이 리딩 앤 아이 러브 터 게러 커플 어브 페이지진 와일 아이 인조이 마이 브렉퍼스트",
           "tip": "bookworm은 '책벌레', get ~ in은 바쁜 중에 '~을 틈틈이 해내다'라는 뜻이에요.",
-          "as": 114.148,
-          "ae": 121.753,
+          "as": 91.269,
+          "ae": 100.011,
           "blocks": [
             {
-              "as": 114.158,
-              "ae": 115.298,
+              "as": 91.269,
+              "ae": 92.626,
               "en": "I'm a huge bookworm"
             },
             {
-              "as": 115.299,
-              "ae": 116.756,
+              "as": 92.586,
+              "ae": 94.376,
               "en": "and I usually start my day"
             },
             {
-              "as": 116.757,
-              "ae": 118.253,
+              "as": 94.336,
+              "ae": 96.136,
               "en": "and end my day by reading"
             },
             {
-              "as": 118.255,
-              "ae": 118.761,
+              "as": 96.096,
+              "ae": 96.736,
               "en": "and I love"
             },
             {
-              "as": 118.763,
-              "ae": 119.985,
+              "as": 96.696,
+              "ae": 98.086,
               "en": "to get a couple of pages"
             },
             {
-              "as": 119.987,
-              "ae": 121.713,
+              "as": 98.046,
+              "ae": 100.011,
               "en": "in while I enjoy my breakfast."
             }
           ]
@@ -973,27 +973,27 @@
           "ipa": "/ˈjuːʒuəli aɪ riːd ˈfɪkʃən bʊks bʌt ˈdʊrɪŋ ˈsɛvənti faɪv hɑːrd juː hæv tə riːd æt liːst tɛn ˈpeɪdʒɪz əv nɑːn ˈfɪkʃən ˈɛvri ˈsɪŋɡəl deɪ/",
           "pr": "유주얼리 아이 리드 픽션 북스, 벗 듀링 세븐티 파이브 하드 유 해프터 리댓 리스트 텐 페이지저브 논픽션 에브리 싱글 데이",
           "tip": "have to는 '해프터'로 줄여 발음하고, at least는 '적어도, 최소한'이라는 뜻이에요.",
-          "as": 122.596,
-          "ae": 130.149,
+          "as": 100.281,
+          "ae": 107.974,
           "blocks": [
             {
-              "as": 122.606,
-              "ae": 124.584,
+              "as": 100.281,
+              "ae": 102.488,
               "en": "Usually I read fiction books,"
             },
             {
-              "as": 124.634,
-              "ae": 126.858,
+              "as": 102.448,
+              "ae": 104.568,
               "en": "but during 75 Hard you have to read"
             },
             {
-              "as": 126.859,
-              "ae": 128.98,
+              "as": 104.528,
+              "ae": 106.928,
               "en": "at least 10 pages of non-fiction"
             },
             {
-              "as": 128.981,
-              "ae": 130.109,
+              "as": 106.888,
+              "ae": 107.974,
               "en": "every single day."
             }
           ]
@@ -1010,27 +1010,27 @@
           "ipa": "/soʊ ðæt pɑːrt əv ɪt hæz bɪn ə ˈlɪtəl bɪt ˈtʃælɪndʒɪŋ fɔːr miː bʌt ɪts ˈɔːlsoʊ kuːl tə ɡɛt aʊt əv maɪ ˈkʌmfərt zoʊn/",
           "pr": "소우, 댓 파러빗 해즈 빈 어 리를 빗 챌린징 포 미, 벗 이츠 올소 쿨 터 게라우러브 마이 컴퍼트 존",
           "tip": "get out of one's comfort zone은 '익숙한 안전지대에서 벗어나다'라는 관용구예요.",
-          "as": 130.996,
-          "ae": 137.156,
+          "as": 108.244,
+          "ae": 114.286,
           "blocks": [
             {
-              "as": 131.006,
-              "ae": 132.979,
+              "as": 108.244,
+              "ae": 110.271,
               "en": "So, that part of it has been a little"
             },
             {
-              "as": 132.98,
-              "ae": 134.234,
+              "as": 110.231,
+              "ae": 111.661,
               "en": "bit challenging for me,"
             },
             {
-              "as": 134.401,
-              "ae": 135.453,
+              "as": 111.621,
+              "ae": 112.761,
               "en": "but it's also cool"
             },
             {
-              "as": 135.454,
-              "ae": 137.116,
+              "as": 112.721,
+              "ae": 114.286,
               "en": "to get out of my comfort zone."
             }
           ]
@@ -1047,27 +1047,27 @@
           "ipa": "/aɪ juːz ə ˈriːdɪŋ æp kɔːld ˈɡʊdriːdz tə træk ɔːl əv ðə bʊks ðæt aɪ riːd/",
           "pr": "아이 유저 리딩 앱 콜드 굿리즈 터 트랙 올 어브 더 북스 댓 아이 리드",
           "tip": "called ~는 '~라고 불리는', track은 '기록하다/추적하다'라는 뜻으로 앱 설명에 좋아요.",
-          "as": 138.004,
-          "ae": 141.872,
+          "as": 114.556,
+          "ae": 118.532,
           "blocks": [
             {
-              "as": 138.014,
-              "ae": 139.024,
+              "as": 114.556,
+              "ae": 115.563,
               "en": "I use a reading app"
             },
             {
-              "as": 139.025,
-              "ae": 140.547,
+              "as": 115.523,
+              "ae": 117.213,
               "en": "called Goodreads to track all"
             },
             {
-              "as": 140.548,
-              "ae": 141.055,
+              "as": 117.173,
+              "ae": 117.753,
               "en": "of the books"
             },
             {
-              "as": 141.056,
-              "ae": 141.832,
+              "as": 117.713,
+              "ae": 118.532,
               "en": "that I read."
             }
           ]
@@ -1084,22 +1084,22 @@
           "ipa": "/aɪl ʃɛr wʌt nɑːn ˈfɪkʃən bʊks aɪv rɛd soʊ fɑːr θruːˈaʊt ðɪs ˈtʃælɪndʒ/",
           "pr": "아일 셰어 왓 논픽션 북스 아이브 레드 소우 파 쓰루아웃 디스 챌린지",
           "tip": "so far는 '지금까지'라는 뜻이고, 여기서 read는 과거분사로 '레드'라고 발음해요.",
-          "as": 142.708,
-          "ae": 146.745,
+          "as": 118.802,
+          "ae": 122.809,
           "blocks": [
             {
-              "as": 142.718,
-              "ae": 144.431,
+              "as": 118.802,
+              "ae": 120.529,
               "en": "I'll share what non-fiction books"
             },
             {
-              "as": 144.432,
-              "ae": 145.746,
+              "as": 120.489,
+              "ae": 121.749,
               "en": "I've read so far throughout"
             },
             {
-              "as": 145.747,
-              "ae": 146.705,
+              "as": 121.709,
+              "ae": 122.809,
               "en": "this challenge."
             }
           ]
@@ -1116,37 +1116,37 @@
           "ipa": "/aɪ rɛd ðə koʊld stɑːrt ˈprɑːbləm nɑːnˈvaɪələnt kəˌmjuːnɪˈkeɪʃən hʊd ˈfɛmɪnɪzəm ˈɔːlweɪz ˈrʌnɪŋ ænd maɪ ˈfeɪvərɪt bʊk ðæt aɪv rɛd soʊ fɑːr θruːˈaʊt ðɪs ˈtʃælɪndʒ ɪz kɔːld ˈkwaɪət baɪ ˈsuːzən keɪn/",
           "pr": "아이 레드 더 콜드 스타트 프라블럼, 논바이올런트 커뮤니케이션, 후드 페미니즘, 올웨이즈 러닝, 앤 마이 페이버릿 북 댓 아이브 레드 소우 파 쓰루아웃 디스 챌린지 이즈 콜드 콰이엇 바이 수전 케인",
           "tip": "책 제목과 저자를 말할 땐 '<책 제목> by <저자>' 패턴을 쓰면 아주 깔끔해요.",
-          "as": 147.58,
-          "ae": 158.531,
+          "as": 123.079,
+          "ae": 135.418,
           "blocks": [
             {
-              "as": 147.59,
-              "ae": 149.308,
+              "as": 123.079,
+              "ae": 125.117,
               "en": "I read The Cold Start Problem,"
             },
             {
-              "as": 149.397,
-              "ae": 153.11,
+              "as": 125.076,
+              "ae": 129.337,
               "en": "Nonviolent Communication, Hood Feminism, Always Running,"
             },
             {
-              "as": 153.29,
-              "ae": 154.277,
+              "as": 129.297,
+              "ae": 130.686,
               "en": "and my favorite book"
             },
             {
-              "as": 154.278,
-              "ae": 154.81,
+              "as": 130.647,
+              "ae": 131.327,
               "en": "that I've read"
             },
             {
-              "as": 154.812,
-              "ae": 156.503,
+              "as": 131.287,
+              "ae": 133.096,
               "en": "so far throughout this challenge"
             },
             {
-              "as": 156.504,
-              "ae": 158.491,
+              "as": 133.056,
+              "ae": 135.418,
               "en": "is called Quiet by Susan Cain."
             }
           ]
@@ -1163,37 +1163,37 @@
           "ipa": "/aɪ faʊnd ðɪs bʊk tə bi ˈvɛri ˈɪntrəstɪŋ ænd aɪ kʊd ˈrɪli rɪˈleɪt tu ɪt bɪˈkɔːz ɪts əˈbaʊt ðə ˈpaʊər əv ˈɪntrəvɜːrts ænd aɪ maɪˈsɛlf æm æn ˈɪntrəvɜːrt/",
           "pr": "아이 파운드 디스 북 터 비 베리 인트레스팅 앤 아이 쿧 릴리 릴레잇 투 잇 비커즈 이츠 어바웃 더 파월 어브 인트로버츠 앤 아이 마이셀프 앰 언 인트로버트",
           "tip": "relate to ~는 '~에 공감하다'라는 뜻이고, I myself는 '나 자신도'라며 강조해요.",
-          "as": 159.364,
-          "ae": 166.669,
+          "as": 135.688,
+          "ae": 144.221,
           "blocks": [
             {
-              "as": 159.374,
-              "ae": 160.266,
+              "as": 135.688,
+              "ae": 136.895,
               "en": "I found this book"
             },
             {
-              "as": 160.268,
-              "ae": 161.555,
+              "as": 136.855,
+              "ae": 138.235,
               "en": "to be very interesting"
             },
             {
-              "as": 161.557,
-              "ae": 162.61,
+              "as": 138.195,
+              "ae": 139.475,
               "en": "and I could really relate"
             },
             {
-              "as": 162.611,
-              "ae": 163.469,
+              "as": 139.435,
+              "ae": 140.575,
               "en": "to it because it's"
             },
             {
-              "as": 163.471,
-              "ae": 164.837,
+              "as": 140.535,
+              "ae": 142.095,
               "en": "about the power of introverts"
             },
             {
-              "as": 164.838,
-              "ae": 166.629,
+              "as": 142.055,
+              "ae": 144.221,
               "en": "and I myself am an introvert."
             }
           ]
@@ -1210,42 +1210,42 @@
           "ipa": "/aɪm aɪ ɛn ɛf piː ɪn ðɪs bʊk ði ˈɔːθər tɔːks əˈbaʊt haʊ ˈaʊər səˈsaɪəti tɛndz tə ˈvæljuː ˈɛkstrəvɜːrts bʌt ˈɪntrəvɜːrts ɑːr ˈvɛri ˈpaʊərfəl ɪn ðɛr oʊn weɪ/",
           "pr": "아임 아이엔에프피. 인 디스 북, 디 오써 톡스 어바웃 하우 아워 서사이어티 텐즈 터 밸류 엑스트로버츠, 벗 인트로버츠 아 베리 파월풀 인 데얼 오운 웨이",
           "tip": "in one's own way는 '나름의 방식으로', tend to는 '~하는 경향이 있다'는 표현이에요.",
-          "as": 167.5,
-          "ae": 177.243,
+          "as": 144.491,
+          "ae": 153.174,
           "blocks": [
             {
-              "as": 167.51,
-              "ae": 167.751,
+              "as": 144.491,
+              "ae": 144.788,
               "en": "I'm INFP."
             },
             {
-              "as": 167.753,
-              "ae": 170.376,
+              "as": 144.748,
+              "ae": 147.158,
               "en": "In this book,"
             },
             {
-              "as": 170.413,
-              "ae": 171.308,
+              "as": 147.118,
+              "ae": 147.878,
               "en": "the author talks"
             },
             {
-              "as": 171.309,
-              "ae": 172.884,
+              "as": 147.838,
+              "ae": 149.408,
               "en": "about how our society tends"
             },
             {
-              "as": 172.885,
-              "ae": 174.334,
+              "as": 149.368,
+              "ae": 150.698,
               "en": "to value extroverts,"
             },
             {
-              "as": 174.514,
-              "ae": 176.269,
+              "as": 150.658,
+              "ae": 152.208,
               "en": "but introverts are very powerful"
             },
             {
-              "as": 176.27,
-              "ae": 177.203,
+              "as": 152.168,
+              "ae": 153.174,
               "en": "in their own way."
             }
           ]
@@ -1262,22 +1262,22 @@
           "ipa": "/soʊ ˈwɛðər jʊr æn ˈɪntrəvɜːrt ɔːr æn ˈɛkstrəvɜːrt aɪ ˈrɪli ˌrɛkəˈmɛnd ˈriːdɪŋ ðɪs bʊk/",
           "pr": "소우 웨더 유어 언 인트로버트 오어 언 엑스트로버트, 아이 릴리 레커멘드 리딩 디스 북",
           "tip": "recommend 뒤에는 동명사(~ing)가 와서 'recommend reading'처럼 써야 자연스러워요.",
-          "as": 178.084,
-          "ae": 182.616,
+          "as": 153.444,
+          "ae": 157.967,
           "blocks": [
             {
-              "as": 178.094,
-              "ae": 179.429,
+              "as": 153.444,
+              "ae": 154.821,
               "en": "So whether you're an introvert"
             },
             {
-              "as": 179.43,
-              "ae": 180.398,
+              "as": 154.781,
+              "ae": 155.981,
               "en": "or an extrovert,"
             },
             {
-              "as": 180.539,
-              "ae": 182.576,
+              "as": 155.941,
+              "ae": 157.967,
               "en": "I really recommend reading this book."
             }
           ]
@@ -1286,7 +1286,7 @@
     },
     "ja": {
       "audio": "audio/kelly_08_ja.mp3",
-      "audioDuration": 243.98,
+      "audioDuration": 207.88,
       "lines": [
         {
           "ep": "#01",
@@ -1300,22 +1300,22 @@
           "ipa": "だいずも にゅうせいひんも ふしようで、いち すくーぷ あたり たんぱくしつが にじゅうよん ぐらむも はいっています。",
           "pr": "다이즈모 뉴세힌모 후시요데, 이치 스쿠푸 아타리 탄파쿠시츠가 니쥬욘 그라무모 하잇테이마스.",
           "tip": "'~あたり'는 '~당'이라는 뜻으로 영양 성분이나 가격을 말할 때 자주 쓰여요.",
-          "as": 0.077,
-          "ae": 6.961,
+          "as": 0.03,
+          "ae": 6.895,
           "blocks": [
             {
-              "as": 0.087,
-              "ae": 2.355,
+              "as": 0.03,
+              "ae": 2.577,
               "en": "大豆も乳製品も不使用で、"
             },
             {
-              "as": 2.623,
-              "ae": 4.714,
+              "as": 2.537,
+              "ae": 4.627,
               "en": "1スクープあたりタンパク質が"
             },
             {
-              "as": 4.716,
-              "ae": 6.921,
+              "as": 4.587,
+              "ae": 6.895,
               "en": "24グラムも入っています。"
             }
           ]
@@ -1332,12 +1332,12 @@
           "ipa": "げんざいりょうを みて みてください。",
           "pr": "겐자이료오 미테 미테쿠다사이.",
           "tip": "'~てみてください'는 '~해 보세요'라는 뜻의 친근하고 정중한 권유 표현이에요.",
-          "as": 7.829,
-          "ae": 9.945,
+          "as": 7.165,
+          "ae": 9.234,
           "blocks": [
             {
-              "as": 7.829,
-              "ae": 9.945,
+              "as": 7.165,
+              "ae": 9.234,
               "en": "原材料を見てみてください。"
             }
           ]
@@ -1354,17 +1354,17 @@
           "ipa": "もじどおり、げんざいりょうは たった ひとつ だけなんです。",
           "pr": "모지도오리, 겐자이료와 탓타 히토츠 다케난데스.",
           "tip": "'たった~だけ'는 '겨우/딱 ~뿐'이라는 뜻으로 수량이 적음을 강조할 때 유용해요.",
-          "as": 10.805,
-          "ae": 14.687,
+          "as": 9.504,
+          "ae": 12.789,
           "blocks": [
             {
-              "as": 10.815,
-              "ae": 11.64,
+              "as": 9.504,
+              "ae": 10.381,
               "en": "文字通り、"
             },
             {
-              "as": 11.882,
-              "ae": 14.647,
+              "as": 10.341,
+              "ae": 12.789,
               "en": "原材料はたった一つだけなんです。"
             }
           ]
@@ -1381,17 +1381,17 @@
           "ipa": "ほんとうに いえろーぴー ぷろていん あいそれーと だけです。",
           "pr": "혼토니 이에로피 프로테인 아이소레토 다케데스.",
           "tip": "식품 성분이나 외래어는 가타카나로 길게 이어서 읽는 패턴을 익혀두면 편해요.",
-          "as": 15.533,
-          "ae": 19.208,
+          "as": 13.059,
+          "ae": 16.122,
           "blocks": [
             {
-              "as": 15.543,
-              "ae": 17.664,
+              "as": 13.059,
+              "ae": 14.776,
               "en": "本当にイエローピープロテイン"
             },
             {
-              "as": 17.665,
-              "ae": 19.168,
+              "as": 14.736,
+              "ae": 16.122,
               "en": "アイソレートだけです。"
             }
           ]
@@ -1408,17 +1408,17 @@
           "ipa": "すごく くりーんなんですけど、あじは しょうじき かなり びみょうなんです。",
           "pr": "스고쿠 크린난데스케도, 아지와 쇼지키 카나리 비묘난데스.",
           "tip": "'~んですけど'는 앞뒤 내용을 부드럽게 역접으로 이어주는 일상 회화 필수 연결어예요.",
-          "as": 20.069,
-          "ae": 24.724,
+          "as": 16.392,
+          "ae": 20.766,
           "blocks": [
             {
-              "as": 20.079,
-              "ae": 21.857,
+              "as": 16.392,
+              "ae": 18.169,
               "en": "すごくクリーンなんですけど、"
             },
             {
-              "as": 22.112,
-              "ae": 24.684,
+              "as": 18.129,
+              "ae": 20.766,
               "en": "味は正直かなり微妙なんです。"
             }
           ]
@@ -1435,17 +1435,17 @@
           "ipa": "だから すむーじーに まぜて のんで いるんです。",
           "pr": "다카라 스무지니 마제테 논데이룬데스.",
           "tip": "'~ているんです'는 이유나 평소 습관을 상대방에게 설명하듯 말할 때 딱 좋아요.",
-          "as": 25.589,
-          "ae": 28.465,
+          "as": 21.036,
+          "ae": 23.688,
           "blocks": [
             {
-              "as": 25.599,
-              "ae": 26.882,
+              "as": 21.036,
+              "ae": 22.333,
               "en": "だからスムージーに"
             },
             {
-              "as": 26.884,
-              "ae": 28.425,
+              "as": 22.293,
+              "ae": 23.688,
               "en": "混ぜて飲んでいるんです。"
             }
           ]
@@ -1462,17 +1462,17 @@
           "ipa": "いち すくーぷ とって、ぶれんだーに いれます。",
           "pr": "이치 스쿠푸 톳테, 브렌다니 이레마스.",
           "tip": "'~て、~ます'로 동작을 순서대로 이어 말하면 요리나 루틴 브이로그가 자연스러워요.",
-          "as": 29.372,
-          "ae": 32.403,
+          "as": 23.958,
+          "ae": 26.454,
           "blocks": [
             {
-              "as": 29.382,
-              "ae": 30.696,
+              "as": 23.958,
+              "ae": 25.205,
               "en": "1スクープ取って、"
             },
             {
-              "as": 30.938,
-              "ae": 32.363,
+              "as": 25.165,
+              "ae": 26.454,
               "en": "ブレンダーに入れます。"
             }
           ]
@@ -1489,17 +1489,17 @@
           "ipa": "つぎに、ふらっくすしーどを おおさじ いっぱい いれます。",
           "pr": "츠기니, 후락쿠스시도오 오사지 잇파이 이레마스.",
           "tip": "일본어 요리 계량에서 '大さじ(おおさじ)'는 큰술, '小さじ(こさじ)'는 작은술이에요.",
-          "as": 33.269,
-          "ae": 36.944,
+          "as": 26.724,
+          "ae": 30.094,
           "blocks": [
             {
-              "as": 33.279,
-              "ae": 35.194,
+              "as": 26.724,
+              "ae": 28.591,
               "en": "次に、フラックスシードを"
             },
             {
-              "as": 35.195,
-              "ae": 36.904,
+              "as": 28.551,
+              "ae": 30.094,
               "en": "大さじ1杯入れます。"
             }
           ]
@@ -1516,17 +1516,17 @@
           "ipa": "これは すごく からだに よくて、とくに じょせいの ほるもんに いいんですよ。",
           "pr": "코레와 스고쿠 카라다니 요쿠테, 토쿠니 조세노 호루몬니 이인데스요.",
           "tip": "'体にいい(からだにいい)'는 '몸에 좋다/건강에 좋다'라는 일상 최빈출 표현이에요.",
-          "as": 37.844,
-          "ae": 42.64,
+          "as": 30.364,
+          "ae": 35.198,
           "blocks": [
             {
-              "as": 37.854,
-              "ae": 39.748,
+              "as": 30.364,
+              "ae": 32.481,
               "en": "これはすごく体に良くて、"
             },
             {
-              "as": 40.029,
-              "ae": 42.6,
+              "as": 32.441,
+              "ae": 35.198,
               "en": "特に女性のホルモンにいいんですよ。"
             }
           ]
@@ -1543,12 +1543,12 @@
           "ipa": "それと、ちあしーども いち すくーぷ いれます。",
           "pr": "소레토, 치아시도모 이치 스쿠푸 이레마스.",
           "tip": "'それと'는 구어체에서 앞 내용에 항목을 하나 더 덧붙일 때 자연스럽게 쓰는 말이에요.",
-          "as": 43.493,
-          "ae": 46.73,
+          "as": 35.468,
+          "ae": 38.13,
           "blocks": [
             {
-              "as": 43.493,
-              "ae": 46.73,
+              "as": 35.468,
+              "ae": 38.13,
               "en": "それと、チアシードも1スクープ入れます。"
             }
           ]
@@ -1565,17 +1565,17 @@
           "ipa": "これも しょくもつせんいが すごく ほうふなんです。",
           "pr": "코레모 쇼쿠모츠센이가 스고쿠 호후난데스.",
           "tip": "'食物繊維(しょくもつせんい)'는 식이섬유, '豊富(ほうふ)'는 풍부하다는 뜻이에요.",
-          "as": 47.597,
-          "ae": 50.834,
+          "as": 38.4,
+          "ae": 41.002,
           "blocks": [
             {
-              "as": 47.607,
-              "ae": 49.306,
+              "as": 38.4,
+              "ae": 39.797,
               "en": "これも食物繊維が"
             },
             {
-              "as": 49.318,
-              "ae": 50.794,
+              "as": 39.757,
+              "ae": 41.002,
               "en": "すごく豊富なんです。"
             }
           ]
@@ -1592,27 +1592,27 @@
           "ipa": "ほかの しょくぶつせい みるくより すこし ていかろりーで ていしぼうなので、あーもんどみるくを つかうのが すきです。",
           "pr": "호카노 쇼쿠부츠세 미루쿠요리 스코시 테카로리데 테시보나노데, 아몬도미루쿠오 츠카우노가 스키데스.",
           "tip": "'~より'는 '~보다'라는 비교 표현이고, '低~(てい~)'를 붙이면 '저~' 성분이 돼요.",
-          "as": 51.701,
-          "ae": 58.638,
+          "as": 41.272,
+          "ae": 48.437,
           "blocks": [
             {
-              "as": 51.711,
-              "ae": 54.012,
+              "as": 41.272,
+              "ae": 43.649,
               "en": "他の植物性ミルクより少し"
             },
             {
-              "as": 54.014,
-              "ae": 56.028,
+              "as": 43.609,
+              "ae": 45.889,
               "en": "低カロリーで低脂肪なので、"
             },
             {
-              "as": 56.143,
-              "ae": 57.261,
+              "as": 45.849,
+              "ae": 47.129,
               "en": "アーモンドミルクを"
             },
             {
-              "as": 57.263,
-              "ae": 58.598,
+              "as": 47.089,
+              "ae": 48.437,
               "en": "使うのが好きです。"
             }
           ]
@@ -1629,12 +1629,12 @@
           "ipa": "いつも めぶんりょうで いれています。",
           "pr": "이츠모 메분료데 이레테이마스.",
           "tip": "'目分量(めぶんりょう)'는 말 그대로 '눈대중'이라는 뜻의 일상 요리 필수 어휘예요.",
-          "as": 59.501,
-          "ae": 61.682,
+          "as": 48.707,
+          "ae": 50.606,
           "blocks": [
             {
-              "as": 59.501,
-              "ae": 61.682,
+              "as": 48.707,
+              "ae": 50.606,
               "en": "いつも目分量で入れています。"
             }
           ]
@@ -1651,17 +1651,17 @@
           "ipa": "つまり、きっちり けいりょうは しないっていう いみです。",
           "pr": "츠마리, 킷치리 케이료와 시나잇테유 이미데스.",
           "tip": "'~っていう意味です'는 '~라는 뜻이에요'를 구어체로 부드럽게 풀어 설명할 때 써요.",
-          "as": 62.549,
-          "ae": 66.379,
+          "as": 50.876,
+          "ae": 53.798,
           "blocks": [
             {
-              "as": 62.559,
-              "ae": 64.673,
+              "as": 50.876,
+              "ae": 52.603,
               "en": "つまり、きっちり計量は"
             },
             {
-              "as": 64.675,
-              "ae": 66.339,
+              "as": 52.563,
+              "ae": 53.798,
               "en": "しないっていう意味です。"
             }
           ]
@@ -1678,17 +1678,17 @@
           "ipa": "みためで だいたい ひつような りょうを よそくして いれます。",
           "pr": "미타메데 다이타이 히츠요나 료오 요소쿠시테 이레마스.",
           "tip": "'見た目で(みためで)'는 '겉보기에/눈으로 보고'라는 뜻으로 실생활에 자주 쓰여요.",
-          "as": 67.229,
-          "ae": 70.685,
+          "as": 54.068,
+          "ae": 57.29,
           "blocks": [
             {
-              "as": 67.239,
-              "ae": 69.263,
+              "as": 54.068,
+              "ae": 56.115,
               "en": "見た目でだいたい必要な量を"
             },
             {
-              "as": 69.265,
-              "ae": 70.645,
+              "as": 56.075,
+              "ae": 57.29,
               "en": "予測して入れます。"
             }
           ]
@@ -1705,17 +1705,17 @@
           "ipa": "ぶれんだーの ふたを して、こんせんとを さします。",
           "pr": "브렌다노 후타오 시테, 콘센토오 사시마스.",
           "tip": "뚜껑을 닫다는 '蓋をする(ふたをする)', 플러그를 꽂다는 'コンセントを差す'라고 해요.",
-          "as": 71.549,
-          "ae": 74.877,
+          "as": 57.56,
+          "ae": 60.477,
           "blocks": [
             {
-              "as": 71.559,
-              "ae": 73.067,
+              "as": 57.56,
+              "ae": 59.037,
               "en": "ブレンダーの蓋をして、"
             },
             {
-              "as": 73.309,
-              "ae": 74.837,
+              "as": 58.997,
+              "ae": 60.477,
               "en": "コンセントを差します。"
             }
           ]
@@ -1732,12 +1732,12 @@
           "ipa": "すいっちを おして でんげんを いれます。",
           "pr": "스잇치오 오시테 덴겐오 이레마스.",
           "tip": "일본어로 전원을 켜다는 '電源を入れる(でんげんをいれる)', 끄다는 '切る'라고 해요.",
-          "as": 75.725,
-          "ae": 78.241,
+          "as": 60.747,
+          "ae": 62.838,
           "blocks": [
             {
-              "as": 75.725,
-              "ae": 78.241,
+              "as": 60.747,
+              "ae": 62.838,
               "en": "スイッチを押して電源を入れます。"
             }
           ]
@@ -1754,22 +1754,22 @@
           "ipa": "そして いつも、かなりの こうそくで ぶれんど するのが すきです。",
           "pr": "소시테 이츠모, 카나리노 코소쿠데 브렌도 스루노가 스키데스.",
           "tip": "'~するのが好きです'는 평소 선호하는 습관이나 방식을 말할 때 쓰는 기본 문형이에요.",
-          "as": 79.109,
-          "ae": 83.351,
+          "as": 63.108,
+          "ae": 67.052,
           "blocks": [
             {
-              "as": 79.119,
-              "ae": 80.176,
+              "as": 63.108,
+              "ae": 64.285,
               "en": "そしていつも、"
             },
             {
-              "as": 80.418,
-              "ae": 81.626,
+              "as": 64.245,
+              "ae": 65.345,
               "en": "かなりの高速で"
             },
             {
-              "as": 81.628,
-              "ae": 83.311,
+              "as": 65.305,
+              "ae": 67.052,
               "en": "ブレンドするのが好きです。"
             }
           ]
@@ -1786,27 +1786,27 @@
           "ipa": "ただ きを つけて ください、この ぶれんだーは すごく ぱわふるなんですが、めちゃくちゃ おとが おおきいんです。",
           "pr": "타다 키오 츠케테쿠다사이, 코노 브렌다와 스고쿠 파와후루난데스가, 메차쿠차 오토가 오키인데스.",
           "tip": "'気をつけて(きをつけて)'는 조심하라는 표현, 'めちゃくちゃ'는 '엄청/완전'이라는 구어체예요.",
-          "as": 84.197,
-          "ae": 91.21,
+          "as": 67.322,
+          "ae": 74.297,
           "blocks": [
             {
-              "as": 84.207,
-              "ae": 85.831,
+              "as": 67.322,
+              "ae": 69.109,
               "en": "ただ気をつけてください、"
             },
             {
-              "as": 86.06,
-              "ae": 87.167,
+              "as": 69.069,
+              "ae": 70.428,
               "en": "このブレンダーは"
             },
             {
-              "as": 87.194,
-              "ae": 88.898,
+              "as": 70.388,
+              "ae": 72.269,
               "en": "すごくパワフルなんですが、"
             },
             {
-              "as": 89.127,
-              "ae": 91.17,
+              "as": 72.228,
+              "ae": 74.297,
               "en": "めちゃくちゃ音が大きいんです。"
             }
           ]
@@ -1823,22 +1823,22 @@
           "ipa": "わたしが すむーじーを つくるとき、おとなりの ひとは たぶん わたしの ことを きらいに なってると おもいます。",
           "pr": "와타시가 스무지오 츠쿠루토키, 오토나리노 히토와 타분 와타시노 코토오 키라이니 낫테루토 오모이마스.",
           "tip": "'~嫌いになる(きらいになる)'는 '싫어지게 되다'라는 뜻으로 이웃에게 미안한 농담에 잘 맞아요.",
-          "as": 92.069,
-          "ae": 98.979,
+          "as": 74.567,
+          "ae": 81.704,
           "blocks": [
             {
-              "as": 92.079,
-              "ae": 94.244,
+              "as": 74.567,
+              "ae": 77.094,
               "en": "私がスムージーを作るとき、"
             },
             {
-              "as": 94.538,
-              "ae": 97.034,
+              "as": 77.054,
+              "ae": 79.695,
               "en": "お隣の人はたぶん私のことを"
             },
             {
-              "as": 97.037,
-              "ae": 98.939,
+              "as": 79.654,
+              "ae": 81.704,
               "en": "嫌いになってると思います。"
             }
           ]
@@ -1855,12 +1855,12 @@
           "ipa": "ざいりょうを ひとつ いれわすれました。",
           "pr": "자이료오 히토쓰 이레와스레마시타.",
           "tip": "동사 ます형에 忘れる(わすれる)를 붙이면 '~하는 걸 잊다'라는 뜻이 돼요.",
-          "as": 99.845,
-          "ae": 102.296,
+          "as": 81.974,
+          "ae": 84.106,
           "blocks": [
             {
-              "as": 99.845,
-              "ae": 102.296,
+              "as": 81.974,
+              "ae": 84.106,
               "en": "材料をひとつ入れ忘れました。"
             }
           ]
@@ -1877,17 +1877,17 @@
           "ipa": "ふだんは しなもんぱうだーを すこし いれるのが すきなんです。",
           "pr": "후단와 시나몬파우다오 스코시 이레루노가 스키난데스.",
           "tip": "동사 기본형 뒤에 のが好きです를 붙이면 '~하는 것을 좋아한다'고 말할 수 있어요.",
-          "as": 103.157,
-          "ae": 107.103,
+          "as": 84.376,
+          "ae": 87.812,
           "blocks": [
             {
-              "as": 103.167,
-              "ae": 105.002,
+              "as": 84.376,
+              "ae": 86.143,
               "en": "普段はシナモンパウダーを"
             },
             {
-              "as": 105.008,
-              "ae": 107.063,
+              "as": 86.103,
+              "ae": 87.812,
               "en": "少し入れるのが好きなんです。"
             }
           ]
@@ -1904,12 +1904,12 @@
           "ipa": "いま、ほとんど からっぽですね。",
           "pr": "이마, 호톤도 카랏포데스네.",
           "tip": "空っぽ(からっぽ)는 통이나 그릇이 '텅 빈' 상태를 나타내는 아주 유용한 표현이에요.",
-          "as": 107.996,
-          "ae": 110.395,
+          "as": 88.082,
+          "ae": 89.98,
           "blocks": [
             {
-              "as": 107.996,
-              "ae": 110.395,
+              "as": 88.082,
+              "ae": 89.98,
               "en": "今、ほとんど空っぽですね。"
             }
           ]
@@ -1926,22 +1926,22 @@
           "ipa": "ふだんは すこしだけ ふりかけるんですが、もう なくなりそうなので ぜんぶ いれちゃいますね。",
           "pr": "후단와 스코시다케 후리카케룬데스가, 모 나쿠나리소나노데 젬부 이레차이마스네.",
           "tip": "〜ちゃう(〜てしまう)는 '아예 다 ~해버리다'라는 느낌으로 브이로그에 자주 쓰여요.",
-          "as": 111.245,
-          "ae": 117.085,
+          "as": 90.25,
+          "ae": 95.986,
           "blocks": [
             {
-              "as": 111.255,
-              "ae": 113.755,
+              "as": 90.25,
+              "ae": 92.967,
               "en": "普段は少しだけ振りかけるんですが、"
             },
             {
-              "as": 114.036,
-              "ae": 115.487,
+              "as": 92.927,
+              "ae": 94.577,
               "en": "もうなくなりそうなので"
             },
             {
-              "as": 115.493,
-              "ae": 117.045,
+              "as": 94.537,
+              "ae": 95.986,
               "en": "全部入れちゃいますね。"
             }
           ]
@@ -1958,22 +1958,22 @@
           "ipa": "ぐらすを とりだして、ごむべらで すむーじーを ぐらすに いれます。",
           "pr": "구라스오 토리다시테, 고무베라데 스무지오 구라스니 이레마스.",
           "tip": "ゴムベラ(고무 주걱)는 요리 브이로그에서 자주 등장하는 실생활 주방 어휘예요.",
-          "as": 117.941,
-          "ae": 122.248,
+          "as": 96.256,
+          "ae": 100.458,
           "blocks": [
             {
-              "as": 117.951,
-              "ae": 119.278,
+              "as": 96.256,
+              "ae": 97.823,
               "en": "グラスを取り出して、"
             },
             {
-              "as": 119.572,
-              "ae": 120.974,
+              "as": 97.783,
+              "ae": 99.113,
               "en": "ゴムベラでスムージーを"
             },
             {
-              "as": 120.975,
-              "ae": 122.208,
+              "as": 99.073,
+              "ae": 100.458,
               "en": "グラスに入れます。"
             }
           ]
@@ -1990,12 +1990,12 @@
           "ipa": "おお、かなり もったり してますね。",
           "pr": "오오, 카나리 못타리 시테마스네.",
           "tip": "もったり는 크림이나 스무디가 무겁고 꾸덕꾸덕한 식감을 표현하는 일본어 의태어예요.",
-          "as": 123.14,
-          "ae": 125.565,
+          "as": 100.728,
+          "ae": 102.628,
           "blocks": [
             {
-              "as": 123.14,
-              "ae": 125.565,
+              "as": 100.728,
+              "ae": 102.628,
               "en": "おお、かなりもったりしてますね。"
             }
           ]
@@ -2012,12 +2012,12 @@
           "ipa": "まさに わたしごのみの かんじです。",
           "pr": "마사니 와타시고노미노 칸지데스.",
           "tip": "〜好み(ごのみ)를 명사 뒤에 붙이면 '내 취향/내가 좋아하는 스타일'을 뜻해요.",
-          "as": 126.413,
-          "ae": 128.658,
+          "as": 102.898,
+          "ae": 105.09,
           "blocks": [
             {
-              "as": 126.413,
-              "ae": 128.658,
+              "as": 102.898,
+              "ae": 105.09,
               "en": "まさに私好みの感じです。"
             }
           ]
@@ -2034,17 +2034,17 @@
           "ipa": "すごく のうこうで くりーみーなので、すぷーんで たべる ひつようが ありますね。",
           "pr": "스고쿠 노코데 쿠리미나노데, 스푼데 타베루 히쓰요가 아리마스네.",
           "tip": "수단이나 도구를 말할 때는 조사 で를 써서 スプーンで(숟가락으로)처럼 표현해요.",
-          "as": 129.509,
-          "ae": 134.318,
+          "as": 105.359,
+          "ae": 110.387,
           "blocks": [
             {
-              "as": 129.519,
-              "ae": 131.71,
+              "as": 105.359,
+              "ae": 107.826,
               "en": "すごく濃厚でクリーミーなので、"
             },
             {
-              "as": 131.952,
-              "ae": 134.278,
+              "as": 107.786,
+              "ae": 110.387,
               "en": "スプーンで食べる必要がありますね。"
             }
           ]
@@ -2061,12 +2061,12 @@
           "ipa": "こんかいのは かんぺきですね。",
           "pr": "콘카이노와 캄페키데스네.",
           "tip": "の는 '것'이라는 대명사 역할을 해서 今回のは라고 하면 '이번 것은'이 돼요.",
-          "as": 135.225,
-          "ae": 137.147,
+          "as": 110.657,
+          "ae": 112.554,
           "blocks": [
             {
-              "as": 135.225,
-              "ae": 137.147,
+              "as": 110.657,
+              "ae": 112.554,
               "en": "今回のは完璧ですね。"
             }
           ]
@@ -2083,17 +2083,17 @@
           "ipa": "あますぎず、それでいて とっても おいしいです。",
           "pr": "아마스기즈, 소레데이테 톳테모 오이시데스.",
           "tip": "형용사 어간 + すぎず는 '너무 ~하지 않으면서'라는 뜻으로 맛 평가에 딱 좋아요.",
-          "as": 138.044,
-          "ae": 141.345,
+          "as": 112.824,
+          "ae": 115.704,
           "blocks": [
             {
-              "as": 138.054,
-              "ae": 138.943,
+              "as": 112.824,
+              "ae": 113.741,
               "en": "甘すぎず、"
             },
             {
-              "as": 139.159,
-              "ae": 141.305,
+              "as": 113.701,
+              "ae": 115.704,
               "en": "それでいてとってもおいしいです。"
             }
           ]
@@ -2110,17 +2110,17 @@
           "ipa": "それに、みためは おおくなさそうでも、すごく おなかに たまりますよ。",
           "pr": "소레니, 미타메와 오오쿠나사소데모, 스고쿠 오나카니 타마리마스요.",
           "tip": "お腹にたまる(おなかにたまる)는 '속이 든든하다, 포만감이 크다'는 관용 표현이에요.",
-          "as": 142.205,
-          "ae": 147.169,
+          "as": 115.974,
+          "ae": 120.487,
           "blocks": [
             {
-              "as": 142.215,
-              "ae": 145.037,
+              "as": 115.974,
+              "ae": 118.661,
               "en": "それに、見た目は多くなさそうでも、"
             },
             {
-              "as": 145.228,
-              "ae": 147.129,
+              "as": 118.621,
+              "ae": 120.487,
               "en": "すごくお腹にたまりますよ。"
             }
           ]
@@ -2137,17 +2137,17 @@
           "ipa": "あさごはんを たのしむために、りびんぐに いどうしましょう。",
           "pr": "아사고항오 타노시무타메니, 리빙구니 이도시마쇼.",
           "tip": "동사 기본형 + ために는 '~하기 위해'라는 목적을 나타내는 핵심 문법이에요.",
-          "as": 148.076,
-          "ae": 152.048,
+          "as": 120.757,
+          "ae": 124.714,
           "blocks": [
             {
-              "as": 148.086,
-              "ae": 149.993,
+              "as": 120.757,
+              "ae": 122.844,
               "en": "朝ごはんを楽しむために、"
             },
             {
-              "as": 150.248,
-              "ae": 152.008,
+              "as": 122.804,
+              "ae": 124.714,
               "en": "リビングに移動しましょう。"
             }
           ]
@@ -2164,32 +2164,32 @@
           "ipa": "わたしは かなりの どくしょかで、ふだんは どくしょで いちにちを はじめて いちにちを おえるんですが、あさごはんを たべながら すうぺーじ よむのが だいすきなんです。",
           "pr": "와타시와 카나리노 도쿠쇼카데, 후단와 도쿠쇼데 이치니치오 하지메테 이치니치오 오에룬데스가, 아사고항오 타베나가라 수페지 요무노가 다이스키난데스.",
           "tip": "동사 ます형 + ながら는 '~하면서'라는 동시 동작을 나타내는 아주 기본적인 연결어예요.",
-          "as": 152.909,
-          "ae": 163.094,
+          "as": 124.984,
+          "ae": 135.928,
           "blocks": [
             {
-              "as": 152.919,
-              "ae": 154.917,
+              "as": 124.984,
+              "ae": 127.301,
               "en": "私はかなりの読書家で、"
             },
             {
-              "as": 155.146,
-              "ae": 157.385,
+              "as": 127.261,
+              "ae": 129.961,
               "en": "普段は読書で一日を始めて"
             },
             {
-              "as": 157.386,
-              "ae": 159.066,
+              "as": 129.921,
+              "ae": 131.751,
               "en": "一日を終えるんですが、"
             },
             {
-              "as": 159.181,
-              "ae": 161.382,
+              "as": 131.711,
+              "ae": 134.091,
               "en": "朝ごはんを食べながら数ページ"
             },
             {
-              "as": 161.383,
-              "ae": 163.054,
+              "as": 134.051,
+              "ae": 135.928,
               "en": "読むのが大好きなんです。"
             }
           ]
@@ -2206,22 +2206,22 @@
           "ipa": "ふだんは しょうせつを よむんですが、ななじゅうごはーどの きかんちゅうは まいにち すくなくとも じゅっぺーじは のんふぃくしょんを よまないと いけないんです。",
           "pr": "후단와 쇼세쓰오 요문데스가, 나나주고하도노 키칸추와 마이니치 스쿠나쿠토모 줏페지와 논피쿠숀오 요마나이토 이케나인데스.",
           "tip": "〜ないといけない는 '~해야 한다'라는 의무 표현으로 일상 회화에서 아주 자주 쓰여요.",
-          "as": 163.949,
-          "ae": 173.335,
+          "as": 136.198,
+          "ae": 145.519,
           "blocks": [
             {
-              "as": 163.959,
-              "ae": 166.188,
+              "as": 136.198,
+              "ae": 138.605,
               "en": "普段は小説を読むんですが、"
             },
             {
-              "as": 166.303,
-              "ae": 170.761,
+              "as": 138.565,
+              "ae": 143.075,
               "en": "75ハードの期間中は毎日少なくとも10ページは"
             },
             {
-              "as": 170.788,
-              "ae": 173.295,
+              "as": 143.035,
+              "ae": 145.519,
               "en": "ノンフィクションを読まないといけないんです。"
             }
           ]
@@ -2238,27 +2238,27 @@
           "ipa": "なので、その ぶぶんは わたしにとって すこし たいへんでしたが、こんふぉーとぞーんから ぬけだすのも いい けいけんですね。",
           "pr": "나노데, 소노 부분와 와타시니톳테 스코시 타이헨데시타가, 콤포토존카라 누케다스노모 이이 케이켄데스네.",
           "tip": "〜にとって는 '~에게 있어서'라는 입장을 나타내는 필수 조사 표현이에요.",
-          "as": 173.477,
-          "ae": 181.278,
+          "as": 145.789,
+          "ae": 153.811,
           "blocks": [
             {
-              "as": 173.487,
-              "ae": 176.168,
+              "as": 145.789,
+              "ae": 148.706,
               "en": "なので、その部分は私にとって"
             },
             {
-              "as": 176.17,
-              "ae": 177.753,
+              "as": 148.666,
+              "ae": 150.336,
               "en": "少し大変でしたが、"
             },
             {
-              "as": 177.919,
-              "ae": 179.063,
+              "as": 150.296,
+              "ae": 151.626,
               "en": "コンフォートゾーンから"
             },
             {
-              "as": 179.064,
-              "ae": 181.238,
+              "as": 151.586,
+              "ae": 153.811,
               "en": "抜け出すのもいい経験ですね。"
             }
           ]
@@ -2275,22 +2275,22 @@
           "ipa": "よんだ ほんを すべて きろくするために、ぐっどりーずという どくしょあぷりを つかっています。",
           "pr": "욘다 홍오 스베테 키로쿠스루타메니, 굿도리즈토유 도쿠쇼아푸리오 쓰캇테이마스.",
           "tip": "명사 + という는 '~라고 하는/이라는' 뜻으로 앱이나 책 이름을 소개할 때 필수예요.",
-          "as": 182.141,
-          "ae": 187.878,
+          "as": 154.081,
+          "ae": 159.67,
           "blocks": [
             {
-              "as": 182.151,
-              "ae": 184.587,
+              "as": 154.081,
+              "ae": 156.638,
               "en": "読んだ本をすべて記録するために、"
             },
             {
-              "as": 184.842,
-              "ae": 185.947,
+              "as": 156.598,
+              "ae": 157.948,
               "en": "Goodreadsという"
             },
             {
-              "as": 185.948,
-              "ae": 187.838,
+              "as": 157.908,
+              "ae": 159.67,
               "en": "読書アプリを使っています。"
             }
           ]
@@ -2307,22 +2307,22 @@
           "ipa": "この ちゃれんじを とおして、これまでに よんだ のんふぃくしょんの ほんを しぇあしますね。",
           "pr": "코노 차렌지오 토시테, 코레마데니 욘다 논피쿠숀노 홍오 셰아시마스네.",
           "tip": "これまで(지금까지)에 に를 붙이면 '지금까지 ~한 것'을 회상하며 말하기 좋아요.",
-          "as": 188.78,
-          "ae": 194.04,
+          "as": 159.94,
+          "ae": 165.117,
           "blocks": [
             {
-              "as": 188.79,
-              "ae": 190.349,
+              "as": 159.94,
+              "ae": 161.697,
               "en": "このチャレンジを通して、"
             },
             {
-              "as": 190.604,
-              "ae": 192.927,
+              "as": 161.657,
+              "ae": 163.997,
               "en": "これまでに読んだノンフィクションの本を"
             },
             {
-              "as": 192.929,
-              "ae": 194.0,
+              "as": 163.957,
+              "ae": 165.117,
               "en": "シェアしますね。"
             }
           ]
@@ -2339,42 +2339,42 @@
           "ipa": "ざ こーるど すたーと ぷろぶれむ や ひぼうりょく こみゅにけーしょん、ふっど ふぇみにずむ、おーるうぇいず らんにんぐ を よんで、これまでで いちばん おきにいり だったのは すーざん けいん の くわいえっと という ほんです。",
           "pr": "자 코루도 스타토 푸로부레무 야 히보료쿠 코뮤니케숀, 훗도 페미니즈무, 오루웨이즈 란닌구오 욘데, 코레마데데 이치방 오키니이리 닷타노와 수잔 케인노 쿠와이엣토토유 혼데스.",
           "tip": "お気に入り(おきにいり)는 '마음에 드는 것, 최애'를 뜻하는 일상 필수 명사예요.",
-          "as": 194.885,
-          "ae": 209.387,
+          "as": 165.387,
+          "ae": 177.568,
           "blocks": [
             {
-              "as": 194.895,
-              "ae": 196.828,
+              "as": 165.387,
+              "ae": 167.124,
               "en": "『The Cold Start Problem』"
             },
             {
-              "as": 196.916,
-              "ae": 199.212,
+              "as": 167.084,
+              "ae": 169.064,
               "en": "や『非暴力コミュニケーション』、"
             },
             {
-              "as": 199.261,
-              "ae": 200.436,
+              "as": 169.024,
+              "ae": 170.294,
               "en": "『Hood Feminism』、"
             },
             {
-              "as": 200.653,
-              "ae": 201.423,
+              "as": 170.254,
+              "ae": 170.834,
               "en": "『Always"
             },
             {
-              "as": 201.424,
-              "ae": 202.964,
+              "as": 170.794,
+              "ae": 172.364,
               "en": "Running』を読んで、"
             },
             {
-              "as": 203.193,
-              "ae": 205.663,
+              "as": 172.324,
+              "ae": 174.554,
               "en": "これまでで一番お気に入りだったのは"
             },
             {
-              "as": 205.667,
-              "ae": 209.347,
+              "as": 174.514,
+              "ae": 177.568,
               "en": "スーザン・ケインの『Quiet』という本です。"
             }
           ]
@@ -2391,32 +2391,32 @@
           "ipa": "この ほんは とても きょうみぶかくて すごく きょうかん できました。というのも、ないこうがたの にんげんの ちからに ついての ほんで、わたしじしんも ないこうがた だからです。",
           "pr": "코노 홍와 토테모 쿄미부카쿠테 스고쿠 쿄칸 데키마시타. 토유노모, 나이코가타노 닌겐노 치카라니 쓰이테노 혼데, 와타시지심모 나이코가타 다카라데스.",
           "tip": "共感できる(きょうかんできる)는 책이나 사연에 '공감할 수 있다'고 말할 때 자주 써요.",
-          "as": 210.284,
-          "ae": 222.041,
+          "as": 177.838,
+          "ae": 189.378,
           "blocks": [
             {
-              "as": 210.294,
-              "ae": 212.639,
+              "as": 177.838,
+              "ae": 180.135,
               "en": "この本はとても興味深くて"
             },
             {
-              "as": 212.675,
-              "ae": 214.43,
+              "as": 180.095,
+              "ae": 182.315,
               "en": "すごく共感できました。"
             },
             {
-              "as": 215.306,
-              "ae": 216.043,
+              "as": 182.275,
+              "ae": 183.755,
               "en": "というのも、"
             },
             {
-              "as": 216.272,
-              "ae": 219.239,
+              "as": 183.715,
+              "ae": 186.845,
               "en": "内向型の人間の力についての本で、"
             },
             {
-              "as": 219.507,
-              "ae": 222.001,
+              "as": 186.805,
+              "ae": 189.378,
               "en": "私自身も内向型だからです。"
             }
           ]
@@ -2433,37 +2433,37 @@
           "ipa": "わたしは あいえぬえふぴー なんです。この ほんでは、しゃかいは がいこうがたを ひょうかする けいこうが あるけれど、ないこうがたにも それぞれの つよさが あると いうことが かかれています。",
           "pr": "와타시와 아이에누에후피 난데스. 코노 혼데와, 샤카이와 가이코가타오 효카스루 케이코가 아루케레도, 나이코가타니모 소레조레노 쓰요사가 아루토 유코토가 카카레테이마스.",
           "tip": "〜傾向がある(けいこうがある)는 '~하는 경향이 있다'는 객관적인 설명에 쓰기 좋아요.",
-          "as": 222.893,
-          "ae": 236.016,
+          "as": 189.648,
+          "ae": 201.189,
           "blocks": [
             {
-              "as": 222.903,
-              "ae": 225.403,
+              "as": 189.648,
+              "ae": 192.225,
               "en": "私はINFPなんです。"
             },
             {
-              "as": 226.291,
-              "ae": 227.222,
+              "as": 192.185,
+              "ae": 193.525,
               "en": "この本では、"
             },
             {
-              "as": 227.477,
-              "ae": 229.02,
+              "as": 193.485,
+              "ae": 195.095,
               "en": "社会は外向型を"
             },
             {
-              "as": 229.022,
-              "ae": 231.126,
+              "as": 195.055,
+              "ae": 196.915,
               "en": "評価する傾向があるけれど、"
             },
             {
-              "as": 231.24,
-              "ae": 233.917,
+              "as": 196.875,
+              "ae": 199.505,
               "en": "内向型にもそれぞれの強さが"
             },
             {
-              "as": 233.918,
-              "ae": 235.976,
+              "as": 199.465,
+              "ae": 201.189,
               "en": "あるということが書かれています。"
             }
           ]
@@ -2480,22 +2480,22 @@
           "ipa": "なので、ないこうがたでも がいこうがたでも、この ほんを よむのを ほんとうに おすすめします。",
           "pr": "나노데, 나이코가타데모 가이코가타데모, 코노 홍오 요무노오 혼토니 오스스메시마스.",
           "tip": "〜でも〜でも는 '~든 ~든'이라는 뜻으로 대상을 가리지 않고 추천할 때 유용해요.",
-          "as": 236.885,
-          "ae": 243.202,
+          "as": 201.459,
+          "ae": 207.641,
           "blocks": [
             {
-              "as": 236.895,
-              "ae": 239.911,
+              "as": 201.459,
+              "ae": 204.606,
               "en": "なので、内向型でも外向型でも、"
             },
             {
-              "as": 240.153,
-              "ae": 241.361,
+              "as": 204.566,
+              "ae": 206.006,
               "en": "この本を読むのを"
             },
             {
-              "as": 241.362,
-              "ae": 243.162,
+              "as": 205.966,
+              "ae": 207.641,
               "en": "本当におすすめします。"
             }
           ]
@@ -2504,7 +2504,7 @@
     },
     "zh": {
       "audio": "audio/kelly_08_zh.mp3",
-      "audioDuration": 186.96,
+      "audioDuration": 158.49,
       "lines": [
         {
           "ep": "#01",
@@ -2518,17 +2518,17 @@
           "ipa": "Tā bù hán dàdòu hé rǔzhìpǐn, érqiě měi sháo hányǒu èrshísì kè dànbáizhì.",
           "pr": "타 부 한 따더우 허 루즈핀, 얼치에 메이 샤오 한여우 얼스쓰 커 딴바이즈.",
           "tip": "'不含~(bù hán)'은 '~을 포함하지 않다', '每~(měi)'는 '~당/마다'라는 뜻이에요.",
-          "as": 0.052,
-          "ae": 5.326,
+          "as": 0.03,
+          "ae": 4.403,
           "blocks": [
             {
-              "as": 0.062,
-              "ae": 1.975,
+              "as": 0.03,
+              "ae": 1.867,
               "en": "它不含大豆和乳制品，"
             },
             {
-              "as": 2.26,
-              "ae": 5.286,
+              "as": 1.827,
+              "ae": 4.403,
               "en": "而且每勺含有24克蛋白质。"
             }
           ]
@@ -2545,12 +2545,12 @@
           "ipa": "Kànkan tā de pèiliàobiǎo ba.",
           "pr": "칸칸 타 더 페이랴오뱌오 바.",
           "tip": "동사를 중첩해 '看看(kànkan)'이라고 하면 '한번 보다'라는 가볍고 친근한 어감이 돼요.",
-          "as": 5.86,
-          "ae": 7.619,
+          "as": 4.673,
+          "ae": 6.332,
           "blocks": [
             {
-              "as": 5.86,
-              "ae": 7.619,
+              "as": 4.673,
+              "ae": 6.332,
               "en": "看看它的配料表吧。"
             }
           ]
@@ -2567,12 +2567,12 @@
           "ipa": "Zhēn de jiù zhǐyǒu yì zhǒng pèiliào.",
           "pr": "전 더 찌우 즈여우 이 종 페이랴오.",
           "tip": "'就只有~(jiù zhǐyǒu)'는 '그저 ~만 있다'라는 뜻으로 단 하나의 성분을 강조해요.",
-          "as": 8.14,
-          "ae": 9.964,
+          "as": 6.602,
+          "ae": 8.45,
           "blocks": [
             {
-              "as": 8.14,
-              "ae": 9.964,
+              "as": 6.602,
+              "ae": 8.45,
               "en": "真的就只有一种配料。"
             }
           ]
@@ -2589,12 +2589,12 @@
           "ipa": "Jiù zhǐshì huáng wāndòu fēnlí dànbái éryǐ.",
           "pr": "찌우 즈스 황 완더우 펀리 딴바이 얼이.",
           "tip": "문장 끝 '而已(éryǐ)'는 '~일 뿐이다'라는 뜻으로 가벼운 설명을 마무리할 때 써요.",
-          "as": 10.516,
-          "ae": 13.004,
+          "as": 8.72,
+          "ae": 11.144,
           "blocks": [
             {
-              "as": 10.516,
-              "ae": 13.004,
+              "as": 8.72,
+              "ae": 11.144,
               "en": "就只是黄豌豆分离蛋白而已。"
             }
           ]
@@ -2611,17 +2611,17 @@
           "ipa": "Pèiliào hěn gānjìng, dàn wèidao zhēn de yìyánnánjìn.",
           "pr": "페이랴오 헌 간징, 딴 웨이다오 전 더 이옌난진.",
           "tip": "'一言难尽(yìyánnánjìn)'은 '한마디로 말하기 어렵다(맛이 별로다)'의 재치 있는 표현이에요.",
-          "as": 13.54,
-          "ae": 16.796,
+          "as": 11.414,
+          "ae": 14.175,
           "blocks": [
             {
-              "as": 13.55,
-              "ae": 14.708,
+              "as": 11.414,
+              "ae": 12.541,
               "en": "配料很干净，"
             },
             {
-              "as": 14.94,
-              "ae": 16.756,
+              "as": 12.501,
+              "ae": 14.175,
               "en": "但味道真的一言难尽。"
             }
           ]
@@ -2638,17 +2638,17 @@
           "ipa": "Suǒyǐ wǒ cái bǎ tā hùn zài sīmùxuě lǐ yìqǐ hē.",
           "pr": "수어이 워 차이 바 타 훈 짜이 쓰무쉬에 리 이치 허.",
           "tip": "'所以~才~(suǒyǐ...cái...)'는 '그래서 비로소 ~하다'로 이유와 행동을 연결해요.",
-          "as": 17.332,
-          "ae": 20.562,
+          "as": 14.445,
+          "ae": 17.296,
           "blocks": [
             {
-              "as": 17.342,
-              "ae": 19.047,
+              "as": 14.445,
+              "ae": 16.012,
               "en": "所以我才把它混在"
             },
             {
-              "as": 19.05,
-              "ae": 20.522,
+              "as": 15.972,
+              "ae": 17.296,
               "en": "思慕雪里一起喝。"
             }
           ]
@@ -2665,12 +2665,12 @@
           "ipa": "Wǒ yǎo yì sháo fàngjìn jiǎobànjī lǐ.",
           "pr": "워 야오 이 샤오 팡진 쟈오반지 리.",
           "tip": "'舀(yǎo)'은 '국자나 스푼으로 뜨다', '放进(fàngjìn)'은 '~안에 넣다'라는 동작 동사예요.",
-          "as": 21.1,
-          "ae": 23.445,
+          "as": 17.566,
+          "ae": 19.572,
           "blocks": [
             {
-              "as": 21.1,
-              "ae": 23.445,
+              "as": 17.566,
+              "ae": 19.572,
               "en": "我舀一勺放进搅拌机里。"
             }
           ]
@@ -2687,12 +2687,12 @@
           "ipa": "Jiēzhe fàng yì tāngchí yàmázǐ.",
           "pr": "지에저 팡 이 탕츠 야마즈.",
           "tip": "'接着(jiēzhe)'는 '이어서/그다음에'라는 뜻으로 레시피 순서를 말할 때 아주 자주 써요.",
-          "as": 23.956,
-          "ae": 25.975,
+          "as": 19.842,
+          "ae": 21.762,
           "blocks": [
             {
-              "as": 23.956,
-              "ae": 25.975,
+              "as": 19.842,
+              "ae": 21.762,
               "en": "接着放一汤匙亚麻籽。"
             }
           ]
@@ -2709,17 +2709,17 @@
           "ipa": "Zhège fēicháng jiànkāng, yóuqí shì duì nǚxìng hé'ěrméng tèbié hǎo.",
           "pr": "저거 페이창 지엔캉, 여우치 스 뚜이 뉘싱 허얼멍 터비에 하오.",
           "tip": "'对~好(duì...hǎo)'는 '~에 좋다'라는 구문이고, '尤其是(yóuqí shì)'는 '특히'예요.",
-          "as": 26.5,
-          "ae": 30.889,
+          "as": 22.032,
+          "ae": 25.68,
           "blocks": [
             {
-              "as": 26.51,
-              "ae": 27.785,
+              "as": 22.032,
+              "ae": 23.299,
               "en": "这个非常健康，"
             },
             {
-              "as": 28.018,
-              "ae": 30.849,
+              "as": 23.259,
+              "ae": 25.68,
               "en": "尤其是对女性荷尔蒙特别好。"
             }
           ]
@@ -2736,12 +2736,12 @@
           "ipa": "Zài lái yì sháo qíyàzǐ.",
           "pr": "짜이 라이 이 샤오 치야즈.",
           "tip": "'再来~(zài lái)'는 음식이나 재료를 하나 더 추가할 때 구어체로 자연스럽게 써요.",
-          "as": 31.42,
-          "ae": 33.022,
+          "as": 25.95,
+          "ae": 27.457,
           "blocks": [
             {
-              "as": 31.42,
-              "ae": 33.022,
+              "as": 25.95,
+              "ae": 27.457,
               "en": "再来一勺奇亚籽。"
             }
           ]
@@ -2758,12 +2758,12 @@
           "ipa": "Zhè yěshì shànshí xiānwéi de juéjiā láiyuán.",
           "pr": "저 예스 산스 시엔웨이 더 줴쟈 라이위엔.",
           "tip": "'绝佳来源(juéjiā láiyuán)'은 '아주 훌륭한 공급원'이라는 뜻의 유용한 영양 표현이에요.",
-          "as": 33.556,
-          "ae": 36.265,
+          "as": 27.727,
+          "ae": 30.116,
           "blocks": [
             {
-              "as": 33.556,
-              "ae": 36.265,
+              "as": 27.727,
+              "ae": 30.116,
               "en": "这也是膳食纤维的绝佳来源。"
             }
           ]
@@ -2780,27 +2780,27 @@
           "ipa": "Wǒ xǐhuan yòng xìngrén nǎi, yīnwèi tā bǐ qítā yìxiē fēi rǔzhì nǎi rèliàng gèng dī, zhīfáng yě gèng shǎo.",
           "pr": "워 시환 용 싱런 나이, 인웨이 타 비 치타 이시에 페이 루즈 나이 러량 껑 디, 즈팡 예 껑 샤오.",
           "tip": "'A比B~(A bǐ B...)'는 A가 B보다 더 ~하다는 중국어 기본 비교문 패턴이에요.",
-          "as": 36.796,
-          "ae": 42.995,
+          "as": 30.386,
+          "ae": 36.146,
           "blocks": [
             {
-              "as": 36.806,
-              "ae": 38.25,
+              "as": 30.386,
+              "ae": 31.893,
               "en": "我喜欢用杏仁奶，"
             },
             {
-              "as": 38.509,
-              "ae": 39.853,
+              "as": 31.853,
+              "ae": 33.393,
               "en": "因为它比其他一些"
             },
             {
-              "as": 39.855,
-              "ae": 41.571,
+              "as": 33.353,
+              "ae": 34.953,
               "en": "非乳制奶热量更低、"
             },
             {
-              "as": 41.712,
-              "ae": 42.955,
+              "as": 34.913,
+              "ae": 36.146,
               "en": "脂肪也更少。"
             }
           ]
@@ -2817,12 +2817,12 @@
           "ipa": "Wǒ jiù píng gǎnjué dàgài dào yìdiǎn.",
           "pr": "워 찌우 핑 간줴 따가이 따오 이디엔.",
           "tip": "'凭感觉(píng gǎnjué)'는 '감으로/눈대중으로'라는 뜻으로 요리할 때 자주 쓰는 표현이에요.",
-          "as": 43.516,
-          "ae": 45.861,
+          "as": 36.416,
+          "ae": 38.455,
           "blocks": [
             {
-              "as": 43.516,
-              "ae": 45.861,
+              "as": 36.416,
+              "ae": 38.455,
               "en": "我就凭感觉大概倒一点。"
             }
           ]
@@ -2839,12 +2839,12 @@
           "ipa": "Yìsi jiùshì wǒ bú qù jīngquè cèliáng.",
           "pr": "이스 찌우스 워 부 취 징줴 처량.",
           "tip": "'意思就是~(yìsi jiùshì)'는 앞선 표현의 의미를 쉽게 풀어서 설명할 때 아주 유용해요.",
-          "as": 46.372,
-          "ae": 48.912,
+          "as": 38.725,
+          "ae": 40.952,
           "blocks": [
             {
-              "as": 46.372,
-              "ae": 48.912,
+              "as": 38.725,
+              "ae": 40.952,
               "en": "意思就是我不去精确测量。"
             }
           ]
@@ -2861,12 +2861,12 @@
           "ipa": "Wǒ jiù kànzhe dàgài cāi yíxià xūyào duōshao.",
           "pr": "워 찌우 칸저 따가이 차이 이샤 쉬야오 뚜어샤오.",
           "tip": "동사 뒤 '一下(yíxià)'를 붙이면 '한번 ~해보다'처럼 동작이 가볍고 자연스러워져요.",
-          "as": 49.444,
-          "ae": 52.44,
+          "as": 41.222,
+          "ae": 43.91,
           "blocks": [
             {
-              "as": 49.444,
-              "ae": 52.44,
+              "as": 41.222,
+              "ae": 43.91,
               "en": "我就看着大概猜一下需要多少。"
             }
           ]
@@ -2883,17 +2883,17 @@
           "ipa": "Gàishàng jiǎobànjī de gàizi, ránhòu chāshàng diànyuán.",
           "pr": "가이상 쟈오반지 더 가이즈, 란허우 차상 디엔위엔.",
           "tip": "결과보어 '上(shàng)'을 붙여 '盖上(뚜껑 닫다)', '插上(꽂다)'처럼 동작의 완결을 나타내요.",
-          "as": 52.972,
-          "ae": 56.358,
+          "as": 44.18,
+          "ae": 47.188,
           "blocks": [
             {
-              "as": 52.982,
-              "ae": 54.661,
+              "as": 44.18,
+              "ae": 45.817,
               "en": "盖上搅拌机的盖子，"
             },
             {
-              "as": 54.841,
-              "ae": 56.318,
+              "as": 45.777,
+              "ae": 47.188,
               "en": "然后插上电源。"
             }
           ]
@@ -2910,12 +2910,12 @@
           "ipa": "Ànxià kāiguān bǎ tā dǎkāi.",
           "pr": "안샤 카이관 바 타 다카이.",
           "tip": "가전제품 전원을 켤 때는 '打开(dǎkāi)'를 쓰고, 끌 때는 '关掉(guāndiào)'를 써요.",
-          "as": 56.884,
-          "ae": 58.708,
+          "as": 47.458,
+          "ae": 49.263,
           "blocks": [
             {
-              "as": 56.884,
-              "ae": 58.708,
+              "as": 47.458,
+              "ae": 49.263,
               "en": "按下开关把它打开。"
             }
           ]
@@ -2932,17 +2932,17 @@
           "ipa": "Érqiě wǒ tōngcháng xǐhuan yòng tèbié gāo de sùdù lái dǎ.",
           "pr": "얼치에 워 통창 시환 용 터비에 가오 더 쑤두 라이 다.",
           "tip": "믹서기로 갈 때는 동사 '打(dǎ)'를 쓰며, '用~来~(yòng...lái...)'로 수단을 말해요.",
-          "as": 59.26,
-          "ae": 62.555,
+          "as": 49.533,
+          "ae": 52.754,
           "blocks": [
             {
-              "as": 59.27,
-              "ae": 60.988,
+              "as": 49.533,
+              "ae": 51.12,
               "en": "而且我通常喜欢用"
             },
             {
-              "as": 60.991,
-              "ae": 62.515,
+              "as": 51.08,
+              "ae": 52.754,
               "en": "特别高的速度来打。"
             }
           ]
@@ -2959,22 +2959,22 @@
           "ipa": "Búguò yào zhùyì, zhè tái jiǎobànjī mǎlì hěn qiáng, dànshì shēngyīn zhēn de dà de kuāzhāng.",
           "pr": "부구어 야오 주이, 저 타이 쟈오반지 마리 헌 창, 딴스 성인 전 더 따 더 콰장.",
           "tip": "기계류 양사는 '台(tái)'를 쓰고, 정도보어 '大得夸张'은 '과장될 정도로 크다'라는 뜻이에요.",
-          "as": 63.076,
-          "ae": 68.559,
+          "as": 53.024,
+          "ae": 58.074,
           "blocks": [
             {
-              "as": 63.086,
-              "ae": 64.088,
+              "as": 53.024,
+              "ae": 54.111,
               "en": "不过要注意，"
             },
             {
-              "as": 64.333,
-              "ae": 66.327,
+              "as": 54.071,
+              "ae": 56.151,
               "en": "这台搅拌机马力很强，"
             },
             {
-              "as": 66.534,
-              "ae": 68.519,
+              "as": 56.111,
+              "ae": 58.074,
               "en": "但是声音真的大得夸张。"
             }
           ]
@@ -2991,17 +2991,17 @@
           "ipa": "Wǒ juéde wǒ dǎ sīmùxuě de shíhou, línjū dàgài dōu tǎoyàn sǐ wǒ le.",
           "pr": "워 줴더 워 다 쓰무쉬에 더 스허우, 린쥐 따가이 떠우 타오옌 쓰 워 러.",
           "tip": "형용사 뒤 '死(sǐ)了'를 붙이면 '죽을 만큼 ~하다'라는 과장된 감정 강조 표현이 돼요.",
-          "as": 69.1,
-          "ae": 73.684,
+          "as": 58.344,
+          "ae": 62.387,
           "blocks": [
             {
-              "as": 69.11,
-              "ae": 71.453,
+              "as": 58.344,
+              "ae": 60.471,
               "en": "我觉得我打思慕雪的时候，"
             },
             {
-              "as": 71.62,
-              "ae": 73.644,
+              "as": 60.431,
+              "ae": 62.387,
               "en": "邻居大概都讨厌死我了。"
             }
           ]
@@ -3018,12 +3018,12 @@
           "ipa": "Wǒ wàng le yí yàng shícái.",
           "pr": "워 왕 러 이 양 스차이.",
           "tip": "忘(wàng) 뒤에 了를 붙여 '잊어버렸다'라는 완료된 동작을 자연스럽게 표현해요.",
-          "as": 74.212,
-          "ae": 75.71,
+          "as": 62.657,
+          "ae": 64.035,
           "blocks": [
             {
-              "as": 74.212,
-              "ae": 75.71,
+              "as": 62.657,
+              "ae": 64.035,
               "en": "我忘了一样食材。"
             }
           ]
@@ -3040,12 +3040,12 @@
           "ipa": "Wǒ píngshí xǐhuan jiā yìdiǎn ròuguìfěn.",
           "pr": "워 핑스 시환 지아 이디엔 러우궤이펀.",
           "tip": "平时(píngshí)는 '평소에/보통', 一点(yìdiǎn)은 '조금'이라는 일상 부사예요.",
-          "as": 76.252,
-          "ae": 78.74,
+          "as": 64.305,
+          "ae": 66.587,
           "blocks": [
             {
-              "as": 76.252,
-              "ae": 78.74,
+              "as": 64.305,
+              "ae": 66.587,
               "en": "我平时喜欢加一点肉桂粉。"
             }
           ]
@@ -3062,12 +3062,12 @@
           "ipa": "Xiànzài chàbuduō kuài kōng le.",
           "pr": "시엔짜이 차부둬 콰이 콩 러.",
           "tip": "差不多(chàbuduō)는 '거의', 快…了는 '곧 ~하려 하다'라는 뜻의 회화 패턴이에요.",
-          "as": 79.276,
-          "ae": 81.074,
+          "as": 66.857,
+          "ae": 68.582,
           "blocks": [
             {
-              "as": 79.276,
-              "ae": 81.074,
+              "as": 66.857,
+              "ae": 68.582,
               "en": "现在差不多快空了。"
             }
           ]
@@ -3084,22 +3084,22 @@
           "ipa": "Píngshí wǒ zhǐ sǎ yìdiǎndiǎn, búguò jìrán kuài méi le, wǒ jiù quán dào jìnqù le.",
           "pr": "핑스 워 즈 사 이디엔디엔, 부궈 지란 콰이 메이 러, 워 지우 취엔 따오 진취 러.",
           "tip": "既然…就…는 '기왕 ~하니 ~하겠다'라는 뜻으로 이유와 결정을 자연스럽게 이어줘요.",
-          "as": 81.58,
-          "ae": 86.412,
+          "as": 68.852,
+          "ae": 73.418,
           "blocks": [
             {
-              "as": 81.59,
-              "ae": 83.256,
+              "as": 68.852,
+              "ae": 70.649,
               "en": "平时我只撒一点点，"
             },
             {
-              "as": 83.514,
-              "ae": 84.831,
+              "as": 70.609,
+              "ae": 72.049,
               "en": "不过既然快没了，"
             },
             {
-              "as": 85.012,
-              "ae": 86.372,
+              "as": 72.009,
+              "ae": 73.418,
               "en": "我就全倒进去了。"
             }
           ]
@@ -3116,17 +3116,17 @@
           "ipa": "Wǒ náchū yí ge bōlibēi, yòng guījiāo guādāo bǎ nǎixī zhuāngjìn bēizi lǐ.",
           "pr": "워 나추 이거 보리베이, 용 궤이지아오 과따오 바 나이시 좡진 베이즈 리.",
           "tip": "用 A 把 B + 동사 구문은 'A를 사용해서 B를 ~하다'라는 중국어 핵심 어순이에요.",
-          "as": 86.932,
-          "ae": 91.659,
+          "as": 73.688,
+          "ae": 77.637,
           "blocks": [
             {
-              "as": 86.942,
-              "ae": 88.36,
+              "as": 73.688,
+              "ae": 74.895,
               "en": "我拿出一个玻璃杯，"
             },
             {
-              "as": 88.632,
-              "ae": 91.619,
+              "as": 74.855,
+              "ae": 77.637,
               "en": "用硅胶刮刀把奶昔装进杯子里。"
             }
           ]
@@ -3143,12 +3143,12 @@
           "ipa": "Wa, hái tǐng nóngchóu de.",
           "pr": "와, 하이 팅 농처우 더.",
           "tip": "挺…的는 '꽤 ~하다'라는 뜻으로 원어민이 일상에서 감탄할 때 정말 자주 써요.",
-          "as": 92.164,
-          "ae": 93.988,
+          "as": 77.907,
+          "ae": 79.251,
           "blocks": [
             {
-              "as": 92.164,
-              "ae": 93.988,
+              "as": 77.907,
+              "ae": 79.251,
               "en": "哇，还挺浓稠的。"
             }
           ]
@@ -3165,12 +3165,12 @@
           "ipa": "Zhèngshì wǒ xǐhuan de yàngzi.",
           "pr": "정스 워 시환 더 양즈.",
           "tip": "正是(zhèngshì)는 '바로 ~이다'라는 강조 표현으로 만족감을 나타낼 때 딱 좋아요.",
-          "as": 94.516,
-          "ae": 96.17,
+          "as": 79.521,
+          "ae": 81.142,
           "blocks": [
             {
-              "as": 94.516,
-              "ae": 96.17,
+              "as": 79.521,
+              "ae": 81.142,
               "en": "正是我喜欢的样子。"
             }
           ]
@@ -3187,17 +3187,17 @@
           "ipa": "Yīnwèi tā tài nóngchóu miánmì le, děi yòng sháozi chī cái xíng.",
           "pr": "인웨이 타 타이 농처우 미엔미 러, 데이 용 사오즈 츠 차이 싱.",
           "tip": "得(děi)는 구어에서 '~해야 한다'라는 뜻으로, 뒤에 동사구를 바로 붙여 말해요.",
-          "as": 96.7,
-          "ae": 100.542,
+          "as": 81.412,
+          "ae": 84.691,
           "blocks": [
             {
-              "as": 96.71,
-              "ae": 98.779,
+              "as": 81.412,
+              "ae": 83.229,
               "en": "因为它太浓稠绵密了，"
             },
             {
-              "as": 99.038,
-              "ae": 100.502,
+              "as": 83.189,
+              "ae": 84.691,
               "en": "得用勺子吃才行。"
             }
           ]
@@ -3214,12 +3214,12 @@
           "ipa": "Zhè cì zuò de tài wánměi le.",
           "pr": "저 츠 쭤 더 타이 완메이 러.",
           "tip": "동사 + 得(de) + 형용사는 동작의 결과나 정도를 평가할 때 쓰는 필수 어순이에요.",
-          "as": 101.068,
-          "ae": 102.853,
+          "as": 84.961,
+          "ae": 86.645,
           "blocks": [
             {
-              "as": 101.068,
-              "ae": 102.853,
+              "as": 84.961,
+              "ae": 86.645,
               "en": "这次做得太完美了。"
             }
           ]
@@ -3236,17 +3236,17 @@
           "ipa": "Búhuì tài tián, dàn yīrán hěn hǎochī.",
           "pr": "부훼이 타이 티엔, 단 이란 헌 하오츠.",
           "tip": "不会太…는 '그다지 ~하지 않다'라는 완곡한 표현으로 음식 리뷰할 때 자주 쓰여요.",
-          "as": 103.372,
-          "ae": 105.99,
+          "as": 86.915,
+          "ae": 89.155,
           "blocks": [
             {
-              "as": 103.382,
-              "ae": 104.384,
+              "as": 86.915,
+              "ae": 87.882,
               "en": "不会太甜，"
             },
             {
-              "as": 104.577,
-              "ae": 105.95,
+              "as": 87.842,
+              "ae": 89.155,
               "en": "但依然很好吃。"
             }
           ]
@@ -3263,17 +3263,17 @@
           "ipa": "Érqiě suīrán kàn qǐlái bù duō, dàn qíshí tèbié dǐngbǎo.",
           "pr": "얼치에 쑤이란 칸 치라이 부 둬, 단 치스 터비에 딩바오.",
           "tip": "顶饱(dǐngbǎo)는 '포만감이 크다, 배가 든든하다'라는 뜻의 생생한 중국어 구어체예요.",
-          "as": 106.516,
-          "ae": 110.189,
+          "as": 89.425,
+          "ae": 92.83,
           "blocks": [
             {
-              "as": 106.526,
-              "ae": 108.504,
+              "as": 89.425,
+              "ae": 91.402,
               "en": "而且虽然看起来不多，"
             },
             {
-              "as": 108.711,
-              "ae": 110.149,
+              "as": 91.362,
+              "ae": 92.83,
               "en": "但其实特别顶饱。"
             }
           ]
@@ -3290,12 +3290,12 @@
           "ipa": "Wǒmen qù kètīng hǎohāo xiǎngyòng zǎocān ba.",
           "pr": "워먼 취 커팅 하오하오 샹용 자오찬 바.",
           "tip": "好好(hǎohāo) + 동사는 '제대로, 마음껏 ~하다'라는 정겨운 구어 부사예요.",
-          "as": 110.74,
-          "ae": 113.293,
+          "as": 93.1,
+          "ae": 95.532,
           "blocks": [
             {
-              "as": 110.74,
-              "ae": 113.293,
+              "as": 93.1,
+              "ae": 95.532,
               "en": "我们去客厅好好享用早餐吧。"
             }
           ]
@@ -3312,32 +3312,32 @@
           "ipa": "Wǒ shì ge chāojí shūchóng, píngshí dōu shì yòng yuèdú kāiqǐ hé jiéshù yìtiān de, érqiě wǒ hěn xǐhuan yìbiān chī zǎocān yìbiān kàn jǐ yè shū.",
           "pr": "워 스 거 차오지 수총, 핑스 떠우 스 용 위에두 카이치 허 지에수 이티엔 더, 얼치에 워 헌 시환 이비엔 츠 자오찬 이비엔 칸 지 예 수.",
           "tip": "一边 A 一边 B는 'A하면서 동시에 B하다'라는 동시 동작의 필수 패턴이에요.",
-          "as": 113.812,
-          "ae": 122.864,
+          "as": 95.802,
+          "ae": 103.716,
           "blocks": [
             {
-              "as": 113.822,
-              "ae": 115.292,
+              "as": 95.802,
+              "ae": 97.249,
               "en": "我是个超级书虫，"
             },
             {
-              "as": 115.473,
-              "ae": 116.993,
+              "as": 97.209,
+              "ae": 98.539,
               "en": "平时都是用阅读"
             },
             {
-              "as": 116.994,
-              "ae": 118.925,
+              "as": 98.499,
+              "ae": 100.359,
               "en": "开启和结束一天的，"
             },
             {
-              "as": 119.069,
-              "ae": 120.921,
+              "as": 100.319,
+              "ae": 102.049,
               "en": "而且我很喜欢一边吃"
             },
             {
-              "as": 120.921,
-              "ae": 122.824,
+              "as": 102.009,
+              "ae": 103.716,
               "en": "早餐一边看几页书。"
             }
           ]
@@ -3354,27 +3354,27 @@
           "ipa": "Píngshí wǒ yìbān kàn xiǎoshuō, dàn zài qīshíwǔ tiān yìnghé tiǎozhàn qījiān, měitiān bìxū zhìshǎo dú shí yè fēixūgòu lèi shūjí.",
           "pr": "핑스 워 이반 칸 시아오숴, 단 짜이 치스우 티엔 잉허 티아오잔 치지엔, 메이티엔 비쉬 즈사오 두 스 예 페이쉬꺼우 레이 수지.",
           "tip": "至少(zhìshǎo)는 '적어도/최소한'이라는 뜻으로 수량이나 기준을 말할 때 꼭 쓰여요.",
-          "as": 123.388,
-          "ae": 131.384,
+          "as": 103.986,
+          "ae": 111.389,
           "blocks": [
             {
-              "as": 123.398,
-              "ae": 125.025,
+              "as": 103.986,
+              "ae": 105.793,
               "en": "平时我一般看小说，"
             },
             {
-              "as": 125.309,
-              "ae": 127.85,
+              "as": 105.753,
+              "ae": 108.383,
               "en": "但在75天硬核挑战期间，"
             },
             {
-              "as": 128.109,
-              "ae": 129.493,
+              "as": 108.343,
+              "ae": 109.663,
               "en": "每天必须至少读"
             },
             {
-              "as": 129.493,
-              "ae": 131.344,
+              "as": 109.623,
+              "ae": 111.389,
               "en": "十页非虚构类书籍。"
             }
           ]
@@ -3391,22 +3391,22 @@
           "ipa": "Suǒyǐ zhè bùfen duì wǒ láishuō yǒudiǎn tiǎozhànxìng, dàn zǒuchū shūshìquān yě tǐng kù de.",
           "pr": "쑤어이 저 부펀 뛔이 워 라이숴 여우디엔 티아오잔싱, 단 저우추 수스취엔 예 팅 쿠 더.",
           "tip": "对我来说(duì wǒ láishuō)는 '나에게 있어서'라고 의견을 말할 때 쓰는 만능 어구예요.",
-          "as": 131.932,
-          "ae": 137.61,
+          "as": 111.659,
+          "ae": 116.736,
           "blocks": [
             {
-              "as": 131.942,
-              "ae": 133.407,
+              "as": 111.659,
+              "ae": 112.876,
               "en": "所以这部分对我"
             },
             {
-              "as": 133.409,
-              "ae": 134.949,
+              "as": 112.836,
+              "ae": 114.616,
               "en": "来说有点挑战性，"
             },
             {
-              "as": 135.22,
-              "ae": 137.57,
+              "as": 114.576,
+              "ae": 116.736,
               "en": "但走出舒适圈也挺酷的。"
             }
           ]
@@ -3423,17 +3423,17 @@
           "ipa": "Wǒ yòng yí ge jiào Goodreads de yuèdú ruǎnjiàn lái jìlù wǒ kànguò de suǒyǒu shū.",
           "pr": "워 용 이거 지아오 굿리즈 더 위에두 롼지엔 라이 지루 워 칸궈 더 쑤어여우 수.",
           "tip": "用 A 来 B는 'A를 사용해서 B하다'라는 목적을 나타내는 깔끔한 중국어 문장 구조예요.",
-          "as": 138.148,
-          "ae": 142.823,
+          "as": 117.006,
+          "ae": 121.18,
           "blocks": [
             {
-              "as": 138.158,
-              "ae": 139.89,
+              "as": 117.006,
+              "ae": 118.593,
               "en": "我用一个叫Goodreads的"
             },
             {
-              "as": 139.892,
-              "ae": 142.783,
+              "as": 118.553,
+              "ae": 121.18,
               "en": "阅读软件来记录我看过的所有书。"
             }
           ]
@@ -3450,17 +3450,17 @@
           "ipa": "Wǒ lái fēnxiǎng yíxià zhè cì tiǎozhàn dào xiànzài wéizhǐ wǒ kànguò de fēixūgòu shūjí.",
           "pr": "워 라이 펀샹 이시아 저 츠 티아오잔 따오 시엔짜이 웨이즈 워 칸궈 더 페이쉬꺼우 수지.",
           "tip": "到目前为止/到现在为止는 '지금까지'라는 뜻으로 진행 상황을 정리할 때 유용해요.",
-          "as": 143.356,
-          "ae": 148.227,
+          "as": 121.45,
+          "ae": 126.271,
           "blocks": [
             {
-              "as": 143.366,
-              "ae": 146.074,
+              "as": 121.45,
+              "ae": 124.307,
               "en": "我来分享一下这次挑战到现在"
             },
             {
-              "as": 146.077,
-              "ae": 148.187,
+              "as": 124.267,
+              "ae": 126.271,
               "en": "为止我看过的非虚构书籍。"
             }
           ]
@@ -3477,27 +3477,27 @@
           "ipa": "Wǒ dú le 《Lěng qǐdòng wèntí》 《Fēibàolì gōutōng》 《Hood Feminism》 《Always Running》, mùqián wéizhǐ zhè cì tiǎozhàn lǐ wǒ zuì xǐhuan de shū shì Sūshān Kǎi'ēn xiě de 《Ānjìng》.",
           "pr": "워 두 러 《렁 치동 원티》 《페이바오리 거우통》 《후드 페미니즘》 《올웨이즈 러닝》, 무치엔 웨이즈 저 츠 티아오잔 리 워 쮜 시환 더 수 스 수산 카이언 시에 더 《안징》.",
           "tip": "目前为止(mùqián wéizhǐ)는 '지금까지/현재로서'라는 뜻으로 순위나 후기를 말할 때 좋아요.",
-          "as": 148.756,
-          "ae": 159.332,
+          "as": 126.541,
+          "ae": 135.586,
           "blocks": [
             {
-              "as": 148.766,
-              "ae": 151.846,
+              "as": 126.541,
+              "ae": 129.218,
               "en": "我读了《冷启动问题》《非暴力沟通》《Hood"
             },
             {
-              "as": 151.847,
-              "ae": 153.544,
+              "as": 129.178,
+              "ae": 130.868,
               "en": "Feminism》《Always Running》，"
             },
             {
-              "as": 153.713,
-              "ae": 156.686,
+              "as": 130.828,
+              "ae": 133.358,
               "en": "目前为止这次挑战里我最喜欢的"
             },
             {
-              "as": 156.686,
-              "ae": 159.292,
+              "as": 133.318,
+              "ae": 135.586,
               "en": "书是苏珊·凯恩写的《安静》。"
             }
           ]
@@ -3514,27 +3514,27 @@
           "ipa": "Wǒ juéde zhè běn shū tèbié yǒuyìsi, érqiě fēicháng yǒu gòngmíng, yīnwèi jiǎng de shì nèixiàngzhě de lìliàng, wǒ zìjǐ běnshēn yě shì ge nèixiàng de rén.",
           "pr": "워 쥐에더 저 번 수 터비에 여우이스, 얼치에 페이창 여우 공밍, 인웨이 지앙 더 스 네이샹저 더 리량, 워 쯔지 번선 예 스 거 네이샹 더 런.",
           "tip": "有共鸣(yǒu gòngmíng)은 '공감이 되다/공명하다'라는 뜻의 세련된 중국어 표현이에요.",
-          "as": 159.892,
-          "ae": 168.606,
+          "as": 135.856,
+          "ae": 143.856,
           "blocks": [
             {
-              "as": 159.902,
-              "ae": 162.023,
+              "as": 135.856,
+              "ae": 137.963,
               "en": "我觉得这本书特别有意思，"
             },
             {
-              "as": 162.269,
-              "ae": 163.742,
+              "as": 137.923,
+              "ae": 139.543,
               "en": "而且非常有共鸣，"
             },
             {
-              "as": 163.988,
-              "ae": 166.06,
+              "as": 139.503,
+              "ae": 141.613,
               "en": "因为讲的是内向者的力量，"
             },
             {
-              "as": 166.229,
-              "ae": 168.566,
+              "as": 141.573,
+              "ae": 143.856,
               "en": "我自己本身也是个内向的人。"
             }
           ]
@@ -3551,37 +3551,37 @@
           "ipa": "Wǒ shì INFP. Zài zhè běn shū lǐ, zuòzhě jiǎngdào wǒmen de shèhuì wǎngwǎng gèng kànzhòng wàixiàngzhě, dàn nèixiàngzhě yě yǒu zìjǐ dútè ér qiángdà de lìliàng.",
           "pr": "워 스 아이엔에프피. 짜이 저 번 수 리, 쭤저 지앙따오 워먼 더 서훼이 왕왕 껑 칸종 와이샹저, 단 네이샹저 예 여우 쯔지 두터 얼 치앙따 더 리량.",
           "tip": "往往(wǎngwǎng)은 '종종/~하는 경향이 있다', 看重(kànzhòng)은 '중시하다'예요.",
-          "as": 169.132,
-          "ae": 180.124,
+          "as": 144.126,
+          "ae": 152.481,
           "blocks": [
             {
-              "as": 169.142,
-              "ae": 170.821,
+              "as": 144.126,
+              "ae": 145.763,
               "en": "我是INFP。"
             },
             {
-              "as": 171.329,
-              "ae": 172.463,
+              "as": 145.723,
+              "ae": 146.633,
               "en": "在这本书里，"
             },
             {
-              "as": 172.657,
-              "ae": 174.739,
+              "as": 146.593,
+              "ae": 148.433,
               "en": "作者讲到我们的社会"
             },
             {
-              "as": 174.766,
-              "ae": 176.5,
+              "as": 148.393,
+              "ae": 149.843,
               "en": "往往更看重外向者，"
             },
             {
-              "as": 176.641,
-              "ae": 178.297,
+              "as": 149.803,
+              "ae": 151.143,
               "en": "但内向者也有自己"
             },
             {
-              "as": 178.3,
-              "ae": 180.084,
+              "as": 151.103,
+              "ae": 152.481,
               "en": "独特而强大的力量。"
             }
           ]
@@ -3598,22 +3598,22 @@
           "ipa": "Suǒyǐ bùguǎn nǐ shì nèixiàng háishi wàixiàng de rén, wǒ dōu fēicháng tuījiàn nǐ dúyidú zhè běn shū.",
           "pr": "쑤어이 부관 니 스 네이샹 하이스 와이샹 더 런, 워 떠우 페이창 튀이지엔 니 두이두 저 번 수.",
           "tip": "不管 A 还是 B，都…는 'A든 B든 모두 ~하다'라는 뜻의 아주 유용한 양보 구문이에요.",
-          "as": 180.676,
-          "ae": 186.484,
+          "as": 152.751,
+          "ae": 158.251,
           "blocks": [
             {
-              "as": 180.686,
-              "ae": 182.418,
+              "as": 152.751,
+              "ae": 154.478,
               "en": "所以不管你是内向"
             },
             {
-              "as": 182.42,
-              "ae": 183.537,
+              "as": 154.438,
+              "ae": 155.618,
               "en": "还是外向的人，"
             },
             {
-              "as": 183.756,
-              "ae": 186.444,
+              "as": 155.578,
+              "ae": 158.251,
               "en": "我都非常推荐你读一读这本书。"
             }
           ]
