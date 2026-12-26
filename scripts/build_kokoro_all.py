@@ -244,9 +244,8 @@ def align_blocks_to_waveform(
     return aligned
 
 
-def encode_pcm_to_mp3(pcm: np.ndarray, out_mp3: Path):
-    """Encodes 24kHz float32 mono PCM directly via stdin pipe to 44.1kHz 64kbps Mono MP3 (exact match to trilingual_study!)."""
-    pcm16 = np.clip(pcm * 32767.0, -32768, 32767).astype(np.int16)
+def encode_pcm_to_mp3(pcm_chunks: List[np.ndarray], out_mp3: Path):
+    """Streams 24kHz float32 chunks one-by-one into ffmpeg stdin -> zero large array allocation!"""
     tmp_mp3 = out_mp3.with_suffix(".tmp.mp3")
     cmd = [
         _FFMPEG, "-y", "-hide_banner", "-loglevel", "error",
@@ -254,9 +253,14 @@ def encode_pcm_to_mp3(pcm: np.ndarray, out_mp3: Path):
         "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k",
         str(tmp_mp3),
     ]
-    proc = subprocess.run(cmd, input=pcm16.tobytes(), stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    assert proc.stdin is not None
+    for ch in pcm_chunks:
+        s16 = np.clip(ch * 32767.0, -32768, 32767).astype(np.int16)
+        proc.stdin.write(s16.tobytes())
+    _, err = proc.communicate()
     if proc.returncode != 0 or not tmp_mp3.exists() or tmp_mp3.stat().st_size < 500:
-        raise RuntimeError(f"ffmpeg failed for {out_mp3.name}: {proc.stderr.decode('utf-8', 'ignore')}")
+        raise RuntimeError(f"ffmpeg failed for {out_mp3.name}: {err.decode('utf-8', 'ignore')}")
     os.replace(str(tmp_mp3), str(out_mp3))
 
 
@@ -327,8 +331,10 @@ def process_track_job(job: Tuple[str, str]) -> Tuple[str, str, Dict[str, Any], f
         pcm_chunks.append(wav)
         cur_samples += len(wav)
 
-    full_pcm = np.concatenate(pcm_chunks) if pcm_chunks else np.zeros(SAMPLE_RATE, dtype=np.float32)
-    encode_pcm_to_mp3(full_pcm, mp3_path)
+    if not pcm_chunks:
+        pcm_chunks = [np.zeros(SAMPLE_RATE, dtype=np.float32)]
+    encode_pcm_to_mp3(pcm_chunks, mp3_path)
+    pcm_chunks.clear()
     total_dur = round(cur_samples / SAMPLE_RATE, 2)
     kb = mp3_path.stat().st_size // 1024
 
@@ -401,7 +407,7 @@ def main():
     t_start = time.perf_counter()
     completed = 0
 
-    with mp.Pool(processes=args.workers, initializer=init_worker, initargs=(args.threads,)) as pool:
+    with mp.Pool(processes=args.workers, initializer=init_worker, initargs=(args.threads,), maxtasksperchild=8) as pool:
         for json_name, mode_lang, payload, dur, kb in pool.imap_unordered(process_track_job, jobs):
             jpath = DATA_DIR / json_name
             sc = json.loads(jpath.read_text(encoding="utf-8"))

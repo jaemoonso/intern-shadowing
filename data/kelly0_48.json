@@ -8,7 +8,7 @@
   "langs": {
     "en": {
       "audio": "audio/kelly0_48_en.mp3",
-      "audioDuration": 216.12,
+      "audioDuration": 160.39,
       "lines": [
         {
           "ep": "#01",
@@ -22,12 +22,12 @@
           "ipa": "/ˈɛni tʃiːz ɑːn ðɛr/",
           "pr": "애니 치즈 안 데어?",
           "tip": "'Any cheese on there?'는 샌드위치에 치즈를 넣을지 묻는 주문 표현이에요.",
-          "as": 0.052,
-          "ae": 1.29,
+          "as": 0.03,
+          "ae": 1.209,
           "blocks": [
             {
-              "as": 0.062,
-              "ae": 1.25,
+              "as": 0.03,
+              "ae": 1.209,
               "en": "Any cheese on there?"
             }
           ]
@@ -44,12 +44,12 @@
           "ipa": "/əˈmɛrɪkən ˈproʊvəloʊn ˈpɛpər dʒæk ˈtʃɛdər/",
           "pr": "어메리컨, 프로벌론, 페퍼 잭, 체더.",
           "tip": "미국 샌드위치 가게에서 자주 쓰이는 4가지 대표 치즈 이름과 강세를 익혀 두세요.",
-          "as": 2.14,
-          "ae": 5.396,
+          "as": 1.479,
+          "ae": 4.041,
           "blocks": [
             {
-              "as": 2.15,
-              "ae": 5.356,
+              "as": 1.479,
+              "ae": 4.041,
               "en": "American, provolone, pepper jack, cheddar."
             }
           ]
@@ -66,17 +66,17 @@
           "ipa": "/ˈtʃɛdər pliːz dʒʌst ə ˈsænwɪtʃ fər juː/",
           "pr": "체더, 플리즈. 저스터 샌위치 퍼 유?",
           "tip": "'Just a sandwich'는 단품만 주문하는지 물을 때 쓰며 'Just a'가 연음돼요.",
-          "as": 6.244,
-          "ae": 9.906,
+          "as": 4.311,
+          "ae": 6.557,
           "blocks": [
             {
-              "as": 6.254,
-              "ae": 7.594,
+              "as": 4.311,
+              "ae": 5.428,
               "en": "Cheddar, please."
             },
             {
-              "as": 8.415,
-              "ae": 9.866,
+              "as": 5.388,
+              "ae": 6.557,
               "en": "Just a sandwich for you?"
             }
           ]
@@ -93,17 +93,17 @@
           "ipa": "/kən aɪ hæv ɪt æz ə miːl pliːz/",
           "pr": "커나이 해빗 애저 밀, 플리즈?",
           "tip": "'have it as a meal'은 세트로 주문할 때 쓰는 표현으로 '해빗 애저'처럼 이어 읽어요.",
-          "as": 10.756,
-          "ae": 12.749,
+          "as": 6.827,
+          "ae": 8.52,
           "blocks": [
             {
-              "as": 10.766,
-              "ae": 11.333,
+              "as": 6.827,
+              "ae": 7.334,
               "en": "Can I have it"
             },
             {
-              "as": 11.334,
-              "ae": 12.709,
+              "as": 7.294,
+              "ae": 8.52,
               "en": "as a meal, please?"
             }
           ]
@@ -120,17 +120,17 @@
           "ipa": "/oʊ jɛs juː laɪk jʊrz/",
           "pr": "오, 예스. 유 라익 유어즈?",
           "tip": "짧게 호응하는 'Oh, yes.' 뒤에 상대의 취향을 가볍게 되묻는 구어체 질문이에요.",
-          "as": 13.612,
-          "ae": 16.805,
+          "as": 8.79,
+          "ae": 10.403,
           "blocks": [
             {
-              "as": 13.622,
-              "ae": 14.858,
+              "as": 8.79,
+              "ae": 9.517,
               "en": "Oh, yes."
             },
             {
-              "as": 15.678,
-              "ae": 16.765,
+              "as": 9.477,
+              "ae": 10.403,
               "en": "You like yours?"
             }
           ]
@@ -147,37 +147,37 @@
           "ipa": "/kən aɪ hæv ˈspɪnɪtʃ təˈmeɪtoʊ ɡriːn ˈpɛpər sʌm rɛd ˈʌnjən ˈpɪkəlz noʊ ˈpɪkəlz jæ ðæts ɪt/",
           "pr": "커나이 해브 스피니치, 터메이로, 그린 페퍼, 섬 레드 어니언? 피클즈? 노 피클즈. 예아, 댓츠 잇.",
           "tip": "'Can I have ~?'로 재료를 나열하고 마지막엔 'That's it'으로 주문을 깔끔히 마쳐요.",
-          "as": 17.644,
-          "ae": 26.905,
+          "as": 10.673,
+          "ae": 16.556,
           "blocks": [
             {
-              "as": 17.654,
-              "ae": 19.424,
+              "as": 10.673,
+              "ae": 11.93,
               "en": "Can I have spinach, tomato,"
             },
             {
-              "as": 19.474,
-              "ae": 20.322,
+              "as": 11.89,
+              "ae": 12.45,
               "en": "green pepper,"
             },
             {
-              "as": 20.424,
-              "ae": 21.377,
+              "as": 12.41,
+              "ae": 13.4,
               "en": "some red onion?"
             },
             {
-              "as": 22.197,
-              "ae": 22.889,
+              "as": 13.36,
+              "ae": 14.37,
               "en": "Pickles?"
             },
             {
-              "as": 23.708,
-              "ae": 24.725,
+              "as": 14.33,
+              "ae": 15.53,
               "en": "No pickles."
             },
             {
-              "as": 25.544,
-              "ae": 26.865,
+              "as": 15.49,
+              "ae": 16.556,
               "en": "Yeah, that's it."
             }
           ]
@@ -194,22 +194,22 @@
           "ipa": "/juː wɑːnt ˈɛni swiːt ˈʌnjən ɑːn ðɛr swiːt ˈʌnjən ˈdrɛsɪŋ/",
           "pr": "유 워내니 스윗 어니언 안 데어? 스윗 어니언 드레싱?",
           "tip": "회화에서는 'Do you'를 생략하고 'You want any ~?'처럼 가볍게 묻는 경우가 많아요.",
-          "as": 27.748,
-          "ae": 31.748,
+          "as": 16.826,
+          "ae": 20.036,
           "blocks": [
             {
-              "as": 27.758,
-              "ae": 28.676,
+              "as": 16.826,
+              "ae": 17.563,
               "en": "You want any sweet onion"
             },
             {
-              "as": 28.678,
-              "ae": 29.554,
+              "as": 17.523,
+              "ae": 18.643,
               "en": "on there?"
             },
             {
-              "as": 30.374,
-              "ae": 31.708,
+              "as": 18.603,
+              "ae": 20.036,
               "en": "Sweet onion dressing?"
             }
           ]
@@ -226,17 +226,17 @@
           "ipa": "/ʃʊr ɪz ɪt ˈprɪti ɡʊd wɪð ðæt/",
           "pr": "슈어. 이짓 프리리 굿 윗 댓?",
           "tip": "'Is it pretty good with that?'은 메뉴와 소스가 잘 어울리는지 묻는 유용한 표현이에요.",
-          "as": 32.596,
-          "ae": 35.607,
+          "as": 20.306,
+          "ae": 22.048,
           "blocks": [
             {
-              "as": 32.606,
-              "ae": 33.282,
+              "as": 20.306,
+              "ae": 20.873,
               "en": "Sure."
             },
             {
-              "as": 34.103,
-              "ae": 35.567,
+              "as": 20.833,
+              "ae": 22.048,
               "en": "Is it pretty good with that?"
             }
           ]
@@ -253,12 +253,12 @@
           "ipa": "/aɪ ˈæktʃuəli ˈnɛvər traɪd ˌtɛriˈjɑːki/",
           "pr": "아이 액추얼리 네버 트라이드 테리야키.",
           "tip": "'actually never tried'는 '사실 한 번도 먹어 본 적 없다'고 경험을 말할 때 써요.",
-          "as": 36.436,
-          "ae": 38.768,
+          "as": 22.318,
+          "ae": 24.365,
           "blocks": [
             {
-              "as": 36.446,
-              "ae": 38.728,
+              "as": 22.318,
+              "ae": 24.365,
               "en": "I actually never tried teriyaki."
             }
           ]
@@ -275,17 +275,17 @@
           "ipa": "/jɛp ɡʊd wʌt saɪz wʊd juː laɪk təˈdeɪ/",
           "pr": "옙, 굿. 왓 사이즈 우쥬 라익 터데이?",
           "tip": "'What size would you like today?'는 음료나 감자튀김 크기를 묻는 매장 필수 문장이에요.",
-          "as": 39.604,
-          "ae": 43.162,
+          "as": 24.635,
+          "ae": 26.98,
           "blocks": [
             {
-              "as": 39.614,
-              "ae": 40.707,
+              "as": 24.635,
+              "ae": 25.672,
               "en": "Yep, good."
             },
             {
-              "as": 41.527,
-              "ae": 43.122,
+              "as": 25.632,
+              "ae": 26.98,
               "en": "What size would you like today?"
             }
           ]
@@ -302,22 +302,22 @@
           "ipa": "/smɔːl pliːz wʊd juː laɪk ðə tʃɪps ɔːr ðə ʌm ˈkʊkiz təˈdeɪ/",
           "pr": "스몰, 플리즈. 우쥬 라익 더 칩스 오어 디, 엄, 쿠키즈 터데이?",
           "tip": "'Would you like A or B?'는 두 가지 사이드 메뉴 중 하나를 고르게 할 때 쓰는 표현이에요.",
-          "as": 43.996,
-          "ae": 49.207,
+          "as": 27.25,
+          "ae": 30.885,
           "blocks": [
             {
-              "as": 44.006,
-              "ae": 45.372,
+              "as": 27.25,
+              "ae": 28.537,
               "en": "Small, please."
             },
             {
-              "as": 46.193,
-              "ae": 47.192,
+              "as": 28.497,
+              "ae": 29.467,
               "en": "Would you like the chips"
             },
             {
-              "as": 47.193,
-              "ae": 49.167,
+              "as": 29.427,
+              "ae": 30.885,
               "en": "or the, um, cookies today?"
             }
           ]
@@ -334,17 +334,17 @@
           "ipa": "/ʌ aɪl hæv ˈkʊkiz oʊˈkeɪ ðæts sɔːft/",
           "pr": "어, 아일 해브 쿠키즈. 오케이, 댓츠 소프트.",
           "tip": "'I'll have ~'는 카페나 식당에서 주문할 때 가장 흔히 쓰는 말로 '아일'을 짧게 발음해요.",
-          "as": 50.044,
-          "ae": 54.109,
+          "as": 31.155,
+          "ae": 33.545,
           "blocks": [
             {
-              "as": 50.054,
-              "ae": 51.602,
+              "as": 31.155,
+              "ae": 32.382,
               "en": "Uh, I'll have cookies."
             },
             {
-              "as": 52.423,
-              "ae": 54.069,
+              "as": 32.342,
+              "ae": 33.545,
               "en": "Okay, that's soft."
             }
           ]
@@ -361,17 +361,17 @@
           "ipa": "/m juː ɡɛt tuː əv ðəm aɪ ɡɛt tuː/",
           "pr": "음, 유 겟 투 어브 덤. 아이 겟 투?",
           "tip": "'you get two of them'은 두 개가 제공된다는 뜻이고, 끝을 올려 놀람을 되물을 수 있어요.",
-          "as": 54.94,
-          "ae": 58.354,
+          "as": 33.815,
+          "ae": 36.051,
           "blocks": [
             {
-              "as": 54.95,
-              "ae": 56.551,
+              "as": 33.815,
+              "ae": 35.192,
               "en": "Mm, you get two of them."
             },
             {
-              "as": 57.371,
-              "ae": 58.314,
+              "as": 35.152,
+              "ae": 36.051,
               "en": "I get two?"
             }
           ]
@@ -388,27 +388,27 @@
           "ipa": "/oʊˈkeɪ ʌ kən aɪ hæv wʌn ˈoʊtmiːl ˈreɪzən ənd wʌn waɪt tʃɪp ˌmækəˈdeɪmiə/",
           "pr": "오케이. 어, 커나이 해브 원 오트밀 레이즌 앤 원 화이트 칩 매커데미아?",
           "tip": "서로 다른 맛 두 개를 고를 때 'one A and one B' 패턴으로 말하면 아주 명확해요.",
-          "as": 59.188,
-          "ae": 64.529,
+          "as": 36.321,
+          "ae": 41.008,
           "blocks": [
             {
-              "as": 59.198,
-              "ae": 59.861,
+              "as": 36.321,
+              "ae": 37.308,
               "en": "Okay."
             },
             {
-              "as": 60.682,
-              "ae": 61.113,
+              "as": 37.268,
+              "ae": 38.038,
               "en": "Uh,"
             },
             {
-              "as": 61.176,
-              "ae": 62.267,
+              "as": 37.998,
+              "ae": 39.128,
               "en": "can I have one oatmeal"
             },
             {
-              "as": 62.268,
-              "ae": 64.489,
+              "as": 39.088,
+              "ae": 41.008,
               "en": "raisin and one white chip macadamia?"
             }
           ]
@@ -425,12 +425,12 @@
           "ipa": "/ɪz ɪt ˈjuːʒuəli wʌn ɔːr tuː/",
           "pr": "이짓 유주얼리 원 오어 투?",
           "tip": "'usually'를 넣어 평소 규정이나 기본 개수가 몇 개인지 가볍게 확인하는 질문이에요.",
-          "as": 65.38,
-          "ae": 67.074,
+          "as": 41.278,
+          "ae": 42.77,
           "blocks": [
             {
-              "as": 65.39,
-              "ae": 67.034,
+              "as": 41.278,
+              "ae": 42.77,
               "en": "Is it usually one or two?"
             }
           ]
@@ -447,22 +447,22 @@
           "ipa": "/aɪm stɪl ˈfɛrli nuː soʊ aɪ stɪl æsk ə lɑːt əv ˈkwɛstʃənz/",
           "pr": "아임 스틸 페얼리 뉴, 소 아이 스틸 애스커 라러브 퀘스천즈.",
           "tip": "'I'm fairly new'는 아직 신입이거나 익숙하지 않다고 양해를 구할 때 유용한 표현이에요.",
-          "as": 67.924,
-          "ae": 71.584,
+          "as": 43.04,
+          "ae": 46.368,
           "blocks": [
             {
-              "as": 67.934,
-              "ae": 69.209,
+              "as": 43.04,
+              "ae": 44.307,
               "en": "I'm still fairly new,"
             },
             {
-              "as": 69.402,
-              "ae": 70.545,
+              "as": 44.267,
+              "ae": 45.317,
               "en": "so I still ask a lot"
             },
             {
-              "as": 70.546,
-              "ae": 71.544,
+              "as": 45.277,
+              "ae": 46.368,
               "en": "of questions."
             }
           ]
@@ -479,32 +479,32 @@
           "ipa": "/aɪ θɔːt ɪt wəz wʌn soʊ aɪm ˈhæpi wɪð tuː jæ ɔːl raɪt tɛn ˈθɜːrti ˈsɛvən θæŋk juː/",
           "pr": "아이 써릿 워즈 원, 소 아임 해피 윗 투. 예아. 올 라잇, 텐 써리세븐. 땡큐.",
           "tip": "생각과 달랐을 때 'I thought it was ~'를 쓰고 금액은 'ten thirty-seven'처럼 두 자리씩 읽어요.",
-          "as": 72.436,
-          "ae": 81.853,
+          "as": 46.638,
+          "ae": 52.182,
           "blocks": [
             {
-              "as": 72.446,
-              "ae": 73.539,
+              "as": 46.638,
+              "ae": 47.225,
               "en": "I thought it was one,"
             },
             {
-              "as": 73.615,
-              "ae": 74.971,
+              "as": 47.185,
+              "ae": 48.335,
               "en": "so I'm happy with two."
             },
             {
-              "as": 75.791,
-              "ae": 76.262,
+              "as": 48.295,
+              "ae": 49.025,
               "en": "Yeah."
             },
             {
-              "as": 77.081,
-              "ae": 80.22,
+              "as": 48.985,
+              "ae": 51.455,
               "en": "All right, $10.37."
             },
             {
-              "as": 81.039,
-              "ae": 81.813,
+              "as": 51.415,
+              "ae": 52.182,
               "en": "Thank you."
             }
           ]
@@ -521,17 +521,17 @@
           "ipa": "/jʊr ˈwɛlkəm wʊd juː wɑːnt ə rɪˈsiːt/",
           "pr": "유어 웰컴. 우쥬 워너 리싯?",
           "tip": "'receipt'의 p는 묵음이라 '리싯'으로 읽고 'Would you like a receipt?'로도 자주 물어요.",
-          "as": 82.684,
-          "ae": 85.786,
+          "as": 52.452,
+          "ae": 54.51,
           "blocks": [
             {
-              "as": 82.694,
-              "ae": 83.63,
+              "as": 52.452,
+              "ae": 53.379,
               "en": "You're welcome."
             },
             {
-              "as": 84.451,
-              "ae": 85.746,
+              "as": 53.339,
+              "ae": 54.51,
               "en": "Would you want a receipt?"
             }
           ]
@@ -548,17 +548,17 @@
           "ipa": "/ʌ ʃʊr θæŋk juː/",
           "pr": "어, 슈어. 땡큐.",
           "tip": "영수증이나 봉투를 받을지 물었을 때 'Sure. Thank you.'라고 짧고 상냥하게 답할 수 있어요.",
-          "as": 86.62,
-          "ae": 89.344,
+          "as": 54.78,
+          "ae": 56.188,
           "blocks": [
             {
-              "as": 86.63,
-              "ae": 87.71,
+              "as": 54.78,
+              "ae": 55.547,
               "en": "Uh, sure."
             },
             {
-              "as": 88.53,
-              "ae": 89.304,
+              "as": 55.507,
+              "ae": 56.188,
               "en": "Thank you."
             }
           ]
@@ -575,12 +575,12 @@
           "ipa": "/hæv ə ɡʊd deɪ/",
           "pr": "해버 굿 데이.",
           "tip": "'Have a'를 '해버'로 부드럽게 이어 읽으면 계산대를 떠날 때 자연스러운 작별 인사가 돼요.",
-          "as": 90.172,
-          "ae": 91.28,
+          "as": 56.458,
+          "ae": 57.398,
           "blocks": [
             {
-              "as": 90.182,
-              "ae": 91.24,
+              "as": 56.458,
+              "ae": 57.398,
               "en": "Have a good day."
             }
           ]
@@ -597,27 +597,27 @@
           "ipa": "/juː tuː aɪ doʊnt noʊ ɪf ðeɪ hæv ðɪs ɪn kəˈriːə bʌt ðɪs θɪŋ ɪz hjuːdʒ/",
           "pr": "유, 투. 아이 돈 노 이프 데이 해브 디스 인 코리아, 벗 디스 띵 이즈 휴즈.",
           "tip": "'I don't know if ~'는 '~인지는 모르겠지만'이라는 뜻으로 브이로그 소감에 자주 쓰여요.",
-          "as": 92.116,
-          "ae": 97.549,
+          "as": 57.668,
+          "ae": 61.722,
           "blocks": [
             {
-              "as": 92.126,
-              "ae": 93.31,
+              "as": 57.668,
+              "ae": 58.995,
               "en": "You, too."
             },
             {
-              "as": 94.13,
-              "ae": 94.661,
+              "as": 58.955,
+              "ae": 59.645,
               "en": "I don't know"
             },
             {
-              "as": 94.662,
-              "ae": 95.968,
+              "as": 59.605,
+              "ae": 60.515,
               "en": "if they have this in Korea,"
             },
             {
-              "as": 96.07,
-              "ae": 97.509,
+              "as": 60.475,
+              "ae": 61.722,
               "en": "but this thing is huge."
             }
           ]
@@ -634,22 +634,22 @@
           "ipa": "/aɪ doʊnt wɑːnt tə noʊ haʊ ˈmɛni ˈkæləriz ɑːr ɪn ðɪs bæɡ/",
           "pr": "아이 돈 워너 노 하우 매니 캘러리즈 아 인 디스 백.",
           "tip": "'want to'를 '워너'로 줄여 말하고 'how many + 복수명사'로 칼로리가 몇 개인지 표현해요.",
-          "as": 98.38,
-          "ae": 101.219,
+          "as": 61.992,
+          "ae": 64.689,
           "blocks": [
             {
-              "as": 98.39,
-              "ae": 98.944,
+              "as": 61.992,
+              "ae": 62.459,
               "en": "I don't want"
             },
             {
-              "as": 98.945,
-              "ae": 100.194,
+              "as": 62.419,
+              "ae": 63.809,
               "en": "to know how many calories"
             },
             {
-              "as": 100.195,
-              "ae": 101.179,
+              "as": 63.769,
+              "ae": 64.689,
               "en": "are in this bag."
             }
           ]
@@ -666,22 +666,22 @@
           "ipa": "/oʊ ˈsnoʊi aɪm ɑn maɪ weɪ hoʊm frʌm ˈsʌbweɪ naʊ/",
           "pr": "오 스노위 아임 언 마이 웨이 홈 프럼 서브웨이 나우",
           "tip": "on my way home은 '집에 가는 길에'라는 뜻의 초필수 일상 표현이에요",
-          "as": 102.052,
-          "ae": 106.091,
+          "as": 64.959,
+          "ae": 67.862,
           "blocks": [
             {
-              "as": 102.062,
-              "ae": 103.298,
+              "as": 64.959,
+              "ae": 66.106,
               "en": "Oh, snowy."
             },
             {
-              "as": 104.118,
-              "ae": 104.988,
+              "as": 66.066,
+              "ae": 66.966,
               "en": "I'm on my way home"
             },
             {
-              "as": 104.989,
-              "ae": 106.051,
+              "as": 66.926,
+              "ae": 67.862,
               "en": "from Subway now."
             }
           ]
@@ -698,17 +698,17 @@
           "ipa": "/ɪt wəz ə fʊl deɪ əv ˈiːtɪŋ/",
           "pr": "잇 워저 풀 데이 어비링",
           "tip": "was a는 '워저'로, eating의 t는 유성음화되어 '이링'처럼 발음돼요",
-          "as": 106.924,
-          "ae": 108.539,
+          "as": 68.132,
+          "ae": 69.55,
           "blocks": [
             {
-              "as": 106.934,
-              "ae": 107.826,
+              "as": 68.132,
+              "ae": 69.079,
               "en": "It was a full day"
             },
             {
-              "as": 107.828,
-              "ae": 108.499,
+              "as": 69.039,
+              "ae": 69.55,
               "en": "of eating."
             }
           ]
@@ -725,17 +725,17 @@
           "ipa": "/aɪv ˈiːtən soʊ mʌtʃ əˈmɛrɪkən fæst fud ðɪs trɪp/",
           "pr": "아이브 이튼 쏘 머취 어메리컨 패스 푸드 디스 트립",
           "tip": "fast food에서 t는 다음 자음 f 앞에서 생략되어 '패스 푸드'처럼 들려요",
-          "as": 109.372,
-          "ae": 112.263,
+          "as": 69.82,
+          "ae": 72.393,
           "blocks": [
             {
-              "as": 109.382,
-              "ae": 110.873,
+              "as": 69.82,
+              "ae": 71.247,
               "en": "I've eaten so much American"
             },
             {
-              "as": 110.875,
-              "ae": 112.223,
+              "as": 71.207,
+              "ae": 72.393,
               "en": "fast food this trip."
             }
           ]
@@ -752,22 +752,22 @@
           "ipa": "/aɪ θɪŋk aɪ nid tə ɡoʊ ɑn ə ˈsɪriəs ˈdaɪət sun/",
           "pr": "아이 띵카이 니러 거우 어너 시리어스 다이어트 순",
           "tip": "go on a diet은 '다이어트를 시작하다'라는 뜻의 원어민 필수 숙어예요",
-          "as": 113.116,
-          "ae": 115.773,
+          "as": 72.663,
+          "ae": 75.053,
           "blocks": [
             {
-              "as": 113.126,
-              "ae": 113.849,
+              "as": 72.663,
+              "ae": 73.39,
               "en": "I think I need"
             },
             {
-              "as": 113.85,
-              "ae": 114.813,
+              "as": 73.35,
+              "ae": 74.23,
               "en": "to go on a serious"
             },
             {
-              "as": 114.814,
-              "ae": 115.733,
+              "as": 74.19,
+              "ae": 75.053,
               "en": "diet soon."
             }
           ]
@@ -784,22 +784,22 @@
           "ipa": "/aɪ ˈwɑnə liv ju wɪð θri tɪps fɔr nɛkst taɪm ju hæv ə ˈkʌstəm ˈɔrdər hɪr ɪn ðə ˌjuˈɛs/",
           "pr": "아이 워너 리뷰 윋 쓰리 팁스 퍼 넥스 타임 유 해버 커스텀 오러 히어린 더 유에스",
           "tip": "want to는 '워너'로 줄이고 leave you with는 '팁을 전하다'라는 뜻이에요",
-          "as": 116.62,
-          "ae": 121.061,
+          "as": 75.323,
+          "ae": 80.08,
           "blocks": [
             {
-              "as": 116.63,
-              "ae": 117.835,
+              "as": 75.323,
+              "ae": 76.79,
               "en": "I want to leave you with three"
             },
             {
-              "as": 117.836,
-              "ae": 119.658,
+              "as": 76.75,
+              "ae": 78.64,
               "en": "tips for next time you have a custom"
             },
             {
-              "as": 119.659,
-              "ae": 121.021,
+              "as": 78.6,
+              "ae": 80.08,
               "en": "order here in the US."
             }
           ]
@@ -816,17 +816,17 @@
           "ipa": "/tɪp ˈnʌmbər wʌn bi æz prɪˈpɛrd æz ˈpɑsəbəl/",
           "pr": "팁 넘버 원 비 애즈 프리페어대즈 파서블",
           "tip": "as ~ as possible은 '가능한 한 ~하게'라는 뜻의 활용도 높은 패턴이에요",
-          "as": 121.9,
-          "ae": 124.739,
+          "as": 80.35,
+          "ae": 83.022,
           "blocks": [
             {
-              "as": 121.91,
-              "ae": 122.938,
+              "as": 80.35,
+              "ae": 81.417,
               "en": "Tip number one,"
             },
             {
-              "as": 123.04,
-              "ae": 124.699,
+              "as": 81.377,
+              "ae": 83.022,
               "en": "be as prepared as possible."
             }
           ]
@@ -843,27 +843,27 @@
           "ipa": "/ɪf jʊr fəˈmɪljər wɪð ðə ˈmɛnju ðæt wɪl ˈdɛfənɪtli hɛlp θɪŋz ɡoʊ ə bɪt mɔr ˈsmuðli/",
           "pr": "이퓨어 퍼밀리어 윋 더 메뉴 댓 윌 데퍼니틀리 헬프 띵즈 고 어 빗 모어 스무들리",
           "tip": "be familiar with는 '~에 익숙하다, 잘 알다'라는 뜻의 원어민 단골 표현이에요",
-          "as": 125.572,
-          "ae": 130.299,
+          "as": 83.292,
+          "ae": 88.027,
           "blocks": [
             {
-              "as": 125.582,
-              "ae": 126.461,
+              "as": 83.292,
+              "ae": 84.289,
               "en": "If you're familiar"
             },
             {
-              "as": 126.463,
-              "ae": 127.261,
+              "as": 84.249,
+              "ae": 85.139,
               "en": "with the menu,"
             },
             {
-              "as": 127.363,
-              "ae": 128.831,
+              "as": 85.099,
+              "ae": 86.719,
               "en": "that will definitely help things"
             },
             {
-              "as": 128.832,
-              "ae": 130.259,
+              "as": 86.679,
+              "ae": 88.027,
               "en": "go a bit more smoothly."
             }
           ]
@@ -880,27 +880,27 @@
           "ipa": "/soʊ ˈmeɪbi ju kən ˈrisɜrtʃ əˈhɛd əv taɪm ænd si wʌt ðə ˈmɛnju ɪz bɪˈfɔr ju ɡoʊ tə ðə ˈrɛstərɑnt/",
           "pr": "쏘 메이비 유 캔 리서취 어헤러브 타임 앤 씨 왓 더 메뉴 이즈 비포 유 고러 더 레스토랑트",
           "tip": "ahead of time은 '미리, 사전에'라는 뜻으로 ahead of까지 연음해 '어헤러브'로 읽어요",
-          "as": 131.14,
-          "ae": 136.571,
+          "as": 88.297,
+          "ae": 93.749,
           "blocks": [
             {
-              "as": 131.15,
-              "ae": 133.071,
+              "as": 88.297,
+              "ae": 90.194,
               "en": "So, maybe you can research ahead"
             },
             {
-              "as": 133.072,
-              "ae": 134.62,
+              "as": 90.154,
+              "ae": 91.954,
               "en": "of time and see what the menu"
             },
             {
-              "as": 134.622,
-              "ae": 135.493,
+              "as": 91.914,
+              "ae": 92.684,
               "en": "is before you go"
             },
             {
-              "as": 135.494,
-              "ae": 136.531,
+              "as": 92.644,
+              "ae": 93.749,
               "en": "to the restaurant."
             }
           ]
@@ -917,17 +917,17 @@
           "ipa": "/ˈnʌmbər tu æsk ˈkwɛstʃənz doʊnt bi ʃaɪ/",
           "pr": "넘버 투 애스크 퀘스천즈 돈 비 샤이",
           "tip": "Don't be shy는 '부끄러워하지 마세요'라는 뜻이며 don't의 t는 묵음 처리돼요",
-          "as": 137.404,
-          "ae": 141.417,
+          "as": 94.019,
+          "ae": 96.541,
           "blocks": [
             {
-              "as": 137.414,
-              "ae": 139.522,
+              "as": 94.019,
+              "ae": 95.696,
               "en": "Number two, ask questions."
             },
             {
-              "as": 140.343,
-              "ae": 141.377,
+              "as": 95.656,
+              "ae": 96.541,
               "en": "Don't be shy."
             }
           ]
@@ -944,27 +944,27 @@
           "ipa": "/ɪf ju doʊnt ˌʌndərˈstænd ˈsʌmθɪŋ ɔr ju doʊnt noʊ wʌts ɑn ðə ˈmɛnju ju kən æsk ðəm pəˈlaɪtli/",
           "pr": "이퓨 돈 언더스탠 썸띵 오어 유 돈 노 왓츠 언 더 메뉴 유 캔 애스크 덤 폴라이틀리",
           "tip": "ask them에서 th가 약해져 '애스크 덤'처럼 연결되며, 정중히 물어보라는 뜻이에요",
-          "as": 142.252,
-          "ae": 147.149,
+          "as": 96.811,
+          "ae": 101.829,
           "blocks": [
             {
-              "as": 142.262,
-              "ae": 143.857,
+              "as": 96.811,
+              "ae": 98.499,
               "en": "If you don't understand something"
             },
             {
-              "as": 143.859,
-              "ae": 144.73,
+              "as": 98.459,
+              "ae": 99.308,
               "en": "or you don't know what's"
             },
             {
-              "as": 144.731,
-              "ae": 145.477,
+              "as": 99.268,
+              "ae": 100.359,
               "en": "on the menu,"
             },
             {
-              "as": 145.631,
-              "ae": 147.109,
+              "as": 100.319,
+              "ae": 101.829,
               "en": "you can ask them politely."
             }
           ]
@@ -981,32 +981,32 @@
           "ipa": "/ju kʊd ˈivən ɪkˈspleɪn tə ðəm ɪts jʊr fɜrst taɪm ˈɔrdərɪŋ ðɛr ɔr ju doʊnt noʊ haʊ ɪt wɜrks/",
           "pr": "유 커디븐 익스플레인 투 덤 잇츠 유어 퍼스트 타임 오더링 데어 오어 유 돈 노 하우 잇 웍스",
           "tip": "how it works는 '이용 방법·진행 방식'을 묻고 말할 때 쓰는 원어민 필수 표현이에요",
-          "as": 147.988,
-          "ae": 152.585,
+          "as": 102.099,
+          "ae": 106.982,
           "blocks": [
             {
-              "as": 147.998,
-              "ae": 149.073,
+              "as": 102.099,
+              "ae": 103.326,
               "en": "You could even explain"
             },
             {
-              "as": 149.074,
-              "ae": 150.023,
+              "as": 103.286,
+              "ae": 104.256,
               "en": "to them it's your first"
             },
             {
-              "as": 150.024,
-              "ae": 150.284,
+              "as": 104.216,
+              "ae": 104.616,
               "en": "time ordering there"
             },
             {
-              "as": 150.285,
-              "ae": 151.82,
+              "as": 104.576,
+              "ae": 106.236,
               "en": "or you don't know how"
             },
             {
-              "as": 151.821,
-              "ae": 152.545,
+              "as": 106.196,
+              "ae": 106.982,
               "en": "it works."
             }
           ]
@@ -1023,17 +1023,17 @@
           "ipa": "/stæf ɪz ˈjuʒəwəli ˈvɛri ˈfrɛndli ænd ˈhɛlpfəl/",
           "pr": "스태피즈 유주얼리 베리 프렌들리 앤 헬프풀",
           "tip": "friendly and helpful은 '친절하고 잘 도와주는'이라는 뜻의 단골 형용사 조합이에요",
-          "as": 153.436,
-          "ae": 156.054,
+          "as": 107.252,
+          "ae": 109.643,
           "blocks": [
             {
-              "as": 153.446,
-              "ae": 155.224,
+              "as": 107.252,
+              "ae": 108.989,
               "en": "Staff is usually very friendly"
             },
             {
-              "as": 155.225,
-              "ae": 156.014,
+              "as": 108.949,
+              "ae": 109.643,
               "en": "and helpful."
             }
           ]
@@ -1050,17 +1050,17 @@
           "ipa": "/doʊnt bi ɪmˈbærəst tə æsk fɔr hɛlp/",
           "pr": "돈 비 임배러스 투 애스크 퍼 헬프",
           "tip": "ask for help는 '도움을 요청하다'이며 embarrassed의 -ed는 t로 발음돼요",
-          "as": 156.892,
-          "ae": 158.95,
+          "as": 109.913,
+          "ae": 111.782,
           "blocks": [
             {
-              "as": 156.902,
-              "ae": 157.846,
+              "as": 109.913,
+              "ae": 110.8,
               "en": "Don't be embarrassed"
             },
             {
-              "as": 157.848,
-              "ae": 158.91,
+              "as": 110.76,
+              "ae": 111.782,
               "en": "to ask for help."
             }
           ]
@@ -1077,27 +1077,27 @@
           "ipa": "/ænd ɪf ju doʊnt ˌʌndərˈstænd wʌt ðeɪ seɪ ju kən dʒʌst seɪ ˈsʌmθɪŋ ˈsɪmpəl laɪk aɪm ˈsɑri/",
           "pr": "앤 이퓨 돈 언더스탠 왓 데이 세이 유 캔 저스트 세이 썸띵 심플 라이크 아임 쏘리",
           "tip": "something simple like는 '~처럼 간단한 말'을 예시로 들 때 쓰는 편리한 표현이에요",
-          "as": 159.796,
-          "ae": 164.784,
+          "as": 112.052,
+          "ae": 116.87,
           "blocks": [
             {
-              "as": 159.806,
-              "ae": 160.998,
+              "as": 112.052,
+              "ae": 113.279,
               "en": "And if you don't understand"
             },
             {
-              "as": 160.999,
-              "ae": 161.771,
+              "as": 113.239,
+              "ae": 114.069,
               "en": "what they say,"
             },
             {
-              "as": 161.925,
-              "ae": 163.042,
+              "as": 114.029,
+              "ae": 115.349,
               "en": "you can just say something"
             },
             {
-              "as": 163.043,
-              "ae": 164.744,
+              "as": 115.309,
+              "ae": 116.87,
               "en": "simple like, \"I'm sorry."
             }
           ]
@@ -1114,17 +1114,17 @@
           "ipa": "/kʊd ju rɪˈpit ðæt ɔr aɪm ˈsɑri/",
           "pr": "쿠주 리핏 댓 오어 아임 쏘리",
           "tip": "Could you는 구개음화로 '쿠주'처럼 발음되며 정중히 다시 말해달라는 표현이에요",
-          "as": 165.628,
-          "ae": 169.147,
+          "as": 117.14,
+          "ae": 119.365,
           "blocks": [
             {
-              "as": 165.638,
-              "ae": 168.204,
+              "as": 117.14,
+              "ae": 118.897,
               "en": "Could you repeat that?\" Or,"
             },
             {
-              "as": 168.267,
-              "ae": 169.107,
+              "as": 118.857,
+              "ae": 119.365,
               "en": "\"I'm sorry."
             }
           ]
@@ -1141,12 +1141,12 @@
           "ipa": "/aɪ ˈdɪdənt kætʃ ðæt/",
           "pr": "아이 디든 캐취 댓",
           "tip": "I didn't catch that은 '방금 하신 말씀을 못 들었어요'라는 원어민 정석 표현이에요",
-          "as": 169.996,
-          "ae": 171.377,
+          "as": 119.635,
+          "ae": 120.781,
           "blocks": [
             {
-              "as": 170.006,
-              "ae": 171.337,
+              "as": 119.635,
+              "ae": 120.781,
               "en": "I didn't catch that.\""
             }
           ]
@@ -1163,17 +1163,17 @@
           "ipa": "/ænd ðeɪ wɪl ˈɡlædli rɪˈpit wʌt ðeɪ sɛd tə ju/",
           "pr": "앤 데이 윌 글래들리 리핏 왓 데이 쎗 투 유",
           "tip": "gladly는 '기꺼이'라는 뜻으로 상대가 흔쾌히 응해줄 때 자주 쓰이는 부사예요",
-          "as": 172.228,
-          "ae": 174.794,
+          "as": 121.052,
+          "ae": 123.367,
           "blocks": [
             {
-              "as": 172.238,
-              "ae": 173.638,
+              "as": 121.052,
+              "ae": 122.429,
               "en": "and they will gladly repeat"
             },
             {
-              "as": 173.639,
-              "ae": 174.754,
+              "as": 122.389,
+              "ae": 123.367,
               "en": "what they said to you."
             }
           ]
@@ -1190,22 +1190,22 @@
           "ipa": "/ˈfaɪnəli traɪ nɑt tə ɡɛt tu ˈæŋkʃəs ɔr fil tu rʌʃt/",
           "pr": "파이널리 트라이 낫 투 겟 투 앵셔스 오어 필 투 러쉬트",
           "tip": "try not to ~는 '~하지 않으려고 노력하다'라는 뜻으로 조언할 때 아주 유용해요",
-          "as": 175.636,
-          "ae": 179.244,
+          "as": 123.637,
+          "ae": 126.852,
           "blocks": [
             {
-              "as": 175.646,
-              "ae": 176.41,
+              "as": 123.637,
+              "ae": 124.354,
               "en": "Finally,"
             },
             {
-              "as": 176.437,
-              "ae": 177.411,
+              "as": 124.314,
+              "ae": 125.124,
               "en": "try not to get too"
             },
             {
-              "as": 177.412,
-              "ae": 179.204,
+              "as": 125.084,
+              "ae": 126.852,
               "en": "anxious or feel too rushed."
             }
           ]
@@ -1222,37 +1222,37 @@
           "ipa": "/maɪ mɑm ænd aɪ boʊθ sɛd ðæt wi ˈɔlsoʊ ˌʌndərˈstænd ðæt ˈfilɪŋ ˈivən ðoʊ wɪr ˈneɪtɪv ˈɪŋɡlɪʃ ˈspikərz ænd wiv lɪvd ɪn əˈmɛrɪkə ˈaʊər hoʊl laɪvz/",
           "pr": "마이 맘 앤 아이 보쓰 쎗 댓 위 올쏘 언더스탠 댓 필링 이븐 도우 위어 네이티브 잉글리쉬 스피커즈 앤 위브 리브딘 어메리카 아워 홀 라이브즈",
           "tip": "even though는 '비록 ~일지라도'라는 뜻이며 lived in은 '리브딘'으로 연음해요",
-          "as": 180.076,
-          "ae": 187.303,
+          "as": 127.122,
+          "ae": 135.837,
           "blocks": [
             {
-              "as": 180.086,
-              "ae": 181.095,
+              "as": 127.122,
+              "ae": 128.379,
               "en": "My mom and I both"
             },
             {
-              "as": 181.097,
-              "ae": 182.541,
+              "as": 128.339,
+              "ae": 130.129,
               "en": "said that we also understand"
             },
             {
-              "as": 182.542,
-              "ae": 183.713,
+              "as": 130.089,
+              "ae": 131.539,
               "en": "that feeling even though we're"
             },
             {
-              "as": 183.714,
-              "ae": 184.976,
+              "as": 131.499,
+              "ae": 133.069,
               "en": "native English speakers"
             },
             {
-              "as": 184.977,
-              "ae": 185.588,
+              "as": 133.029,
+              "ae": 133.739,
               "en": "and we've lived"
             },
             {
-              "as": 185.589,
-              "ae": 187.263,
+              "as": 133.699,
+              "ae": 135.837,
               "en": "in America our whole lives."
             }
           ]
@@ -1269,27 +1269,27 @@
           "ipa": "/soʊ ɪt ɪz kəmˈplitli ˈnɔrməl tə fil ə bɪt ˈnɜrvəs ˈɔrdərɪŋ æt ˈpleɪsɪz laɪk ðɪs teɪk jʊr taɪm/",
           "pr": "쏘 이리즈 컴플리틀리 노멀 투 필 어 빗 너버스 오더링 앳 플레이시즈 라이크 디스 테이크 유어 타임",
           "tip": "Take your time은 '서두르지 말고 천천히 하세요'라는 원어민 핵심 응원 표현이에요",
-          "as": 188.14,
-          "ae": 194.64,
+          "as": 136.107,
+          "ae": 141.77,
           "blocks": [
             {
-              "as": 188.15,
-              "ae": 189.967,
+              "as": 136.107,
+              "ae": 137.864,
               "en": "So, it is completely normal"
             },
             {
-              "as": 189.968,
-              "ae": 191.008,
+              "as": 137.824,
+              "ae": 138.724,
               "en": "to feel a bit nervous"
             },
             {
-              "as": 191.01,
-              "ae": 192.719,
+              "as": 138.684,
+              "ae": 140.524,
               "en": "ordering at places like this."
             },
             {
-              "as": 193.54,
-              "ae": 194.6,
+              "as": 140.484,
+              "ae": 141.77,
               "en": "Take your time."
             }
           ]
@@ -1306,37 +1306,37 @@
           "ipa": "/ɪts oʊˈkeɪ aɪ noʊ ðiz taɪps əv ˈrɛstərɑnts ɑrnt ˈɔlweɪz ði ˈiziəst pleɪs tə ˈɔrdər bʌt ɪt ɪz ən ˈɛksələnt pleɪs tə ˈpræktɪs jʊr ˈɪŋɡlɪʃ ˈspikɪŋ/",
           "pr": "잇츠 오케이 아이 노 디즈 타입서브 레스토랑츠 안트 올웨이즈 디 이지스트 플레이스 투 오러 버리리즈 언 엑설런트 플레이스 투 프랙티스 유어 잉글리쉬 스피킹",
           "tip": "not always는 '항상 ~한 건 아니다(부분 부정)'라는 뜻으로 부드럽게 말할 때 좋아요",
-          "as": 195.484,
-          "ae": 204.328,
+          "as": 142.04,
+          "ae": 150.778,
           "blocks": [
             {
-              "as": 195.494,
-              "ae": 196.404,
+              "as": 142.04,
+              "ae": 143.517,
               "en": "It's okay."
             },
             {
-              "as": 197.225,
-              "ae": 198.823,
+              "as": 143.477,
+              "ae": 145.287,
               "en": "I know these types of restaurants"
             },
             {
-              "as": 198.825,
-              "ae": 200.386,
+              "as": 145.247,
+              "ae": 146.807,
               "en": "aren't always the easiest place"
             },
             {
-              "as": 200.387,
-              "ae": 200.964,
+              "as": 146.767,
+              "ae": 147.597,
               "en": "to order,"
             },
             {
-              "as": 201.17,
-              "ae": 202.209,
+              "as": 147.557,
+              "ae": 148.747,
               "en": "but it is an excellent"
             },
             {
-              "as": 202.21,
-              "ae": 204.288,
+              "as": 148.707,
+              "ae": 150.778,
               "en": "place to practice your English speaking."
             }
           ]
@@ -1353,27 +1353,27 @@
           "ipa": "/soʊ ˈivən ðoʊ ɪt kən bi ə ˈlɪtəl ɪnˈtɪmɪdeɪtɪŋ aɪ ˈhaɪli ˌrɛkəˈmɛnd ˈtraɪɪŋ ɪt aʊt ɑn jʊr trɪp tə ðə ˌjuˈɛs/",
           "pr": "쏘 이븐 도우 잇 캔 비 어 리를 인티미데이링 아이 하일리 레커멘 트라잉 이라웃 언 유어 트립 투 더 유에스",
           "tip": "highly recommend -ing는 '~하는 걸 강력 추천한다'라는 뜻의 원어민 최애 표현이에요",
-          "as": 205.18,
-          "ae": 211.249,
+          "as": 151.048,
+          "ae": 156.953,
           "blocks": [
             {
-              "as": 205.19,
-              "ae": 206.955,
+              "as": 151.048,
+              "ae": 152.795,
               "en": "So, even though it can be a little intimidating,"
             },
             {
-              "as": 206.956,
-              "ae": 209.52,
+              "as": 152.755,
+              "ae": 155.435,
               "en": "I highly recommend trying it"
             },
             {
-              "as": 209.521,
-              "ae": 210.275,
+              "as": 155.395,
+              "ae": 156.115,
               "en": "out on your trip"
             },
             {
-              "as": 210.276,
-              "ae": 211.209,
+              "as": 156.075,
+              "ae": 156.953,
               "en": "to the US."
             }
           ]
@@ -1390,17 +1390,17 @@
           "ipa": "/aɪ hoʊp ˈæftər ˈwɑtʃɪŋ ðɪs ˈvɪdioʊ ju fil ə bɪt mɔr/",
           "pr": "아이 호프 애프터 와칭 디스 비디오 유 필 어 빗 모어",
           "tip": "after watching this video처럼 전치사 뒤에는 동명사(-ing) 형태가 와요",
-          "as": 212.092,
-          "ae": 215.335,
+          "as": 157.223,
+          "ae": 160.148,
           "blocks": [
             {
-              "as": 212.102,
-              "ae": 213.976,
+              "as": 157.223,
+              "ae": 158.97,
               "en": "I hope after watching this video,"
             },
             {
-              "as": 214.091,
-              "ae": 215.295,
+              "as": 158.93,
+              "ae": 160.148,
               "en": "you feel a bit more"
             }
           ]
@@ -1409,7 +1409,7 @@
     },
     "ja": {
       "audio": "audio/kelly0_48_ja.mp3",
-      "audioDuration": 277.58,
+      "audioDuration": 222.72,
       "lines": [
         {
           "ep": "#01",
@@ -1423,12 +1423,12 @@
           "ipa": "ちーず は おいれ します か？",
           "pr": "치즈 와 오이레 시마스 카?",
           "tip": "'お入れしますか'는 음식을 추가할지 정중하게 묻는 점원의 단골 표현이에요.",
-          "as": 0.077,
-          "ae": 1.794,
+          "as": 0.03,
+          "ae": 1.596,
           "blocks": [
             {
-              "as": 0.077,
-              "ae": 1.794,
+              "as": 0.03,
+              "ae": 1.596,
               "en": "チーズはお入れしますか？"
             }
           ]
@@ -1445,27 +1445,27 @@
           "ipa": "あめりかん、ぷろぼろーね、ぺっぱーじゃっく、ちぇだー が あります。",
           "pr": "아메리칸, 푸로보로네, 펫파쟛쿠, 체다 가 아리마스.",
           "tip": "외래어 치즈 명사를 나열한 뒤 '〜があります'를 붙이면 자연스럽게 안내할 수 있어요.",
-          "as": 2.684,
-          "ae": 7.3,
+          "as": 1.866,
+          "ae": 5.344,
           "blocks": [
             {
-              "as": 2.694,
-              "ae": 3.428,
+              "as": 1.866,
+              "ae": 2.603,
               "en": "アメリカン、"
             },
             {
-              "as": 3.606,
-              "ae": 4.537,
+              "as": 2.563,
+              "ae": 3.383,
               "en": "プロヴォローネ、"
             },
             {
-              "as": 4.753,
-              "ae": 5.825,
+              "as": 3.343,
+              "ae": 4.263,
               "en": "ペッパージャック、"
             },
             {
-              "as": 6.054,
-              "ae": 7.26,
+              "as": 4.223,
+              "ae": 5.344,
               "en": "チェダーがあります。"
             }
           ]
@@ -1482,17 +1482,17 @@
           "ipa": "ちぇだー で おねがいします。さんどいっち たんぴん です か？",
           "pr": "체다 데 오네가이시마스. 산도잇치 탄핀 데스 카?",
           "tip": "'〜でお願いします'로 고르고 '単品(たんぴん)'으로 단품 여부를 간단히 확인해요.",
-          "as": 8.204,
-          "ae": 12.577,
+          "as": 5.614,
+          "ae": 9.259,
           "blocks": [
             {
-              "as": 8.214,
-              "ae": 9.773,
+              "as": 5.614,
+              "ae": 7.411,
               "en": "チェダーでお願いします。"
             },
             {
-              "as": 10.61,
-              "ae": 12.537,
+              "as": 7.371,
+              "ae": 9.259,
               "en": "サンドイッチ単品ですか？"
             }
           ]
@@ -1509,12 +1509,12 @@
           "ipa": "せっと に してもらえます か？",
           "pr": "셋토 니 시테모라에마스 카?",
           "tip": "'〜にしてもらえますか'는 단품을 세트로 변경해 달라고 부탁할 때 아주 유용해요.",
-          "as": 13.421,
-          "ae": 15.318,
+          "as": 9.529,
+          "ae": 11.316,
           "blocks": [
             {
-              "as": 13.421,
-              "ae": 15.318,
+              "as": 9.529,
+              "ae": 11.316,
               "en": "セットにしてもらえますか？"
             }
           ]
@@ -1531,12 +1531,12 @@
           "ipa": "あ、はい。おこのみ の もの は あります か？",
           "pr": "아, 하이. 오코노미 노 모노 와 아리마스 카?",
           "tip": "'お好みのもの'는 '좋아하시는 것'이라는 뜻으로 정중하게 취향을 물을 때 써요.",
-          "as": 16.233,
-          "ae": 19.897,
+          "as": 11.586,
+          "ae": 13.948,
           "blocks": [
             {
-              "as": 16.233,
-              "ae": 19.897,
+              "as": 11.586,
+              "ae": 13.948,
               "en": "あ、はい。お好みのものはありますか？"
             }
           ]
@@ -1553,37 +1553,37 @@
           "ipa": "ほうれんそう、とまと、ぴーまん、あかたまねぎ を おねがいします。ぴくるす は？ ぴくるす は なし で。はい、それだけ です。",
           "pr": "호렌소, 토마토, 피만, 아카타마네기 오 오네가이시마스. 피쿠루스 와? 피쿠루스 와 나시 데. 하이, 소레다케 데스.",
           "tip": "'〜はなしで'는 재료를 빼 달라고 할 때, 'それだけです'는 그게 전부라고 할 때 써요.",
-          "as": 20.765,
-          "ae": 31.942,
+          "as": 14.218,
+          "ae": 21.892,
           "blocks": [
             {
-              "as": 20.775,
-              "ae": 22.618,
+              "as": 14.218,
+              "ae": 15.615,
               "en": "ほうれん草、トマト、"
             },
             {
-              "as": 22.834,
-              "ae": 23.34,
+              "as": 15.575,
+              "ae": 16.155,
               "en": "ピーマン、"
             },
             {
-              "as": 23.491,
-              "ae": 25.479,
+              "as": 16.115,
+              "ae": 17.705,
               "en": "赤玉ねぎをお願いします。"
             },
             {
-              "as": 26.315,
-              "ae": 27.271,
+              "as": 17.665,
+              "ae": 18.985,
               "en": "ピクルスは？"
             },
             {
-              "as": 28.106,
-              "ae": 30.661,
+              "as": 18.945,
+              "ae": 21.155,
               "en": "ピクルスはなしで。はい、"
             },
             {
-              "as": 30.838,
-              "ae": 31.902,
+              "as": 21.115,
+              "ae": 21.892,
               "en": "それだけです。"
             }
           ]
@@ -1600,22 +1600,22 @@
           "ipa": "すいーとおにおん は おかけ します か？ すいーとおにおん どれっしんぐ は いかが です か？",
           "pr": "스이토오니온 와 오카케 시마스 카? 스이토오니온 도렛신구 와 이카가 데스 카?",
           "tip": "소스를 뿌려 줄지 물을 때는 'かける'의 겸양어 'おかけしますか'가 자연스러워요.",
-          "as": 32.789,
-          "ae": 38.811,
+          "as": 22.162,
+          "ae": 27.479,
           "blocks": [
             {
-              "as": 32.799,
-              "ae": 35.08,
+              "as": 22.162,
+              "ae": 24.609,
               "en": "スイートオニオンはおかけしますか？"
             },
             {
-              "as": 35.917,
-              "ae": 37.769,
+              "as": 24.569,
+              "ae": 26.719,
               "en": "スイートオニオンドレッシングは"
             },
             {
-              "as": 37.771,
-              "ae": 38.771,
+              "as": 26.679,
+              "ae": 27.479,
               "en": "いかがですか？"
             }
           ]
@@ -1632,17 +1632,17 @@
           "ipa": "はい。それ と あわせる と けっこう おいしい です か？",
           "pr": "하이. 소레 토 아와세루 토 켓코 오이시 데스 카?",
           "tip": "'〜と合わせる'는 '합치다/어울리다'라는 뜻으로 음식 궁합을 물을 때 딱 맞아요.",
-          "as": 39.664,
-          "ae": 43.857,
+          "as": 27.749,
+          "ae": 30.647,
           "blocks": [
             {
-              "as": 39.674,
-              "ae": 42.153,
+              "as": 27.749,
+              "ae": 29.516,
               "en": "はい。それと合わせると"
             },
             {
-              "as": 42.173,
-              "ae": 43.817,
+              "as": 29.476,
+              "ae": 30.647,
               "en": "結構おいしいですか？"
             }
           ]
@@ -1659,17 +1659,17 @@
           "ipa": "じつ は てりやき は いちど も たべた こと が ない ん です。",
           "pr": "지츠 와 테리야키 와 이치도 모 타베타 코토 가 나이 ㄴ 데스.",
           "tip": "'一度も〜たことがない'는 '한 번도 ~해 본 적 없다'라는 경험을 강조하는 패턴이에요.",
-          "as": 44.717,
-          "ae": 48.251,
+          "as": 30.917,
+          "ae": 34.005,
           "blocks": [
             {
-              "as": 44.727,
-              "ae": 46.045,
+              "as": 30.917,
+              "ae": 32.244,
               "en": "実はテリヤキは"
             },
             {
-              "as": 46.065,
-              "ae": 48.211,
+              "as": 32.204,
+              "ae": 34.005,
               "en": "一度も食べたことがないんです。"
             }
           ]
@@ -1686,17 +1686,17 @@
           "ipa": "はい、おいしい です よ。きょう は どの さいず に なさいます か？",
           "pr": "하이, 오이시 데스 요. 쿄 와 도노 사이즈 니 나사이마스 카?",
           "tip": "'どのサイズになさいますか'는 '어떤 사이즈로 하시겠어요?'라는 정중한 접객 표현이에요.",
-          "as": 49.109,
-          "ae": 53.894,
+          "as": 34.275,
+          "ae": 38.095,
           "blocks": [
             {
-              "as": 49.119,
-              "ae": 50.781,
+              "as": 34.275,
+              "ae": 36.002,
               "en": "はい、おいしいですよ。"
             },
             {
-              "as": 51.67,
-              "ae": 53.854,
+              "as": 35.962,
+              "ae": 38.095,
               "en": "今日はどのサイズになさいますか？"
             }
           ]
@@ -1713,22 +1713,22 @@
           "ipa": "すもーる で おねがいします。きょう は ちっぷす と くっきー、どちら に なさいます か？",
           "pr": "스모루 데 오네가이시마스. 쿄 와 칫푸스 토 쿳키, 도치라 니 나사이마스 카?",
           "tip": "'AとB、どちらになさいますか'는 둘 중 하나를 정중하게 선택하도록 물을 때 써요.",
-          "as": 54.749,
-          "ae": 60.784,
+          "as": 38.365,
+          "ae": 43.413,
           "blocks": [
             {
-              "as": 54.759,
-              "ae": 56.486,
+              "as": 38.365,
+              "ae": 40.252,
               "en": "スモールでお願いします。"
             },
             {
-              "as": 57.374,
-              "ae": 59.026,
+              "as": 40.212,
+              "ae": 42.062,
               "en": "今日はチップスとクッキー、"
             },
             {
-              "as": 59.191,
-              "ae": 60.744,
+              "as": 42.022,
+              "ae": 43.413,
               "en": "どちらになさいますか？"
             }
           ]
@@ -1745,17 +1745,17 @@
           "ipa": "あ、くっきー に します。はい、しっとり して そうです ね。",
           "pr": "아, 쿳키 니 시마스. 하이, 싯토리 시테 소데스 네.",
           "tip": "'〜にします'로 메뉴를 결정하고 부드럽고 촉촉한 식감은 'しっとり'로 표현해요.",
-          "as": 61.676,
-          "ae": 66.487,
+          "as": 43.683,
+          "ae": 47.054,
           "blocks": [
             {
-              "as": 61.686,
-              "ae": 64.587,
+              "as": 43.683,
+              "ae": 45.89,
               "en": "あ、クッキーにします。はい、"
             },
             {
-              "as": 64.829,
-              "ae": 66.447,
+              "as": 45.85,
+              "ae": 47.054,
               "en": "しっとりしてそうですね。"
             }
           ]
@@ -1772,17 +1772,17 @@
           "ipa": "ええ、ふたつ おつけ します よ。ふたつ も もらえる ん です か？",
           "pr": "에에, 후타츠 오츠케 시마스 요. 후타츠 모 모라에루 ㄴ 데스 카?",
           "tip": "'〜ももらえるんですか'처럼 조사 'も'를 넣으면 예상보다 많아서 놀란 뉘앙스가 살아요.",
-          "as": 67.388,
-          "ae": 72.186,
+          "as": 47.324,
+          "ae": 50.58,
           "blocks": [
             {
-              "as": 67.398,
-              "ae": 69.563,
+              "as": 47.324,
+              "ae": 49.121,
               "en": "ええ、2つお付けしますよ。"
             },
             {
-              "as": 70.399,
-              "ae": 72.146,
+              "as": 49.081,
+              "ae": 50.58,
               "en": "2つももらえるんですか？"
             }
           ]
@@ -1799,22 +1799,22 @@
           "ipa": "わかりました。では、おーとみーるれーずん を ひとつ と ほわいとちっぷまかだみあ を ひとつ いただけます か？",
           "pr": "와카리마시타. 데와, 오토미루레즌 오 히토츠 토 호와이토칫푸마카다미아 오 히토츠 이타다케마스 카?",
           "tip": "'〜を1つと〜を1ついただけますか'는 종류별로 하나씩 주문할 때 정중하고 자연스러워요.",
-          "as": 73.037,
-          "ae": 80.619,
+          "as": 50.85,
+          "ae": 57.818,
           "blocks": [
             {
-              "as": 73.047,
-              "ae": 75.42,
+              "as": 50.85,
+              "ae": 53.237,
               "en": "わかりました。では、"
             },
             {
-              "as": 75.61,
-              "ae": 77.966,
+              "as": 53.197,
+              "ae": 55.547,
               "en": "オートミールレーズンを1つとホワイト"
             },
             {
-              "as": 77.967,
-              "ae": 80.579,
+              "as": 55.507,
+              "ae": 57.818,
               "en": "チップマカダミアを1ついただけますか？"
             }
           ]
@@ -1831,17 +1831,17 @@
           "ipa": "ふだん は ひとつ です か、それとも ふたつ です か？",
           "pr": "후단 와 히토츠 데스 카, 소레토모 후타츠 데스 카?",
           "tip": "'Aですか、それともBですか'는 두 가지 가능성 중 어느 쪽인지 확인할 때 쓰는 표현이에요.",
-          "as": 81.485,
-          "ae": 84.748,
+          "as": 58.088,
+          "ae": 61.027,
           "blocks": [
             {
-              "as": 81.495,
-              "ae": 82.951,
+              "as": 58.088,
+              "ae": 59.535,
               "en": "普段は1つですか、"
             },
             {
-              "as": 83.155,
-              "ae": 84.708,
+              "as": 59.495,
+              "ae": 61.027,
               "en": "それとも2つですか？"
             }
           ]
@@ -1858,17 +1858,17 @@
           "ipa": "まだ はいった ばかり な ので、いろいろ きいちゃう ん です よ ね。",
           "pr": "마다 하잇타 바카리 나 노데, 이로이로 키이차우 ㄴ 데스 요 네.",
           "tip": "'〜たばかり'는 '막 ~했다'는 뜻이고 '〜ちゃう'를 붙여 친근한 구어체로 말해요.",
-          "as": 85.613,
-          "ae": 89.469,
+          "as": 61.297,
+          "ae": 65.222,
           "blocks": [
             {
-              "as": 85.623,
-              "ae": 87.401,
+              "as": 61.297,
+              "ae": 63.264,
               "en": "まだ入ったばかりなので、"
             },
             {
-              "as": 87.618,
-              "ae": 89.429,
+              "as": 63.224,
+              "ae": 65.222,
               "en": "いろいろ聞いちゃうんですよね。"
             }
           ]
@@ -1885,27 +1885,27 @@
           "ipa": "ひとつ だ と おもっていた ので、ふたつ なら うれしい です。はい。それでは じゅうどる さんじゅうななせんと です。ありがとう ございます。",
           "pr": "히토츠 다 토 오못테이타 노데, 후타츠 나라 우레시 데스. 하이. 소레데와 주도루 산주나나센토 데스. 아리가토 고자이마스.",
           "tip": "생각과 달랐음을 말할 때는 '〜と思っていたので'를 쓰면 이유를 자연스럽게 이어갈 수 있어요.",
-          "as": 90.317,
-          "ae": 101.094,
+          "as": 65.492,
+          "ae": 74.038,
           "blocks": [
             {
-              "as": 90.327,
-              "ae": 92.157,
+              "as": 65.492,
+              "ae": 67.029,
               "en": "1つだと思っていたので、"
             },
             {
-              "as": 92.309,
-              "ae": 95.135,
+              "as": 66.989,
+              "ae": 69.679,
               "en": "2つならうれしいです。はい。"
             },
             {
-              "as": 95.97,
-              "ae": 98.769,
+              "as": 69.639,
+              "ae": 72.579,
               "en": "それでは10ドル37セントです。"
             },
             {
-              "as": 99.643,
-              "ae": 101.054,
+              "as": 72.539,
+              "ae": 74.038,
               "en": "ありがとうございます。"
             }
           ]
@@ -1922,17 +1922,17 @@
           "ipa": "どういたしまして。れしーと は いります か？",
           "pr": "도이타시마시테. 레시토 와 이리마스 카?",
           "tip": "'レシートはいりますか'는 '영수증 필요하세요?'라는 뜻으로 계산대 단골 질문이에요.",
-          "as": 101.957,
-          "ae": 105.698,
+          "as": 74.308,
+          "ae": 77.252,
           "blocks": [
             {
-              "as": 101.967,
-              "ae": 103.23,
+              "as": 74.308,
+              "ae": 75.675,
               "en": "どういたしまして。"
             },
             {
-              "as": 104.066,
-              "ae": 105.658,
+              "as": 75.635,
+              "ae": 77.252,
               "en": "レシートはいりますか？"
             }
           ]
@@ -1949,17 +1949,17 @@
           "ipa": "あ、おねがいします。ありがとう ございます。",
           "pr": "아, 오네가이시마스. 아리가토 고자이마스.",
           "tip": "필요하다고 답할 때는 간단히 'お願いします'나 'はい、いただきます'라고 말하면 좋아요.",
-          "as": 106.604,
-          "ae": 110.345,
+          "as": 77.522,
+          "ae": 80.224,
           "blocks": [
             {
-              "as": 106.614,
-              "ae": 108.018,
+              "as": 77.522,
+              "ae": 78.879,
               "en": "あ、お願いします。"
             },
             {
-              "as": 108.894,
-              "ae": 110.305,
+              "as": 78.839,
+              "ae": 80.224,
               "en": "ありがとうございます。"
             }
           ]
@@ -1976,12 +1976,12 @@
           "ipa": "よい いちにち を おすごし ください。",
           "pr": "요이 이치니치 오 오스고시 쿠다사이.",
           "tip": "'よい一日を'만 말해도 되지만 'お過ごしください'를 붙이면 훨씬 정중한 작별 인사가 돼요.",
-          "as": 111.197,
-          "ae": 113.494,
+          "as": 80.494,
+          "ae": 82.585,
           "blocks": [
             {
-              "as": 111.197,
-              "ae": 113.494,
+              "as": 80.494,
+              "ae": 82.585,
               "en": "よい一日をお過ごしください。"
             }
           ]
@@ -1998,27 +1998,27 @@
           "ipa": "あなた も よい いちにち を。かんこく に も これ が ある か わかりません が、これ すごく おおきい です ね。",
           "pr": "아나타 모 요이 이치니치 오. 칸코쿠 니 모 코레 가 아루 카 와카리마센 가, 코레 스고쿠 오키 데스 네.",
           "tip": "'〜かわかりませんが'는 '인지 모르겠지만'이라는 뜻으로 브이로그 설명을 이어갈 때 좋아요.",
-          "as": 114.341,
-          "ae": 121.523,
+          "as": 82.855,
+          "ae": 89.422,
           "blocks": [
             {
-              "as": 114.351,
-              "ae": 116.117,
+              "as": 82.855,
+              "ae": 84.912,
               "en": "あなたもよい一日を。"
             },
             {
-              "as": 116.992,
-              "ae": 118.149,
+              "as": 84.872,
+              "ae": 86.362,
               "en": "韓国にもこれが"
             },
             {
-              "as": 118.15,
-              "ae": 119.52,
+              "as": 86.322,
+              "ae": 87.752,
               "en": "あるかわかりませんが、"
             },
             {
-              "as": 119.724,
-              "ae": 121.483,
+              "as": 87.712,
+              "ae": 89.422,
               "en": "これすごく大きいですね。"
             }
           ]
@@ -2035,17 +2035,17 @@
           "ipa": "この ふくろ に なんきろかろりー はいって いる か しりたく も ない です ね。",
           "pr": "코노 후쿠로 니 난키로카로리 하잇테 이루 카 시리타쿠 모 나이 데스 네.",
           "tip": "'〜たくもない'는 '~하고 싶지도 않다'는 뜻으로 농담 섞인 탄식을 표현할 때 딱이에요.",
-          "as": 122.381,
-          "ae": 126.739,
+          "as": 89.692,
+          "ae": 93.596,
           "blocks": [
             {
-              "as": 122.391,
-              "ae": 124.615,
+              "as": 89.692,
+              "ae": 91.859,
               "en": "この袋に何キロカロリー入って"
             },
             {
-              "as": 124.616,
-              "ae": 126.699,
+              "as": 91.819,
+              "ae": 93.596,
               "en": "いるか知りたくもないですね。"
             }
           ]
@@ -2062,22 +2062,22 @@
           "ipa": "あ、 ゆきが ふってますね。 いま さぶうぇいから いえに かえる ところです。",
           "pr": "아 유키가 훗테마스네 이마 사부웨이카라 이에니 카에루 토코로데스",
           "tip": "「〜ているところです」는 지금 막 '~하는 중이다/가는 길이다'를 표현해요",
-          "as": 127.641,
-          "ae": 133.109,
+          "as": 93.866,
+          "ae": 98.304,
           "blocks": [
             {
-              "as": 127.651,
-              "ae": 129.493,
+              "as": 93.866,
+              "ae": 95.743,
               "en": "あ、雪が降ってますね。"
             },
             {
-              "as": 130.33,
-              "ae": 131.454,
+              "as": 95.703,
+              "ae": 96.893,
               "en": "今サブウェイから"
             },
             {
-              "as": 131.457,
-              "ae": 133.069,
+              "as": 96.853,
+              "ae": 98.304,
               "en": "家に帰るところです。"
             }
           ]
@@ -2094,17 +2094,17 @@
           "ipa": "きょうは いちにちじゅう たべてばかりの いちにちでした。",
           "pr": "쿄와 이치니치주 타베테바카리노 이치니치데시타",
           "tip": "「〜てばかり」는 '맨날 ~만 하다, 줄곧 ~하다'라는 뉘앙스를 자연스럽게 줘요",
-          "as": 133.973,
-          "ae": 137.301,
+          "as": 98.574,
+          "ae": 101.646,
           "blocks": [
             {
-              "as": 133.983,
-              "ae": 135.627,
+              "as": 98.574,
+              "ae": 100.141,
               "en": "今日は一日中食べて"
             },
             {
-              "as": 135.628,
-              "ae": 137.261,
+              "as": 100.101,
+              "ae": 101.646,
               "en": "ばかりの1日でした。"
             }
           ]
@@ -2121,17 +2121,17 @@
           "ipa": "こんかいの りょこうでは あめりかの ふぁすとふーどを ほんとうに たくさん たべました。",
           "pr": "콘카이노 료코데와 아메리카노 화스토후도오 혼토니 타쿠상 타베마시타",
           "tip": "「今回の旅行」은 '이번 여행'이라는 뜻으로 브이로그 오프닝·마무리에 좋아요",
-          "as": 138.201,
-          "ae": 143.152,
+          "as": 101.916,
+          "ae": 106.895,
           "blocks": [
             {
-              "as": 138.211,
-              "ae": 141.195,
+              "as": 101.916,
+              "ae": 104.953,
               "en": "今回の旅行ではアメリカのファストフードを"
             },
             {
-              "as": 141.196,
-              "ae": 143.112,
+              "as": 104.913,
+              "ae": 106.895,
               "en": "本当にたくさん食べました。"
             }
           ]
@@ -2148,17 +2148,17 @@
           "ipa": "そろそろ ほんきで だいえっとを はじめないと いけない きがします。",
           "pr": "소로소로 혼키데 다이엣토오 하지메나이토 이케나이 키가시마스",
           "tip": "「〜ないといけない気がします」는 '~해야 할 것 같은 기분이다'라고 말할 때 써요",
-          "as": 144.005,
-          "ae": 148.054,
+          "as": 107.165,
+          "ae": 110.897,
           "blocks": [
             {
-              "as": 144.015,
-              "ae": 145.93,
+              "as": 107.165,
+              "ae": 109.062,
               "en": "そろそろ本気でダイエットを"
             },
             {
-              "as": 145.931,
-              "ae": 148.014,
+              "as": 109.022,
+              "ae": 110.897,
               "en": "始めないといけない気がします。"
             }
           ]
@@ -2175,17 +2175,17 @@
           "ipa": "つぎに あめりかで かすたむ ちゅうもんを するときに やくだつ みっつの こつを おつたえしたいと おもいます。",
           "pr": "츠기니 아메리카데 카스타무 추몬오 스루 토키니 야쿠다츠 밋츠노 코츠오 오츠타에시타이토 오모이마스",
           "tip": "「コツを伝える」는 '꿀팁·요령을 전하다'라는 뜻으로 브이로그 설명에 딱이에요",
-          "as": 148.901,
-          "ae": 155.27,
+          "as": 111.167,
+          "ae": 117.418,
           "blocks": [
             {
-              "as": 148.911,
-              "ae": 152.069,
+              "as": 111.167,
+              "ae": 114.174,
               "en": "次にアメリカでカスタム注文をするときに"
             },
             {
-              "as": 152.071,
-              "ae": 155.23,
+              "as": 114.134,
+              "ae": 117.418,
               "en": "役立つ3つのコツをお伝えしたいと思います。"
             }
           ]
@@ -2202,22 +2202,22 @@
           "ipa": "ひとつめの こつは、 できるだけ しっかり じゅんびしておく ことです。",
           "pr": "히토츠메노 코츠와 데키루다케 식카리 준비시테오쿠 코토데스",
           "tip": "「できるだけ」는 '가능한 한, 되도록'이라는 뜻으로 영어의 as ~ as possible과 같아요",
-          "as": 156.125,
-          "ae": 160.445,
+          "as": 117.688,
+          "ae": 121.777,
           "blocks": [
             {
-              "as": 156.135,
-              "ae": 157.437,
+              "as": 117.688,
+              "ae": 119.205,
               "en": "1つ目のコツは、"
             },
             {
-              "as": 157.705,
-              "ae": 159.467,
+              "as": 119.165,
+              "ae": 120.955,
               "en": "できるだけしっかり準備して"
             },
             {
-              "as": 159.468,
-              "ae": 160.405,
+              "as": 120.915,
+              "ae": 121.777,
               "en": "おくことです。"
             }
           ]
@@ -2234,17 +2234,17 @@
           "ipa": "めにゅーに なれておけば、 ちゅうもんが ずっと すむーずに すすみますよ。",
           "pr": "메뉴니 나레테오케바 추몬가 즛토 스무즈니 스스미마스요",
           "tip": "「〜に慣れておく」는 '미리 ~에 익숙해지다'라는 뜻으로 조건을 말할 때 유용해요",
-          "as": 161.309,
-          "ae": 165.848,
+          "as": 122.047,
+          "ae": 126.561,
           "blocks": [
             {
-              "as": 161.319,
-              "ae": 162.775,
+              "as": 122.047,
+              "ae": 123.734,
               "en": "メニューに慣れておけば、"
             },
             {
-              "as": 162.992,
-              "ae": 165.808,
+              "as": 123.694,
+              "ae": 126.561,
               "en": "注文がずっとスムーズに進みますよ。"
             }
           ]
@@ -2261,17 +2261,17 @@
           "ipa": "なので、 おみせに いく まえに じぜんに しらべて めにゅーを かくにんしておくと あんしんですね。",
           "pr": "나노데 오미세니 이쿠 마에니 지젠니 시라베테 메뉴오 카쿠닌시테오쿠토 안신데스네",
           "tip": "「事前に調べる」는 '미리·사전에 검색해 보다'라는 뜻의 깔끔한 일상 표현이에요",
-          "as": 166.709,
-          "ae": 172.717,
+          "as": 126.831,
+          "ae": 132.37,
           "blocks": [
             {
-              "as": 166.719,
-              "ae": 169.884,
+              "as": 126.831,
+              "ae": 129.818,
               "en": "なので、お店に行く前に事前に調べて"
             },
             {
-              "as": 169.885,
-              "ae": 172.677,
+              "as": 129.778,
+              "ae": 132.37,
               "en": "メニューを確認しておくと安心ですね。"
             }
           ]
@@ -2288,22 +2288,22 @@
           "ipa": "ふたつめは、 しつもんすることです。 はずかしがらないでくださいね。",
           "pr": "후타츠메와 시츠몬스루 코토데스 하즈카시가라나이데 쿠다사이네",
           "tip": "「恥ずかしがらないで」는 '부끄러워하지 마세요'라는 뜻으로 상대를 격려할 때 써요",
-          "as": 173.573,
-          "ae": 179.015,
+          "as": 132.64,
+          "ae": 137.001,
           "blocks": [
             {
-              "as": 173.583,
-              "ae": 174.524,
+              "as": 132.64,
+              "ae": 133.427,
               "en": "2つ目は、"
             },
             {
-              "as": 174.676,
-              "ae": 176.096,
+              "as": 133.387,
+              "ae": 135.027,
               "en": "質問することです。"
             },
             {
-              "as": 176.932,
-              "ae": 178.975,
+              "as": 134.987,
+              "ae": 137.001,
               "en": "恥ずかしがらないでくださいね。"
             }
           ]
@@ -2320,22 +2320,22 @@
           "ipa": "わからないことが あったり めにゅーの ないようが わからない ときは、 ていねいに きいてみてください。",
           "pr": "와카라나이 코토가 앗타리 메뉴노 나이요가 와카라나이 토키와 테이네이니 키이테미테 쿠다사이",
           "tip": "「丁寧に聞く」는 '정중하게 묻다'라는 뜻으로 매장 직원과 소통할 때 자주 쓰여요",
-          "as": 179.861,
-          "ae": 185.882,
+          "as": 137.271,
+          "ae": 143.536,
           "blocks": [
             {
-              "as": 179.871,
-              "ae": 182.533,
+              "as": 137.271,
+              "ae": 140.218,
               "en": "分からないことがあったりメニューの内容が"
             },
             {
-              "as": 182.534,
-              "ae": 183.686,
+              "as": 140.178,
+              "ae": 141.428,
               "en": "分からないときは、"
             },
             {
-              "as": 183.902,
-              "ae": 185.842,
+              "as": 141.388,
+              "ae": 143.536,
               "en": "丁寧に聞いてみてください。"
             }
           ]
@@ -2352,22 +2352,22 @@
           "ipa": "そこで ちゅうもんするのが はじめてだとか、 ちゅうもんの しかたが わからないと つたえても いいと おもいます。",
           "pr": "소코데 추몬스루노가 하지메테다토카 추몬노 시카타가 와카라나이토 츠타에테모 이이토 오모이마스",
           "tip": "「〜てもいいと思います」는 '~해도 괜찮을 것 같아요'라고 부드럽게 제안할 때 써요",
-          "as": 186.749,
-          "ae": 193.427,
+          "as": 143.806,
+          "ae": 150.377,
           "blocks": [
             {
-              "as": 186.759,
-              "ae": 189.362,
+              "as": 143.806,
+              "ae": 146.593,
               "en": "そこで注文するのが初めてだとか、"
             },
             {
-              "as": 189.591,
-              "ae": 191.535,
+              "as": 146.553,
+              "ae": 148.593,
               "en": "注文の仕方が分からないと"
             },
             {
-              "as": 191.536,
-              "ae": 193.387,
+              "as": 148.553,
+              "ae": 150.377,
               "en": "伝えてもいいと思います。"
             }
           ]
@@ -2384,17 +2384,17 @@
           "ipa": "てんいんさんは たいてい とても しんせつで きょうりょくてきですよ。",
           "pr": "텐인상와 타이테이 토테모 신세츠데 쿄료쿠테키데스요",
           "tip": "「親切で協力的」는 '친절하고 협조적이다'라는 뜻으로 매장 직원을 묘사할 때 좋아요",
-          "as": 194.285,
-          "ae": 198.308,
+          "as": 150.647,
+          "ae": 154.325,
           "blocks": [
             {
-              "as": 194.295,
-              "ae": 196.906,
+              "as": 150.647,
+              "ae": 153.174,
               "en": "店員さんはたいていとても親切で"
             },
             {
-              "as": 196.907,
-              "ae": 198.268,
+              "as": 153.134,
+              "ae": 154.325,
               "en": "協力的ですよ。"
             }
           ]
@@ -2411,17 +2411,17 @@
           "ipa": "たすけを もとめるのを はずかしがらないでください。",
           "pr": "타스케오 모토메루노오 하즈카시가라나이데 쿠다사이",
           "tip": "「助けを求める」는 '도움을 청하다, 도움을 요청하다'라는 뜻의 기본 표현이에요",
-          "as": 199.157,
-          "ae": 202.304,
+          "as": 154.595,
+          "ae": 157.641,
           "blocks": [
             {
-              "as": 199.167,
-              "ae": 200.5,
+              "as": 154.595,
+              "ae": 155.992,
               "en": "助けを求めるのを"
             },
             {
-              "as": 200.504,
-              "ae": 202.264,
+              "as": 155.952,
+              "ae": 157.641,
               "en": "恥ずかしがらないでください。"
             }
           ]
@@ -2438,22 +2438,22 @@
           "ipa": "そして てんいんさんの いった ことが ききとれなかったら、 しんぷるに 「すみません、",
           "pr": "소시테 텐인상노 잇타 코토가 키키토레나캇타라 심푸루니 스미마센",
           "tip": "「聞き取れない」는 '말소리가 잘 안 들리다·못 알아듣다'라는 뜻의 실용 동사예요",
-          "as": 203.165,
-          "ae": 208.683,
+          "as": 157.911,
+          "ae": 163.009,
           "blocks": [
             {
-              "as": 203.175,
-              "ae": 205.193,
+              "as": 157.911,
+              "ae": 159.928,
               "en": "そして店員さんの言ったことが"
             },
             {
-              "as": 205.194,
-              "ae": 206.461,
+              "as": 159.888,
+              "ae": 161.128,
               "en": "聞き取れなかったら、"
             },
             {
-              "as": 206.716,
-              "ae": 208.643,
+              "as": 161.088,
+              "ae": 163.009,
               "en": "シンプルに「すみません、"
             }
           ]
@@ -2470,17 +2470,17 @@
           "ipa": "もう いちど いって いただけますか？」 とか、 「すみません、",
           "pr": "모 이치도 잇테 이타다케마스카 토카 스미마센",
           "tip": "「もう一度言っていただけますか」는 다시 말해달라고 정중히 부탁하는 대표 표현이에요",
-          "as": 209.549,
-          "ae": 213.87,
+          "as": 163.279,
+          "ae": 166.925,
           "blocks": [
             {
-              "as": 209.559,
-              "ae": 212.86,
+              "as": 163.279,
+              "ae": 166.056,
               "en": "もう一度言っていただけますか？」とか、"
             },
             {
-              "as": 212.934,
-              "ae": 213.83,
+              "as": 166.016,
+              "ae": 166.925,
               "en": "「すみません、"
             }
           ]
@@ -2497,17 +2497,17 @@
           "ipa": "ちょっと ききとれませんでした。」 と つたえれば だいじょうぶです。",
           "pr": "촛토 키키토레마센데시타 토 츠타에레바 다이조부데스",
           "tip": "「ちょっと聞き取れませんでした」는 원어민의 'I didn't catch that'에 해당해요",
-          "as": 214.772,
-          "ae": 219.376,
+          "as": 167.195,
+          "ae": 171.052,
           "blocks": [
             {
-              "as": 214.782,
-              "ae": 216.612,
+              "as": 167.195,
+              "ae": 169.202,
               "en": "ちょっと聞き取れませんでした。"
             },
             {
-              "as": 217.448,
-              "ae": 219.336,
+              "as": 169.162,
+              "ae": 171.052,
               "en": "」と伝えれば大丈夫です。"
             }
           ]
@@ -2524,22 +2524,22 @@
           "ipa": "そうすれば、 てんいんさんは こころよく もう いちど いいなおしてくれますよ。",
           "pr": "소우스레바 텐인상와 코코로요쿠 모 이치도 이이나오시테 쿠레마스요",
           "tip": "「快く〜てくれる」는 '기꺼이 ~해 주다'라는 뜻의 따뜻한 일상 표현이에요",
-          "as": 220.229,
-          "ae": 225.09,
+          "as": 171.322,
+          "ae": 176.054,
           "blocks": [
             {
-              "as": 220.239,
-              "ae": 221.09,
+              "as": 171.322,
+              "ae": 172.339,
               "en": "そうすれば、"
             },
             {
-              "as": 221.332,
-              "ae": 223.545,
+              "as": 172.299,
+              "ae": 174.449,
               "en": "店員さんは快くもう一度"
             },
             {
-              "as": 223.547,
-              "ae": 225.05,
+              "as": 174.409,
+              "ae": 176.054,
               "en": "言い直してくれますよ。"
             }
           ]
@@ -2556,17 +2556,17 @@
           "ipa": "さいごに、 あまり ふあんに なったり あせったり しないように してみてください。",
           "pr": "사이고니 아마리 후안니 낫타리 아셋타리 시나이요니 시테미테 쿠다사이",
           "tip": "「〜ないようにする」는 '~하지 않도록 하다'라는 부정 권유 패턴으로 유용해요",
-          "as": 225.941,
-          "ae": 230.982,
+          "as": 176.324,
+          "ae": 181.05,
           "blocks": [
             {
-              "as": 225.951,
-              "ae": 229.09,
+              "as": 176.324,
+              "ae": 179.351,
               "en": "最後に、あまり不安になったり焦ったり"
             },
             {
-              "as": 229.091,
-              "ae": 230.942,
+              "as": 179.311,
+              "ae": 181.05,
               "en": "しないようにしてみてください。"
             }
           ]
@@ -2583,32 +2583,32 @@
           "ipa": "ははと わたしも、 えいごの ねいてぃぶで ずっと あめりかに すんでいるのに、 その きもちは すごく よく わかると はなしていました。",
           "pr": "하하토 와타시모 에이고노 네이티브데 즛토 아메리카니 순데이루노니 소노 키모치와 스고쿠 요쿠 와카루토 하나시테이마시타",
           "tip": "「その気持ちはよく分かる」는 '그 마음 충분히 이해한다'라는 공감의 대표 문장이에요",
-          "as": 231.845,
-          "ae": 240.148,
+          "as": 181.32,
+          "ae": 189.889,
           "blocks": [
             {
-              "as": 231.855,
-              "ae": 232.963,
+              "as": 181.32,
+              "ae": 182.677,
               "en": "母と私も、"
             },
             {
-              "as": 233.193,
-              "ae": 234.411,
+              "as": 182.637,
+              "ae": 184.027,
               "en": "英語のネイティブで"
             },
             {
-              "as": 234.418,
-              "ae": 236.494,
+              "as": 183.987,
+              "ae": 186.187,
               "en": "ずっとアメリカに住んでいるのに、"
             },
             {
-              "as": 236.609,
-              "ae": 238.449,
+              "as": 186.147,
+              "ae": 188.257,
               "en": "その気持ちはすごくよく"
             },
             {
-              "as": 238.45,
-              "ae": 240.108,
+              "as": 188.217,
+              "ae": 189.889,
               "en": "分かると話していました。"
             }
           ]
@@ -2625,27 +2625,27 @@
           "ipa": "ですから、 こういう おみせで ちゅうもんする ときに すこし きんちょうするのは ごく ふつうの ことです。 あせらず ゆっくりで だいじょうぶですよ。",
           "pr": "데스카라 코유 오미세데 추몬스루 토키니 스코시 킨초스루노와 고쿠 후츠노 코토데스 아세라즈 육쿠리데 다이조부데스요",
           "tip": "「ごく普通のこと」는 '지극히 당연하고 평범한 일'이라는 뜻으로 상대를 안심시켜요",
-          "as": 241.013,
-          "ae": 250.747,
+          "as": 190.159,
+          "ae": 198.778,
           "blocks": [
             {
-              "as": 241.023,
-              "ae": 241.732,
+              "as": 190.159,
+              "ae": 190.926,
               "en": "ですから、"
             },
             {
-              "as": 241.948,
-              "ae": 244.242,
+              "as": 190.886,
+              "ae": 192.976,
               "en": "こういうお店で注文するときに"
             },
             {
-              "as": 244.255,
-              "ae": 247.441,
+              "as": 192.936,
+              "ae": 196.166,
               "en": "少し緊張するのはごく普通のことです。"
             },
             {
-              "as": 248.316,
-              "ae": 250.707,
+              "as": 196.126,
+              "ae": 198.778,
               "en": "焦らずゆっくりで大丈夫ですよ。"
             }
           ]
@@ -2662,32 +2662,32 @@
           "ipa": "だいじょうぶですよ。 こういう たいぷの おみせは いつも いちばん ちゅうもんしやすい ばしょと いうわけでは ありませんが、 えいごの すぴーきんぐを れんしゅうするには ぜっこうの ばしょですから。",
           "pr": "다이조부데스요 코유 타이푸노 오미세와 이츠모 이치방 추몬시야스이 바쇼토 유와케데와 아리마센가 에이고노 스피킹구오 렌슈스루니와 젯코노 바쇼데스카라",
           "tip": "「絶好の場所」는 '더할 나위 없이 딱 좋은 곳'이라는 뜻으로 긍정적 강조에 좋아요",
-          "as": 251.597,
-          "ae": 263.779,
+          "as": 199.048,
+          "ae": 210.994,
           "blocks": [
             {
-              "as": 251.607,
-              "ae": 252.831,
+              "as": 199.048,
+              "ae": 200.735,
               "en": "大丈夫ですよ。"
             },
             {
-              "as": 253.719,
-              "ae": 256.938,
+              "as": 200.695,
+              "ae": 204.345,
               "en": "こういうタイプのお店はいつも一番注文し"
             },
             {
-              "as": 256.939,
-              "ae": 259.469,
+              "as": 204.305,
+              "ae": 206.875,
               "en": "やすい場所というわけではありませんが、"
             },
             {
-              "as": 259.621,
-              "ae": 260.972,
+              "as": 206.835,
+              "ae": 208.325,
               "en": "英語のスピーキングを"
             },
             {
-              "as": 260.973,
-              "ae": 263.739,
+              "as": 208.285,
+              "ae": 210.994,
               "en": "練習するには絶好の場所ですから。"
             }
           ]
@@ -2704,27 +2704,27 @@
           "ipa": "なので、 すこし きおくれして しまうかも しれませんが、 あめりか りょこうの さいには ぜひ ためしてみる ことを おすすめします。",
           "pr": "나노데 스코시 키오쿠레시테 시마우카모 시레마센가 아메리카 료코노 사이니와 제히 타메시테미루 코토오 오스스메시마스",
           "tip": "「ぜひ試してみることをおすすめします」는 '꼭 한번 해보길 추천한다'는 정중한 권유예요",
-          "as": 264.692,
-          "ae": 272.634,
+          "as": 211.264,
+          "ae": 219.201,
           "blocks": [
             {
-              "as": 264.702,
-              "ae": 266.719,
+              "as": 211.264,
+              "ae": 213.262,
               "en": "なので、少し気後れして"
             },
             {
-              "as": 266.721,
-              "ae": 268.271,
+              "as": 213.222,
+              "ae": 215.042,
               "en": "しまうかもしれませんが、"
             },
             {
-              "as": 268.425,
-              "ae": 270.832,
+              "as": 215.002,
+              "ae": 217.501,
               "en": "アメリカ旅行の際にはぜひ試して"
             },
             {
-              "as": 270.833,
-              "ae": 272.594,
+              "as": 217.462,
+              "ae": 219.201,
               "en": "みることをおすすめします。"
             }
           ]
@@ -2741,17 +2741,17 @@
           "ipa": "この どうがを みた あと、 みなさんが もう すこし……",
           "pr": "코노 도가오 미타 아토 미나상가 모 스코시",
           "tip": "「〜たあと」는 '~한 후에'라는 뜻으로 동사 과거형 뒤에 바로 붙여서 말해요",
-          "as": 273.537,
-          "ae": 276.8,
+          "as": 219.47,
+          "ae": 222.476,
           "blocks": [
             {
-              "as": 273.547,
-              "ae": 275.016,
+              "as": 219.47,
+              "ae": 220.977,
               "en": "この動画を見たあと、"
             },
             {
-              "as": 275.245,
-              "ae": 276.76,
+              "as": 220.938,
+              "ae": 222.476,
               "en": "みなさんがもう少し……"
             }
           ]
@@ -2760,7 +2760,7 @@
     },
     "zh": {
       "audio": "audio/kelly0_48_zh.mp3",
-      "audioDuration": 211.2,
+      "audioDuration": 170.12,
       "lines": [
         {
           "ep": "#01",
@@ -2774,12 +2774,12 @@
           "ipa": "Yào jiā zhīshì ma?",
           "pr": "야오 지아 즈쓰 마?",
           "tip": "'要加……吗？'는 주문할 때 토핑이나 재료를 추가할지 묻는 가장 기본적인 표현이에요.",
-          "as": 0.052,
-          "ae": 1.368,
+          "as": 0.03,
+          "ae": 1.223,
           "blocks": [
             {
-              "as": 0.052,
-              "ae": 1.368,
+              "as": 0.03,
+              "ae": 1.223,
               "en": "要加芝士吗？"
             }
           ]
@@ -2796,22 +2796,22 @@
           "ipa": "Yǒu Měishì zhīshì, Bōluófúluò zhīshì, làwèi Jiékè zhīshì hé Chēdǎ zhīshì.",
           "pr": "여우 메이쓰 즈쓰, 뽀뤄푸뤄 즈쓰, 라웨이 지에커 즈쓰 허 처다 즈쓰.",
           "tip": "중국어 치즈 이름 뒤에 '芝士(zhīshì)'를 붙이고 마지막 항목은 '和'로 연결해요.",
-          "as": 1.924,
-          "ae": 7.641,
+          "as": 1.493,
+          "ae": 6.059,
           "blocks": [
             {
-              "as": 1.934,
-              "ae": 3.209,
+              "as": 1.493,
+              "ae": 2.63,
               "en": "有美式芝士、"
             },
             {
-              "as": 3.35,
-              "ae": 4.693,
+              "as": 2.59,
+              "ae": 3.83,
               "en": "波罗伏洛芝士、"
             },
             {
-              "as": 4.913,
-              "ae": 7.601,
+              "as": 3.79,
+              "ae": 6.059,
               "en": "辣味杰克芝士和车打芝士。"
             }
           ]
@@ -2828,17 +2828,17 @@
           "ipa": "Qǐng gěi wǒ Chēdǎ zhīshì. Zhǐ yào dāndiǎn sānmíngzhì ma?",
           "pr": "칭 게이 워 처다 즈쓰. 즈 야오 단디엔 싼밍즈 마?",
           "tip": "'单点(dāndiǎn)'은 세트 대신 단품으로 주문한다는 뜻의 실전 회화 표현이에요.",
-          "as": 8.164,
-          "ae": 12.008,
+          "as": 6.329,
+          "ae": 9.465,
           "blocks": [
             {
-              "as": 8.174,
-              "ae": 9.761,
+              "as": 6.329,
+              "ae": 7.876,
               "en": "请给我车打芝士。"
             },
             {
-              "as": 10.27,
-              "ae": 11.968,
+              "as": 7.836,
+              "ae": 9.465,
               "en": "只要单点三明治吗？"
             }
           ]
@@ -2855,12 +2855,12 @@
           "ipa": "Kěyǐ bāng wǒ huàn chéng tàocān ma?",
           "pr": "커이 방 워 환 청 타오찬 마?",
           "tip": "'换成套餐(huàn chéng tàocān)'은 세트로 바꿔 달라는 뜻의 식당 필수 표현이에요.",
-          "as": 12.532,
-          "ae": 14.356,
+          "as": 9.735,
+          "ae": 11.505,
           "blocks": [
             {
-              "as": 12.532,
-              "ae": 14.356,
+              "as": 9.735,
+              "ae": 11.505,
               "en": "可以帮我换成套餐吗？"
             }
           ]
@@ -2877,12 +2877,12 @@
           "ipa": "Ò, hǎo de. Nǐ xǐhuan jiā shénme?",
           "pr": "오, 하오더. 니 시환 지아 선머?",
           "tip": "'你喜欢加什么？'는 토핑이나 속재료를 고를 때 부담 없이 묻는 구어 표현이에요.",
-          "as": 14.884,
-          "ae": 17.895,
+          "as": 11.775,
+          "ae": 13.562,
           "blocks": [
             {
-              "as": 14.884,
-              "ae": 17.895,
+              "as": 11.775,
+              "ae": 13.562,
               "en": "哦，好的。你喜欢加什么？"
             }
           ]
@@ -2899,27 +2899,27 @@
           "ipa": "Máfan gěi wǒ jiā bōcài, xīhóngshì, qīngjiāo hé hóngyángcōng. Suānhuángguā ne? Bù yào suānhuángguā. Duì, jiù zhèxiē.",
           "pr": "마판 게이 워 지아 보차이, 시홍쓰, 칭지아오 허 홍양총. 쏸황과 너? 부 야오 쏸황과. 두이, 지우 저시에.",
           "tip": "'不要……'로 원치 않는 재료를 빼고, '就这些(jiù zhèxiē)'로 주문을 마무리해요.",
-          "as": 18.412,
-          "ae": 27.894,
+          "as": 13.832,
+          "ae": 20.272,
           "blocks": [
             {
-              "as": 18.422,
-              "ae": 20.843,
+              "as": 13.832,
+              "ae": 15.489,
               "en": "麻烦给我加菠菜、西红柿、"
             },
             {
-              "as": 20.984,
-              "ae": 22.692,
+              "as": 15.449,
+              "ae": 17.039,
               "en": "青椒和红洋葱。"
             },
             {
-              "as": 23.2,
-              "ae": 24.295,
+              "as": 16.999,
+              "ae": 17.909,
               "en": "酸黄瓜呢？"
             },
             {
-              "as": 24.801,
-              "ae": 27.854,
+              "as": 17.869,
+              "ae": 20.272,
               "en": "不要酸黄瓜。对，就这些。"
             }
           ]
@@ -2936,17 +2936,17 @@
           "ipa": "Yào jiā tián yángcōng jiàng ma? Tián yángcōng shālājiàng yào ma?",
           "pr": "야오 지아 티엔 양총 지앙 마? 티엔 양총 싸라지앙 야오 마?",
           "tip": "중국어에서 드레싱은 '沙拉酱(shālājiàng)', 소스는 '酱(jiàng)'으로 표현해요.",
-          "as": 28.42,
-          "ae": 32.472,
+          "as": 20.542,
+          "ae": 23.672,
           "blocks": [
             {
-              "as": 28.43,
-              "ae": 30.096,
+              "as": 20.542,
+              "ae": 22.069,
               "en": "要加甜洋葱酱吗？"
             },
             {
-              "as": 30.604,
-              "ae": 32.432,
+              "as": 22.029,
+              "ae": 23.672,
               "en": "甜洋葱沙拉酱要吗？"
             }
           ]
@@ -2963,12 +2963,12 @@
           "ipa": "Hǎo a. Pèi zhège jiàng hǎochī ma?",
           "pr": "하오 아. 페이 저거 지앙 하오츠 마?",
           "tip": "'配(pèi)'는 '~와 곁들이다, 어울리다'라는 뜻으로 맛 조합을 물을 때 자주 써요.",
-          "as": 33.004,
-          "ae": 35.676,
+          "as": 23.942,
+          "ae": 25.691,
           "blocks": [
             {
-              "as": 33.004,
-              "ae": 35.676,
+              "as": 23.942,
+              "ae": 25.691,
               "en": "好啊。配这个酱好吃吗？"
             }
           ]
@@ -2985,12 +2985,12 @@
           "ipa": "Qíshí wǒ cónglái méi chī guò zhàoshāo wèi.",
           "pr": "치스 워 총라이 메이 츠 궈 자오사오 웨이.",
           "tip": "'从来没(有)+동사+过'는 '여태껏 한 번도 ~해 본 적이 없다'는 경험을 나타내요.",
-          "as": 36.196,
-          "ae": 38.554,
+          "as": 25.961,
+          "ae": 28.363,
           "blocks": [
             {
-              "as": 36.196,
-              "ae": 38.554,
+              "as": 25.961,
+              "ae": 28.363,
               "en": "其实我从来没吃过照烧味。"
             }
           ]
@@ -3007,17 +3007,17 @@
           "ipa": "Ǹg, tǐng hǎochī de. Jīntiān xiǎng yào shénme bēixíng?",
           "pr": "응, 팅 하오츠더. 진티엔 시앙 야오 선머 베이싱?",
           "tip": "음료 사이즈를 물을 때 중국어에서는 '什么杯型(어떤 컵 크기)'이나 '多大杯'를 자주 써요.",
-          "as": 39.076,
-          "ae": 42.842,
+          "as": 28.633,
+          "ae": 31.47,
           "blocks": [
             {
-              "as": 39.086,
-              "ae": 40.582,
+              "as": 28.633,
+              "ae": 29.85,
               "en": "嗯，挺好吃的。"
             },
             {
-              "as": 41.09,
-              "ae": 42.802,
+              "as": 29.81,
+              "ae": 31.47,
               "en": "今天想要什么杯型？"
             }
           ]
@@ -3034,17 +3034,17 @@
           "ipa": "Wǒ yào xiǎobēi de. Nín jīntiān yào xuǎn shǔpiàn háishi qūqí bǐnggān?",
           "pr": "워 야오 시아오베이더. 닌 진티엔 야오 쉬안 수피엔 하이스 취치 빙간?",
           "tip": "'……还是……？'는 의문문에서 두 가지 선택지 중 하나를 고르게 할 때 쓰는 구문이에요.",
-          "as": 43.372,
-          "ae": 47.919,
+          "as": 31.74,
+          "ae": 35.495,
           "blocks": [
             {
-              "as": 43.382,
-              "ae": 44.514,
+              "as": 31.74,
+              "ae": 32.827,
               "en": "我要小杯的。"
             },
             {
-              "as": 45.022,
-              "ae": 47.879,
+              "as": 32.787,
+              "ae": 35.495,
               "en": "您今天要选薯片还是曲奇饼干？"
             }
           ]
@@ -3061,17 +3061,17 @@
           "ipa": "È, wǒ yào qūqí bǐnggān. Hǎo de, nàge hěn sōngruǎn.",
           "pr": "어, 워 야오 취치 빙간. 하오더, 나거 헌 쏭롼.",
           "tip": "빵이나 쿠키가 부드럽고 폭신할 때는 중국어로 '松软(sōngruǎn)'이라고 표현해요.",
-          "as": 48.436,
-          "ae": 52.736,
+          "as": 35.765,
+          "ae": 38.509,
           "blocks": [
             {
-              "as": 48.446,
-              "ae": 51.351,
+              "as": 35.765,
+              "ae": 37.682,
               "en": "呃，我要曲奇饼干。好的，"
             },
             {
-              "as": 51.609,
-              "ae": 52.696,
+              "as": 37.642,
+              "ae": 38.509,
               "en": "那个很松软。"
             }
           ]
@@ -3088,17 +3088,17 @@
           "ipa": "Ǹg, tàocān lǐ yǒu liǎng gè o. Wǒ néng ná liǎng gè ma?",
           "pr": "응, 타오찬 리 여우 리앙거 오. 워 넝 나 리앙거 마?",
           "tip": "개수를 셀 때 '2개'는 '二个'가 아니라 양사 앞에서 항상 '两个(liǎng gè)'를 써요.",
-          "as": 53.26,
-          "ae": 56.935,
+          "as": 38.779,
+          "ae": 41.444,
           "blocks": [
             {
-              "as": 53.27,
-              "ae": 55.157,
+              "as": 38.779,
+              "ae": 40.376,
               "en": "嗯，套餐里有两个哦。"
             },
             {
-              "as": 55.665,
-              "ae": 56.895,
+              "as": 40.336,
+              "ae": 41.444,
               "en": "我能拿两个吗？"
             }
           ]
@@ -3115,22 +3115,22 @@
           "ipa": "Hǎo de. Nà wǒ kěyǐ yào yī kuài yànmài pútáogān de, zài yào yī kuài bái qiǎokèlì Xiàwēiyíguǒ de ma?",
           "pr": "하오더. 나 워 커이 야오 이 콰이 옌마이 푸타오간더, 짜이 야오 이 콰이 바이 치아오커리 시아웨이이궈더 마?",
           "tip": "쿠키 한 개를 셀 때는 양사 '块(kuài)'를 쓰고 맛 뒤에 '的'를 붙여 줄여 말해요.",
-          "as": 57.46,
-          "ae": 63.765,
+          "as": 41.714,
+          "ae": 47.216,
           "blocks": [
             {
-              "as": 57.47,
-              "ae": 60.856,
+              "as": 41.714,
+              "ae": 44.701,
               "en": "好的。那我可以要一块燕麦葡萄干的，"
             },
             {
-              "as": 61.154,
-              "ae": 62.589,
+              "as": 44.661,
+              "ae": 46.331,
               "en": "再要一块白巧克力"
             },
             {
-              "as": 62.592,
-              "ae": 63.725,
+              "as": 46.291,
+              "ae": 47.216,
               "en": "夏威夷果的吗？"
             }
           ]
@@ -3147,12 +3147,12 @@
           "ipa": "Píngshí yībān shì gěi yī gè háishi liǎng gè ya?",
           "pr": "핑스 이반 스 게이 이거 하이스 리앙거 야?",
           "tip": "질문 끝에 어기사 '呀(ya)'를 붙이면 딱딱하지 않고 친근하게 확인하는 느낌이 나요.",
-          "as": 64.3,
-          "ae": 67.087,
+          "as": 47.486,
+          "ae": 49.833,
           "blocks": [
             {
-              "as": 64.3,
-              "ae": 67.087,
+              "as": 47.486,
+              "ae": 49.833,
               "en": "平时一般是给一个还是两个呀？"
             }
           ]
@@ -3169,17 +3169,17 @@
           "ipa": "Wǒ gāng lái bùjiǔ, suǒyǐ háishi jīngcháng wèndōng-wènxī de.",
           "pr": "워 강 라이 부지우, 쑤어이 하이스 징창 원동원시더.",
           "tip": "'刚来不久'는 온 지 얼마 안 됐다는 뜻이고 '问东问西'는 이것저것 많이 묻는다는 뜻이에요.",
-          "as": 67.612,
-          "ae": 71.324,
+          "as": 50.103,
+          "ae": 53.146,
           "blocks": [
             {
-              "as": 67.622,
-              "ae": 68.663,
+              "as": 50.103,
+              "ae": 51.12,
               "en": "我刚来不久，"
             },
             {
-              "as": 68.908,
-              "ae": 71.284,
+              "as": 51.08,
+              "ae": 53.146,
               "en": "所以还是经常问东问西的。"
             }
           ]
@@ -3196,22 +3196,22 @@
           "ipa": "Wǒ yǐwéi zhǐ yǒu yī gè, suǒyǐ yǒu liǎng gè tài kāixīn le. Hǎo, yīgòng shí kuài sān máo qī. Xièxie.",
           "pr": "워 이웨이 즈 여우 이거, 쑤어이 여우 리앙거 타이 카이신러. 하오, 이공 스 콰이 싼 마오 치. 시에시에.",
           "tip": "'我以为……'는 사실과 다르게 착각했을 때 쓰며, 달러/센트도 회화에선 块·毛로 읽어요.",
-          "as": 71.86,
-          "ae": 79.116,
+          "as": 53.416,
+          "ae": 58.664,
           "blocks": [
             {
-              "as": 71.87,
-              "ae": 73.21,
+              "as": 53.416,
+              "ae": 54.453,
               "en": "我以为只有一个，"
             },
             {
-              "as": 73.443,
-              "ae": 76.103,
+              "as": 54.413,
+              "ae": 56.453,
               "en": "所以有两个太开心了。好，"
             },
             {
-              "as": 76.322,
-              "ae": 79.076,
+              "as": 56.413,
+              "ae": 58.664,
               "en": "一共十块三毛七。谢谢。"
             }
           ]
@@ -3228,12 +3228,12 @@
           "ipa": "Bù kèqi. Xūyào xiǎopiào ma?",
           "pr": "부 커치. 쉬야오 시아오피아오 마?",
           "tip": "중국 매장에서는 영수증을 '小票(xiǎopiào)'라고 부르니 꼭 익혀 두세요.",
-          "as": 79.636,
-          "ae": 82.282,
+          "as": 58.934,
+          "ae": 60.598,
           "blocks": [
             {
-              "as": 79.636,
-              "ae": 82.282,
+              "as": 58.934,
+              "ae": 60.598,
               "en": "不客气。需要小票吗？"
             }
           ]
@@ -3250,12 +3250,12 @@
           "ipa": "Ǹg, hǎo de, xièxie.",
           "pr": "응, 하오더, 시에시에.",
           "tip": "점원의 제안을 수락할 때는 '好的，谢谢'나 '麻烦给我一张'처럼 짧게 답해요.",
-          "as": 82.804,
-          "ae": 84.745,
+          "as": 60.868,
+          "ae": 62.034,
           "blocks": [
             {
-              "as": 82.804,
-              "ae": 84.745,
+              "as": 60.868,
+              "ae": 62.034,
               "en": "嗯，好的，谢谢。"
             }
           ]
@@ -3272,12 +3272,12 @@
           "ipa": "Zhù nín jīntiān yúkuài.",
           "pr": "주 닌 진티엔 위콰이.",
           "tip": "'祝您……愉快'는 상대에게 즐거운 하루나 주말을 기원할 때 쓰는 공손한 인사말이에요.",
-          "as": 85.276,
-          "ae": 86.696,
+          "as": 62.303,
+          "ae": 63.712,
           "blocks": [
             {
-              "as": 85.276,
-              "ae": 86.696,
+              "as": 62.303,
+              "ae": 63.712,
               "en": "祝您今天愉快。"
             }
           ]
@@ -3294,17 +3294,17 @@
           "ipa": "Nǐ yě shì. Bù zhīdào Hánguó yǒu méiyǒu zhège, dàn zhè dōngxi zhēnde chāo dà.",
           "pr": "니 예 스. 부 즈다오 한궈 여우 메이여우 저거, 단 저 동시 전더 차오 다.",
           "tip": "'不知道……有没有……'로 있는지 궁금함을 나타내고 '超大(chāo dà)'로 엄청난 크기를 강조해요.",
-          "as": 87.244,
-          "ae": 92.716,
+          "as": 63.982,
+          "ae": 68.291,
           "blocks": [
             {
-              "as": 87.254,
-              "ae": 90.458,
+              "as": 63.982,
+              "ae": 66.749,
               "en": "你也是。不知道韩国有没有这个，"
             },
             {
-              "as": 90.717,
-              "ae": 92.676,
+              "as": 66.709,
+              "ae": 68.291,
               "en": "但这东西真的超大。"
             }
           ]
@@ -3321,17 +3321,17 @@
           "ipa": "Wǒ dōu bù xiǎng zhīdào zhè yī dài lǐ yǒu duōshao kǎlùlǐ.",
           "pr": "워 도우 부 시앙 즈다오 저 이 다이 리 여우 뚜어사오 카루리.",
           "tip": "'都(dōu)不想……'은 '~하고 싶지도 않다'는 어감으로 칼로리 부담을 유쾌하게 표현해요.",
-          "as": 93.244,
-          "ae": 96.734,
+          "as": 68.561,
+          "ae": 71.529,
           "blocks": [
             {
-              "as": 93.254,
-              "ae": 94.778,
+              "as": 68.561,
+              "ae": 69.788,
               "en": "我都不想知道这一"
             },
             {
-              "as": 94.778,
-              "ae": 96.694,
+              "as": 69.748,
+              "ae": 71.529,
               "en": "袋里有多少卡路里。"
             }
           ]
@@ -3348,17 +3348,17 @@
           "ipa": "Wa, xiàxuě le. Wǒ xiànzài zhèng cóng Sàibǎiwèi huíjiā de lùshang.",
           "pr": "와 샤쉐 러 워 셴자이 정 총 싸이바이웨이 후이자 더 루상",
           "tip": "「在……的路上」는 '~하러 가는/오는 길에'라는 뜻으로 아주 자주 쓰여요",
-          "as": 97.252,
-          "ae": 102.164,
+          "as": 71.799,
+          "ae": 75.202,
           "blocks": [
             {
-              "as": 97.262,
-              "ae": 98.706,
+              "as": 71.799,
+              "ae": 73.056,
               "en": "哇，下雪了。"
             },
             {
-              "as": 99.214,
-              "ae": 102.124,
+              "as": 73.016,
+              "ae": 75.202,
               "en": "我现在正从赛百味回家的路上。"
             }
           ]
@@ -3375,12 +3375,12 @@
           "ipa": "Jīntiān zhēn shì chīle yì zhěng tiān ne.",
           "pr": "진톈 전 스 치러 이 정 톈 너",
           "tip": "「一整天」은 '온종일, 하루 종일'이라는 뜻으로 일상 대화에서 자주 써요",
-          "as": 102.7,
-          "ae": 104.836,
+          "as": 75.472,
+          "ae": 77.556,
           "blocks": [
             {
-              "as": 102.7,
-              "ae": 104.836,
+              "as": 75.472,
+              "ae": 77.556,
               "en": "今天真是吃了一整天呢。"
             }
           ]
@@ -3397,17 +3397,17 @@
           "ipa": "Zhè cì lǚxíng wǒ chīle hǎoduō Měiguó de kuàicān a.",
           "pr": "저 츠 뤼싱 워 치러 하오둬 메이궈 더 콰이찬 아",
           "tip": "「好多」는 구어체에서 '정말 많은, 엄청나게'라는 강조 표현으로 널리 쓰여요",
-          "as": 105.364,
-          "ae": 108.36,
+          "as": 77.826,
+          "ae": 80.749,
           "blocks": [
             {
-              "as": 105.374,
-              "ae": 106.735,
+              "as": 77.826,
+              "ae": 79.223,
               "en": "这次旅行我吃了"
             },
             {
-              "as": 106.736,
-              "ae": 108.32,
+              "as": 79.183,
+              "ae": 80.749,
               "en": "好多美国的快餐啊。"
             }
           ]
@@ -3424,12 +3424,12 @@
           "ipa": "Wǒ juéde wǒ hěn kuài děi rènzhēn jiǎnféi le.",
           "pr": "워 줴더 워 헌 콰이 데이 런전 젠페이 러",
           "tip": "「得(děi) + 동사」는 '~해야 한다'는 의무를 나타내는 구어체 필수 표현이에요",
-          "as": 108.892,
-          "ae": 111.575,
+          "as": 81.019,
+          "ae": 83.335,
           "blocks": [
             {
-              "as": 108.892,
-              "ae": 111.575,
+              "as": 81.019,
+              "ae": 83.335,
               "en": "我觉得我很快得认真减肥了。"
             }
           ]
@@ -3446,17 +3446,17 @@
           "ipa": "Wǒ xiǎng gěi nǐmen liú sān gè xiǎotiēshì, xiàcì zài Měiguó diǎn dìngzhìcān shí yòngdeshàng.",
           "pr": "워 샹 게이 니먼 류 싼 거 샤오톄스 샤츠 자이 메이궈 뎬 딩즈찬 스 융더상",
           "tip": "「小贴士(xiǎotiēshì)」는 '꿀팁, 유용한 조언'을 뜻하는 현대 구어 표현이에요",
-          "as": 112.108,
-          "ae": 117.239,
+          "as": 83.605,
+          "ae": 88.467,
           "blocks": [
             {
-              "as": 112.118,
-              "ae": 114.161,
+              "as": 83.605,
+              "ae": 85.732,
               "en": "我想给你们留三个小贴士，"
             },
             {
-              "as": 114.446,
-              "ae": 117.199,
+              "as": 85.692,
+              "ae": 88.467,
               "en": "下次在美国点定制餐时用得上。"
             }
           ]
@@ -3473,17 +3473,17 @@
           "ipa": "Dì yī gè xiǎotiēshì, jǐnliàng tíqián zuòhǎo zhǔnbèi.",
           "pr": "디 이 거 샤오톄스 진량 티쳰 쭤하오 준베이",
           "tip": "「尽量(jǐnliàng)」은 '가능한 한, 되도록'이라는 뜻의 부사로 활용도가 높아요",
-          "as": 117.772,
-          "ae": 121.028,
+          "as": 88.737,
+          "ae": 91.714,
           "blocks": [
             {
-              "as": 117.782,
-              "ae": 118.992,
+              "as": 88.737,
+              "ae": 89.994,
               "en": "第一个小贴士，"
             },
             {
-              "as": 119.211,
-              "ae": 120.988,
+              "as": 89.954,
+              "ae": 91.714,
               "en": "尽量提前做好准备。"
             }
           ]
@@ -3500,17 +3500,17 @@
           "ipa": "Rúguǒ nǐ duì càidān bǐjiào shúxi, diǎncān guòchéng kěndìng huì shùnlì hěn duō.",
           "pr": "루궈 니 뒈이 차이단 비자오 수시 뎬찬 궈청 컨딩 후이 순리 헌 둬",
           "tip": "「对……熟悉」는 '~에 익숙하다, 잘 알다'라는 뜻으로 일상 회화에 자주 쓰여요",
-          "as": 121.564,
-          "ae": 126.343,
+          "as": 91.984,
+          "ae": 96.592,
           "blocks": [
             {
-              "as": 121.574,
-              "ae": 123.565,
+              "as": 91.984,
+              "ae": 94.141,
               "en": "如果你对菜单比较熟悉，"
             },
             {
-              "as": 123.785,
-              "ae": 126.303,
+              "as": 94.101,
+              "ae": 96.592,
               "en": "点餐过程肯定会顺利很多。"
             }
           ]
@@ -3527,22 +3527,22 @@
           "ipa": "Suǒyǐ qù cāntīng zhīqián, kěyǐ xiān tíqián chá yíxià càidān, kànkan dōu yǒu shénme.",
           "pr": "숴이 취 찬팅 즈쳰 커이 셴 티쳰 차 이샤 차이단 칸칸 더우 여우 선머",
           "tip": "「提前查一下」는 '미리 한번 검색해 보다'라는 뜻으로 가볍게 권유할 때 좋아요",
-          "as": 126.892,
-          "ae": 132.127,
+          "as": 96.862,
+          "ae": 101.726,
           "blocks": [
             {
-              "as": 126.902,
-              "ae": 128.737,
+              "as": 96.862,
+              "ae": 98.549,
               "en": "所以去餐厅之前，"
             },
             {
-              "as": 128.917,
-              "ae": 130.768,
+              "as": 98.509,
+              "ae": 100.549,
               "en": "可以先提前查一下菜单，"
             },
             {
-              "as": 130.936,
-              "ae": 132.087,
+              "as": 100.509,
+              "ae": 101.726,
               "en": "看看都有什么。"
             }
           ]
@@ -3559,12 +3559,12 @@
           "ipa": "Dì èr gè, duō wèn wèntí. Bié hàixiū.",
           "pr": "디 얼 거 둬 원 원티 비에 하이슈",
           "tip": "「别害羞(bié hàixiū)」는 '부끄러워하지 마, 쑥스러워하지 마'라는 친근한 표현이에요",
-          "as": 132.676,
-          "ae": 135.973,
+          "as": 101.996,
+          "ae": 104.258,
           "blocks": [
             {
-              "as": 132.676,
-              "ae": 135.973,
+              "as": 101.996,
+              "ae": 104.258,
               "en": "第二个，多问问题。别害羞。"
             }
           ]
@@ -3581,22 +3581,22 @@
           "ipa": "Rúguǒ yǒu shénme bù míngbai huòzhě bù zhīdào càidān shàng yǒu shénme, nǐ kěyǐ lǐmào de wèn yíxià tāmen.",
           "pr": "루궈 여우 선머 부 밍바이 훠저 부 즈다오 차이단 상 여우 선머 니 커이 리마오 더 원 이샤 타먼",
           "tip": "「礼貌地问一下」는 '예의 바르게 한번 여쭤보다'라는 뜻의 자연스러운 구어 표현이에요",
-          "as": 136.492,
-          "ae": 142.209,
+          "as": 104.528,
+          "ae": 110.437,
           "blocks": [
             {
-              "as": 136.502,
-              "ae": 138.384,
+              "as": 104.528,
+              "ae": 106.605,
               "en": "如果有什么不明白或者"
             },
             {
-              "as": 138.385,
-              "ae": 140.03,
+              "as": 106.565,
+              "ae": 108.385,
               "en": "不知道菜单上有什么，"
             },
             {
-              "as": 140.34,
-              "ae": 142.169,
+              "as": 108.345,
+              "ae": 110.437,
               "en": "你可以礼貌地问一下他们。"
             }
           ]
@@ -3613,22 +3613,22 @@
           "ipa": "Nǐ shènzhì kěyǐ gēn tāmen shuōmíng, zhè shì nǐ dì yī cì lái diǎncān, huòzhě bú tài qīngchu zěnme diǎn.",
           "pr": "니 선즈 커이 겐 타먼 숴밍 저 스 니 디 이 츠 라이 뎬찬 훠저 부 타이 칭추 전머 뎬",
           "tip": "「不太清楚怎么……」는 '어떻게 ~하는지 잘 모르겠다'라는 공손하고 자연스러운 말투예요",
-          "as": 142.756,
-          "ae": 148.473,
+          "as": 110.707,
+          "ae": 116.339,
           "blocks": [
             {
-              "as": 142.766,
-              "ae": 144.601,
+              "as": 110.707,
+              "ae": 112.734,
               "en": "你甚至可以跟他们说明，"
             },
             {
-              "as": 144.833,
-              "ae": 146.554,
+              "as": 112.694,
+              "ae": 114.594,
               "en": "这是你第一次来点餐，"
             },
             {
-              "as": 146.774,
-              "ae": 148.433,
+              "as": 114.554,
+              "ae": 116.339,
               "en": "或者不太清楚怎么点。"
             }
           ]
@@ -3645,17 +3645,17 @@
           "ipa": "Diànyuán tōngcháng dōu fēicháng yǒuhǎo, yě hěn lèyì bāngmáng.",
           "pr": "뎬위안 통창 더우 페이창 여우하오 예 헌 러이 방망",
           "tip": "「很乐意帮忙」는 '기꺼이 도와주다'라는 뜻으로 친절한 직원을 표현할 때 자주 써요",
-          "as": 148.996,
-          "ae": 152.538,
+          "as": 116.609,
+          "ae": 119.83,
           "blocks": [
             {
-              "as": 149.006,
-              "ae": 151.01,
+              "as": 116.609,
+              "ae": 118.586,
               "en": "店员通常都非常友好，"
             },
             {
-              "as": 151.191,
-              "ae": 152.498,
+              "as": 118.546,
+              "ae": 119.83,
               "en": "也很乐意帮忙。"
             }
           ]
@@ -3672,12 +3672,12 @@
           "ipa": "Bié bù hǎoyìsi xiàng tāmen qiúzhù.",
           "pr": "비에 부 하오이스 샹 타먼 추주",
           "tip": "「不好意思」는 '미안하다'뿐만 아니라 '쑥스럽다, 민망하다'는 뜻으로도 많이 써요",
-          "as": 153.076,
-          "ae": 155.147,
+          "as": 120.1,
+          "ae": 122.103,
           "blocks": [
             {
-              "as": 153.076,
-              "ae": 155.147,
+              "as": 120.1,
+              "ae": 122.103,
               "en": "别不好意思向他们求助。"
             }
           ]
@@ -3694,22 +3694,22 @@
           "ipa": "Rúguǒ méi tīngdǒng tāmen shuō de huà, nǐ kěyǐ jiǎndān de shuō yí jù: \"Bù hǎoyìsi,",
           "pr": "루궈 메이 팅동 타먼 숴 더 화 니 커이 젠단 더 숴 이 쥐 부 하오이스",
           "tip": "「没听懂(méi tīngdǒng)」은 '듣고도 이해하지 못하다'라는 뜻의 회화 필수어예요",
-          "as": 155.692,
-          "ae": 160.471,
+          "as": 122.373,
+          "ae": 126.981,
           "blocks": [
             {
-              "as": 155.702,
-              "ae": 157.498,
+              "as": 122.373,
+              "ae": 124.25,
               "en": "如果没听懂他们说的话，"
             },
             {
-              "as": 157.691,
-              "ae": 158.997,
+              "as": 124.21,
+              "ae": 125.63,
               "en": "你可以简单地说一"
             },
             {
-              "as": 158.997,
-              "ae": 160.431,
+              "as": 125.59,
+              "ae": 126.981,
               "en": "句：“不好意思，"
             }
           ]
@@ -3726,17 +3726,17 @@
           "ipa": "néng zài shuō yí biàn ma?\" Huòzhě shuō: \"Bù hǎoyìsi,",
           "pr": "넝 자이 숴 이 볜 마 훠저 숴 부 하오이스",
           "tip": "「再说一遍(zài shuō yí biàn)」은 '다시 한 번 말하다'라는 핵심 회화 패턴이에요",
-          "as": 161.02,
-          "ae": 164.734,
+          "as": 127.251,
+          "ae": 130.06,
           "blocks": [
             {
-              "as": 161.03,
-              "ae": 162.292,
+              "as": 127.251,
+              "ae": 128.438,
               "en": "能再说一遍吗？"
             },
             {
-              "as": 162.8,
-              "ae": 164.694,
+              "as": 128.398,
+              "ae": 130.06,
               "en": "”或者说：“不好意思，"
             }
           ]
@@ -3753,12 +3753,12 @@
           "ipa": "wǒ gāngcái méi tīngqīng.\"",
           "pr": "워 강차이 메이 팅칭",
           "tip": "「没听清(méi tīngqīng)」은 '잘 못 들었다'라는 뜻으로 아주 자연스러운 표현이에요",
-          "as": 165.268,
-          "ae": 166.727,
+          "as": 130.33,
+          "ae": 131.781,
           "blocks": [
             {
-              "as": 165.268,
-              "ae": 166.727,
+              "as": 130.33,
+              "ae": 131.781,
               "en": "我刚才没听清。”"
             }
           ]
@@ -3775,17 +3775,17 @@
           "ipa": "Tāmen dōu huì hěn lèyì zài wèi nǐ chóngfù yí biàn de.",
           "pr": "타먼 더우 후이 헌 러이 자이 웨이 니 총푸 이 볜 더",
           "tip": "「重复一遍」은 '한 번 더 반복하다'라는 뜻으로 친절히 다시 말해줄 때 쓰여요",
-          "as": 167.26,
-          "ae": 170.334,
+          "as": 132.051,
+          "ae": 134.886,
           "blocks": [
             {
-              "as": 167.27,
-              "ae": 168.951,
+              "as": 132.051,
+              "ae": 133.768,
               "en": "他们都会很乐意再"
             },
             {
-              "as": 168.951,
-              "ae": 170.294,
+              "as": 133.728,
+              "ae": 134.886,
               "en": "为你重复一遍的。"
             }
           ]
@@ -3802,17 +3802,17 @@
           "ipa": "Zuìhòu, jǐnliàng bié tài jǐnzhāng, yě bié juéde tài gǎn shíjiān.",
           "pr": "줴이허우 진량 비에 타이 진장 예 비에 줴더 타이 간 스젠",
           "tip": "「赶时间(gǎn shíjiān)」은 '시간에 쫓기다, 서두르다'라는 실용 일상어예요",
-          "as": 170.86,
-          "ae": 174.923,
+          "as": 135.156,
+          "ae": 138.706,
           "blocks": [
             {
-              "as": 170.87,
-              "ae": 173.043,
+              "as": 135.156,
+              "ae": 137.173,
               "en": "最后，尽量别太紧张，"
             },
             {
-              "as": 173.211,
-              "ae": 174.883,
+              "as": 137.133,
+              "ae": 138.706,
               "en": "也别觉得太赶时间。"
             }
           ]
@@ -3829,27 +3829,27 @@
           "ipa": "Wǒ hé wǒ mā dōu shuōguò, suīrán wǒmen shì Yīngyǔ mǔyǔzhě, érqiě yíbèizi dōu zài Měiguó shēnghuó, dàn wǒmen yě hěn lǐjiě nà zhǒng gǎnjué.",
           "pr": "워 허 워 마 더우 숴궈 쒜이란 워먼 스 잉위 무위저 얼쳬 이베이즈 더우 자이 메이궈 성훠 단 워먼 예 헌 리제 나 종 간줴",
           "tip": "「虽然……但是……」는 '비록 ~하지만'이라는 뜻으로 길고 논리적인 문장에 꼭 쓰여요",
-          "as": 175.468,
-          "ae": 183.674,
+          "as": 138.976,
+          "ae": 146.805,
           "blocks": [
             {
-              "as": 175.478,
-              "ae": 176.935,
+              "as": 138.976,
+              "ae": 140.453,
               "en": "我和我妈都说过，"
             },
             {
-              "as": 177.22,
-              "ae": 179.032,
+              "as": 140.413,
+              "ae": 142.503,
               "en": "虽然我们是英语母语者，"
             },
             {
-              "as": 179.212,
-              "ae": 181.375,
+              "as": 142.463,
+              "ae": 144.713,
               "en": "而且一辈子都在美国生活，"
             },
             {
-              "as": 181.506,
-              "ae": 183.634,
+              "as": 144.673,
+              "ae": 146.805,
               "en": "但我们也很理解那种感觉。"
             }
           ]
@@ -3866,22 +3866,22 @@
           "ipa": "Suǒyǐ zài zhè lèi diàn lǐ diǎncān yǒudiǎn jǐnzhāng shì wánquán zhèngcháng de. Mànman lái jiù hǎo.",
           "pr": "숴이 자이 저 레이 뎬 리 뎬찬 여우뎬 진장 스 완취안 정창 더 만만 라이 주 하오",
           "tip": "「慢慢来(mànman lái)」는 '서두르지 말고 천천히 해'라는 따뜻하고 자주 쓰는 말이에요",
-          "as": 184.228,
-          "ae": 190.442,
+          "as": 147.075,
+          "ae": 152.088,
           "blocks": [
             {
-              "as": 184.238,
-              "ae": 186.35,
+              "as": 147.075,
+              "ae": 148.812,
               "en": "所以在这类店里点餐"
             },
             {
-              "as": 186.371,
-              "ae": 188.651,
+              "as": 148.772,
+              "ae": 151.002,
               "en": "有点紧张是完全正常的。"
             },
             {
-              "as": 189.159,
-              "ae": 190.402,
+              "as": 150.962,
+              "ae": 152.088,
               "en": "慢慢来就好。"
             }
           ]
@@ -3898,32 +3898,32 @@
           "ipa": "Méi guānxi de. Wǒ zhīdào zhè lèi cāntīng bìng bù zǒng shì zuì róngyì diǎncān de dìfang, dàn tā juéduì shì liànxí Yīngyǔ kǒuyǔ de hǎo dìfang.",
           "pr": "메이 관시 더 워 즈다오 저 레이 찬팅 빙 부 종 스 줴이 롱이 뎬찬 더 디팡 단 타 줴뒈이 스 롄시 잉위 커우위 더 하오 디팡",
           "tip": "「并不总是」는 '항상 ~인 것은 아니다'라는 뜻의 부분 부정 패턴으로 세련된 표현이에요",
-          "as": 190.972,
-          "ae": 199.738,
+          "as": 152.358,
+          "ae": 160.015,
           "blocks": [
             {
-              "as": 190.982,
-              "ae": 191.984,
+              "as": 152.358,
+              "ae": 153.425,
               "en": "没关系的。"
             },
             {
-              "as": 192.492,
-              "ae": 194.624,
+              "as": 153.385,
+              "ae": 155.595,
               "en": "我知道这类餐厅并不"
             },
             {
-              "as": 194.625,
-              "ae": 196.478,
+              "as": 155.555,
+              "ae": 157.185,
               "en": "总是最容易点餐的地方，"
             },
             {
-              "as": 196.775,
-              "ae": 197.989,
+              "as": 157.145,
+              "ae": 158.495,
               "en": "但它绝对是练习"
             },
             {
-              "as": 197.992,
-              "ae": 199.698,
+              "as": 158.455,
+              "ae": 160.015,
               "en": "英语口语的好地方。"
             }
           ]
@@ -3940,22 +3940,22 @@
           "ipa": "Suǒyǐ, suīrán kěnéng huì ràng rén yǒudiǎn dǎnqiè, dàn wǒ qiángliè tuījiàn nǐmen lái Měiguó lǚxíng shí shìyishì.",
           "pr": "숴이 쒜이란 커넝 후이 랑 런 여우뎬 단쳬 단 워 창례 퉤이젠 니먼 라이 메이궈 뤼싱 스 스이스",
           "tip": "「强烈推荐(qiángliè tuījiàn)」은 '강력 추천한다'라는 뜻으로 리뷰·브이로그 단골 표현이에요",
-          "as": 200.26,
-          "ae": 207.006,
+          "as": 160.285,
+          "ae": 166.316,
           "blocks": [
             {
-              "as": 200.27,
-              "ae": 203.251,
+              "as": 160.285,
+              "ae": 163.112,
               "en": "所以，虽然可能会让人有点胆怯，"
             },
             {
-              "as": 203.522,
-              "ae": 205.264,
+              "as": 163.072,
+              "ae": 164.862,
               "en": "但我强烈推荐你们来"
             },
             {
-              "as": 205.265,
-              "ae": 206.966,
+              "as": 164.822,
+              "ae": 166.316,
               "en": "美国旅行时试一试。"
             }
           ]
@@ -3972,17 +3972,17 @@
           "ipa": "Xīwàng kànwán zhège shìpín hòu, nǐmen néng gǎnjué gèng...",
           "pr": "시왕 칸완 저거 스핀 허우 니먼 넝 간줴 겅",
           "tip": "「看完……后」는 '~을 다 본 후에'라는 뜻으로 영상 마무리 인사에서 자주 쓰여요",
-          "as": 207.532,
-          "ae": 210.71,
+          "as": 166.586,
+          "ae": 169.885,
           "blocks": [
             {
-              "as": 207.542,
-              "ae": 209.377,
+              "as": 166.586,
+              "ae": 168.583,
               "en": "希望看完这个视频后，"
             },
             {
-              "as": 209.518,
-              "ae": 210.67,
+              "as": 168.543,
+              "ae": 169.885,
               "en": "你们能感觉更……"
             }
           ]
